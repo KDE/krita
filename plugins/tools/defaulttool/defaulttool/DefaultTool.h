@@ -149,7 +149,7 @@ public: // Events
 protected:
     QList<QPointer<QWidget> > createOptionWidgets() override;
 
-    KoInteractionStrategy *createStrategy(KoPointerEvent *event) override;
+    virtual KoInteractionStrategy *createStrategy(KoPointerEvent *event) override;
 
 protected:
     friend class SelectionInteractionStrategy;

@@ -35,6 +35,7 @@
 
 #include "ToolReferenceImagesWidget.h"
 #include "KisReferenceImageCollection.h"
+#include "ReferenceImageCropStrategy.h"
 
 ToolReferenceImages::ToolReferenceImages(KoCanvasBase * canvas)
     : DefaultTool(canvas, false)
@@ -361,6 +362,26 @@ QMenu* ToolReferenceImages::popupActionsMenu()
     }
 
     return m_contextMenu.data();
+}
+
+KoInteractionStrategy *ToolReferenceImages::createStrategy(KoPointerEvent *event)
+{
+    if (auto s = DefaultTool::createStrategy(event)) {
+        return s;
+    }
+    
+    const bool crop = event->modifiers() & Qt::ShiftModifier;
+    const QList<KoShape*> selection = koSelection()->selectedEditableShapes();
+    bool insideSelection = false;
+    KoFlake::SelectionHandle handle = handleAt(event->point, &insideSelection);
+
+    if (crop && selection.size() == 1 && insideSelection && handle != KoFlake::NoHandle) {
+        KisReferenceImage *referenceImage = dynamic_cast<KisReferenceImage*>(selection.first());
+        KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(referenceImage, nullptr);
+        return new ReferenceImageCropStrategy(this, referenceImage, event->point, handle);
+    }
+
+    return nullptr;
 }
 
 void ToolReferenceImages::cut()

@@ -43,6 +43,8 @@ public:
 
     QMenu* popupActionsMenu() override;
 
+    KoInteractionStrategy *createStrategy(KoPointerEvent *event) override;
+
 protected:
     QList<QPointer<QWidget>> createOptionWidgets() override;
     QWidget *createOptionWidget() override;

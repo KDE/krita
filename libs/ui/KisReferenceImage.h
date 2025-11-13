@@ -68,6 +68,16 @@ public:
     bool embed();
     bool hasLocalFile();
 
+    /**
+     * Get the crop rectangle in normalized coordinates (0..1)
+     */
+    QRectF cropRect() const;
+    /**
+     * Get the crop rectangle in actual pt.
+     */
+    QRectF unnormalizedCropRect() const;
+    void setCropRect(const QRectF &rect);
+
     void setFilename(const QString &filename);
     QString filename() const;
     QString internalFile() const;

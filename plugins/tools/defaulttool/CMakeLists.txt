@@ -20,6 +20,8 @@ set ( defaulttools_SRCS
     referenceimagestool/ToolReferenceImages.cpp
     referenceimagestool/ToolReferenceImagesWidget.cpp
     referenceimagestool/KisReferenceImageCollection.cpp
+    referenceimagestool/ReferenceImageCropStrategy.cpp
+    referenceimagestool/ReferenceImageCropCommand.cpp
 )
 
 ki18n_wrap_ui(defaulttools_SRCS

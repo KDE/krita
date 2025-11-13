@@ -51,6 +51,7 @@ struct KisReferenceImage::Private : public QSharedData
     qreal saturation{1.0};
     int id{-1};
     bool embed{true};
+    QRectF cropRect{QRectF(QPointF(0,0), QSizeF(1,1))};
 
     bool loadFromFile() {
         KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(!externalFilename.isEmpty(), false);
@@ -302,7 +303,7 @@ void KisReferenceImage::paint(QPainter &gc) const
     } else {
         gc.setRenderHints(QPainter::Antialiasing | QPainter::SmoothPixmapTransform);
     }
-    gc.setClipRect(QRectF(QPointF(), shapeSize), Qt::IntersectClip);
+    gc.setClipRect(unnormalizedCropRect(), Qt::IntersectClip);
     gc.setTransform(transform, true);
     gc.drawImage(QPoint(), prescaled);
 
@@ -329,6 +330,25 @@ void KisReferenceImage::setEmbed(bool embed)
 bool KisReferenceImage::embed()
 {
     return d->embed;
+}
+
+QRectF KisReferenceImage::cropRect() const
+{
+    return d->cropRect;
+}
+
+QRectF KisReferenceImage::unnormalizedCropRect() const
+{
+    QSizeF shapeSize = size();
+    return QRectF(d->cropRect.left() * shapeSize.width(),
+                  d->cropRect.top() * shapeSize.height(),
+                  d->cropRect.width() * shapeSize.width(),
+                  d->cropRect.height() * shapeSize.height());
+}
+
+void KisReferenceImage::setCropRect(const QRectF &rect)
+{
+    d->cropRect = rect;
 }
 
 bool KisReferenceImage::hasLocalFile()

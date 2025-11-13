@@ -109,11 +109,12 @@ void KisAlternateInvocationAction::begin(int shortcut, QEvent *event)
 
     KisAbstractInputAction::begin(shortcut, event);
 
-    QMouseEvent targetEvent(QEvent::MouseButtonPress, eventPosF(event), Qt::LeftButton, Qt::LeftButton, Qt::ControlModifier); // There must be a better way
+    // why to construct a event manually here?
+    // QMouseEvent targetEvent(QEvent::MouseButtonPress, eventPosF(event), Qt::LeftButton, Qt::LeftButton, Qt::ControlModifier); // There must be a better way
 
     m_d->savedAction = shortcutToToolAction(shortcut);
 
-    inputManager()->toolProxy()->forwardEvent(KisToolProxy::BEGIN, m_d->savedAction, &targetEvent, event);
+    inputManager()->toolProxy()->forwardEvent(KisToolProxy::BEGIN, m_d->savedAction, event, event);
 }
 
 void KisAlternateInvocationAction::end(QEvent *event)

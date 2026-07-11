@@ -281,6 +281,7 @@ private:
     TransformTransactionProperties m_transaction;
     KisToolChangesTracker m_changesTracker;
     KisSignalAutoConnectionsStore m_actionConnections;
+    KisNodeWSP m_strokeStartedNode;
 
     TransformToolMode nextActivationTransformMode {FreeTransformMode};
 
@@ -391,4 +392,3 @@ private Q_SLOTS:
 
 
 #endif // KIS_TOOL_TRANSFORM_H_
-

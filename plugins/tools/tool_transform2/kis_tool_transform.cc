@@ -885,7 +885,18 @@ void KisToolTransform::requestRedoDuringStroke()
 
 void KisToolTransform::requestStrokeEnd()
 {
+    const KisNodeSP activeNode = currentNode();
+    const KisNodeSP strokeStartedNode = m_strokeStartedNode;
+    // Transform strokes are node-bound; after a layer switch, arm the new node before the next click.
+    const bool restartStroke =
+        isActive() && m_strokeId && activeNode && strokeStartedNode && activeNode != strokeStartedNode;
+    const ToolTransformArgs::TransformMode mode = m_currentArgs.mode();
+
     endStroke();
+
+    if (restartStroke && currentNode()) {
+        startStroke(mode, false);
+    }
 }
 
 void KisToolTransform::requestStrokeCancellation()
@@ -1040,6 +1051,7 @@ void KisToolTransform::startStroke(ToolTransformArgs::TransformMode mode, bool f
     }
 
     m_strokeId = image()->startStroke(strategy);
+    m_strokeStartedNode = resources->currentNode();
 
     if (!m_currentlyUsingOverlayPreviewStyle) {
         m_asyncUpdateHelper.initUpdateStreamLowLevel(image().data(), m_strokeId);
@@ -1070,6 +1082,7 @@ void KisToolTransform::endStroke()
 
     m_strokeStrategyCookie = 0;
     m_strokeId.clear();
+    m_strokeStartedNode = 0;
     m_changesTracker.reset();
     m_transaction = TransformTransactionProperties(QRectF(), &m_currentArgs, KisNodeList(), {});
     outlineChanged();
@@ -1147,6 +1160,7 @@ void KisToolTransform::cancelStroke()
     image()->cancelStroke(m_strokeId);
     m_strokeStrategyCookie = 0;
     m_strokeId.clear();
+    m_strokeStartedNode = 0;
     m_changesTracker.reset();
     m_transaction = TransformTransactionProperties(QRectF(), &m_currentArgs, KisNodeList(), {});
     outlineChanged();

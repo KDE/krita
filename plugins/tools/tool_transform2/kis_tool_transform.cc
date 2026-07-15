@@ -76,6 +76,7 @@
 
 #include "krita_container_utils.h"
 #include "kis_layer_utils.h"
+#include "kis_node_manager.h"
 #include <KisDelayedUpdateNodeInterface.h>
 #include "kis_config_notifier.h"
 
@@ -847,6 +848,12 @@ void KisToolTransform::activate(const QSet<KoShape*> &shapes)
                                       this,
                                       SLOT(slotDecreaseBrushSize()));
 
+    m_actionConnections.addUniqueConnection(
+        m_canvas->viewManager()->nodeManager(),
+        SIGNAL(sigUiNeedChangeSelectedNodes(KisNodeList)),
+        this,
+        SLOT(slotSelectedNodesChanged(KisNodeList)));
+
     if (currentNode()) {
         m_transaction = TransformTransactionProperties(QRectF(), &m_currentArgs, KisNodeList(), {});
     }
@@ -857,6 +864,8 @@ void KisToolTransform::activate(const QSet<KoShape*> &shapes)
 
 void KisToolTransform::deactivate()
 {
+    m_restartStrokeAfterSelectionChangePending = false;
+    m_rootsBeforeSelectionChange.clear();
     endStroke();
     m_canvas->updateCanvas();
     m_actionConnections.clear();
@@ -885,22 +894,55 @@ void KisToolTransform::requestRedoDuringStroke()
 
 void KisToolTransform::requestStrokeEnd()
 {
-    const KisNodeSP activeNode = currentNode();
-    const KisNodeSP strokeStartedNode = m_strokeStartedNode;
-    // Transform strokes are node-bound; after a layer switch, arm the new node before the next click.
-    const bool restartStroke =
-        isActive() && m_strokeId && activeNode && strokeStartedNode && activeNode != strokeStartedNode;
-    const ToolTransformArgs::TransformMode mode = m_currentArgs.mode();
-
     endStroke();
+}
 
-    if (restartStroke && currentNode()) {
-        startStroke(mode, false);
+void KisToolTransform::slotSelectedNodesChanged(const KisNodeList &nodes)
+{
+    if (!isActive() || !m_strokeId) return;
+
+    KisNodeList roots = nodes;
+    KisLayerUtils::filterMergeableNodes(roots, true);
+
+    if (KritaUtils::compareListsUnordered(roots, m_transaction.rootNodes())) return;
+
+    if (!m_restartStrokeAfterSelectionChangePending) {
+        m_rootsBeforeSelectionChange = m_transaction.rootNodes();
+        m_modeBeforeSelectionChange = m_currentArgs.mode();
+        m_restartStrokeAfterSelectionChangePending = true;
+        QMetaObject::invokeMethod(this, "slotRestartStrokeAfterSelectionChange", Qt::QueuedConnection);
+    }
+}
+
+void KisToolTransform::slotRestartStrokeAfterSelectionChange()
+{
+    if (!m_restartStrokeAfterSelectionChangePending) return;
+
+    m_restartStrokeAfterSelectionChangePending = false;
+
+    KisNodeList roots = selectedNodes();
+    KisLayerUtils::filterMergeableNodes(roots, true);
+
+    const bool targetChanged = !KritaUtils::compareListsUnordered(roots, m_rootsBeforeSelectionChange);
+    m_rootsBeforeSelectionChange.clear();
+
+    if (!isActive()) return;
+
+    if (m_strokeId) {
+        if (!targetChanged) return;
+        endStroke();
+    }
+
+    if (!roots.isEmpty()) {
+        startStroke(m_modeBeforeSelectionChange, false);
     }
 }
 
 void KisToolTransform::requestStrokeCancellation()
 {
+    m_restartStrokeAfterSelectionChangePending = false;
+    m_rootsBeforeSelectionChange.clear();
+
     if (m_transaction.rootNodes().isEmpty() || m_currentArgs.isIdentity()) {
         cancelStroke();
     } else {
@@ -1051,7 +1093,6 @@ void KisToolTransform::startStroke(ToolTransformArgs::TransformMode mode, bool f
     }
 
     m_strokeId = image()->startStroke(strategy);
-    m_strokeStartedNode = resources->currentNode();
 
     if (!m_currentlyUsingOverlayPreviewStyle) {
         m_asyncUpdateHelper.initUpdateStreamLowLevel(image().data(), m_strokeId);
@@ -1082,7 +1123,6 @@ void KisToolTransform::endStroke()
 
     m_strokeStrategyCookie = 0;
     m_strokeId.clear();
-    m_strokeStartedNode = 0;
     m_changesTracker.reset();
     m_transaction = TransformTransactionProperties(QRectF(), &m_currentArgs, KisNodeList(), {});
     outlineChanged();
@@ -1160,7 +1200,6 @@ void KisToolTransform::cancelStroke()
     image()->cancelStroke(m_strokeId);
     m_strokeStrategyCookie = 0;
     m_strokeId.clear();
-    m_strokeStartedNode = 0;
     m_changesTracker.reset();
     m_transaction = TransformTransactionProperties(QRectF(), &m_currentArgs, KisNodeList(), {});
     outlineChanged();
@@ -1288,6 +1327,8 @@ void KisToolTransform::slotUiChangedConfig(bool needsPreviewRecalculation)
 void KisToolTransform::slotApplyTransform()
 {
     KisCursorOverrideLock cursorLock(KisCursor::waitCursor());
+    m_restartStrokeAfterSelectionChangePending = false;
+    m_rootsBeforeSelectionChange.clear();
     endStroke();
 }
 

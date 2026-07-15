@@ -219,6 +219,8 @@ Q_SIGNALS:
     void warpTransformChanged();
 
 public Q_SLOTS:
+    void slotSelectedNodesChanged(const KisNodeList &nodes);
+    void slotRestartStrokeAfterSelectionChange();
     void requestUndoDuringStroke() override;
     void requestRedoDuringStroke() override;
     void requestStrokeEnd() override;
@@ -281,7 +283,9 @@ private:
     TransformTransactionProperties m_transaction;
     KisToolChangesTracker m_changesTracker;
     KisSignalAutoConnectionsStore m_actionConnections;
-    KisNodeWSP m_strokeStartedNode;
+    bool m_restartStrokeAfterSelectionChangePending {false};
+    KisNodeList m_rootsBeforeSelectionChange;
+    ToolTransformArgs::TransformMode m_modeBeforeSelectionChange {ToolTransformArgs::FREE_TRANSFORM};
 
     TransformToolMode nextActivationTransformMode {FreeTransformMode};
 

@@ -494,6 +494,7 @@ include(ECMGenerateHeaders)
 include(GenerateExportHeader)
 include(ECMMarkAsTest)
 include(ECMInstallIcons)
+include(ECMGenerateQDoc)
 
 include(CMakePackageConfigHelpers)
 include(WriteBasicConfigVersionFile)

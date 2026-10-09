@@ -14,14 +14,13 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The SelectionMask class
- * A selection mask is a mask type node that can be used
- * to store selections. In the gui, these are referred to
- * as local selections.
+/*!
+ * \class SelectionMask
+ * \inmodule KritaLibKIS
+ * \brief The SelectionMask class provides a mask Node that stores a Selection.
  *
- * A selection mask can hold both raster and vector selections, though
- * the API only supports raster selections.
+ * A SelectionMask stores a local selection.
+ * \sa Document::createSelectionMask
  */
 class KRITALIBKIS_EXPORT SelectionMask : public Node
 {
@@ -34,19 +33,19 @@ public:
     ~SelectionMask() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return selectionmask
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+    /*!
+     * Returns "selectionmask", this node's type.
      */
     virtual QString type() const override;
 
+    /*!
+     * Returns the Selection.
+     */
     Selection *selection() const;
 
+    /*!
+     * Sets the selection to \a selection.
+     */
     void setSelection(Selection *selection);
 };
 

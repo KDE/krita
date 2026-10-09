@@ -18,34 +18,35 @@
 class ManagedColor;
 
 
-/**
- * @brief The Palette class
- * Palette is a resource object that stores organised color data.
- * It's purpose is to allow artists to save colors and store them.
+/*!
+ * \class Palette
+ * \inmodule KritaLibKIS
+ * \brief The Palette class is a Resource for storing colors.
+ *
+ * Palettes may store a single grid of colors or be organized into groups.
  *
  * An example for printing all the palettes and the entries:
  *
- * @code
-import sys
-from krita import *
-
-resources = Application.resources("palette")
-
-for (k, v) in resources.items():
-    print(k)
-    palette = Palette(v)
-    for x in range(palette.numberOfEntries()):
-        entry = palette.colorSetEntryByIndex(x)
-        print(x, entry.name(), entry.id(), entry.spotColor())
- * @endcode
+ * \code [Python]
+ * resources = Application.resources("palette")
+ *
+ * for (key, value) in resources.items():
+ *     print(key)
+ *     palette = Palette(value)
+ *     for i in range(palette.numberOfEntries()):
+ *     entry = palette.colorSetEntryByIndex(i)
+ *     print(i, entry.name(), entry.id(), entry.spotColor())
+ * \endcode
  */
-
 class KRITALIBKIS_EXPORT Palette : public QObject
 {
     Q_OBJECT
     Q_DISABLE_COPY(Palette)
 
 public:
+    /*!
+     * Creates a new Palette from \a resource, with \a parent as its parent.
+     */
     explicit Palette(Resource *resource, QObject *parent = 0);
     ~Palette() override;
 
@@ -54,220 +55,150 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief number of filled colors (swatches) in palette
-     * NOTE: same as `colorsCountTotal()`
-     *
-     * @return total number of colors
+    /*!
+     * Returns the number of filled color swatches in this palette.
+     * \note Exactly the same as colorsCountTotal.
      */
     int numberOfEntries() const;
 
-    /**
-     * @brief Palettes are defined in grids.
-     * The number of column define grid width.
-     * The number of rows will depend of columns and total number of entries.
-     *
-     * @return the number of columns this palette is set to use.
+    /*!
+     * Returns the number of columns in this palette's grid.
      */
     int columnCount();
-    /**
-     * @brief Palettes are defined in grids.
-     * The number of column define grid width, this value can be defined.
-     * The number of rows will depend of columns and total number of entries.
-     *
-     * @param columns Set the amount of columns this palette should use.
+
+    /*!
+     * Sets the number of columns in this palette's grid to \a columns.
      */
     void setColumnCount(int columns);
 
-    /**
-     * @brief The number of rows in the palette grid.
-     * If the palette has groups, the row count is defined by the groups' row count.
-     * Otherwise, it's determined by the number of columns and entries.
-     * @return the number of rows this palette has.
+    /*!
+     * Returns the number of rows in this palette's grid.
+     * If the palette has groups, the number of rows is the sum of the groups' row counts.
+     * Otherwise, it's the number of entries divided by the number of columns, rounded up.
      */
     int rowCount();
 
-    /**
-     * @brief The number of rows defined in the given group.
-     * @param name of the group to check.
-     * @return the number of rows this group is set to use.
+    /*!
+     * Returns the number of rows in the group named \a name.
      */
     int rowCountGroup(QString name);
 
-    /**
-     * @brief Set the number of rows defined in the given group.
-     * @param rows the amount of rows this group should use.
-     * @param name of the group to modify.
+    /*!
+     * Sets the number of rows in the group named \a name to \a rows.
      */
     void setRowCountGroup(int rows, QString name);
 
-    /**
-     * @brief the comment or description associated with the palette.
-     *
-     * @return A string for which value contains the comment/description of palette.
+    /*!
+     * Returns this palette's comment string.
      */
     QString comment();
 
-    /**
-     * @brief the comment or description associated with the palette.
-     *
-     * @param comment set the comment or description associated with the palette.
+    /*!
+     * Sets this palette's comment string to \a comment.
      */
     void setComment(QString comment);
 
-    /**
-     * @brief Palette content can be organized in groups.
-     *
-     * @return The list of group names (list of string). This list follow the order the groups are defined in palette.
+    /*!
+     * Returns a list of this palette's groups' names.
      */
     QStringList groupNames() const;
 
-    /**
-     * @brief Palette content can be organized in groups.
-     * This method allows to add a new group in palette.
-     *
-     * @param name The name of the new group to add.
+    /*!
+     * Adds a new group named \a name to this palette.
      */
     void addGroup(QString name);
 
-    /**
-     * @brief Palette content can be organized in groups.
-     * This method allows to remove an existing group from palette.
-     *
-     * @param name The name of the group to remove.
-     * @param keepColors whether or not to delete all the colors inside, or to move them to the default group.
+    /*!
+     * Removes the group named \a name from this palette.
+     * If \a keepColors is true, the colors inside the named group
+     * will be moved into the default group rather than being deleted.
      */
     void removeGroup(QString name, bool keepColors = true);
 
-    /**
-     * @brief number of filled colors (swatches) in palette
-     * NOTE: same as `numberOfEntries()`
-     *
-     * @return total number of colors
+    /*!
+     * Returns the number of filled color swatches in this palette.
+     * \note Exactly the same as numberOfEntries.
      */
     int colorsCountTotal();
 
-    /**
-     * @brief colorsCountGroup
-     * @param name of the group to check. Empty is the default group.
-     * @return the amount of filled colors within that group.
+    /*!
+     * Returns the number of filled color swatches in the group named \a name.
+     * If \a name is empty, uses the default group.
      */
      int colorsCountGroup(QString name);
 
-    /**
-     * @brief number of slots for swatches in palette
-     * This includes any empty slots not filled by a color.
-     *
-     * @return total number of slots
+    /*!
+     * Returns the total number of slots for swatches in this palette,
+     * including any unfilled slots.
      */
     int slotCount();
 
-    /**
-     * @brief number of slots for swatches in group
-     * This includes any empty slots not filled by a color.
-     *
-     * @param name of the group to check. Empty is the default group.
-     * @return number of slots in group
+    /*!
+     * Returns the total number of slots for swatches in the group named \a name,
+     * including any unfilled slots.
+     * If \a name is empty, uses the default group.
      */
     int slotCountGroup(QString name);
 
-    /**
-     * @brief colorSetEntryByIndex
-     * get the colorsetEntry from the global index.
-     *
-     * DEPRECATED: use `entryByIndex()` instead
-     *
-     * @param index the global index
-     * @return the colorset entry
+    /*!
+     * \deprecated use entryByIndex instead
+     * Returns the Swatch at the global index \a index.
      */
     Q_DECL_DEPRECATED Swatch *colorSetEntryByIndex(int index);
 
-    /**
-     * @brief get color (swatch) from the global index.
-     *
-     * @param index the global index
-     * @return The Swatch color for given index.
+    /*!
+     * Returns the Swatch at the global index \a index.
      */
     Swatch *entryByIndex(int index);
 
-    /**
-     * @brief colorSetEntryFromGroup
-     *
-     * DEPRECATED: use `entryByIndexFromGroup()` instead
-     *
-     * @param index index in the group.
-     * @param groupName the name of the group to get the color from.
-     * @return the colorsetentry.
+    /*!
+     * \deprecated use entryByIndexFromGroup instead
+     * Returns the Swatch at the index \a index in the group named \a groupName.
      */
     Q_DECL_DEPRECATED Swatch *colorSetEntryFromGroup(int index, const QString &groupName);
 
-    /**
-     * @brief get color (swatch) from the given group index.
-     *
-     * @param index index in the group.
-     * @param groupName the name of the group to get the color from.
-     * @return The Swatch color for given index within given group name.
+    /*!
+     * Returns the Swatch at the index \a index in the group named \a groupName.
      */
     Swatch *entryByIndexFromGroup(int index, const QString &groupName);
 
-    /**
-     * @brief add a color entry to a group.
-     * Color is appended to the end.
-     *
-     * @param entry the entry
-     * @param groupName the name of the group to add to.
+    /*!
+     * Appends the Swatch \a entry to the group named \a groupName.
      */
     void addEntry(Swatch entry, QString groupName = QString());
 
-    /**
-     * @brief Remove the color entry at the given index in this palette.
-     *
-     * @param index index in this palette.
+    /*!
+     * Removes the swatch at global index \a index in this palette.
      */
      void removeEntry(int index);
 
-    /**
-     * @brief Remove the color entry at the given index in the given group.
-     *
-     * @param index index in the group.
-     * @param groupName the name of the group to remove the entry from.
+    /*!
+     * Removes the swatch at the index \a index in the group named \a groupName.
      */
     void removeEntryFromGroup(int index, const QString &groupName);
 
-    /**
-     * @brief changeGroupName
-     * change the group name.
-     *
-     * DEPRECATED: use `renameGroup()` instead
-     *
-     * @param oldGroupName the old groupname to change.
-     * @param newGroupName the new name to change it into.
-     * @return whether successful. Reasons for failure include not knowing have oldGroupName
+    /*!
+     * \deprecated use renameGroup() instead
+     * Renames the group named \a oldGroupName to \a newGroupName.
      */
     Q_DECL_DEPRECATED void changeGroupName(QString oldGroupName, QString newGroupName);
 
-    /**
-     * @brief rename a group
-     *
-     * @param oldGroupName the old groupname to change.
-     * @param newGroupName the new name to change it into.
+    /*!
+     * Renames the group named \a oldGroupName to \a newGroupName.
      */
     void renameGroup(QString oldGroupName, QString newGroupName);
 
-    /**
-     * @brief Move the group `groupName` to position before group `groupNameInsertBefore`.
-     *
-     * @param groupName group to move.
-     * @param groupNameInsertBefore reference group for which `groupName` have to be moved before.
+    /*!
+     * Moves the group named \a groupName to the position
+     * before the group named \a groupNameInsertBefore.
      */
     void moveGroup(const QString &groupName, const QString &groupNameInsertBefore = QString());
 
-    /**
-     * @brief save the palette
+    /*!
+     * Saves the palette.
+     * \warning This method does nothing, because it is unimplemented!
      *
-     * WARNING: this method does nothing and need to be implemented!
-     *
-     * @return always False
+     * Returns \c False.
      */
     bool save();
 
@@ -276,9 +207,8 @@ private:
     struct Private;
     Private *const d;
 
-    /**
-     * @brief colorSet
-     * @return gives a KoColorSet object back
+    /*!
+     * Returns a KoColorSet object back.
      */
     KoColorSetSP colorSet();
 

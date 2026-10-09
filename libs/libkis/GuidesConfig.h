@@ -12,9 +12,13 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * The GuidesConfig class encapsulates a Krita Guides configuration.
+/*!
+ * \class GuidesConfig
+ * \inmodule KritaLibKIS
+ * \brief The GuidesConfig class provides a Document's guides configuration.
  *
+ * Guides configurations are per-document.
+ * \sa Document::guidesConfig
  */
 class KRITALIBKIS_EXPORT GuidesConfig : public QObject
 {
@@ -23,8 +27,8 @@ class KRITALIBKIS_EXPORT GuidesConfig : public QObject
 public:
     GuidesConfig(KisGuidesConfig *guidesConfig);
 
-    /**
-     * Create a new, empty GuidesConfig.
+    /*!
+     * Creates a new, empty GuidesConfig with parent \a parent.
      */
     explicit GuidesConfig(QObject *parent = 0);
     ~GuidesConfig() override;
@@ -34,127 +38,109 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief Guides color
-     * @return color applied for all guides
+    /*!
+     * Returns the color of the guides.
      */
     QColor color() const;
 
-    /**
-     * @brief Define guides color
-     * @param color color to apply
+    /*!
+     * Sets the color of the guides to \a color.
      */
     void setColor(const QColor &color) const;
 
-    /**
-     * @brief Guides line type
-     * @return line type applied for all guides
-     * Can be:
-     * - "solid"
-     * - "dashed"
-     * - "dot"
+    /*!
+     * Returns the guides' lines' type:
+     * \list
+     * \li \c{solid}
+     * \li \c{dashed}
+     * \li \c{dot}
+     * \endlist
      */
     QString lineType() const;
 
-    /**
-     * @brief Define guides lines type
-     * @param lineType line type to use for guides:
-     * Can be:
-     * - "solid"
-     * - "dashed"
-     * - "dot"
+    /*!
+     * Sets the guides' lines' type to \a lineType.
      */
     void setLineType(const QString &lineType);
 
-    /**
-     * @brief indicate if there's guides defined
-     * @return True if at least one guide is defined, otherwise False
+    /*!
+     * Returns whether this configuration contains any guides.
      */
     bool hasGuides() const;
 
-    /**
-     * @brief indicate if position from current guides configuration match positions from another guides configuration
-     * @return True if positions are the same
+    /*!
+     * Returns whether this guides configuration's guides' positions match
+     * that of \a guideConfig.
      */
     bool hasSamePositionAs(const GuidesConfig &guideConfig) const;
 
-    /**
-     * @brief The horizontal guides.
-     * @return a list of the horizontal positions of guides.
+    /*!
+     * Returns a list of the positions of the horizontal guides.
      */
     QList<qreal> horizontalGuides() const;
 
-    /**
-     * @brief Set the horizontal guides.
-     * @param lines a list of the horizontal positions of guides to set
+    /*!
+     * Sets the positions of the horizontal guides to \a lines.
      */
     void setHorizontalGuides(const QList<qreal> &lines);
 
-    /**
-     * @brief The vertical guides.
-     * @return a list of vertical positions of guides.
+    /*!
+     * Returns a list of the positions of the vertical guides.
      */
     QList<qreal> verticalGuides() const;
 
-    /**
-     * @brief Set the vertical guides.
-     * @param lines a list of the vertical positions of guides to set
+    /*!
+     * Sets the positions of the vertical guides to \a lines.
      */
     void setVerticalGuides(const QList<qreal> &lines);
 
-    /**
-     * @brief Load guides definition from an XML document
-     * @param xmlContent xml content provided as a string
-     * @return True if xml content is valid and guides has been loaded, otherwise False
+    /*!
+     * Loads the guides configuration from \a xmlContent, a string containing an XML document.
+     * Returns whether loading was successful.
+     * \sa toXml
      */
     bool fromXml(const QString &xmlContent) const;
 
-    /**
-     * @brief Save guides definition as an XML document
-     * @return A string with xml content
+    /*!
+     * Returns the guides configuration as a string containing an XML document.
+     * \sa fromXml
      */
     QString toXml() const;
 
-    /**
-     * @brief Remove all guides
+    /*!
+     * Removes all guides from this configuration.
      */
     void removeAllGuides();
 
-    /**
-     * @brief Returns guides visibility status.
-     * @return True if guides are visible, otherwise False
+    /*!
+     * Returns whether the guides are visible.
      */
     bool visible() const;
 
-    /**
-     * @brief Set guides visibility status
-     * @param value True to set guides visible, otherwise False
+    /*!
+     * Sets whether the guides are visible to \a value.
      */
     void setVisible(const bool value);
 
-    /**
-     * @brief Returns guide lock status
-     * @return True if guides are locked, otherwise False
+    /*!
+     * Returns whether the guides are locked.
      */
     bool locked() const;
 
-    /**
-     * @brief Set guides lock status
-     * @param value True to set guides locked, otherwise False
+    /*!
+     * Sets whether the guides are locked to \a locked.
      */
-    void setLocked(const bool value);
+    void setLocked(const bool locked);
 
-    /**
-     * @brief Returns guide snap status
-     * @return True if snap to guides is active, otherwise False
+    /*!
+     * Returns whether snap to guides is active.
      */
     bool snap() const;
 
-    /**
-     * @brief Set guides snap status
-     * @param value True to set snap to guides active, otherwise False
+    /*!
+     * Sets whether snap to guides is active to \a snap.
      */
-    void setSnap(const bool value);
+    void setSnap(const bool snap);
 
 private:
     friend class Document;

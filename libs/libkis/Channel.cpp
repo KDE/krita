@@ -194,11 +194,11 @@ QByteArray Channel::pixelData(const QRect &rect) const
     return ba;
 }
 
-void Channel::setPixelData(QByteArray value, const QRect &rect)
+void Channel::setPixelData(QByteArray data, const QRect &rect)
 {
     if (!d->node || !d->channel || d->node->paintDevice() == 0) return;
 
-    QDataStream stream(&value, QIODevice::ReadOnly);
+    QDataStream stream(&data, QIODevice::ReadOnly);
     KisSequentialIterator dstIt(d->node->paintDevice(), rect);
 
     if (d->node->colorSpace()->colorDepthId() == Integer8BitsColorDepthID) {

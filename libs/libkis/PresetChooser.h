@@ -16,41 +16,47 @@
 
 class Resource;
 
-/**
- * @brief The PresetChooser widget wraps the KisPresetChooser widget.
+/*!
+ * \class PresetChooser
+ * \inmodule KritaLibKIS
+ * \brief The PresetChooser class provides a widget for selecting brush Presets.
+ *
  * The widget provides for selecting brush presets. It has a tagging
  * bar and a filter field. It is not automatically synchronized with 
  * the currently selected preset in the current Windows.
+ * Wraps the KisPresetChooser widget.
  */
 class KRITALIBKIS_EXPORT PresetChooser : public KisPresetChooser
 {
     Q_OBJECT
 public:
+    /*!
+     * Creates a PresetChooser with parent \a parent.
+     */
     PresetChooser(QWidget *parent = 0);
     ~PresetChooser() override {}
 
 public Q_SLOTS:
 
-    /**
-     * Make the given preset active.
+    /*!
+     * Selects the preset \a resource.
      */
     void setCurrentPreset(Resource *resource);
-    
-    /**
-     * @return a Resource wrapper around the currently selected
-     * preset. 
+
+    /*!
+     * Returns the currently selected preset as a Resource.
      */
     Resource *currentPreset() const;
 
 Q_SIGNALS:
 
-    /**
-     * Emitted whenever a user selects the given preset.
+    /*!
+     * Emitted when the preset \a resource is selected.
      */
     void presetSelected(Resource resource);
-    
-    /**
-     * Emitted whenever a user clicks on the given preset.
+
+    /*!
+     * Emitted when the already selected preset \a resource is clicked on.
      */
     void presetClicked(Resource resource);
 

@@ -15,9 +15,12 @@
 
 class KisMainWindow;
 
-/**
- * Window represents one Krita mainwindow. A window can have any number
- * of views open on any number of documents.
+/*!
+ * \class Window
+ * \inmodule KritaLibKIS
+ * \brief The Window class represents a Krita main window. 
+ *
+ * A Window can have any number of views open on any number of documents.
  */
 class KRITALIBKIS_EXPORT Window : public QObject
 {
@@ -32,73 +35,70 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * Return a handle to the QMainWindow widget. This is useful
-     * to e.g. parent dialog boxes and message box.
+    /*!
+     * Returns the window as a QMainWindow.
+     * This can be used to, for example, parent dialog boxes and message boxes.
      */
     QMainWindow *qwindow() const;
 
-    /**
-     * @brief dockers
-     * @return a list of all the dockers belonging to this window
+    /*!
+     * Returns a list of all the dockers belonging to this window.
      */
     QList<QDockWidget *> dockers() const;
 
-    /**
-     * @return a list of open views in this window
+    /*!
+     * Returns a list of the open Views in this window.
      */
     QList<View*> views() const;
 
-    /**
-     * Open a new view on the given document in this window
+    /*!
+     * Opens a new View on the Document \a document in this window.
      */
     View *addView(Document *document);
 
-    /**
-     * Make the given view active in this window. If the view
-     * does not belong to this window, nothing happens.
+    /*!
+     * Makes the View \a v active in this window, if it belongs to this window.
      */
     void showView(View *v);
 
-
-    /**
-     * @return the currently active view or 0 if no view is active
+    /*!
+     * Returns the currently active View, or \c None if no View is active.
      */
     View *activeView() const;
 
-    /**
-     * @brief activate activates this Window.
+    /*!
+     * Activates this Window.
      */
     void activate();
 
-    /**
-     * @brief close the active window and all its Views. If there
-     * are no Views left for a given Document, that Document will
-     * also be closed.
+    /*!
+     * Closes this window and all of its Views.
+     * \note If this results in a Document having no Views left, that Document will be closed.
      */
     void close();
 
-    /**
-     * @brief createAction creates a QAction object and adds it to the action
-     * manager for this Window.
-     * @param id The unique id for the action. This will be used to
-     *     propertize the action if any .action file is present
-     * @param text The user-visible text of the action. If empty, the text from the
-     *    .action file is used.
-     * @param menuLocation a /-separated string that describes which menu the action should
-     *     be places in. Default is "tools/scripts"
-     * @return the new action.
+    /*!
+     * Creates an action, adds it to this window's action manager, and returns it.
+     * The unique ID \a id will be used to propertize the action if any .action file is present.
+     * \a text is the user-visible text of the action. If empty, it will be loaded from the .action file.
+     * The action will be placed in \a menuLocation, a \c{/}-separated string of menu and submenu names.
      */
     QAction *createAction(const QString &id, const QString &text = QString(), const QString &menuLocation = QString("tools/scripts"));
 
 Q_SIGNALS:
-    /// Emitted when the window is closed.
+    /*!
+     * Emitted when the window is closed.
+     */
     void windowClosed();
 
-    ///  Emitted when we change the color theme
+    /*!
+     * Emitted when the color theme is changed.
+     */
     void themeChanged();
 
-    /// Emitted when the active view changes
+    /*!
+     * Emitted when the active view changes.
+     */
     void activeViewChanged();
 
 private:

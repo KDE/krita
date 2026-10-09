@@ -13,26 +13,23 @@
 #include "libkis.h"
 #include <kis_types.h>
 
-/**
- * @brief The Shape class
- * The shape class is a wrapper around Krita's vector objects.
+/*!
+ * \class Shape
+ * \inmodule KritaLibKIS
+ * \brief The Shape class provides a vector shape.
  *
  * Some example code to parse through interesting information in a given vector layer with shapes.
- * @code
-import sys
-from krita import *
-
-doc = Application.activeDocument()
-
-root = doc.rootNode()
-
-for layer in root.childNodes():
-    print (str(layer.type())+" "+str(layer.name()))
-    if (str(layer.type())=="vectorlayer"):
-        for shape in layer.shapes():
-            print(shape.name())
-            print(shape.toSvg())
- * @endcode
+ * \code [Python]
+ * doc = Application.activeDocument()
+ * root = doc.rootNode()
+ *
+ * for layer in root.childNodes():
+ *     print(f"{layer.type()} {layer.name()}")
+ *     if (layer.type() == "vectorlayer"):
+ *         for shape in layer.shapes():
+ *             print(shape.name())
+ *             print(shape.toSvg())
+ * \endcode
  */
 class KRITALIBKIS_EXPORT Shape : public QObject
 {
@@ -48,153 +45,141 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief name
-     * @return the name of the shape
+    /*!
+     * Returns the name of this shape.
      */
     QString name() const;
 
-    /**
-     * @brief setName
-     * @param name which name the shape should have.
+    /*!
+     * Sets the name of this shape to \a name.
      */
     void setName(const QString &name);
 
-    /**
-     * @brief type
-     * @return the type of shape.
+    /*!
+     * Returns the type of shape.
+     * \list
+     * \li \c{ImageShape}
+     * \li \c{EllipseShape}
+     * \li \c{RectangleShape}
+     * \li \c{SpiralShape}
+     * \li \c{StarShape}
+     * \endlist
      */
     virtual QString type() const;
 
-    /**
-     * @brief zIndex
-     * @return the zindex of the shape.
+    /*!
+     * Returns the z-index of the shape.
      */
     int zIndex() const;
 
-    /**
-     * @brief setZIndex
-     * @param zindex set the shape zindex value.
+    /*!
+     * Sets the z-index of the shape to \a zindex.
      */
     void setZIndex(int zindex);
 
-    /**
-     * @brief selectable
-     * @return whether the shape is user selectable.
+    /*!
+     * Returns whether the shape is user selectable.
      */
     bool selectable() const;
 
-    /**
-     * @brief setSelectable
-     * @param selectable whether the shape should be user selectable.
+    /*!
+     * Sets whether the shape should be user selectable to \a selectable.
      */
     void setSelectable(bool selectable);
 
-    /**
-     * @brief geometryProtected
-     * @return whether the shape is protected from user changing the shape geometry.
+    /*!
+     * Returns whether the shape is protected from the user changing the shape geometry.
      */
     bool geometryProtected() const;
 
-    /**
-     * @brief setGeometryProtected
-     * @param protect whether the shape should be geometry protected from the user.
+    /*!
+     * Sets whether the shape should be protected
+     * from the user changing the shape geometry to \a protect.
      */
     void setGeometryProtected(bool protect);
 
-    /**
-     * @brief visible
-     * @return whether the shape is visible.
+    /*!
+     * Returns whether the shape is visible.
      */
     bool visible() const;
 
-    /**
-     * @brief setVisible
-     * @param visible whether the shape should be visible.
+    /*!
+     * Sets whether the shape should be visible to \a visible.
      */
     void setVisible(bool visible);
 
-    /**
-     * @brief boundingBox the bounding box of the shape in points
-     * @return RectF containing the bounding box.
+    /*!
+     * Returns the bounding box of the shape in points.
      */
     QRectF boundingBox() const;
 
-    /**
-     * @brief position the position of the shape in points.
-     * @return the position of the shape in points.
+    /*!
+     * Returns the position of the shape in points.
      */
     QPointF position() const;
 
-    /**
-     * @brief setPosition set the position of the shape.
-     * @param point the new position in points
+    /*!
+     * Set the position of the shape to \a point in points.
      */
     void setPosition(QPointF point);
 
-    /**
-     * @brief transformation the 2D transformation matrix of the shape.
-     * @return the 2D transformation matrix.
+    /*!
+     * Returns the 2D transformation matrix of the shape.
      */
     QTransform transformation() const;
 
-    /**
-     * @brief setTransformation set the 2D transformation matrix of the shape.
-     * @param matrix the new 2D transformation matrix.
+    /*!
+     * Sets the 2D transformation matrix of the shape to \a matrix.
      */
     void setTransformation(QTransform matrix);
 
-    /**
-     * @brief transformation the 2D transformation matrix of the shape including all grandparent transforms.
-     * @return the 2D transformation matrix.
+    /*!
+     * Returns the 2D transformation matrix of the shape
+     * including all grandparent transforms.
      */
     QTransform absoluteTransformation() const;
 
-    /**
-     * @brief remove delete the shape.
+    /*!
+     * Deletes the shape, and
+     * returns whether the shape was removed successfully.
      */
     bool remove();
 
-    /**
-     * @brief update queue the shape update.
+    /*!
+     * Queues the shape update.
      */
     void update();
 
-    /**
-     * @brief updateAbsolute queue the shape update in the specified rectangle.
-     * @param box the RectF rectangle to update.
+    /*!
+     * Queues the shape update in the rectangle \a box.
      */
     void updateAbsolute(QRectF box);
 
-    /**
-     * @brief toSvg
-     * convert the shape to svg, will not include style definitions.
-     * @param prependStyles prepend the style data. Default: false
-     * @param stripTextMode enable strip text mode. Default: true
-     * @return the svg in a string.
+    /*!
+     * Returns the shape converted to a SVG string, without including style definitions.
+     * Style data will be prepended if \a prependStyles is true.
+     * Text will be stripped if \a stripTextMode is true.
      */
-
     QString toSvg(bool prependStyles = false, bool stripTextMode = true);
 
-    /**
-     * @brief select selects the shape.
+    /*!
+     * Selects the shape.
      */
     void select();
 
-    /**
-     * @brief deselect deselects the shape.
+    /*!
+     * Deselects the shape.
      */
     void deselect();
 
-    /**
-     * @brief isSelected
-     * @return whether the shape is selected.
+    /*!
+     * Returns whether the shape is selected.
      */
     bool isSelected();
 
-    /**
-     * @brief parentShape
-     * @return the parent GroupShape of the current shape.
+    /*!
+     * Returns the parent GroupShape of this shape as a Shape,
+     * or \c None if this shape has no parent shape.
      */
     Shape* parentShape() const;
 

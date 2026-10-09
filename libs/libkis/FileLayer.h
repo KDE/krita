@@ -14,13 +14,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The FileLayer class
- * A file layer is a layer that can reference an external image
- * and show said reference in the layer stack.
+/*!
+ * \class FileLayer
+ * \inmodule KritaLibKIS
+ * \brief The FileLayer class provides a layer Node containing a reference to an external image.
  *
  * If the external image is updated, Krita will try to update the
  * file layer image as well.
+ * \sa Document::createFileLayer
  */
 
 class KRITALIBKIS_EXPORT FileLayer : public Node
@@ -40,64 +41,52 @@ public:
     ~FileLayer() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return "filelayer"
+    /*!
+     * Returns "filelayer", this node's type.
      */
     QString type() const override;
 
-    /**
-     * @brief setProperties
-     * Change the properties of the file layer.
-     * @param fileName - A String containing the absolute file name.
-     * @param scalingMethod - a string with the scaling method, defaults to "None",
-     *  other options are "ToImageSize" and "ToImagePPI"
-     * @param scalingFilter - a string with the scaling filter, defaults to "Bicubic",
-     *  other options are "Hermite", "NearestNeighbor", "Bilinear", "Bell", "BSpline", "Lanczos3", "Mitchell"
+    /*!
+     * Sets the properties of the file layer.
+     * \a fileName is the absolute file name of the referenced image,
+     * \a scalingMethod is the \l scalingMethod,
+     * \a scalingFilter is the \l {Krita::filterStrategies}{filter strategy}.
      */
     void setProperties(QString fileName, QString scalingMethod = QString("None"), QString scalingFilter = QString("Bicubic"));
 
-    /**
-     * @brief makes the file layer to reload the connected image from disk
+    /*!
+     * Reloads the referenced image file from disk.
      */
     void resetCache();
 
-    /**
-     * @brief path
-     * @return A QString with the full path of the referenced image.
+    /*!
+     * Returns the full path of the referenced image file.
      */
     QString path() const;
 
-    /**
-     * @brief scalingMethod
-     * returns how the file referenced is scaled.
-     * @return one of the following:
-     * <ul>
-     *  <li> None - The file is not scaled in any way.
-     *  <li> ToImageSize - The file is scaled to the full image size;
-     *  <li> ToImagePPI - The file is scaled by the PPI of the image. This keep the physical dimensions the same.
-     * </ul>
+    /*!
+     * Returns how the referenced image is scaled.
+     * \list
+     *  \li \c{None} - Not scaled.
+     *  \li \c{ToImageSize} - Scaled to the full image size.
+     *  \li \c{ToImagePPI} - Scaled by the PPI of the image, keeping the physical dimensions the same.
+     * \endlist
      */
     QString scalingMethod() const;
 
-    /**
-     * @brief scalingFilter
-     * returns the filter with which the file referenced is scaled.
+    /*!
+     * \fn QString FileLayer::scalingFilter() const
+     * \brief Returns the \l {Krita::filterStrategies}{filter strategy} with which the referenced image is scaled.
      */
     QString scalingFilter() const;
 
 private:
-    /**
-     * @brief getFileNameFromAbsolute
-     * referenced from the fileLayer dialog, this will jumps through all the hoops
-     * to ensure that an appropriate filename will be gotten.
-     * @param baseName the location of the document.
-     * @param absolutePath the absolute location of the file referenced.
-     * @return the appropriate relative path.
+    /*!
+     * Returns a relative path for \a absolutePath, the absolute location of the file referenced,
+     * relative to \a basePath, the location of the document.
      */
     QString getFileNameFromAbsolute(const QString &basePath, QString filePath);
+
     QString m_baseName;
 };
 

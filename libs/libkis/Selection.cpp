@@ -194,10 +194,10 @@ void Selection::feather(int radius)
     fsf.process(d->selection->pixelSelection(), rc);
 }
 
-void Selection::grow(int xradius, int yradius)
+void Selection::grow(int xRadius, int yRadius)
 {
     if (!d->selection) return;
-    KisGrowSelectionFilter gsf(xradius, yradius);
+    KisGrowSelectionFilter gsf(xRadius, yRadius);
     QRect rc = gsf.changeRect(d->selection->selectedExactRect(), d->selection->pixelSelection()->defaultBounds());
     gsf.process(d->selection->pixelSelection(), rc);
 }
@@ -289,12 +289,12 @@ QByteArray Selection::pixelData(int x, int y, int w, int h) const
     return ba;
 }
 
-void Selection::setPixelData(QByteArray value, int x, int y, int w, int h)
+void Selection::setPixelData(QByteArray data, int x, int y, int w, int h)
 {
     if (!d->selection) return;
     KisPixelSelectionSP dev = d->selection->pixelSelection();
     if (!dev) return;
-    dev->writeBytes((const quint8*)value.constData(), x, y, w, h);
+    dev->writeBytes((const quint8*)data.constData(), x, y, w, h);
 }
 
 KisSelectionSP Selection::selection() const

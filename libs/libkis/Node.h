@@ -16,10 +16,18 @@
 #include "PaintingResources.h"
 #include "StrokePoint.h"
 
-/**
- * Node represents a layer or mask in a Krita image's Node hierarchy. Group layers can contain
- * other layers and masks; layers can contain masks.
+/*!
+ * \class Node
+ * \inmodule KritaLibKIS
+ * \brief The Node class provides a layer or mask.
  *
+ * A Node is a layer or mask of an image.
+ * Layers can contain masks, and GroupLayers can also contain other layers.
+ *
+ * You may get the node's image data with pixelData, manipulate it,
+ * and replace it back with setPixelData.
+ *
+ * \sa Document::createNode
  */
 class KRITALIBKIS_EXPORT Node : public QObject
 {
@@ -34,557 +42,406 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief clone clone the current node. The node is not associated with any image.
+    /*!
+     * Returns a clone of this node. The returned node is not associated with any image.
      */
     Node *clone() const;
 
-    /**
-     * @brief alphaLocked checks whether the node is a paint layer and returns whether it is alpha locked
-     * @return whether the paint layer is alpha locked, or false if the node is not a paint layer
+    /*!
+     * Returns whether a paint layer is alpha locked,
+     * or \c False if this node is not a paint layer.
      */
     bool alphaLocked() const;
 
-    /**
-     * @brief setAlphaLocked set the layer to value if the node is paint layer.
+    /*!
+     * Sets the layer's alpha locked state to \a value if the node is a paint layer.
      */
     void setAlphaLocked(bool value);
 
-    /**
-     * @return the blending mode of the layer. The values of the blending modes are defined in @see KoCompositeOpRegistry.h
+    /*!
+     * Returns the ID string of this node's blending mode.
+     * The blending mode IDs are defined in KoCompositeOpRegistry.h.
      */
     QString blendingMode() const;
 
-    /**
-     * @brief setBlendingMode set the blending mode of the node to the given value
-     * @param value one of the string values from @see KoCompositeOpRegistry.h
+    /*!
+     * Sets this node's blending mode to the one represented by the ID \a value.
      */
     void setBlendingMode(QString value);
 
-    /**
-     * @brief channels creates a list of Channel objects that can be used individually to
-     * show or hide certain channels, and to retrieve the contents of each channel in a
-     * node separately.
-     *
-     * Only layers have channels, masks do not, and calling channels on a Node that is a mask
-     * will return an empty list.
-     *
-     * @return the list of channels ordered in by position of the channels in pixel position
+    /*!
+     * Returns a list of Channels ordered according to the color model,
+     * or an empty list if this node is a mask.
+     * \sa Krita::colorModels
      */
     QList<Channel*> channels() const;
 
-    /**
-     * @brief childNodes
-     * @return returns a list of child nodes of the current node. The nodes are ordered from the bottommost up.
-     * The function is not recursive.
+    /*!
+     * Returns a list of this node's child nodes.
+     * The nodes are ordered from the bottommost up. The function is not recursive.
      */
     QList<Node*> childNodes() const;
 
-    /**
-     * @brief findChildNodes
-     * @param name name of the child node to search for. Leaving this blank will return all nodes.
-     * @param recursive whether or not to search recursively. Defaults to false.
-     * @param partialMatch return if the name partially contains the string (case insensitive). Defaults to false.
-     * @param type filter returned nodes based on type
-     * @param colorLabelIndex filter returned nodes based on color label index
-     * @return returns a list of child nodes and grand child nodes of the current node that match the search criteria.
+    /*!
+     * Returns a list of this node's descendant nodes matching the search criteria.
+     * Searches for children whose name is \a name, or if \a partialMatch is enabled
+     * whose name contains a case insensitive match for \a name, unless \a name is empty.
+     * Finds all descendants if \a recursive is enabled, or only direct children if it is false.
+     * Returns nodes of \a type unless \a type is empty.
+     * Returns nodes assigned to the color label at \a colorLabelIndex unless it is 0.
      */
     QList<Node*> findChildNodes(const QString &name = QString(), bool recursive = false, bool partialMatch = false, const QString &type = QString(), int colorLabelIndex = 0) const;
 
-    /**
-     * @brief addChildNode adds the given node in the list of children.
-     * @param child the node to be added
-     * @param above the node above which this node will be placed
-     * @return false if adding the node failed
+    /*!
+     * Adds the node \a child to this node's list of children
+     * above the node \a above.
+     * Returns \c False if adding the node failed.
      */
     bool addChildNode(Node *child, Node *above);
 
-    /**
-     * @brief removeChildNode removes the given node from the list of children.
-     * @param child the node to be removed
+    /*!
+     * Removes the node \a child from the list of children.
+     * Returns \c False if removing the node failed.
      */
     bool removeChildNode(Node *child);
 
-    /**
-     * @brief setChildNodes this replaces the existing set of child nodes with the new set.
-     * @param nodes The list of nodes that will become children, bottom-up -- the first node,
+    /*!
+     * Replaces this node's list of child nodes with \a nodes.
+     * The list is ordered bottom-up, meaning the first node
      * is the bottom-most node in the stack.
      */
     void setChildNodes(QList<Node*> nodes);
 
-    /**
-     * colorDepth A string describing the color depth of the image:
-     * <ul>
-     * <li>U8: unsigned 8 bits integer, the most common type</li>
-     * <li>U16: unsigned 16 bits integer</li>
-     * <li>F16: half, 16 bits floating point. Only available if Krita was built with OpenEXR</li>
-     * <li>F32: 32 bits floating point</li>
-     * </ul>
-     * @return the color depth.
+    /*!
+     * Returns a string describing the color depth of this node,
+     * which is the size of each channel in a pixel.
+     * \sa Krita::colorDepths
      */
     QString colorDepth() const;
 
-    /**
-     * @brief colorModel retrieve the current color model of this document:
-     * <ul>
-     * <li>A: Alpha mask</li>
-     * <li>RGBA: RGB with alpha channel (The actual order of channels is most often BGR!)</li>
-     * <li>XYZA: XYZ with alpha channel</li>
-     * <li>LABA: LAB with alpha channel</li>
-     * <li>CMYKA: CMYK with alpha channel</li>
-     * <li>GRAYA: Gray with alpha channel</li>
-     * <li>YCbCrA: YCbCr with alpha channel</li>
-     * </ul>
-     * @return the internal color model string.
+    /*!
+     * Returns a string describing the color model of this node,
+     * which is the list of color channels.
+     * \sa Krita::colorModels
      */
     QString colorModel() const;
 
-    /**
-     * @return the name of the current color profile
+    /*!
+     * Returns the name of this node's color profile.
+     * \sa Krita::profiles
      */
     QString colorProfile() const;
 
-    /**
-     * @brief setColorProfile set the color profile of the image to the given profile. The profile has to
-     * be registered with krita and be compatible with the current color model and depth; the image data
-     * is <i>not</i> converted.
-     * @param colorProfile
-     * @return if assigning the color profile worked
+    /*!
+     * Sets the color profile of this node to \a colorProfile,
+     * which must be registered with Krita and compatible with
+     * this node's color model and depth; the image data is e{not} converted.
+     * Returns whether the color profile was assigned successfully.
+     * \sa Krita::profiles, colorModel, colorDepth, setColorSpace
      */
     bool setColorProfile(const QString &colorProfile);
 
-    /**
-     * @brief setColorSpace convert the node to the given colorspace
-     * @param colorModel A string describing the color model of the node:
-     * <ul>
-     * <li>A: Alpha mask</li>
-     * <li>RGBA: RGB with alpha channel (The actual order of channels is most often BGR!)</li>
-     * <li>XYZA: XYZ with alpha channel</li>
-     * <li>LABA: LAB with alpha channel</li>
-     * <li>CMYKA: CMYK with alpha channel</li>
-     * <li>GRAYA: Gray with alpha channel</li>
-     * <li>YCbCrA: YCbCr with alpha channel</li>
-     * </ul>
-     * @param colorDepth A string describing the color depth of the image:
-     * <ul>
-     * <li>U8: unsigned 8 bits integer, the most common type</li>
-     * <li>U16: unsigned 16 bits integer</li>
-     * <li>F16: half, 16 bits floating point. Only available if Krita was built with OpenEXR</li>
-     * <li>F32: 32 bits floating point</li>
-     * </ul>
-     * @param colorProfile a valid color profile for this color model and color depth combination.
+    /*!
+     * Converts the node to the colorspace given by \a colorModel, \a colorDepth, and \a colorProfile.
+     * Returns \c False if setting the colorspace failed.
+     * \sa colorModel, colorDepth, colorProfile
      */
     bool setColorSpace(const QString &colorModel, const QString &colorDepth, const QString &colorProfile);
 
-    /**
-     * @brief Krita layers can be animated, i.e., have frames.
-     * @return return true if the layer has frames. Currently, the scripting framework
-     * does not give access to the animation features.
+    /*!
+     * Returns \c True if the node has animation enabled.
      */
     bool animated() const;
 
-    /**
-     * @brief enableAnimation make the current layer animated, so it can have frames.
+    /*!
+     * Enables animation on this node, so it can have frames.
      */
     void enableAnimation() const;
 
-    /**
-     * @brief Sets whether or not node should be pinned to the Timeline Docker,
+    /*!
+     * Sets whether or not this node should be \a pinned to the Timeline Docker,
      * regardless of selection activity.
      */
     void setPinnedToTimeline(bool pinned) const;
 
-    /**
-     * @return Returns true if node is pinned to the Timeline Docker or false if it is not.
+    /*!
+     * Returns \c true if this node is pinned to the Timeline Docker or \c False if it is not.
      */
     bool isPinnedToTimeline() const;
 
-    /**
-     * Sets the state of the node to the value of @param collapsed
+    /*!
+     * Sets whether this node is shown collapsed in the Layers docker to \a collapsed.
      */
     void setCollapsed(bool collapsed);
 
-    /**
-     * returns the collapsed state of this node
+    /*!
+     * Returns whether this node is shown collapsed in the Layers docker.
      */
     bool collapsed() const;
 
-    /**
-     * Sets a color label index associated to the layer.  The actual
-     * color of the label and the number of available colors is
-     * defined by Krita GUI configuration.
+    /*!
+     * Returns the index of the color label associated to this node.
+     * \note The color and number of available color labels are part of Krita's configuration.
      */
     int colorLabel() const;
 
-    /**
-     * @brief setColorLabel sets a color label index associated to the layer.  The actual
-     * color of the label and the number of available colors is
-     * defined by Krita GUI configuration.
-     * @param index an integer corresponding to the set of available color labels.
+    /*!
+     * Sets this node's associated color label to the one at \a index.
+     * \note The color and number of available color labels are part of Krita's configuration.
      */
     void setColorLabel(int index);
 
-    /**
-     * @brief inheritAlpha checks whether this node has the inherits alpha flag set
-     * @return true if the Inherit Alpha is set
+    /*!
+     * Returns whether this node has the inherit alpha flag set.
      */
     bool inheritAlpha() const;
 
-    /**
-     * set the Inherit Alpha flag to the given value
+    /*!
+     * Sets the Inherit Alpha flag to \a value.
      */
     void setInheritAlpha(bool value);
 
-    /**
-     * @brief locked checks whether the Node is locked. A locked node cannot be changed.
-     * @return true if the Node is locked, false if it hasn't been locked.
+    /*!
+     * Returns whether this Node is locked. A locked node cannot be changed.
      */
     bool locked() const;
 
-    /**
-     * set the Locked flag to the give value
+    /*!
+     * Sets this node's Locked flag to \a value.
      */
     void setLocked(bool value);
 
-    /**
-     * @brief does the node have any content in it?
-     * @return if node has any content in it
+    /*!
+     * Returns whether the extents of the contents of this node are empty,
+     * that is, whether the node has any content.
      */
     bool hasExtents();
 
-
-    /**
-     * @return the user-visible name of this node.
+    /*!
+     * Returns the user-visible name of this node.
      */
     QString name() const;
 
-    /**
-     * rename the Node to the given name
+    /*!
+     * enames this Node to \a name.
      */
     void setName(QString name);
 
-    /**
-     * return the opacity of the Node. The opacity is a value between 0 and 255.
+    /*!
+     * Return the opacity of this Node.
      */
     int opacity() const;
 
-    /**
-     * set the opacity of the Node to the given value. The opacity is a value between 0 and 255.
+    /*!
+     * Sets the opacity of this Node to \a value, which should be between 0 and 255.
      */
     void setOpacity(int value);
 
-    /**
-     * return the Node that is the parent of the current Node, or 0 if this is the root Node.
+    /*!
+     * Returns this node's parent Node, or \c None if this node is the root node.
      */
     Node* parentNode() const;
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
+    /*!
+     * Returns the type of this node, or an empty string if this node is invalid.
      *
-     * @return The type of the node. Valid types are:
-     * <ul>
-     *  <li>paintlayer
-     *  <li>grouplayer
-     *  <li>filelayer
-     *  <li>filterlayer
-     *  <li>filllayer
-     *  <li>clonelayer
-     *  <li>vectorlayer
-     *  <li>transparencymask
-     *  <li>filtermask
-     *  <li>transformmask
-     *  <li>selectionmask
-     *  <li>colorizemask
-     * </ul>
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+     * Valid types are:
+     * \list
+     *  \li \c paintlayer
+     *  \li \c grouplayer
+     *  \li \c filelayer
+     *  \li \c filterlayer
+     *  \li \c filllayer
+     *  \li \c clonelayer
+     *  \li \c vectorlayer
+     *  \li \c transparencymask
+     *  \li \c filtermask
+     *  \li \c transformmask
+     *  \li \c selectionmask
+     *  \li \c colorizemask
+     * \endlist
      */
     virtual QString type() const;
 
-    /**
-     * @brief icon
-     * @return the icon associated with the layer.
+    /*!
+     * Returns the icon associated with this node.
      */
     QIcon icon() const;
 
-    /**
-     * Check whether the current Node is visible in the layer stack
+    /*!
+     * Returns whether this Node is visible in the layer stack.
      */
     bool visible() const;
 
-    /**
-     * Check to see if frame number on layer is a keyframe
+    /*!
+     * Returns whether frame number \a frameNumber of this node is a keyframe.
      */
     bool hasKeyframeAtTime(int frameNumber);
 
-    /**
-     * Set the visibility of the current node to @param visible
+    /*!
+     * Sets the visibility of this node to \a visible.
      */
     void setVisible(bool visible);
 
-    /**
-     * @brief pixelData reads the given rectangle from the Node's paintable pixels, if those
-     * exist, and returns it as a byte array. The pixel data starts top-left, and is ordered row-first.
+    /*!
+     * Reads the rectangle given by position \a x, \a y and width \a w, height \a h
+     * from the Node's paintable pixels, if those exist, 
+     * and returns the pixel data as a byte array which may be empty.
+     * The pixel data starts top-left, and is ordered row-first.
+     * Reading outside the node's boundaries will result in transparent black pixels.
      *
-     * The byte array can be interpreted as follows: 8 bits images have one byte per channel,
-     * and as many bytes as there are channels. 16 bits integer images have two bytes per channel,
-     * representing an unsigned short. 16 bits float images have two bytes per channel, representing
-     * a half, or 16 bits float. 32 bits float images have four bytes per channel, representing a
-     * float.
+     * The byte array should be interpreted according to this node's colorModel and colorDepth.
      *
-     * You can read outside the node boundaries; those pixels will be transparent black.
-     *
-     * The order of channels is:
-     *
-     * <ul>
-     * <li>Integer RGBA: Blue, Green, Red, Alpha
-     * <li>Float RGBA: Red, Green, Blue, Alpha
-     * <li>GrayA: Gray, Alpha
-     * <li>Selection: selectedness
-     * <li>LabA: L, a, b, Alpha
-     * <li>CMYKA: Cyan, Magenta, Yellow, Key, Alpha
-     * <li>XYZA: X, Y, Z, A
-     * <li>YCbCrA: Y, Cb, Cr, Alpha
-     * </ul>
-     *
-     * The byte array is a copy of the original node data. In Python, you can use bytes, bytearray
-     * and the struct module to interpret the data and construct, for instance, a Pillow Image object.
-     *
-     * If you read the pixeldata of a mask, a filter or generator layer, you get the selection bytes,
-     * which is one channel with values in the range from 0..255.
-     *
-     * If you want to change the pixels of a node you can write the pixels back after manipulation
-     * with setPixelData(). This will only succeed on nodes with writable pixel data, e.g not on groups
-     * or file layers.
-     *
-     * @param x x position from where to start reading
-     * @param y y position from where to start reading
-     * @param w row length to read
-     * @param h number of rows to read
-     * @return a QByteArray with the pixel data. The byte array may be empty.
-
+     * \sa projectionPixelData, pixelDataAtTime
      */
     QByteArray pixelData(int x, int y, int w, int h) const;
 
-    /**
-     * @brief pixelDataAtTime a basic function to get pixeldata from an animated node at a given time.
-     * @param x the position from the left to start reading.
-     * @param y the position from the top to start reader
-     * @param w the row length to read
-     * @param h the number of rows to read
-     * @param time the frame number
-     * @return a QByteArray with the pixel data. The byte array may be empty.
+    /*!
+     * Returns the pixel data of the rectangle given by position \a x, \a y and width \a w, height \a h
+     * from an animated node at the frame number \a time as a byte array which may be empty.
+     * \sa pixelData, projectionPixelData
      */
     QByteArray pixelDataAtTime(int x, int y, int w, int h, int time) const;
 
-    /**
-     * @brief projectionPixelData reads the given rectangle from the Node's projection (that is, what the node
-     * looks like after all sub-Nodes (like layers in a group or masks on a layer) have been applied,
-     * and returns it as a byte array. The pixel data starts top-left, and is ordered row-first.
-     *
-     * The byte array can be interpreted as follows: 8 bits images have one byte per channel,
-     * and as many bytes as there are channels. 16 bits integer images have two bytes per channel,
-     * representing an unsigned short. 16 bits float images have two bytes per channel, representing
-     * a half, or 16 bits float. 32 bits float images have four bytes per channel, representing a
-     * float.
-     *
-     * You can read outside the node boundaries; those pixels will be transparent black.
-     *
-     * The order of channels is:
-     *
-     * <ul>
-     * <li>Integer RGBA: Blue, Green, Red, Alpha
-     * <li>Float RGBA: Red, Green, Blue, Alpha
-     * <li>GrayA: Gray, Alpha
-     * <li>Selection: selectedness
-     * <li>LabA: L, a, b, Alpha
-     * <li>CMYKA: Cyan, Magenta, Yellow, Key, Alpha
-     * <li>XYZA: X, Y, Z, A
-     * <li>YCbCrA: Y, Cb, Cr, Alpha
-     * </ul>
-     *
-     * The byte array is a copy of the original node data. In Python, you can use bytes, bytearray
-     * and the struct module to interpret the data and construct, for instance, a Pillow Image object.
-     *
-     * If you read the projection of a mask, you get the selection bytes, which is one channel with
-     * values in the range from 0..255.
-     *
-     * If you want to change the pixels of a node you can write the pixels back after manipulation
-     * with setPixelData(). This will only succeed on nodes with writable pixel data, e.g not on groups
-     * or file layers.
-     *
-     * @param x x position from where to start reading
-     * @param y y position from where to start reading
-     * @param w row length to read
-     * @param h number of rows to read
-     * @return a QByteArray with the pixel data. The byte array may be empty.
+    /*!
+     * Reads the rectangle given by position \a x, \a y and width \a w, height \a h 
+     * from the Node's projection (that is, what the node looks like after all sub-Nodes 
+     * (like layers in a group or masks on a layer) have been applied,
+     * and returns the pixel data as a byte array which may be empty.
+     * \sa pixelData, pixelDataAtTime
      */
     QByteArray projectionPixelData(int x, int y, int w, int h) const;
 
-    /**
-     * @brief setPixelData writes the given bytes, of which there must be enough, into the
-     * Node, if the Node has writable pixel data:
+    /*!
+     * Writes the bytes \a data, which must have enough data for
+     * (width \a w * height \a h) pixels containing data of colorDepth
+     * for each channel in colorModel,
+     * into the Node at position \a x, \a y, if the Node has writable pixel data.
      *
-     * <ul>
-     * <li>paint layer: the layer's original pixels are overwritten
-     * <li>filter layer, generator layer, any mask: the embedded selection's pixels are overwritten.
-     * <b>Note:</b> for these
-     * </ul>
+     * A paint layer's pixels will be overwritten, while
+     * a FilterLayer, FillLayer, or mask will have its selection's
+     * pixels overwritten. Other types of nodes cannot be written to.
      *
-     * File layers, Group layers, Clone layers cannot be written to. Calling setPixelData on
-     * those layer types will silently do nothing.
+     * \note Calling this function on a node that cannot be written to will
+     * silently do nothing.
      *
-     * @param value the byte array representing the pixels. There must be enough bytes available.
-     * Krita will take the raw pointer from the QByteArray and start reading, not stopping before
-     * (number of channels * size of channel * w * h) bytes are read.
-     *
-     * @param x the x position to start writing from
-     * @param y the y position to start writing from
-     * @param w the width of each row
-     * @param h the number of rows to write
-     * @return true if writing the pixeldata worked
+     * Returns \c False if this node is invalid or if \a data is too short.
      */
-    bool setPixelData(QByteArray value, int x, int y, int w, int h);
+    bool setPixelData(QByteArray data, int x, int y, int w, int h);
 
-    /**
-     * @brief bounds return the exact bounds of the node's paint device
-     * @return the bounds, or an empty QRect if the node has no paint device or is empty.
+    /*!
+     * Returns the exact bounds of the node's paint device,
+     * or an empty QRect if the node has no paint device or is empty.
      */
     QRect bounds() const;
 
-    /**
-     *  move the pixels to the given x, y location in the image coordinate space.
+    /*!
+     * Moves the node to the position \a x, \a y in image coordinates.
+     * \sa position()
      */
     void move(int x, int y);
 
-    /**
-     * @brief position returns the position of the paint device of this node. The position is
-     * always 0,0 unless the layer has been moved. If you want to know the topleft position of
+    /*!
+     * Returns the position of this node in image coordinates. The position is
+     * always (0,0) unless the layer has been moved. For the topleft position of
      * the rectangle around the actual non-transparent pixels in the node, use bounds().
-     * @return the top-left position of the node
      */
     QPoint position() const;
 
-    /**
-     * @brief remove removes this node from its parent image.
+    /*!
+     * Removes this node from its parent image.
+     * Returns \c False if removing the node failed.
      */
     bool remove();
 
-    /**
-     * @brief duplicate returns a full copy of the current node. The node is not inserted in the graphic
-     * @return a valid Node object or 0 if the node couldn't be duplicated.
+    /*!
+     * Returns a clone of this node. The returned node is not associated with any image.
+     * Returns \c None if this node is invalid.
      */
     Node* duplicate();
 
-    /**
-     * @brief save exports the given node with this filename. The extension of the filename determines the filetype.
-     * @param filename the filename including extension
-     * @param xRes the horizontal resolution in pixels per pt (there are 72 pts in an inch)
-     * @param yRes the horizontal resolution in pixels per pt (there are 72 pts in an inch)
-     * @param exportConfiguration a configuration object appropriate to the file format.
-     * @param exportRect the export bounds for saving a node as a QRect
-     * If \p exportRect is empty, then save exactBounds() of the node. If you'd like to save the image-
-     * aligned area of the node, just pass image->bounds() there.
-     * See Document->exportImage for InfoObject details.
-     * @return true if saving succeeded, false if it failed.
+    /*!
+     * Exports this node to the path \a filename, whose extension determines the file type.
+     * \a xRes and \a yRes are the horizontal and vertical resolution, respectively,
+     * in pixels per point. There are 72 points in an inch.
+     * \a exportConfiguration should be an InfoObject with the appropriate configuration
+     * for the file type.
+     * \a exportRect is the bounds of the node that will be saved,
+     * if it is empty the exactBounds of the node's data will be used.
+     * To save the node aligned to the image, set \a exportRect to \l {Document::bounds}{Document.bounds}.
+     * Returns whether saving succeeded.
+     * \sa Document::exportImage
      */
     bool save(const QString &filename, double xRes, double yRes, const InfoObject &exportConfiguration, const QRect &exportRect = QRect());
 
-    /**
-     * @brief mergeDown merges the given node with the first visible node underneath this node in the layerstack.
+    /*!
+     * Merges this node with the first visible node underneath it in the layer stack
+     * and returns the merged node.
      * This will drop all per-layer metadata.
      */
     Node *mergeDown();
 
-    /**
-     * @brief scaleNode
-     * @param origin the origin point
-     * @param width the width
-     * @param height the height
-     * @param strategy the scaling strategy. There's several ones amongst these that aren't available in the regular UI.
-     * <ul>
-     * <li>Hermite</li>
-     * <li>Bicubic - Adds pixels using the color of surrounding pixels. Produces smoother tonal gradations than Bilinear.</li>
-     * <li>Box - Replicate pixels in the image. Preserves all the original detail, but can produce jagged effects.</li>
-     * <li>Bilinear - Adds pixels averaging the color values of surrounding pixels. Produces medium quality results when the image is scaled from half to two times the original size.</li>
-     * <li>Bell</li>
-     * <li>BSpline</li>
-     * <li>Lanczos3 - Offers similar results than Bicubic, but maybe a little bit sharper. Can produce light and dark halos along strong edges.</li>
-     * <li>Mitchell</li>
-     * </ul>
+    /*!
+     * Scales this node from the origin point \a origin to \a width and \a height
+     * using the \l {Krita::filterStrategies}{filter strategy} \a strategy.
      */
     void scaleNode(QPointF origin, int width, int height, QString strategy);
 
-    /**
-     * @brief rotateNode rotate this layer by the given radians.
-     * @param radians amount the layer should be rotated in, in radians.
+    /*!
+     * Rotates this node by \a radians.
      */
     void rotateNode(double radians);
 
-    /**
-     * @brief cropNode crop this layer.
-     * @param x the left edge of the cropping rectangle.
-     * @param y the top edge of the cropping rectangle
-     * @param w the right edge of the cropping rectangle
-     * @param h the bottom edge of the cropping rectangle
+    /*!
+     * Crops this node to the rectangle described by \a x, \a y and
+     * width \a w and height \a h.
      */
     void cropNode(int x, int y, int w, int h);
 
-    /**
-     * @brief shearNode perform a shear operation on this node.
-     * @param angleX the X-angle in degrees to shear by
-     * @param angleY the Y-angle in degrees to shear by
+    /*!
+     * Shears this node by \a angleX and \a angleY degrees.
      */
     void shearNode(double angleX, double angleY);
 
-    /**
-     * @brief thumbnail create a thumbnail of the given dimensions. The thumbnail is sized according
-     * to the layer dimensions, not the image dimensions. If the requested size is too big a null
-     * QImage is created. If the current node cannot generate a thumbnail, a transparent QImage of the
-     * requested size is generated.
-     * @return a QImage representing the layer contents.
+    /*!
+     * Returns a thumbnail of width \a w and height \a h
+     * representing this node's contents.
+     * If this node cannot generate a thumbnail, a transparent image
+     * of the requested size is returned.
+     * Returns a null QImage if the requested size is too big.
      */
     QImage thumbnail(int w, int h);
 
-    /**
-     * @brief layerStyleToAsl retrieve the current layer's style in ASL format.
-     * @return a QString in ASL format representing the layer style.
+    /*!
+     * Returns this node's layer style in ASL format.
      */
     QString layerStyleToAsl();
 
-    /**
-     * @brief setLayerStyleFromAsl set a new layer style for this node.
-     * @param aslContent a string formatted in ASL format containing the layer style
-     * @return true if layer style was set, false if failed.
+    /*!
+     * Sets this node's layer style from the string \a aslContent
+     * containing the layer style in ASL format.
+     * Returns \c False if setting the layer style failed.
      */
-    bool setLayerStyleFromAsl(const QString &asl);
+    bool setLayerStyleFromAsl(const QString &aslContent);
 
-    /**
-     * @brief index the index of the node inside the parent
-     * @return an integer representing the node's index inside the parent
+    /*!
+     * Returns the index of this node inside its parent.
      */
     int index() const;
 
-    /**
-     * @brief uniqueId uniqueId of the node
-     * @return a QUuid representing a unique id to identify the node
+    /*!
+     * Returns the unique ID of this node.
      */
     QUuid uniqueId() const;
 
-    /**
-     * @brief paint a line on the canvas. Uses current brush preset
-     * @param pointOne starting point
-     * @param pointTwo end point
-     * @param pressureOne starting pressure
-     * @param pressureTwo end pressure
-     * @param strokeStyle appearance of the outline, one of:
-     * <ul>
-     * <li>None - will use Foreground Color, since line would be invisible otherwise
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * </ul>
+    /*!
+     * Paints a line on this node with the current brush preset
+     * from the starting point \a pointOne with pressure \a pressureOne 
+     * to \a pointTwo with pressure \a pressureTwo.
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * If \a strokeStyle is None, uses Foreground Color instead,
+     * since the line would be invisible otherwise.
+     * \sa paintPolylineStroke, paintPath
      */
     void paintLine(const QPointF pointOne,
                    const QPointF pointTwo,
@@ -592,117 +449,71 @@ public Q_SLOTS:
                    double pressureTwo = 1.0,
                    const QString strokeStyle = PaintingResources::defaultStrokeStyle);
 
-    /**
-     * @brief paintPolylineStroke paint one continuous brush stroke with complete input
-     * information for every supplied point. Uses the current brush preset.
+    /*!
+     * Paints one continuous brush stroke with complete input
+     * information for every point in \a points. 
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * Uses the current brush preset.
      *
      * The stroke is submitted as one undoable freehand stroke, so brush
      * spacing, randomness, and distance-based sensors are continuous across
      * all segments. A single point paints one dab.
-     *
-     * @param points input samples in image coordinates. Time is elapsed
-     * milliseconds from the beginning of the stroke; speed is normalized.
-     * @param strokeStyle appearance of the outline; see paintLine().
+     * \sa paintLine, paintPath
      */
     void paintPolylineStroke(const QList<StrokePoint> &points,
                      const QString strokeStyle = PaintingResources::defaultStrokeStyle);
 
-    /**
-     * @brief paint a rectangle on the canvas. Uses current brush preset
-     * @param rect QRect with x, y, width, and height
-     * @param strokeStyle appearance of the outline, one of:
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * </ul>
-     * Default is ForegroundColor.
-     * @param fillStyle appearance of the fill, one of:
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * <li>Pattern</li>
-     * </ul>
-     * Default is None.
+    /*!
+     * Paints the rectangle \a rect on this node using the current brush preset.
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * \a fillStyle is the appearance of the fill, represented by a string from PaintingResources::FillStyle.
+     * \sa paintPolygon, paintEllipse
      */
     void paintRectangle(const QRectF &rect,
                         const QString strokeStyle = PaintingResources::defaultStrokeStyle,
                         const QString fillStyle = PaintingResources::defaultFillStyle);
- 
-    /**
-     * @brief paint a polygon on the canvas. Uses current brush preset
-     * @param list of Qpoints
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * </ul>
-     * Default is ForegroundColor.
-     * @param fillStyle appearance of the fill, one of:
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * <li>Pattern</li>
-     * </ul>
-     * Default is None.
+
+    /*!
+     * Paints the polygon desribed by \a points on this node using the current brush preset.
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * \a fillStyle is the appearance of the fill, represented by a string from PaintingResources::FillStyle.
+     * \sa paintRectangle, paintEllipse
      */
     void paintPolygon(const QList<QPointF> points,
                       const QString strokeStyle = PaintingResources::defaultStrokeStyle,
                       const QString fillStyle = PaintingResources::defaultFillStyle);
-    /**
-     * @brief paint an ellipse on the canvas. Uses current brush preset
-     * @param rect QRect with x, y, width, and height
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * </ul>
-     * Default is ForegroundColor.
-     * @param fillStyle appearance of the fill, one of:
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * <li>Pattern</li>
-     * </ul>
-     * Default is None.
+
+    /*!
+     * Paints the ellipse described by \a rect on this node using the current brush preset.
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * \a fillStyle is the appearance of the fill, represented by a string from PaintingResources::FillStyle.
+     * \sa paintRectangle, paintPolygon
      */
     void paintEllipse(const QRectF &rect,
                       const QString strokeStyle = PaintingResources::defaultStrokeStyle,
                       const QString fillStyle = PaintingResources::defaultFillStyle);
-    /**
-     * @brief paint a custom path on the canvas. Uses current brush preset
-     * @param  path QPainterPath to determine path
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * </ul>
-     * Default is ForegroundColor.
-     * @param fillStyle appearance of the fill, one of:
-     * <ul>
-     * <li>None
-     * <li>ForegroundColor</li>
-     * <li>BackgroundColor</li>
-     * <li>Pattern</li>
-     * </ul>
-     * Default is None.
+
+    /*!
+     * Paints the custom path \a path on the canvas using the current brush preset.
+     * \a strokeStyle is the appearance of the outline, represented by a string from PaintingResources::StrokeStyle.
+     * \a fillStyle is the appearance of the fill, represented by a string from PaintingResources::FillStyle.
+     * \sa paintLine, paintPolylineStroke
      */
     void paintPath(const QPainterPath &path,
                    const QString strokeStyle = PaintingResources::defaultStrokeStyle,
                    const QString fillStyle = PaintingResources::defaultFillStyle);
-    /**
-     * @brief paintAbility can be used to determine whether this node can be painted on with the current brush preset.
-     * @return QString, one of the following:
-     * <ul>
-     * <li>VECTOR - This node is vector-based.</li>
-     * <li>CLONE - This node is a Clone Layer.</li>
-     * <li>PAINT - This node is paintable by the current brush preset.</li>
-     * <li>UNPAINTABLE - This node is not paintable, or a null preset is somehow selected./li>
-     * <li>MYPAINTBRUSH_UNPAINTABLE - This node's non-RGBA colorspace cannot be painted on by the currently selected MyPaint brush.</li>
-     * </ul>
+
+    /*!
+     * Returns a string describing whether this node can be painted on
+     * by the current brush preset.
+     * One of the following:
+     * \list
+     * \li \c{VECTOR} - This node is vector-based.
+     * \li \c{CLONE} - This node is a Clone Layer.
+     * \li \c{PAINT} - This node is paintable by the current brush preset.
+     * \li \c{UNPAINTABLE} - This node is not paintable, or a null preset is somehow selected.
+     * \li \c{MYPAINTBRUSH_UNPAINTABLE} - This node's non-RGBA colorspace cannot be painted on by the currently selected MyPaint brush.
+     * \endlist
      */
     QString paintAbility();
 
@@ -725,9 +536,9 @@ private:
 
     explicit Node(KisImageSP image, KisNodeSP node, QObject *parent = 0);
 
-    /**
-     * @brief paintDevice gives access to the internal paint device of this Node
-     * @return the paintdevice or 0 if the node does not have an editable paint device.
+    /*!
+     * Returns the internal paint device of this Node,
+     * or 0 if the node does not have an editable paint device.
      */
     KisPaintDeviceSP paintDevice() const;
     KisImageSP image() const;

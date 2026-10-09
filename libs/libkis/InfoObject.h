@@ -12,9 +12,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * InfoObject wrap a properties map. These maps can be used to set the
- * configuration for filters.
+/*!
+ * \class InfoObject
+ * \inmodule KritaLibKIS
+ * \brief The InfoOject class provides a configuration properties map.
+ *
+ * InfoObject is used to set Filter or export configurations.
+ * It is a wrapper around KisPropertiesConfiguration.
+ * \sa Document::exportImage
  */
 class KRITALIBKIS_EXPORT InfoObject : public QObject
 {
@@ -23,36 +28,36 @@ class KRITALIBKIS_EXPORT InfoObject : public QObject
 public:
     InfoObject(KisPropertiesConfigurationSP configuration);
 
-    /**
-     * Create a new, empty InfoObject.
+    /*!
+     * Creates a new, empty InfoObject.
      */
     explicit InfoObject(QObject *parent = 0);
     ~InfoObject() override;
 
     bool operator==(const InfoObject &other) const;
     bool operator!=(const InfoObject &other) const;
-    /**
-     * Return all properties this InfoObject manages.
+    /*!
+     * Returns all properties this InfoObject manages.
      */
     QMap<QString, QVariant> properties() const;
 
-    /**
-     * Add all properties in the @p propertyMap to this InfoObject
+    /*!
+     * Adds all properties in \a propertyMap to this InfoObject.
      */
     void setProperties(QMap<QString, QVariant> propertyMap);
 
 public Q_SLOTS:
-    /**
-     * set the property identified by @p key to @p value
+    /*!
+     * Sets the property identified by \a key to \a value.
      *
-     * If you want create a property that represents a color, you can use a QColor
-     * or hex string, as defined in https://doc.qt.io/qt-6/qcolor.html#fromString.
-     *
+     * \note A property representing a color can be created with a QColor
+     * or a string compatible with QColor::fromString().
      */
     void setProperty(const QString &key, QVariant value);
 
-    /**
-     * return the value for the property identified by key, or None if there is no such key.
+    /*!
+     * Returns the value for the property identified by \a key,
+     * or \c None if there is no such key.
      */
     QVariant property(const QString &key);
 
@@ -61,10 +66,8 @@ private:
     friend class Filter;
     friend class Document;
     friend class Node;
-    /**
-     * @brief configuration gives access to the internal configuration object. Must
-     * be used internally in libkis
-     * @return the internal configuration object.
+    /*!
+     * Returns the internal configuration object.
      */
     KisPropertiesConfigurationSP configuration() const;
 

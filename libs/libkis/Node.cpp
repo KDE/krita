@@ -600,16 +600,16 @@ QByteArray Node::projectionPixelData(int x, int y, int w, int h) const
     return ba;
 }
 
-bool Node::setPixelData(QByteArray value, int x, int y, int w, int h)
+bool Node::setPixelData(QByteArray data, int x, int y, int w, int h)
 {
     if (!d->node) return false;
     KisPaintDeviceSP dev = d->node->paintDevice();
     if (!dev) return false;
-    if (value.length() <  w * h * (int)dev->colorSpace()->pixelSize()) {
+    if (data.length() <  w * h * (int)dev->colorSpace()->pixelSize()) {
         qWarning() << "Node::setPixelData: not enough data to write to the paint device";
         return false;
     }
-    dev->writeBytes((const quint8*)value.constData(), x, y, w, h);
+    dev->writeBytes((const quint8*)data.constData(), x, y, w, h);
     return true;
 }
 
@@ -770,7 +770,7 @@ QString Node::layerStyleToAsl()
     return serializer.formPsdXmlDocument().toString();
 }
 
-bool Node::setLayerStyleFromAsl(const QString &asl)
+bool Node::setLayerStyleFromAsl(const QString &aslContent)
 {
     if (!d->node) return false;
 
@@ -780,7 +780,7 @@ bool Node::setLayerStyleFromAsl(const QString &asl)
 
     QDomDocument aslDoc;
 
-    if (!aslDoc.setContent(asl)) {
+    if (!aslDoc.setContent(aslContent)) {
         qWarning() << "ASL string format is invalid!";
         return false;
     }
@@ -938,7 +938,7 @@ void Node::paintRectangle(const QRectF &rect, const QString strokeStyle, const Q
 }
 
 
-void Node::paintPolygon(const QList<QPointF> listPoint, const QString strokeStyle, const QString fillStyle)
+void Node::paintPolygon(const QList<QPointF> points, const QString strokeStyle, const QString fillStyle)
 {
     if (paintAbility() != "PAINT") {
         dbgScript << "Script attempted to use Node::paintPolygon() on an unpaintable node, ignoring.";
@@ -946,9 +946,10 @@ void Node::paintPolygon(const QList<QPointF> listPoint, const QString strokeStyl
     }
 
     // strategy needs points in vPointF format
-    QVector<QPointF> points = points.fromList(listPoint);
+    // todo: in Qt6, QVector == QList, so this is unnecessary
+    QVector<QPointF> pointsVector = pointsVector.fromList(points);
     KisFigurePaintingToolHelper helper = PaintingResources::createHelper(d->image, node(), strokeStyle, fillStyle);
-    helper.paintPolygon(points);
+    helper.paintPolygon(pointsVector);
 }
 
 

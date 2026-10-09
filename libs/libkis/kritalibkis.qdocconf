@@ -1,0 +1,33 @@
+include($KDE_DOCS/global/qt-module-defaults.qdocconf)
+
+project = KritaLibKIS
+description = Scripting API for Krita, digital painting application
+
+documentationinheaders = true
+
+headerdirs += .
+sourcedirs += .
+excludedirs += ./tests
+
+codelanguages = Python XML
+language = Python
+
+outputformats = HTML
+
+depends += kde qtcore qtgui qtwidgets
+
+qhp.projects = KritaLibKIS
+
+qhp.KritaLibKIS.file          = kritalibkis.qhp
+qhp.KritaLibKIS.namespace     = org.kde.kritalibkis.$QT_VERSION_TAG
+qhp.KritaLibKIS.virtualFolder = kritalibkis
+qhp.KritaLibKIS.indexTitle    = KritaLibKIS
+qhp.KritaLibKIS.indexRoot     =
+
+qhp.KritaLibKIS.subprojects = classes
+qhp.KritaLibKIS.subprojects.classes.title = Classes
+qhp.KritaLibKIS.subprojects.classes.indexTitle = KritaLibKIS Classes
+qhp.KritaLibKIS.subprojects.classes.selectors = class fake:headerfile
+qhp.KritaLibKIS.subprojects.classes.sortPages = true
+
+tagfile = kritalibkis.tags

@@ -12,13 +12,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief A wrapper around KisDoubleParseSpinBox, which is a cleverer
- * doubleSpinBox, able to parse arithmetic expressions. The widget itself is
- * accessed with the widget() function.
+/*!
+ * \class DoubleParseSpinBox
+ * \inmodule KritaLibKIS
+ * \brief The DoubleParseSpinBox class provides a double spin box that can parse arithmetic expressions.
  *
- * Use this spinbox instead of the basic one from Qt if you want it to be able
- * to parse arithmetic expressions.
+ * DoubleParseSpinBox provides a double spin box that can parse arthimetic expressions.
+ * The widget itself is accessed with the widget() function.
+ * \sa IntParseSpinBox, DoubleSliderSpinBox
  */
 class KRITALIBKIS_EXPORT DoubleParseSpinBox : public QObject
 {
@@ -29,63 +30,28 @@ public:
     explicit DoubleParseSpinBox();
     ~DoubleParseSpinBox() override;
 
+// Most functions are documented in IntParseSpinBox.
 
 public Q_SLOTS:
-    /**
-     * @brief Get the internal KisDoubleParseSpinBox as a QWidget, so it may be
-     * added to a UI
-     * 
-     * @return the internal KisDoubleParseSpinBox as a QWidget
+    /*!
+     * Returns the internal KisDoubleParseSpinBox as a QDoubleSpinBox so it may be added to a layout.
      */
     QDoubleSpinBox* widget() const;
 
-    /**
-     * @brief This is a reimplementation of @ref QDoubleSpinBox::stepBy that
-     * uses @ref setValue
-     * @param steps Number of steps that the value should change
+    /*!
+     * Calls \l setValue with the value (\a steps * QDoubleSpinBox::singleStep).
      */
     void stepBy(int steps);
-    /**
-     * @brief Set the value of the spinbox
-     * 
-     * This reimplementation also tries to clear the current expression and
-     * warning message whenever possible. This will happen when the new value
-     * is different from the current one and the line edit has not the focus
-     * or it is read-only. One can force the reset also by passing true to the
-     * @p overwriteExpression parameter.
-     * 
-     * @param value The new value
-     * @param overwriteExpression Get if the expression in the edit field
-     * (and the warning message) should be reset to reflect the new value.
-     * The default is false so that if the user is editing the expression
-     * it won't be disrupted by any default call to this function
-     */
+
     void setValue(double value, bool overwriteExpression = false);
-    /**
-     * @brief Get if the last expression entered is a valid one
-     * @retval true if the last expression entered is valid
-     * @retval false otherwise
-     */
+
     bool isLastValid() const;
-    /**
-     * @brief This virtual function is similar to cleanText(). But child classes
-     * may reimplement it to further process ("clean up") the expression.
-     * @return The processed expression
-     */
+
     virtual QString veryCleanText() const;
 
 Q_SIGNALS:
-    /**
-     * @brief signal emitted when the last parsed expression is not valid.
-     */
     void errorWhileParsing(const QString &expr) const;
-    /**
-     * @brief signal emitted when the last parsed expression is valid and
-     * the expression before was not valid.
-     */
     void noMoreParsingError() const;
-
-Q_SIGNALS:
 
 private:
     struct Private;

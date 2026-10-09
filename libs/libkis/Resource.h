@@ -13,25 +13,28 @@
 #include "libkis.h"
 #include <KoResource.h>
 
-/**
- * A Resource represents a gradient, pattern, brush tip, brush preset, palette or 
- * workspace definition.
+/*!
+ * \class Resource
+ * \inmodule KritaLibKIS
+ * \brief The Resource class provides a resource such as a brush or pattern.
  * 
- * @code
+ * \code [Python]
  * allPresets = Application.resources("preset")
  * for preset in allPresets:
  *     print(preset.name())
- * @endcode
+ * \endcode
  * 
- * Resources are identified by their type, name and filename. If you want to change
- * the contents of a resource, you should read its data using data(), parse it and
- * write the changed contents back.
+ * Resources are identified by their type, name and filename.
  */
 class KRITALIBKIS_EXPORT Resource : public QObject
 {
     Q_OBJECT
 
 public:
+    /*!
+     * Creates a new Resource with \a resourceId, \a type, \a name, \a filename, \a image, \a parent.
+     * \sa type, name, filename, image
+     */
     Resource(int resourceId, const QString &type, const QString &name, const QString &filename, const QImage &image, QObject *parent = 0);
     Resource(KoResourceSP resource, const QString &type, QObject *parent = 0);
     ~Resource() override;
@@ -43,46 +46,45 @@ public:
 
 
 public Q_SLOTS:
-    
-    /**
-     * Return the type of this resource. Valid types are:
-     * <ul>
-     * <li>pattern: a raster image representing a pattern
-     * <li>gradient: a gradient
-     * <li>brush: a brush tip
-     * <li>preset: a brush preset
-     * <li>palette: a color set
-     * <li>workspace: a workspace definition.
-     * </ul>
+
+    /*!
+     * Returns this resource's type.
+     * Valid types are:
+     * \list
+     * \li \c{pattern}: a raster image representing a pattern
+     * \li \c{gradient}: a gradient
+     * \li \c{brush}: a brush tip
+     * \li \c{preset}: a brush preset
+     * \li \c{palette}: a color set
+     * \li \c{workspace}: a workspace definition.
+     * \endlist
      */
     QString type() const;
 
-    /**
-     * The user-visible name of the resource.
+    /*!
+     * Returns the user-visible name of this resource.
      */
     QString name() const;
-    
-    /**
-     * setName changes the user-visible name of the current resource.
+
+    /*!
+     * Sets the user-visible name of this resource to \a value.
      */
     void setName(QString value);
 
-    /**
-     * The filename of the resource, if present. Not all resources
-     * are loaded from files.
+    /*!
+     * Returns the filename of this resource.
+     * May be empty, as not all resources are loaded from files.
      */
     QString filename() const;
 
-    /**
-     * An image that can be used to represent the resource in the
-     * user interface. For some resources, like patterns, the 
-     * image is identical to the resource, for others it's a mere
-     * icon.
+    /*!
+     * Returns an image for representing the resource in the UI.
+     * For some resources, like patterns, the image is the resource, for others it's an icon.
      */
     QImage image() const;
-    
-    /**
-     * Change the image for this resource.
+
+    /*!
+     * Sets the image representing this resource to \a image.
      */
     void setImage(QImage image);
 

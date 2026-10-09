@@ -15,11 +15,20 @@
 
 #include "kritalibkis_export.h"
 #include "libkis.h"
-/**
- * @brief The FillLayer class
- * A fill layer is much like a filter layer in that it takes a name
- * and filter. It however specializes in filters that fill the whole canvas,
- * such as a pattern or full color fill.
+/*!
+ * \class FillLayer
+ * \inmodule KritaLibKIS
+ * \brief The FillLayer class provides a layer Node that fills the canvas.
+ *
+ * FillLayers use a special type of filters called generators
+ * to fill the entire canvas with a color or pattern.
+ *
+ * For example, a "pattern" configuration should contain the
+ * key "pattern" and value of the name of a pattern resource: "pattern" = "Cross01.pat".
+ * A "color" configuration should contain the key "color" and the value
+ * of a QColor or a string compatible with QColor::fromString()
+ * or an XML description of the color, which can be derived from a ManagedColor.
+ * \sa Document::createFillLayer
  */
 class KRITALIBKIS_EXPORT FillLayer : public Node
 {
@@ -27,61 +36,47 @@ class KRITALIBKIS_EXPORT FillLayer : public Node
     Q_DISABLE_COPY(FillLayer)
 
 public:
-    /**
-     * @brief FillLayer Create a new fill layer with the given generator plugin
-     * @param image the image this fill layer will belong to
-     * @param name "pattern" or "color"
-     * @param filterConfig a configuration object appropriate to the given generator plugin
-     *
-     * For a "pattern" fill layer, the InfoObject can contain a single "pattern" parameter with
-     * the name of a pattern as known to the resource system: "pattern" = "Cross01.pat".
-     *
-     * For a "color" fill layer, the InfoObject can contain a single "color" parameter with
-     * a QColor, a string that QColor can parse (see https://doc.qt.io/qt-6/qcolor.html#fromString)
-     * or an XML description of the color, which can be derived from a @see ManagedColor.
-     *
-     * @param selection a selection object, can be empty
-     * @param parent
+    /*!
+     * \internal
+     * Creates a new FillLayer belonging to \a image with the generator plugin identified by \a name,
+     * the configuration \a filterConfig which should be appropriate for the generator,
+     * the Selection \a selection, and parent \a parent.
      */
     explicit FillLayer(KisImageSP image, QString name, KisFilterConfigurationSP filterConfig, Selection &selection, QObject *parent = 0);
     explicit FillLayer(KisGeneratorLayerSP layer, QObject *parent = 0);
     ~FillLayer() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return The type of the node. Valid types are:
-     * <ul>
-     *  <li>paintlayer
-     *  <li>grouplayer
-     *  <li>filelayer
-     *  <li>filterlayer
-     *  <li>filllayer
-     *  <li>clonelayer
-     *  <li>vectorlayer
-     *  <li>transparencymask
-     *  <li>filtermask
-     *  <li>transformmask
-     *  <li>selectionmask
-     *  <li>colorizemask
-     * </ul>
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+    /*!
+     * Returns "filllayer", this node's type.
      */
     virtual QString type() const override;
 
-    /**
-     * @brief setGenerator set the given generator for this fill layer
-     * @param generatorName "pattern" or "color"
-     * @param filterConfig a configuration object appropriate to the given generator plugin
-     * @return true if the generator was correctly created and set on the layer
+    /*!
+     * Sets this FillLayer's generator to the one identified by \a generatorName.
+     * \a filterConfig should be a configuration appropriate for the generator.
+     * Returns \c False if the generator could not be created.
+     * \sa generatorName
      */
     bool setGenerator(const QString &generatorName, InfoObject *filterConfig);
+
+    /*!
+     * Returns the generator filter ID string.
+     * \list
+     * \li "color": Color
+     * \li "gradient": Gradient
+     * \li "multigrid": Multigrid
+     * \li "pattern": Pattern
+     * \li "screentone": Screentone
+     * \li "seexpr": SeExpr, only if Krita was built with SeExpr
+     * \li "simplex_noise": Simplex Noise
+     * \endlist
+     */
     QString generatorName();
 
+    /*!
+     * Returns the generator filter's configuration.
+     */
     InfoObject *filterConfig();
 };
 

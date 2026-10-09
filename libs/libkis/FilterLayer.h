@@ -15,20 +15,13 @@
 
 #include "kritalibkis_export.h"
 #include "libkis.h"
-/**
- * @brief The FilterLayer class
- * A filter layer will, when compositing, take the composited
- * image up to the point of the location of the filter layer
- * in the stack, create a copy and apply a filter.
+/*!
+ * \class FilterLayer
+ * \inmodule KritaLibKIS
+ * \brief The FilterLayer class provides a layer Node that applies a Filter below it.
  *
- * This means you can use blending modes on the filter layers,
- * which will be used to blend the filtered image with the original.
- *
- * Similarly, you can activate things like alpha inheritance, or
- * you can set grayscale pixeldata on the filter layer to act as
- * a mask.
- *
- * Filter layers can be animated.
+ * A FilterLayer is a layer that applies a filter to the layers below it in the stack.
+ * \sa Document::createFilterLayer
  */
 class KRITALIBKIS_EXPORT FilterLayer : public Node
 {
@@ -41,16 +34,22 @@ public:
     ~FilterLayer() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return "filterlayer"
+    /*!
+     * \fn QString FilterLayer::type() const
+     * \brief Returns "filterlayer", this node's type.
      */
     QString type() const override;
 
+    /*!
+     * \fn void FilterLayer::setFilter(Filter &filter)
+     * \brief Sets the filter to \a filter.
+     */
     void setFilter(Filter &filter);
 
+    /*!
+     * \fn Filter * FilterLayer::filter()
+     * \brief Returns the filter.
+     */
     Filter * filter();
 };
 

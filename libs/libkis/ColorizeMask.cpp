@@ -54,7 +54,7 @@ void ColorizeMask::initializeKeyStrokeColors(QList<ManagedColor*> colors, int tr
     KIS_SAFE_ASSERT_RECOVER_RETURN(mask);
 
     /**
-     *  This method is supposed to to initial initialization only!
+     *  This method is supposed to do initial initialization only!
      *
      *  It is necessary because the function also changes the color
      *  space and blending mode of the mask
@@ -127,7 +127,7 @@ QByteArray ColorizeMask::keyStrokePixelData(ManagedColor* color, int x, int y, i
     return ba;
 }
 
-bool ColorizeMask::setKeyStrokePixelData(QByteArray value, ManagedColor* color, int x, int y, int w, int h)
+bool ColorizeMask::setKeyStrokePixelData(QByteArray data, ManagedColor* color, int x, int y, int w, int h)
 {
     if (!this->node()) return false;
 
@@ -140,11 +140,11 @@ bool ColorizeMask::setKeyStrokePixelData(QByteArray value, ManagedColor* color, 
             KisPaintDeviceSP dev = keystroke.dev;
 
             if (!dev) return false;
-            if (value.length() <  w * h * (int)dev->colorSpace()->pixelSize()) {
+            if (data.length() <  w * h * (int)dev->colorSpace()->pixelSize()) {
                 qWarning() << "ColorizeMask::setKeyStrokePixelData: not enough data to write to the paint device";
                 return false;
             }
-            dev->writeBytes((const quint8*)value.constData(), x, y, w, h);
+            dev->writeBytes((const quint8*)data.constData(), x, y, w, h);
             return true;
         }
     }

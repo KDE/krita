@@ -54,9 +54,9 @@ void Scratchpad::setModeManually(bool value)
     d->scratchpad->setModeManually(value);
 }
 
-void Scratchpad::setMode(QString modeType)
+void Scratchpad::setMode(QString modeName)
 {
-    d->scratchpad->setModeType(modeType);
+    d->scratchpad->setModeType(modeName);
 }
 
 void Scratchpad::linkCanvasZoom(bool value)

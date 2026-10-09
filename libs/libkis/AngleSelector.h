@@ -11,12 +11,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief A wrapper around KisAngleSelector, a widget with several options to
- * select an angle. The widget itself is accessed with the widget() function.
- * 
- * This widget is a combination of a @ref KisAngleGauge and a spin box,
- * along with some flipping options
+/*!
+ * \class AngleSelector
+ * \inmodule KritaLibKIS
+ * \brief The AngleSelector class provides a widget for selecting an angle.
+ *
+ * This class provides a widget that is a combination of an angle gauge and a QDoubleSpinBox,
+ * used for selecting an angle in degrees.
+ * The widget itself is accessed with the widget() function.
  */
 class KRITALIBKIS_EXPORT AngleSelector : public QObject
 {
@@ -29,278 +31,215 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief Get the internal KisAngleSelector as a QWidget, so it may be
-     * added to a UI
-     * 
-     * @return the internal KisAngleSelector as a QWidget
+    /*!
+     * Returns the internal KisAngleSelector as a QWidget, so it may be added to a layout.
      */
     QWidget* widget() const;
 
-    /**
-     * @brief Sets the current angle
-     * @param newAngle the new angle
-     * @see angle() const
+    /*!
+     * Sets the current angle to \a newAngle.
      */
     void setAngle(qreal newAngle);
-    /**
-     * @brief Sets the current angle to the reset angle
-     * @see resetAngle() const
-     * @see setResetAngle(qreal) const
+
+    /*!
+     * Sets the current angle to the reset angle.
+     * \sa resetAngle
      */
     void reset();
 
-    /**
-     * @brief Gets the current angle
-     * @return The current angle 
-     * @see setAngle(qreal)
+    /*!
+     * Returns the current angle.
      */
     qreal angle() const;
-    /**
-     * @brief Gets the angle to which multiples the selected angle will snap
-     * 
-     * The default snap angle is 15 degrees so the selected angle will snap
-     * to its multiples (0, 15, 30, 45, etc.)
-     * @return The angle to which multiples the selected angle will snap
-     * @see setSnapAngle(qreal)
+
+    /*!
+     * Returns the angle that the selected angle will snap to multiples of.
+     * The default is 15 degrees.
+     * \sa setSnapAngle
      */
     qreal snapAngle() const;
-    /**
-     * @brief Gets the angle that is used to reset the current angle
-     * 
-     * This angle is used when the user double clicks on the widget
-     * @return The angle that is used to reset the current angle
-     * @see setResetAngle(qreal)
+
+    /*!
+     * Returns the angle that is used to reset the current angle.
+     * The angle is reset when the user double-clicks on the widget, or when calling reset.
      */
     qreal resetAngle() const;
-    /**
-     * @brief Gets the number of decimals (precision) used by the angle
-     * 
-     * If you want to simulate integer angles, set it to 0. The default is 2.
-     * @return The number of decimals being used
-     * @see setDecimals(int)
+
+    /*!
+     * Returns the amount of precision used by the angle.
+     * The default is 2 decimal places.
      */
     int	decimals() const;
-    /**
-     * @brief Gets the maximum value for the angle
-     * 
-     * The default is 360
-     * @return The maximum value for the angle
-     * @see setMaximum(qreal)
-     * @see setRange(qreal, qreal)
+
+    /*!
+     * Returns the maximum value for the angle.
+     * The default is 360 degrees.
+     * \sa setRange()
      */
     qreal maximum() const;
-    /**
-     * @brief Gets the minimum value for the angle
-     * 
-     * The default is 0
-     * @return The minimum value for the angle
-     * @see setMinimum(qreal)
-     * @see setRange(qreal, qreal)
+
+    /*!
+     * Returns the minimum value for the angle.
+     * The default is 0 degrees.
+     * \sa setRange()
      */
     qreal minimum() const;
-    /**
-     * @brief Gets the prefix shown in the spin box
-     * @return The prefix shown in the spin box
-     * @see setPrefix(const QString&)
+
+    /*!
+     * Returns the spin box prefix text.
+     * \sa QSpinBox::prefix
      */
     QString prefix() const;
-    /**
-     * @brief Gets if the angle should wrap pass the minimum or maximum angles
-     * @return True if the angle should wrap pass the minimum or maximum angles,
-     * false otherwise
-     * @see setWrapping(bool)
+
+    /*!
+     * Returns whether the angle should wrap past the minimum and maximum angles.
+     * \sa QAbstractSpinBox::wrapping
      */
     bool wrapping() const;
-    /**
-     * @brief Gets the mode in which the flip options should be shown
-     * 
-     * The default is Buttons
-     * @return The mode in which the flip options should be shown.
-     * @see setFlipOptionsMode(QString)
+
+    /*!
+     * Returns the mode describing how the flip options are shown.
+     * The default is \c Buttons.
      */
     QString flipOptionsMode() const;
-    /**
-     * @brief Gets the common height of the widgets inside this angle selector
-     * @return The height of the internal widgets (angle gauge, spin box, etc.).
-     *         Returns 0 if each widget has its default height.
-     * @see setWidgetsHeight(int)
+
+    /*!
+     * Returns the shared height of the angle selector's internal widgets,
+     * or 0 if each widget has its own default height.
      */
     int widgetsHeight() const;
-    /**
-     * @brief Gets the direction in which the angle increases in the angle gauge
-     * @return The direction in which the angle increases
-     * @see setIncreasingDirection(QString)
+
+    /*!
+     * Returns the direction in which the angle increases in the angle gauge.
      */
     QString increasingDirection() const;
-    /**
-     * @brief Gets if the spin box is flat (no border or background)
-     * @return True if the spin box is flat, false otherwise
-     * @see useFlatSpinBox(bool)
+
+    /*!
+     * Returns whether the spin box is flat (no border or background).
+     * \sa useFlatSpinBox()
      */
     bool isUsingFlatSpinBox() const;
-    
-    /**
-     * @brief Sets the angle to which multiples the selected angle will snap
-     * @param newSnapAngle the new angle to which multiples the selected angle will snap
-     * @see snapAngle() const
+
+    /*!
+     * Sets the angle that the selected angle will snap to multiples of to \a newSnapAngle.
      */
     void setSnapAngle(qreal newSnapAngle);
-    /**
-     * @brief Sets the angle that is used to reset the current angle
-     * @param newResetAngle the new angle that is used to reset the current angle
-     * @see resetAngle() const
+
+    /*!
+     * Sets the angle used when resetting the angle to \a newResetAngle.
+     * \sa reset()
      */
     void setResetAngle(qreal newResetAngle);
-    /**
-     * @brief Sets the number of decimals (precision) used by the angle
-     * @param newNumberOfDecimals the new number of decimals used by the angle
-     * @see decimals() const
+
+    /*!
+     * Sets the amount of precision used by the angle to \a newNumberOfDecimals.
+     * Setting this to 0 decimal places will effectively allow only integer degree angles.
      */
     void setDecimals(int newNumberOfDecimals);
-    /**
-     * @brief Sets the maximum value for the angle
-     * @param newMaximum the new maximum value for the angle
-     * @see maximum() const
-     * @see setRange(qreal, qreal)
+
+    /*!
+     * Sets the maximum value for the angle to \a newMaximum.
+     * \sa setRange()
      */
     void setMaximum(qreal newMaximum);
-    /**
-     * @brief Sets the minimum value for the angle
-     * @param newMinimum the new minimum value for the angle
-     * @see minimum() const
-     * @see setRange(qreal, qreal)
+
+    /*!
+     * Sets the minimum value for the angle to \a newMinimum.
+     * \sa setRange()
      */
     void setMinimum(qreal newMinimum);
-    /**
-     * @brief Sets the minimum and maximum values for the angle
-     * @param newMinimum the new minimum value for the angle
-     * @param newMaximum the new maximum value for the angle
-     * @see minimum() const
-     * @see maximum() const
-     * @see setMinimum(qreal)
-     * @see setMaximum(qreal)
+
+    /*!
+     * Sets the \a newMinimum and \a newMaximum values for the angle.
+     * \sa setMinimum, setMaximum
      */
     void setRange(qreal newMinimum, qreal newMaximum);
-    /**
-     * @brief Sets the prefix shown in the spin box
-     * @param newPrefix the new prefix for the spin box
-     * @see prefix() const
+
+    /*!
+     * Sets the spin box prefix text \a newPrefix.
+     * \sa QDoubleSpinBox::setPrefix
      */
     void setPrefix(const QString &newPrefix);
-    /**
-     * @brief Sets if the angle should wrap pass the minimum or maximum angles
-     * @param newWrapping true if the angle should wrap pass the minimum or
-     * maximum angles, false otherwise
-     * @see wrapping() const
+
+    /*!
+     * Sets whether the angle should wrap past the minimum and maximum angles to \a newWrapping.
+     * \sa QAbstractSpinBox::setWrapping
      */
     void setWrapping(bool newWrapping);
-    /**
-     * @brief Sets the mode in which the flip options should be shown
-     * @param newMode the new mode in which the flip options should be shown
+
+    /*!
+     * Sets the mode in which the flip options should be shown to \a newMode.
      * Valid arguments:
-     * <ul>
-     * <li>NoFlipOptions - There are no flip options available</li>
-     * <li>MenuButton - The flip options are shown as a menu accessible via a options button</li>
-     * <li>Buttons - The flip options are shown as individual buttons</li>
-     * <li>ContextMenu - The flip options are shown only as a context menu when right-clicking the gauge widget</li>
-     * <ul>
-     * 
-     * @see flipOptionsMode() const
+     * \list
+     * \li \c{NoFlipOptions} - There are no flip options available
+     * \li \c{MenuButton} - The flip options are shown as a menu accessible via a options button
+     * \li \c{Buttons} - The flip options are shown as individual buttons
+     * \li \c{ContextMenu} - The flip options are shown only as a context menu when right-clicking the gauge widget
+     * \endlist
      */
     void setFlipOptionsMode(QString newMode);
-    /**
-     * @brief Sets the common height of the widgets inside this angle selector.
-     *        Use 0 to reset widgets to default height.
-     * @param newHeight the new height of the internal widgets (angle gauge, spin box, etc.)
-     * @see widgetsHeight() const
+
+    /*!
+     * Sets the shared height of this angle selector's internal widgets to \a newHeight.
+     * A height of 0 will reset the widgets to their default heights.
      */
     void setWidgetsHeight(int newHeight);
-    /**
-     * @brief Sets the increasing direction in the angle gauge
-     * @param newIncreasingDirection The new increasing direction
-     * Valid arguments: CounterClockwise or Clockwise.
-     * @see increasingDirection() const
+
+    /*!
+     * Sets the increasing direction in the angle gauge to \a newIncreasingDirection,
+     * either \c CounterClockwise or \c Clockwise.
      */
     void setIncreasingDirection(QString newIncreasingDirection);
-    /**
-     * @brief Sets if the spin box should be flat
-     * @param newUseFlatSpinBox True if the spin box should be flat,
-     * false otherwise
-     * @see isUsingFlatSpinBox() const
+
+    /*!
+     * Sets whether the spin box should be flat to \a newUseFlatSpinBox.
+     * \sa isUsingFlatSpinBox
      */
     void useFlatSpinBox(bool newUseFlatSpinBox);
 
-    /**
-     * @brief Gets the closest coterminal angle to the provided angle
-     * that is in the range provided
-     * 
+    /*!
+     * \overload primary
+     * Returns the closest coterminal angle to \a angle within the range
+     * \a minimum, \a maximum, the closest value in the range if no coterminal angle exists,
+     * or \a angle if it is already within the range.
+     * \a ok is set to \c True if a coterminal angle exists in the range.
+     *
      * A coterminal angle to the provided angle is one that differs
-     * in size by an integer multiple of a turn (360 degrees)
-     * @param angle The reference angle for which the function will try to
-     * find a coterminal angle
-     * @param minimum The range's lower bound
-     * @param maximum The range's upper bound
-     * @param[out] ok This parameter will be set to true if a coterminal
-     * angle exists in the provided range, or to false otherwise
-     * @return The closest coterminal angle in the provided range if one exists,
-     * or the closest value in the range (the minimum or maximum) otherwise.
-     * If the reference angle is already in the range then it is returned
+     * in size by an integer multiple of a turn (360 degrees).
      */
     static qreal closestCoterminalAngleInRange(qreal angle, qreal minimum, qreal maximum, bool *ok = nullptr);
-    /**
-     * @brief Gets the closest coterminal angle to the provided angle
-     * that is in the range established
-     * 
-     * A coterminal angle to the provided angle is one that differs
-     * in size by an integer multiple of a turn (360 degrees)
-     * @param angle The reference angle for which the function will try to
-     * find a coterminal angle
-     * @param[out] ok This parameter will be set to true if a coterminal
-     * angle exists in the specified range, or to false otherwise
-     * @return The closest coterminal angle in the specified range if one exists,
-     * or the closest value in the range (the minimum or maximum) otherwise.
-     * If the reference angle is already in the range then it is returned
+
+    /*!
+     * \overload
+     * Returns the closest coterminal angle to \a angle within the range \l minimum, \l maximum.
+     * \a ok is set to \c True if a coterminal angle exists in the range.
      */
     qreal closestCoterminalAngleInRange(qreal angle, bool *ok = nullptr) const;
-    /**
-     * @brief Flips an angle horizontally, vertically, or both
-     * 
-     * This function will always try to get the closest angle to the
-     * provided one that satisfies the flipping requirements
-     * @param angle The angle to be flipped
-     * @param orientations Flags indicating in which directions the angle should
-     * be flipped
-     * @return The flipped angle
+
+    /*!
+     * \overload
+     * Returns \a angle flipped according to \a orientations.
      */
     static qreal flipAngle(qreal angle, Qt::Orientations orientations);
-    /**
-     * @brief Flips an angle horizontally, vertically, or both
-     * 
-     * This function will always try to get the closest angle to the
-     * provided one that satisfies the flipping requirements
-     * @param angle The angle to be flipped
-     * @param minimum The lower bound of the valid range
-     * @param maximum The upper bound of the valid range
-     * @param orientations Flags indicating in which directions the angle should
-     * be flipped
-     * @param[out] ok This parameter will be set to true if the flipped
-     * angle is in the provided range, or to false otherwise
-     * @return The flipped angle if it lies in the provided range or the
-     * closest value in the range (the minimum or maximum) otherwise
+
+    /*!
+     * \overload primary
+     * Returns \a angle flipped according to \a orientations within the range \a minimum, \a maximum,
+     * or the closest angle in range.
+     * \a ok is set to \c True if the flipped angle was in range.
      */
     static qreal flipAngle(qreal angle, qreal minimum, qreal maximum, Qt::Orientations orientations, bool *ok = nullptr);
-    /**
-     * @brief Flips the angle horizontally, vertically, or both
-     * 
-     * This function will always try to set the closest angle to the
-     * stablished one that satisfies the flipping requirements
-     * @param orientations Flags indicating in which directions the angle should
-     * be flipped
+
+    /*!
+     * Flips \l angle according to \a orientations, if the flipped angle is
+     * within the range \l minimum, \l maximum.
      */
     void flip(Qt::Orientations orientations);
 
 Q_SIGNALS:
+    /*!
+     * Emitted when the \a angle changes.
+     */
     void angleChanged(qreal angle);
 
 private:

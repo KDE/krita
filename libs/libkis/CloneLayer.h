@@ -14,12 +14,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The CloneLayer class
- * A clone layer is a layer that takes a reference inside the image
- * and shows the exact same pixeldata.
+/*!
+ * \class CloneLayer
+ * \inmodule KritaLibKIS
+ * \brief The CloneLayer class provides a layer Node that is a clone of another.
  *
- * If the original is updated, the clone layer will update too.
+ * A CloneLayer is a reference to another layer in the image.
+ * If the original layer is updated, the clone layer will update too.
+ * \sa Document::createCloneLayer
  */
 
 class KRITALIBKIS_EXPORT CloneLayer : public Node
@@ -30,33 +32,26 @@ class KRITALIBKIS_EXPORT CloneLayer : public Node
 public:
     explicit CloneLayer(KisImageSP image, QString name, KisLayerSP source, QObject *parent = 0);
 
-    /**
-     * @brief CloneLayer
-     * function for wrapping a preexisting node into a clonelayer object.
-     * @param layer the clone layer
-     * @param parent the parent QObject
+    /*!
+     * \internal
+     * Creates a CloneLayer from the KisCloneLayerSP \a layer with the parent \a parent.
      */
     explicit CloneLayer(KisCloneLayerSP layer, QObject *parent = 0);
     ~CloneLayer() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return clonelayer
+    /*!
+     * Returns "clonelayer", this node's type.
      */
     virtual QString type() const override;
 
-    /**
-     * @brief sourceNode
-     * @return the node the clone layer is based on.
+    /*!
+     * Returns the Node this clone layer is referencing.
      */
     Node* sourceNode() const;
 
-    /**
-     * @brief setSourceNode
-     * @param node the node to use as the source of the clone layer.
+    /*!
+     * Sets the reference source of this clone layer to \a node.
      */
     void setSourceNode(Node* node);
 };

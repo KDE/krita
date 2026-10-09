@@ -402,13 +402,6 @@ Krita* Krita::instance()
     return s_instance;
 }
 
-/**
- * Scripter.fromVariant(variant)
- * variant is a QVariant
- * returns instance of QObject-subclass
- *
- * This is a helper method for PyQt because PyQt cannot cast a variant to a QObject or QWidget
- */
 QObject *Krita::fromVariant(const QVariant& v)
 {
 

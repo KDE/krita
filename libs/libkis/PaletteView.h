@@ -20,13 +20,15 @@
 
 class KisSwatch;
 
-/**
- * @class PaletteView
- * @brief The PaletteView class is a wrapper around a MVC method for handling
- * palettes. This class shows a nice widget that can drag and drop, edit colors in a colorset
- * and will handle adding and removing entries if you'd like it to.
+/*!
+ * \class PaletteView
+ * \inmodule KritaLibKIS
+ * \brief The PaletteView class provides a widget for displaying Palettes.
+ *
+ * This class is a wrapper around KisPaletteView, which is a QTableView.
+ * It is a widget that can display a Palette, allowing re-arranging,
+ * editing, adding, and removing color swatch entries.
  */
-
 class KRITALIBKIS_EXPORT PaletteView : public QWidget
 {
     Q_OBJECT
@@ -34,51 +36,54 @@ public:
     PaletteView(QWidget *parent = 0);
     ~PaletteView();
 public Q_SLOTS:
-    /**
-     * @brief setPalette
-     * Set a new palette.
-     * @param palette
+    /*!
+     * Sets this view's palette to \a palette.
      */
     void setPalette(Palette *palette);
-    /**
-     * @brief addEntryWithDialog
-     * This gives a simple dialog for adding colors, with options like
-     * adding name, id, and to which group the color should be added.
-     * @param color the default color to add
-     * @return whether it was successful.
+
+    /*!
+     * Shows a dialog for adding a color to the palette
+     * that has options for setting the name, id, and group, and adds the color if accepted.
+     * The default color will be \a color.
+     * Returns \c True if the dialog was accepted,
+     * \c False if the dialog was rejected or if this view has no palette.
      */
     bool addEntryWithDialog(ManagedColor *color);
-    /**
-     * @brief addGroupWithDialog
-     * gives a little dialog to ask for the desired groupname.
-     * @return whether this was successful.
+
+    /*!
+     * Shows a dialog asking for a name for a new group to add to the palette,
+     * and adds the group if accepted.
+     * Returns \c True if the dialog was accepted,
+     * \c False if the dialog was rejected or if this view has no palette.
      */
     bool addGroupWithDialog();
-    /**
-     * @brief removeSelectedEntryWithDialog
-     * removes the selected entry. If it is a group, it pop up a dialog
-     * asking whether the colors should also be removed.
-     * @return whether this was successful
+
+    /*!
+     * Removes the selected entry, and if the entry is a group,
+     * shows a dialog asking whether to remove the colors in the group,
+     * cancelling if the dialog was rejected.
+     * Returns \c True if the dialog was accepted,
+     * \c False if the dialog was rejected or if this view has no palette.
      */
     bool removeSelectedEntryWithDialog();
-    /**
-     * @brief trySelectClosestColor
-     * tries to select the closest color to the one given.
-     * It does not force a change on the active color.
-     * @param color the color to compare to.
+
+    /*!
+     * Selects in the palette the closest color to \a color.
+     * It does not change the active color in the View.
      */
     void trySelectClosestColor(ManagedColor *color);
+
 Q_SIGNALS:
-    /**
-     * @brief entrySelectedForeGround
-     * fires when a swatch is selected with leftclick.
-     * @param entry
+    /*!
+     * Emitted when the swatch \a entry is selected with left click,
+     * which selects it as the foreground color.
      */
     void entrySelectedForeGround(Swatch entry);
-    /**
-     * @brief entrySelectedBackGround
-     * fires when a swatch is selected with rightclick.
-     * @param entry
+
+    /*!
+     * Emitted when the swatch \a entry is selected with right click,
+     * which selects it as the background color.
+     * \warning This signal is never emitted, it is unimplemented!
      */
     void entrySelectedBackGround(Swatch entry);
 
@@ -87,8 +92,6 @@ private Q_SLOTS:
     void fgSelected(QModelIndex index);
 
 private:
-
-
 
     struct Private;
     const QScopedPointer<Private> d;

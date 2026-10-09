@@ -15,14 +15,13 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The FilterMask class
- * A filter mask, unlike a filter layer, will add a non-destructive filter
- * to the composited image of the node it is attached to.
+/*!
+ * \class FilterMask
+ * \inmodule KritaLibKIS
+ * \brief The FilterMask class is a Node that applies a Filter to an attached layer.
  *
- * You can set grayscale pixeldata on the filter mask to adjust where the filter is applied.
- *
- * Filtermasks can be animated.
+ * A FilterMask is a mask that applies a filter to the layer it is attached to.
+ * \sa Document::createFilterMask
  */
 
 class KRITALIBKIS_EXPORT FilterMask : public Node
@@ -36,32 +35,19 @@ public:
     ~FilterMask() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return The type of the node. Valid types are:
-     * <ul>
-     *  <li>paintlayer
-     *  <li>grouplayer
-     *  <li>filelayer
-     *  <li>filterlayer
-     *  <li>filllayer
-     *  <li>clonelayer
-     *  <li>vectorlayer
-     *  <li>transparencymask
-     *  <li>filtermask
-     *  <li>transformmask
-     *  <li>selectionmask
-     *  <li>colorizemask
-     * </ul>
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+    /*!
+     * Returns "filtermask", this node's type.
      */
     QString type() const override;
 
+    /*!
+     * Sets the filter to \a filter.
+     */
     void setFilter(Filter &filter);
+
+    /*!
+     * Returns the filter.
+     */
     Filter *filter();
 };
 

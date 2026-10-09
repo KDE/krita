@@ -22,11 +22,12 @@ class KoCanvasBase;
 class Canvas; // This comes from Python. This would be maybe better
 class KisView;
 
-/**
- * @brief The Scratchpad class
- * A scratchpad is a type of blank canvas area that can be painted on 
- * with the normal painting devices
+/*!
+ * \class Scratchpad
+ * \inmodule KritaLibKIS
+ * \brief The Scratchpad class provides a limited type of canvas.
  *
+ * A limited type of canvas area that can be painted on.
  */
 class KRITALIBKIS_EXPORT Scratchpad: public QWidget
 {
@@ -37,38 +38,45 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief Clears out scratchpad with color specified set during setup
+    /*!
+     * Fills the scratchpad with its default color.
+     * \note Exactly the same as fillDefault.
+     * \sa setFillColor
      */
     void clear();
 
-    /**
-     * @brief Fill the entire scratchpad with default color
+    /*!
+     * Fills the scratchpad with its default color.
+     * \note Exactly the same as clear.
+     * \sa setFillColor
      */
     void fillDefault();
 
-    /**
-     * @brief Fill the entire scratchpad with current gradient
-     * @param gradientVectorStart is a QPoint to define origin of gradient
-     * Set an empty QPoint() to use default scratchpad top-left
-     * @param gradientVectorEnd is a QPoint to define end of gradient
-     * set an empty QPoint() to use default scratchpad bottom-right
-     * @param gradientShape define which gradient to apply, can be:
-     * - "linear"
-     * - "bilinear"
-     * - "radial"
-     * - "square"
-     * - "conical"
-     * - "conicalSymmetric"
-     * - "spiral"
-     * - "reverseSpiral"
-     * - "polygonal"
-     * @param gradientRepeat define how to repeat gradient, can be:
-     * - "none"
-     * - "alternate"
-     * - "forwards"
-     * @param reverseGradient a boolean to define if gradient is reversed or not
-     * @param dither a boolean to define if gradient is dithered or not
+    /*!
+     * Fills the scratchpad with the current gradient,
+     * starting at \a gradientVectorStart and ending at \a gradientVectorEnd.
+     * If both \a gradientVectorStart and \a gradientVectorEnd are (0,0),
+     * they will be set to the top-left and bottom-right.
+     * \a gradientShape can be:
+     * \list
+     * \li \c{linear}
+     * \li \c{bilinear}
+     * \li \c{radial}
+     * \li \c{square}
+     * \li \c{conical}
+     * \li \c{conicalSymmetric}
+     * \li \c{spiral}
+     * \li \c{reverseSpiral}
+     * \li \c{polygonal}
+     * \endlist
+     * \a gradientRepeat can be:
+     * \list
+     * \li \c{none}
+     * \li \c{alternate}
+     * \li \c{forwards}
+     * \endlist
+     * \a reverseGradient is whether the gradient should be reversed.
+     * \a dither is whether the gradient should be dithered.
      */
     void fillGradient(const QPoint &gradientVectorStart = QPoint(),
                       const QPoint &gradientVectorEnd = QPoint(),
@@ -77,178 +85,162 @@ public Q_SLOTS:
                       bool reverseGradient = false,
                       bool dither = false);
 
-    /**
-     * @brief Fill the entire scratchpad with current background color
+    /*!
+     * Fills the scratchpad with the current background color.
+     * \sa fillForeground
      */
     void fillBackground();
 
-    /**
-     * @brief Fill the entire scratchpad with current foreground color
+    /*!
+     * Fills the scratchpad with current foreground color.
+     * \sa fillBackground
      */
     void fillForeground();
 
-    /**
-     * @brief Fill the entire scratchpad with a transparent color
+    /*!
+     * Fills the scratchpad with transparency.
      */
     void fillTransparent();
 
-    /**
-     * @brief Fill the entire scratchpad with current document projection content
-     * @param fullContent when True, full document projection is loaded in scratchpad, otherwise only content matching scratchpad viewport is loaded
+    /*!
+     * Fills the scratchpad with the contents of the current document.
+     * If \a fullContent is false, only the portion of the document that fits within the viewport
+     * will be used rather than the entire thing.
+     * \sa fillLayer
      */
     void fillDocument(bool fullContent = true);
 
-    /**
-     * @brief Fill the entire scratchpad with current layer content
-     * @param fullContent when True, full layer content is loaded in scratchpad, otherwise only content matching scratchpad viewport is loaded
+    /*!
+     * Fills the scratchpad with the contents of the current layer.
+     * If \a fullContent is false, only the portion of the layer that fits within the viewport
+     * will be used rather than the entire thing.
+     * \sa fillDocument
      */
     void fillLayer(bool fullContent = true);
 
-    /**
-     * @brief Fill the entire scratchpad with current pattern
-     * @param transform is QTransform that let define pattern scale/rotation property
+    /*!
+     * Fills the scratchpad with the current pattern.
+     * \a transform will be applied to the pattern.
      */
     void fillPattern(QTransform transform = QTransform());
 
-    /**
-     * @brief Define default fill color for scratchpad
-     * @param Color to fill the canvas with
+    /*!
+     * Sets the scratchpad's default fill color to \a color.
+     * \sa clear, fillDefault
      */
     void setFillColor(QColor color);
 
-    /**
-     * @brief Switches between a GUI controlling the current mode and when mouse clicks control mode
-     * @param value Set to True allows GUI to control the mode with explicitly setting mode
+    /*!
+     * Sets whether the scratchpad's mode should be set manually
+     * with setMode or determined by mouse events, to \a value.
+     * \sa setMode
      */
     void setModeManually(bool value);
 
-    /**
-     * @brief Manually set what mode scratchpad is in. Ignored if "setModeManually is set to false
-     * @param modeName Available options are:
-     * - "painting"
-     * - "panning"
-     * - "colorsampling"
+    /*!
+     * Sets the scratchpad's mode to \a modeName, unless setModeManually is disabled.
+     * \list
+     * \li \c{painting}
+     * \li \c{panning}
+     * \li \c{colorsampling}
+     * \endlist
+     * \sa setModeManually
      */
     void setMode(QString modeName);
 
-    /**
-     * @brief DEPRECATED -- USE setCanvasZoomLink() instead
-     * Makes a connection between the zoom of the canvas and scratchpad area so they zoom in sync
-     * @param value If True (default) the scratchpad will share the current view zoom level.
-     * If False, then use scratchpad scale methods to define current zoom level
+    /*!
+     * \deprecated use setCanvasZoomLink() instead
+     * Returns whether the scratchpad's zoom level is synced with that of the canvas.
      */
     void linkCanvasZoom(bool value);
 
-    /**
-     * @brief return if scratchpad zoom level is linked with current view zoom level
-     * @return return True if connection between the zoom of the canvas and scratchpad (so they zoom in sync) is active
+    /*!
+     * Returns whether the scratchpad's zoom level is synced with that of the canvas.
      */
     bool canvasZoomLink();
 
-    /**
-     * @brief Makes a connection between the zoom of the canvas and scratchpad area so they zoom in sync
-     * @param value If True (default) the scratchpad will share the current view zoom level.
-     * If False, then use scratchpad scale methods to define current zoom level
+    /*!
+     * Sets whether the scratchpad's zoom level should be synced with that of the canvas to \a value.
      */
     void setCanvasZoomLink(bool value);
 
-    /**
-     * @brief return current zoom level applied on scratchpad (whatever the zoom source is: view zoom level or set manually)
-     * @return a float value (1.00 = 100%)
+    /*!
+     * Returns the zoom level of the scratchpad (1.00 = 100%).
      */
     qreal scale();
 
-    /**
-     * @brief allow to manually set scratchpad zoom level
-     * Note: call method is ignored if canvasZoomLink() is True,
-     * @param scale zoom level to apply (1.00 = 100%)
-     * @return if scale has been applied return True, otherwise return False
+    /*!
+     * Sets the zoom level of the scratchpad to \a scale, unless canvasZoomLink is enabled.
+     * Returns whether the scratchpad was scaled successfully.
+     * \sa scaleToFit, scaleReset
      */
     bool setScale(qreal scale) const;
 
-    /**
-     * @brief calculate scale automatically to fit scratchpad content in scratchpad viewport
-     * Note: call method is ignored if canvasZoomLink() is True
+    /*!
+     * Sets the scale to fit the scratchpad's contents in its viewport,
+     * unless canvasZoomLink is enabled.
+     * \sa setScale
      */
     void scaleToFit();
 
-    /**
-     * @brief reset scale and pan to origin
-     * Note: call method is ignored if canvasZoomLink() is True
+    /*!
+     * Resets scale to 1 and pans to the origin, unless canvasZoomLink is enabled.
+     * \sa setScale, panTo, panCenter
      */
     void scaleReset();
 
-    /**
-     * @brief pan scratchpad content to top-left position of scratchpad viewport
-     * Provided value are absolute
-     * @param x abscissa position to pan to
-     * @param y ordinate position to pan to
+    /*!
+     * Pans the scratchpad so that the content position \a x, \a y 
+     * is at top-left of the viewport.
+     * \sa panCenter
      */
     void panTo(qint32 x, qint32 y);
 
-    /**
-     * @brief pan scratchpad content to center content in viewport
+    /*!
+     * Pans the scratchpad to center its content in its viewport.
+     * \sa panTo, scaleReset
      */
     void panCenter();
 
-    /**
-     * @brief Load image data to the scratchpad
-     * @param image Image object to load
+    /*!
+     * Loads the image \a image to the scratchpad.
+     * \sa copyScratchpadImageData
      */
     void loadScratchpadImage(QImage image);
 
-    /**
-     * @brief Take what is on the scratchpad area and grab image
-     * @return the image data from the scratchpad
+    /*!
+     * Returns the scratchpad's contents as a QImage.
+     * \sa loadScratchpadImage
      */
     QImage copyScratchpadImageData();
 
-    /**
-     * @brief The viewport indicates which part of scratchpad content is visible.
-     * It takes in account the current translation & scale
-     *
-     * Example 1:
-     * - Scratchpad size: 500x500
-     * - Scratchpad content: 2000x2000
-     * - Scratchpad scale: 1.0
-     * - Scratchpad pan:   0, 0
-     * Returned viewport is a QRect(0, 0, 500, 500) matching content really visible in scratchpad.
-     * If scale is 2.00, returned viewport will be QRect(0, 0, 250, 250)
-     * If scale is 0.50, returned viewport will be QRect(0, 0, 1000, 1000)
-     *
-     * Example 2:
-     * - Scratchpad size: 500x500
-     * - Scratchpad content: 2000x2000
-     * - Scratchpad scale: 2.0
-     * - Scratchpad pan:   500, 1500
-     * Returned viewport is a QRect(500, 1500, 250, 250) matching content really visible in scratchpad.
-     *
-     * @return scratchpad viewport bounds as a QRect
+    /*!
+     * Returns the bounds of the content visible within the scratchpad's viewport.
+     * This takes into account scale and pan,
+     * meaning the size will be (viewport size / \l scale) and the position will be the panned position.
+     * \sa contentBounds
      */
     QRect viewportBounds() const;
 
-    /**
-     * @brief The content of scratchpad can be bigger or smaller than scratchpad dimension.
-     * The bounds return the area in which there's some content
-     * @return scratchpad content bounds as a QRect
+    /*!
+     * Returns the bounds of the contents of the scratchpad.
+     * \sa viewportBounds
      */
     QRect contentBounds() const;
 
 Q_SIGNALS:
-    /**
-     * @brief signal is emitted when scratchpad scale is changed (from zoom canvas or manually)
-     * @param scale updated scale value (1.00 = 100%)
+    /*!
+     * Emitted when the \a scale is changed.
      */
     void scaleChanged(qreal scale);
 
-    /**
-     * @brief signal is emitted when scratchpad content is changed (stroke or fill)
+    /*!
+     * Emitted when the content is changed.
      */
     void contentChanged();
 
-    /**
-     * @brief signal is emitted when scratchpad viewport has been modified (pan, zoom)
-     * @param rect new viewport bounds
+    /*!
+     * Emitted when viewport bounds have changed to \a rect, such as by panning or zooming.
      */
     void viewportChanged(const QRect rect);
 

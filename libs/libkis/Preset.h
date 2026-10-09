@@ -14,40 +14,36 @@
 #include <kis_types.h>
 #include <kis_paintop_preset.h>
 
-/**
- * @brief The Preset class
- * Preset is a resource object that stores brush preset data.
+/*!
+ * \class Preset
+ * \inmodule KritaLibKIS
+ * \brief The Preset class is a Resource that stores a brush preset.
  *
  * An example for printing the current brush preset and all its settings:
  *
- * @code
-from krita import *
-
-view = Krita.instance().activeWindow().activeView()
-preset = Preset(view.currentBrushPreset())
-
-print ( preset.toXML() )
-
- * @endcode
+ * \code [Python]
+ * view = Krita.instance().activeWindow().activeView()
+ * preset = Preset(view.currentBrushPreset())
+ *
+ * print(preset.toXML())
+ * \endcode
  */
-
 class KRITALIBKIS_EXPORT Preset : public QObject
 {
 public:
+    /*
+     * Creates a new Preset from \a resource.
+     */
     Preset(Resource *resource);
     ~Preset() override;
 
-    /**
-     * @brief toXML
-     * convert the preset settings into a preset formatted xml.
-     * @return the xml in a string.
+    /*!
+     * Returns the preset settings as a preset formatted XML.
      */
     QString toXML() const;
 
-    /**
-     * @brief fromXML
-     * convert the preset settings into a preset formatted xml.
-     * @param xml valid xml preset string.
+    /*!
+     * Loads the preset settings from a preset formatted XML string \a xml.
      */
     void fromXML(const QString &xml);
 
@@ -55,9 +51,8 @@ private:
     struct Private;
     Private *const d;
 
-    /**
-     * @brief paintOpPreset
-     * @return gives a KisPaintOpPreset object back
+    /*!
+     * Returns a KisPaintOpPreset object back.
      */
     KisPaintOpPresetSP paintOpPreset();
 

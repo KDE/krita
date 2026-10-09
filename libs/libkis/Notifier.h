@@ -16,83 +16,82 @@
 class KisMainWindow;
 class KisDocument;
 
-/**
- * The Notifier can be used to be informed of state changes in the Krita application.
+/*!
+ * \class Notifier
+ * \inmodule KritaLibKIS
+ * \brief The Notifier class informs of state changes in the Krita application.
+ *
+ * Notifier emits signals when documents are opened and closed,
+ * the configuration changes, views are opened and closed, or windows are opened.
  */
 class KRITALIBKIS_EXPORT Notifier : public QObject
 {
     Q_OBJECT
     Q_DISABLE_COPY(Notifier)
 
-    Q_PROPERTY(bool Active READ active WRITE setActive)
+    //Q_PROPERTY(bool Active READ active WRITE setActive)
 
 public:
     explicit Notifier(QObject *parent = 0);
     ~Notifier() override;
 
-    /**
-     * @return true if the Notifier is active.
+    /*!
+     * Returns whether the Notifier is active.
      */
     bool active() const;
-    
-    /**
-     * Enable or disable the Notifier
+
+    /*!
+     * Sets whether the Notifier is active to \a value.
      */
     void setActive(bool value);
 
 Q_SIGNALS:
 
-    /**
-     * @brief applicationClosing is emitted when the application is about to close. This
-     * happens after any documents and windows are closed.
+    /*!
+     * Emitted when the application is about to close. This happens
+     * after any documents and windows are closed.
      */
     void applicationClosing();
 
-    /**
-     * @brief imageCreated is emitted whenever a new image is created and registered with
-     * the application.
+    /*!
+     * Emitted whenever a new image \a image is created and registered with the application.
      */
     void imageCreated(Document *image);
 
-    /**
-     * @brief imageSaved is emitted whenever a document is saved.
-     * @param filename the filename of the document that has been saved.
+    /*!
+     * Emitted whenever a document with filename \a filename is saved.
      */
     void imageSaved(const QString &filename);
 
-    /**
-     * @brief imageClosed is emitted whenever the last view on an image is closed. The image
-     * does not exist anymore in Krita
-     * @param filename the filename of the image.
+    /*!
+     * Emitted whenever the last view on an image with filename \a filename
+     * is closed and the image no longer exists.
      */
     void imageClosed(const QString &filename);
 
-    /**
-     * @brief viewCreated is emitted whenever a new view is created.
-     * @param view the view
+    /*!
+     * Emitted whenever a new view \a view is created.
      */
     void viewCreated(View *view);
 
-    /**
-     * @brief viewClosed is emitted whenever a view is closed
-     * @param view the view
+    /*!
+     * Emitted whenever the view \a view is closed.
      */
     void viewClosed(View *view);
 
-    /**
-     * @brief windowCreated is emitted whenever a window is being created
-     * @param window the window; this is called from the constructor of the window, before the xmlgui file is loaded
+    /*!
+     * Emitted whenever a window \a window is being created.
+     * This is called from the constructor of the window, before the XMLGUI file is loaded.
      */
     void windowIsBeingCreated(Window *window);
 
-    /**
-     * @brief windowIsCreated is emitted after main window is completely created
+    /*!
+     * Emitted after a main window is completely created.
      */
     void windowCreated();
 
-    /**
-     * @brief configurationChanged is emitted every time Krita's configuration
-     * has changed.
+    /*!
+     * Emitted every time Krita's configuration has changed.
      */
     void configurationChanged();
 

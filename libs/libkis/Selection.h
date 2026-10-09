@@ -12,20 +12,24 @@
 #include "libkis.h"
 #include <kis_types.h>
 
-/**
- * Selection represents a selection on Krita. A selection is
- * not necessarily associated with a particular Node or Image.
+/*!
+ * \class Selection
+ * \inmodule KritaLibKIS
+ * \brief The Selection class provides a selection of image data.
  * 
- * @code
- * from krita import *
+ * A selection is not necessarily associated with a particular Node or Image.
  *
- * d = Application.activeDocument()
- * n = d.activeNode()
- * r = n.bounds() 
- * s = Selection()
- * s.select(r.width() / 3, r.height() / 3, r.width() / 3, r.height() / 3, 255)
- * s.cut(n)
- * @endcode
+ * The selection may be raster or vector, though
+ * the API only supports raster selections.
+ * 
+ * \code [Python]
+ * doc = Application.activeDocument()
+ * node = doc.activeNode()
+ * rect = node.bounds() 
+ * selection = Selection()
+ * selection.select(rect.width() / 3, rect.height() / 3, rect.width() / 3, rect.height() / 3, 255)
+ * selection.cut(node)
+ * \endcode
  */
 class KRITALIBKIS_EXPORT Selection : public QObject
 {
@@ -33,199 +37,182 @@ class KRITALIBKIS_EXPORT Selection : public QObject
 
 
 public:
-    
-    /**
-     * For internal use only.
-     */
+
+    // For internal use only.
     Selection(KisSelectionSP selection, QObject *parent = 0);
-    
-    /**
-     * Create a new, empty selection object.
+
+    /*!
+     * Creates a new, empty selection object with \a parent.
      */
     explicit Selection(QObject *parent = 0);
     ~Selection() override;
-    
+
     bool operator==(const Selection &other) const;
     bool operator!=(const Selection &other) const;
 
 public Q_SLOTS:
 
-    /**
-     * @return a duplicate of the selection
+    /*!
+     * Returns a duplicate of the selection.
      */
     Selection *duplicate() const;
 
-    /**
-     * @return the width of the selection
+    /*!
+     * Returns the width of the selection.
      */
     int width() const;
 
-    /**
-     * @return the height of the selection
+    /*!
+     * Returns the height of the selection.
      */
     int height() const;
 
-    /**
-     * @return the left-hand position of the selection.
+    /*!
+     * Returns the left-hand position of the selection.
      */
     int x() const;
 
-    /**
-     * @return the top position of the selection.
+    /*!
+     * = Returns the top position of the selection.
      */
     int y() const;
 
-    /**
-     * Move the selection's top-left corner to the given coordinates.
+    /*!
+     * Moves the selection's top-left corner to the given \a x \a y coordinates.
      */
     void move(int x, int y);
 
-    /**
-     * Make the selection entirely unselected.
+    /*!
+     * Deselects the entire selection.
      */
     void clear();
 
-    /**
-     * Make the selection's width and height smaller by the given value.
+    /*!
+     * Makes the selection's width and height smaller by \a value.
      * This will not move the selection's top-left position.
      */
     void contract(int value);
 
-    /**
-     * @brief copy copies the area defined by the selection from the node to the clipboard.
-     * @param node the node from where the pixels will be copied.
+    /*!
+     * Copies the area defined by the selection from \a node to the clipboard.
      */
     void copy(Node *node);
 
-    /**
-     * @brief cut erases the area defined by the selection from the node and puts a copy on the clipboard.
-     * @param node the node from which the selection will be cut.
+    /*!
+     * Erases the area defined by the selection from \a node and puts a copy on the clipboard.
      */
     void cut(Node *node);
 
-    /**
-     * @brief paste pastes the content of the clipboard to the given node, limited by the area of the current
-     * selection.
-     * @param destination the node where the pixels will be written
-     * @param x: the x position at which the clip will be written
-     * @param y: the y position at which the clip will be written
+    /*!
+     * Pastes the contents of the clipboard to the node \a destination
+     * at the position \a x, \a y,  limited by the area of the current selection.
      */
     void paste(Node *destination, int x, int y);
-   
-    /**
-     * Erode the selection with a radius of 1 pixel.
+
+    /*!
+     * Erodes the selection by a radius of 1 pixel.
      */
     void erode();
 
-    /**
-     * Dilate the selection with a radius of 1 pixel.
+    /*!
+     * Dilates the selection by a radius of 1 pixel.
      */
     void dilate();
 
-    /**
-     * Border the selection with the given radius.
+    /*!
+     * Borders the selection by \a xRadius and \a yRadius.
      */
     void border(int xRadius, int yRadius);
 
-    /**
-     * Feather the selection with the given radius.
+    /*!
+     * Feathers the selection by \a radius.
      */
     void feather(int radius);
 
-    /**
-     * Grow the selection with the given radius.
+    /*!
+     * \brief Grows the selection by \a xRadius and \a yRadius.
      */
-    void grow(int xradius, int yradius);
+    void grow(int xRadius, int yRadius);
 
-    /**
-     * Shrink the selection with the given radius.
+    /*!
+     * Shrinks the selection by \a xRadius and \a yRadius.
+     * If \a edgeLock is true, pixels outside the region are assumed to be identical to
+     * the edge pixels, if false they are assumed to be 0.
      */
     void shrink(int xRadius, int yRadius, bool edgeLock);
 
-    /**
-     * Smooth the selection.
+    /*!
+     * Smooths the selection.
      */
     void smooth();
 
-    /** 
-     * Invert the selection.
+    /*!
+     * Inverts the selection.
      */
     void invert();
 
-    /**
-     * Resize the selection to the given width and height. The top-left position will not be moved.
+    /*!
+     * Resizes the selection to the width \a w and height \a h.
+     * The top-left position will not be moved.
      */
     void resize(int w, int h);
 
-    /**
-     * Select the given area. The value can be between 0 and 255; 0 is 
-     * totally unselected, 255 is totally selected.
+    /*!
+     * Selects the area given by position \a x, \a y and width \a w and height \a h.
+     * The selection \a value can be between 0 and 255, where
+     * 0 is totally unselected, 255 is totally selected.
      */ 
     void select(int x, int y, int w, int h, int value);
 
-    /**
-     * Select all pixels in the given node. The value can be between 0 and 255; 0 is 
-     * totally unselected, 255 is totally selected.
+    /*!
+     * Selects all pixels in \a node.
+     * The selection \a value can be between 0 and 255, where
+     * 0 is totally unselected, 255 is totally selected.
      */
     void selectAll(Node *node, int value);
 
-    /**
-     * Replace the current selection's selection with the one of the given selection.
+    /*!
+     * Replaces this Selection's selection with the one of \a selection.
      */
     void replace(Selection *selection);
 
-    /**
-     * Add the given selection's selected pixels to the current selection.
+    /*!
+     * Adds \a {selection}'s selected pixels to this selection.
      */
     void add(Selection *selection);
-    
-    /**
-     * Subtract the given selection's selected pixels from the current selection.
+
+    /*!
+     * Subtracts \a {selection}'s selected pixels from this selection.
      */
     void subtract(Selection *selection);
 
-    /**
-     * Intersect the given selection with this selection.
+    /*!
+     * Intersects \a selection with this selection.
      */
     void intersect(Selection *selection);
 
-        /**
-     * Intersect with the inverse of the given selection with this selection.
+    /*!
+     * Intersects the inverse of \a selection with this selection.
      */
     void symmetricdifference(Selection *selection);
 
-    /**
-     * @brief pixelData reads the given rectangle from the Selection's mask and returns it as a
-     * byte array. The pixel data starts top-left, and is ordered row-first.
+    /*!
+     * Reads the rectangle given by position \a x, \a y and width \a w, height \a h
+     * from this Selection's mask and returns the pixel data as a byte array which may be empty.
+     * The pixel data starts top-left, and is ordered row-first.
+     * Reading outside the Selection's boundaries will result in unselected pixels.
      *
      * The byte array will contain one byte for every pixel, representing the selectedness. 0
      * is totally unselected, 255 is fully selected.
-     *
-     * You can read outside the Selection's boundaries; those pixels will be unselected.
-     *
-     * The byte array is a copy of the original selection data.
-     * @param x x position from where to start reading
-     * @param y y position from where to start reading
-     * @param w row length to read
-     * @param h number of rows to read
-     * @return a QByteArray with the pixel data. The byte array may be empty.
      */
     QByteArray pixelData(int x, int y, int w, int h) const;
 
-    /**
-     * @brief setPixelData writes the given bytes, of which there must be enough, into the
-     * Selection.
-     *
-     * @param value the byte array representing the pixels. There must be enough bytes available.
-     * Krita will take the raw pointer from the QByteArray and start reading, not stopping before
-     * (w * h) bytes are read.
-     *
-     * @param x the x position to start writing from
-     * @param y the y position to start writing from
-     * @param w the width of each row
-     * @param h the number of rows to write
+    /*!
+     * Writes the bytes \a data, which must have enough data for
+     * (width \a w * height \a h) pixels containing data of one byte representing
+     * the selectedness into the Selection at position \a x, \a y.
      */
-    void setPixelData(QByteArray value, int x, int y, int w, int h);
+    void setPixelData(QByteArray data, int x, int y, int w, int h);
 
 private:
     friend class Document;

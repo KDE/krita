@@ -14,11 +14,11 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The TransparencyMask class
- * A transparency mask is a mask type node that can be used
- * to show and hide parts of a layer.
- *
+/*!
+ * \class TransparencyMask
+ * \inmodule KritaLibKIS
+ * \brief The TransparencyMask class provides a mask Node that applies transparency to its attached layer.
+ * \sa Document::createTransparencyMask
  */
 class KRITALIBKIS_EXPORT TransparencyMask : public Node
 {
@@ -31,19 +31,19 @@ public:
     ~TransparencyMask() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return transparencymask
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+    /*!
+     * Returns "transparencymask", this node's type.
      */
     virtual QString type() const override;
 
+    /*!
+     * Returns the Selection.
+     */
     Selection *selection() const;
 
+    /*!
+     * Sets the Selection to \a selection.
+     */
     void setSelection(Selection *selection);
 };
 

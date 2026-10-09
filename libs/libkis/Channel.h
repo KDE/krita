@@ -14,10 +14,14 @@
 #include <KoChannelInfo.h>
 #include <kis_node.h>
 
-/**
- * A Channel represents a single channel in a Node. Krita does not
- * use channels to store local selections: these are strictly the
- * color and alpha channels.
+/*!
+ * \class Channel
+ * \inmodule KritaLibKIS
+ * \brief The Channel class represents a single channel of a Node.
+ *
+ * A Channel represents one of a Node's color or alpha channels.
+ * It can be used to change the visibility or retrieve the contents of
+ * each channel in a node separately.
  */
 class KRITALIBKIS_EXPORT Channel : public QObject
 {
@@ -29,57 +33,60 @@ public:
 
     bool operator==(const Channel &other) const;
     bool operator!=(const Channel &other) const;
-    
-    /**
-     * @brief visible checks whether this channel is visible in the node
-     * @return the status of this channel
+
+    /*!
+     * Returns whether this channel is visible.
      */
     bool visible() const;
 
-    /**
-     * @brief setvisible set the visibility of the channel to the given value.
+    /*!
+     * Sets whether this channel is visible to \a value.
      */
     void setVisible(bool value);
 
-    /**
-     * @return the name of the channel
+    /*!
+     * Returns the name of this channel.
      */
     QString name() const;
 
-    /**
-     * @returns the position of the first byte of the channel in the pixel
+    /*!
+     * Returns the position of the first byte of this channel in a pixel.
      */
     int position() const;
 
-    /**
-     * @return the number of bytes this channel takes
+    /*!
+     * Returns the number of bytes this channel takes.
      */
     int channelSize() const;
 
-    /**
-     * @return the exact bounds of the channel. This can be smaller than the bounds of the Node this channel is part of.
+    /*!
+     * Returns the exact bounds of the contents of this channel.
+     * This can be smaller than the bounds of this channel's Node.
      */
     QRect bounds() const;
 
-    /**
-     * Read the values of the channel into the a byte array for each pixel in the rect from the Node this channel is part of, and returns it.
+    /*!
+     * Reads the pixels of this channel in the rectangle \a rect from this channel's Node
+     * and returns the data as a byte array which may be empty.
      *
-     * Note that if Krita is built with OpenEXR and the Node has the 16 bits floating point channel depth type, Krita returns
-     * 32 bits float for every channel; the libkis scripting API does not support half.
+     * \note If the Node has 16 bits floating point depth, this returns 32 bits float;
+     * the scripting API does not support half.
+     *
+     * \sa Node::pixelData
      */
     QByteArray pixelData(const QRect &rect) const;
 
-    /**
-     * @brief setPixelData writes the given data to the relevant channel in the Node. This is only possible for Nodes
-     * that have a paintDevice, so nothing will happen when trying to write to e.g. a group layer.
+    /*!
+     * Writes the bytes \a data, which must have enough data for
+     * (\a{rect}'s width * \a{rect}'s height) pixels containing data of \l channelSize,
+     * into the channel's Node at \a{rect}'s position, if the Node has writable pixel data.
      *
-     * Note that if Krita is built with OpenEXR and the Node has the 16 bits floating point channel depth type, Krita expects
-     * to be given a 4 byte, 32 bits float for every channel; the libkis scripting API does not support half.
+     * \note If the Node has 16 bits floating point depth, this expects 32 bits float;
+     * the scripting API does not support half.
      *
-     * @param value a byte array with exactly enough bytes.
-     * @param rect the rectangle to write the bytes into
+     * \sa Node::setPixelData
      */
-    void setPixelData(QByteArray value, const QRect &rect);
+    void setPixelData(QByteArray data, const QRect &rect);
 
 private:
 

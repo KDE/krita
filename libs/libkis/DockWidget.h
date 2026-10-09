@@ -15,25 +15,29 @@
 
 class KoCanvasBase;
 
-/**
- * DockWidget is the base class for custom Dockers. Dockers are created by a
- * factory class which needs to be registered by calling Application.addDockWidgetFactory:
+/*!
+ * \class DockWidget
+ * \inmodule KritaLibKIS
+ * \brief The DockWidget class is the base class for custom dockers.
  *
- * @code
+ * Dockers are created by a factory class 
+ * which needs to be registered by calling \{Krita::addDockWidgetFactory}{Application.addDockWidgetFactory}:
+ *
+ * \code [Python]
  * class HelloDocker(DockWidget):
- *   def __init__(self):
- *       super().__init__()
- *       label = QLabel("Hello", self)
- *       self.setWidget(label)
- *       self.label = label
- *       self.setWindowTitle("Hello Docker")
+ *     def __init__(self):
+ *         super().__init__()
+ *         label = QLabel("Hello", self)
+ *         self.setWidget(label)
+ *         self.label = label
+ *         self.setWindowTitle("Hello Docker")
  *
- * def canvasChanged(self, canvas):
- *       self.label.setText("Hellodocker: canvas changed");
+ *     def canvasChanged(self, canvas):
+ *         self.label.setText("Hellodocker: canvas changed");
  *
- * Application.addDockWidgetFactory(DockWidgetFactory("hello", DockWidgetFactoryBase.DockRight, HelloDocker))
+ * Application.addDockWidgetFactory(DockWidgetFactory("hello", DockWidgetFactoryBase.DockPosition.DockRight, HelloDocker))
  *
- * @endcode
+ * \endcode
  *
  * One docker per window will be created, not one docker per canvas or view. When the user
  * switches between views/canvases, canvasChanged will be called. You can override that
@@ -55,15 +59,14 @@ protected Q_SLOTS: // Krita API
 
 protected Q_SLOTS: // PyKrita API
 
-    /**
-     * @@return the canvas object that this docker is currently associated with
+    /*!
+     * Returns the current Canvas of this docker.
      */
     Canvas* canvas() const;
 
-    /**
-     * @brief canvasChanged is called whenever the current canvas is changed
-     * in the mainwindow this dockwidget instance is shown in.
-     * @param canvas The new canvas.
+    /*!
+     * Called when the canvas is changed to \a canvas in the Window this docker is shown in.
+     * Override this function if your docker need to react to canvas changes.
      */
     virtual void canvasChanged(Canvas *canvas) = 0;
 

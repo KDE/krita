@@ -207,11 +207,11 @@ QString Document::colorProfile() const
     return d->document->image()->colorSpace()->profile()->name();
 }
 
-bool Document::setColorProfile(const QString &value)
+bool Document::setColorProfile(const QString &colorProfile)
 {
     if (!d->document) return false;
     if (!d->document->image()) return false;
-    const KoColorProfile *profile = KoColorSpaceRegistry::instance()->profileByName(value);
+    const KoColorProfile *profile = KoColorSpaceRegistry::instance()->profileByName(colorProfile);
     if (!profile) return false;
     bool retval = d->document->image()->assignImageProfile(profile);
     d->document->image()->waitForDone();
@@ -294,14 +294,14 @@ int Document::height() const
     return image->height();
 }
 
-void Document::setHeight(int value)
+void Document::setHeight(int height)
 {
     if (!d->document) return;
     if (!d->document->image()) return;
     resizeImage(d->document->image()->bounds().x(),
                 d->document->image()->bounds().y(),
                 d->document->image()->width(),
-                value);
+                height);
 }
 
 
@@ -379,13 +379,13 @@ int Document::width() const
     return image->width();
 }
 
-void Document::setWidth(int value)
+void Document::setWidth(int width)
 {
     if (!d->document) return;
     if (!d->document->image()) return;
     resizeImage(d->document->image()->bounds().x(),
                 d->document->image()->bounds().y(),
-                value,
+                width,
                 d->document->image()->height());
 }
 
@@ -723,7 +723,7 @@ VectorLayer *Document::createVectorLayer(const QString &name)
     return new VectorLayer(d->document->shapeController(), image, name);
 }
 
-FilterMask *Document::createFilterMask(const QString &name, Filter &filter, const Node *selection_source)
+FilterMask *Document::createFilterMask(const QString &name, Filter &filter, const Node *selectionSource)
 {
     if (!d->document)
         return 0;
@@ -731,10 +731,10 @@ FilterMask *Document::createFilterMask(const QString &name, Filter &filter, cons
     if (!d->document->image())
         return 0;
 
-    if(!selection_source)
+    if(!selectionSource)
         return 0;
 
-    KisLayerSP layer = qobject_cast<KisLayer*>(selection_source->node().data());
+    KisLayerSP layer = qobject_cast<KisLayer*>(selectionSource->node().data());
     if(layer.isNull())
         return 0;
 
@@ -1138,9 +1138,9 @@ QByteArray Document::annotation(const QString &type)
     }
 }
 
-void Document::setAnnotation(const QString &key, const QString &description, const QByteArray &annotation)
+void Document::setAnnotation(const QString &type, const QString &description, const QByteArray &annotation)
 {
-    KisAnnotation *a = new KisAnnotation(key, description, annotation);
+    KisAnnotation *a = new KisAnnotation(type, description, annotation);
     KisImageSP image = d->document->image().toStrongRef();
     image->addAnnotation(a);
 

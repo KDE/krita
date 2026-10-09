@@ -18,8 +18,12 @@
 template <typename SpinBoxTypeTP, typename BaseSpinBoxTypeTP>
 class KisSliderSpinBoxPrivate;
 
-/**
- * @brief This class is a wrapper around KisSliderSpinBox, a spinbox in which 
+/*!
+ * \class SliderSpinBox
+ * \inmodule KritaLibKIS
+ * \brief The SliderSpinBox class provides combination of a slider and spin box.
+ *
+ * This class is a wrapper around KisSliderSpinBox, a spinbox in which 
  * you can click and drag to set the value, with a slider like bar displayed
  * inside. The widget itself is accessed with the widget() function.
  * 
@@ -36,7 +40,7 @@ class KisSliderSpinBoxPrivate;
  * a certain margin, the value will not be scaled.
  * By pressing the shift key the slow down will be even more pronounced and
  * by pressing the control key the value will snap to the increment set by
- * @ref setFastSliderStep. The two keys can be used at the same time.
+ * \l setFastSliderStep. The two keys can be used at the same time.
  * 
  * A "soft range" can be set to make the slider display only a sub-range of the
  * spinbox range. This way one can have a large range but display and set with
@@ -46,6 +50,8 @@ class KisSliderSpinBoxPrivate;
  * mode and using the keyboard.
  * The "soft range" is considered valid if the "soft maximum" is greater than
  * the "soft minimum".
+ *
+ * \sa DoubleSliderSpinBox, IntParseSpinBox
  */
 class KRITALIBKIS_EXPORT SliderSpinBox : public IntParseSpinBox
 {
@@ -59,144 +65,140 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief Get the internal KisSliderSpinBox as a QWidget, so it may be
-     * added to a UI
-     * 
-     * @return the internal KisSliderSpinBox as a QWidget
+    /*!
+     * Returns the internal KisSliderSpinBox as a QWidget so it may be added to a layout.
      */
     QWidget* widget() const;
 
-    /**
-     * @brief Get the value to which multiples the spinbox value snaps when
-     * the control key is pressed
-     * 
-     * @return the value to which multiples the spinbox value snaps when
-     * the control key is pressed
-     * @see setFastSliderStep(int)
+    /*!
+     * \fn int SliderSpinBox::fastSliderStep() const
+     * \fn double DoubleSliderSpinBox::fastSliderStep() const
+     * Returns the value to the multiples of which the spinbox value snaps when
+     * the control key is pressed.
      */
     int fastSliderStep() const;
-    /**
-     * @brief Get the minimum value of the "soft range"
-     * @return the minimum value of the "soft range"
-     * @see setSoftMinimum(int) 
-     * @see setSoftRange(int, int) 
-     * @see softMaximum() const 
+
+    /*!
+     * \fn int SliderSpinBox::softMinimum() const
+     * \fn double DoubleSliderSpinBox::softMinimum() const
+     * Returns the minimum value of the soft range.
+     * \sa setSoftRange, softMaximum
      */
     int softMinimum() const;
-    /**
-     * @brief Get the maximum value of the "soft range"
-     * @return the maximum value of the "soft range"
-     * @see setSoftMaximum(int) 
-     * @see setSoftRange(int, int) 
-     * @see softMinimum) const 
+
+    /*!
+     * \fn int SliderSpinBox::softMaximum() const
+     * \fn double DoubleSliderSpinBox::softMaximum() const
+     * Returns the maximum value of the soft range.
+     * \sa setSoftRange, softMinimum
      */
     int softMaximum() const;
-    /**
-     * @brief Get if the user is currently dragging the slider with the pointer
-     * @return true if the user is currently dragging the slider with the
-     * pointer, false otherwise
+
+    /*!
+     * \fn bool SliderSpinBox::isDragging() const
+     * \fn bool DoubleSliderSpinBox::isDragging() const
+     * Returns whether the user is currently dragging the slider with the pointer.
      */
     bool isDragging() const;
-    /**
-     * @brief Set the value
-     * @param newValue the new value
+
+    /*!
+     * \fn void SliderSpinBox::setValue(int newValue)
+     * \fn void DoubleSliderSpinBox::setValue(double newValue)
+     * Sets the value to \a newValue.
      */
     void setValue(int newValue);
-    /**
-     * @brief Set the minimum and the maximum values of the range, computing
-     * a new "fast slider step" based on the range if required
-     * 
-     * The soft range will be adapted to fit inside the range
-     * @param newMinimum the new minimum value
-     * @param newMaximum the new maximum value
-     * @param computeNewFastSliderStep true if a new "fast slider step"
-     * must be computed based on the range
-     * @see setMinimum(int)
-     * @see setMaximum(int)
+
+    /*!
+     * Sets the \a newMinimum and \a newMaximum values of the range,
+     * computing a new fast slider step if \a computeNewFastSliderStep is true.
+     * The soft range will be adapted to fit inside the new range.
+     * \sa setMinimum, setMaximum
      */
     void setRange(int newMinimum, int newMaximum, bool computeNewFastSliderStep = true);
-    /**
-     * @brief Set the minimum value of the range
-     * 
-     * The soft range will be adapted to fit inside the range
-     * @param newMinimum the new minimum value
-     * @param computeNewFastSliderStep true if a new "fast slider step"
-     * must be computed based on the range
-     * @see setRange(int,int)
-     * @see setMaximum(int)
+
+    /*!
+     * \fn void SliderSpinBox::setMinimum(int newMinimum, bool computeNewFastSliderStep)
+     * \fn void DoubleSliderSpinBox::setMinimum(double newMinimum, bool computeNewFastSliderStep)
+     * Sets the minimum value of the range to \a newMinimum,
+     * computing a new fast slider step if \a computeNewFastSliderStep is true.
+     * The soft range will be adapted to fit inside the new range.
+     * \sa setRange, setMaximum
      */
     void setMinimum(int newMinimum, bool computeNewFastSliderStep = true);
-    /**
-     * @brief Set the maximum value of the range
-     * 
-     * The soft range will be adapted to fit inside the range
-     * @param newMaximum the new maximum value
-     * @param computeNewFastSliderStep true if a new "fast slider step"
-     * must be computed based on the range
-     * @see setRange(int,int)
-     * @see setMinimum(int)
+
+    /*!
+     * \fn void SliderSpinBox::setMaximum(int newMaximum, bool computeNewFastSliderStep)
+     * \fn void DoubleSliderSpinBox::setMaximum(double newMaximum, bool computeNewFastSliderStep)
+     * Sets the maximum value of the range to \a newMaximum
+     * computing a new fast slider step if \a computeNewFastSliderStep is true.
+     * The soft range will be adapted to fit inside the new range.
+     * \sa setRange, setMinimum
      */
     void setMaximum(int newMaximum, bool computeNewFastSliderStep = true);
-    /**
-     * @brief Set the exponent used by a power function to modify the values
+
+    /*!
+     * \fn void SliderSpinBox::setExponentRatio(double newExponentRatio)
+     * \fn void DoubleSliderSpinBox::setExponentRatio(double newExponentRatio)
+     * Sets the exponent used by a power function to modify the values
      * as a function of the horizontal position.
      * 
      * This allows having more values concentrated in one side of the
-     * slider than the other
-     * @param newExponentRatio the new exponent to be used by the power function
+     * slider than the other.
+     * \a newExponentRatio the new exponent to be used by the power function
      */
     void setExponentRatio(qreal newExponentRatio);
-    /**
-     * @brief Set if the spinbox should not Q_EMIT signals when dragging the
-     * slider.
+
+    /*!
+     * \fn void SliderSpinBox::setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag)
+     * \fn void DoubleSliderSpinBox::setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag)
+     * Sets whether the spinbox should not emit signals when dragging the
+     * slider to \a newBlockUpdateSignalOnDrag.
      * 
      * This is useful to prevent multiple updates when changing the value if
      * the update operation is costly.
      * A valueChanged signal will be emitted when the pointer is released from
      * the slider.
-     * @param newBlockUpdateSignalOnDrag true if the spinbox should not emit
-     * signals when dragging the slider. false otherwise
      */
     void setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag);
-    /**
-     * @brief Set the value to which multiples the spinbox value snaps when
-     * the control key is pressed
-     * @param newFastSliderStep value to which multiples the spinbox value
-     * snaps when the control key is pressed
-     * @see fastSliderStep() const
+
+    /*!
+     * \fn void SliderSpinBox::setFastSliderStep(int newFastSliderStep)
+     * \fn void DoubleSliderSpinBox::setFastSliderStep(double newFastSliderStep)
+     * Sets the value the multiples of which the spinbox value snaps when
+     * the control key is pressed to \a newFastSliderStep.
      */
     void setFastSliderStep(int newFastSliderStep);
-    /**
-     * @brief Set the minimum and the maximum values of the soft range
-     * @param newSoftMinimum the new minimum value
-     * @param newSoftMaximum the new maximum value
-     * @see setSoftMinimum(int)
-     * @see setSoftMaximum(int)
-     * @see softMinimum() const
-     * @see softMaximum() const
+
+    /*!
+     * \fn void SliderSpinBox::setSoftRange(int newSoftMinimum, int newSoftMaximum)
+     * \fn void DoubleSliderSpinBox::setSoftRange(double newSoftMinimum, double newSoftMaximum)
+     * Sets the \a newSoftMinimum and the \a newSoftMaximum values of the soft range.
+     * \sa setSoftMinimum, setSoftMaximum
      */
     void setSoftRange(int newSoftMinimum, int newSoftMaximum);
-    /**
-     * @brief Set the minimum value of the soft range
-     * @param newSoftMinimum the new minimum value
-     * @see setSoftRange(int,int)
-     * @see setSoftMaximum(int)
-     * @see softMinimum() const
-     * @see softMaximum() const
+
+    /*!
+     * \fn void SliderSpinBox::setSoftMinimum(int newSoftMinimum)
+     * \fn void DoubleSliderSpinBox::setSoftMinimum(double newSoftMinimum)
+     * Sets the minimum value of the soft range to \a newSoftMinimum.
+     * \sa setSoftRange, setSoftMaximum
      */
     void setSoftMinimum(int newSoftMinimum);
-    /**
-     * @brief Set the maximum value of the soft range
-     * @param newSoftMaximum the new maximum value
-     * @see setSoftRange(int,int)
-     * @see setSoftMinimum(int)
-     * @see softMinimum() const
-     * @see softMaximum() const
+
+    /*!
+     * \fn void SliderSpinBox::setSoftMaximum(int newSoftMaximum)
+     * \fn void DoubleSliderSpinBox::setSoftMaximum(double newSoftMaximum)
+     * Sets the maximum value of the soft range to \a newSoftMaximum.
+     * \sa setSoftRange, setSoftMinimum
      */
     void setSoftMaximum(int newSoftMaximum);
 
 Q_SIGNALS:
+    /*!
+     * \fn void SliderSpinBox::draggingFinished()
+     * \fn void DoubleSliderSpinBox::draggingFinished()
+     * Emitted when dragging is finished.
+     */
     void draggingFinished();
 
 private:
@@ -204,12 +206,16 @@ private:
     Private *const d;
 };
 
-/**
- * @brief This class is a wrapper around KisDoubleSliderSpinBox, a spinbox in
+/*!
+ * \class DoubleSliderSpinBox
+ * \inmodule KritaLibKIS
+ * \brief The DoubleSliderSpinBox provide a combination of a slider and double spin box.
+ *
+ * This class is a wrapper around KisDoubleSliderSpinBox, a spinbox in
  * which you can click and drag to set the value, with a slider like bar
  * displayed inside. The widget itself is accessed with the widget() function.
  * 
- * @see SliderSpinBox
+ * \sa SliderSpinBox, DoubleParseSpinBox
  */
 class KRITALIBKIS_EXPORT DoubleSliderSpinBox : public DoubleParseSpinBox
 {
@@ -220,13 +226,12 @@ public:
     explicit DoubleSliderSpinBox();
     ~DoubleSliderSpinBox() override;
 
+// Most functions are documented in SliderSpinBox.
+
 public Q_SLOTS:
 
-    /**
-     * @brief Get the internal KisDoubleSliderSpinBox as a QWidget, so it may be
-     * added to a UI
-     * 
-     * @return the internal KisDoubleSliderSpinBox as a QWidget
+    /*!
+     * Returns the internal KisDoubleSliderSpinBox as a QWidget, so it may be added to a layout.
      */
     QWidget* widget() const;
 
@@ -234,30 +239,26 @@ public Q_SLOTS:
     qreal softMinimum() const;
     qreal softMaximum() const;
     bool isDragging() const;
-    void setValue(qreal newValue);
-    /**
-     * @brief Set the minimum and the maximum values of the range
-     * 
-     * The soft range will be adapted to fit inside the range
-     * The number of decimals used can be changed with the newNumberOfDecimals
-     * parameter
-     * @param newMinimum the new minimum value
-     * @param newMaximum the new maximum value
-     * @param newNumberOfDecimals the new number of decimals
-     * @param computeNewFastSliderStep true if a new "fast slider step"
-     * must be computed based on the range
-     * @see setMinimum(qreal)
-     * @see setMaximum(qreal)
+
+    void setValue(double newValue);
+
+    /*!
+     * Sets the \a newMinimum and the \a newMaximum values of the range,
+     * computing a new fast slider step if \a computeNewFastSliderStep is true.
+     * Sets the number of decimals shown to \a newNumberOfDecimals.
+     * The soft range will be adapted to fit inside the new range.
+     * \sa setMinimum, setMaximum
      */
-    void setRange(qreal newMinimum, qreal newMaximum, int newNumberOfDecimals = 0, bool computeNewFastSliderStep = true);
-    void setMinimum(qreal newMinimum, bool computeNewFastSliderStep = true);
-    void setMaximum(qreal newMaximum, bool computeNewFastSliderStep = true);
-    void setExponentRatio(qreal newExponentRatio);
+    void setRange(double newMinimum, double newMaximum, int newNumberOfDecimals = 0, bool computeNewFastSliderStep = true);
+
+    void setMinimum(double newMinimum, bool computeNewFastSliderStep = true);
+    void setMaximum(double newMaximum, bool computeNewFastSliderStep = true);
+    void setExponentRatio(double newExponentRatio);
     void setBlockUpdateSignalOnDrag(bool newBlockUpdateSignalOnDrag);
-    void setFastSliderStep(qreal newFastSliderStep);
-    void setSoftRange(qreal newSoftMinimum, qreal newSoftMaximum);
-    void setSoftMinimum(qreal newSoftMinimum);
-    void setSoftMaximum(qreal newSoftMaximum);
+    void setFastSliderStep(double newFastSliderStep);
+    void setSoftRange(double newSoftMinimum, double newSoftMaximum);
+    void setSoftMinimum(double newSoftMinimum);
+    void setSoftMaximum(double newSoftMaximum);
 
 Q_SIGNALS:
     void draggingFinished();

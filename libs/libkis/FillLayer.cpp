@@ -47,7 +47,7 @@ QString FillLayer::type() const
     return "filllayer";
 }
 
-bool FillLayer::setGenerator(const QString &generatorName, InfoObject *config)
+bool FillLayer::setGenerator(const QString &generatorName, InfoObject *filterConfig)
 {
     KisGeneratorLayer *layer = dynamic_cast<KisGeneratorLayer*>(this->node().data());
     KIS_ASSERT_RECOVER_RETURN_VALUE(layer, false);
@@ -57,8 +57,8 @@ bool FillLayer::setGenerator(const QString &generatorName, InfoObject *config)
 
     if (generator) {
         KisFilterConfigurationSP cfg = generator->factoryConfiguration(KisGlobalResourcesInterface::instance());
-        Q_FOREACH(const QString property, config->properties().keys()) {
-            cfg->setProperty(property, config->property(property));
+        Q_FOREACH(const QString property, filterConfig->properties().keys()) {
+            cfg->setProperty(property, filterConfig->property(property));
         }
         layer->setFilter(cfg->cloneWithResourcesSnapshot(), false);
         if (layer->hasPendingTimedUpdates()) {

@@ -12,11 +12,13 @@
 
 class KisSwatch;
 
-/**
- * @brief The Swatch class is a thin wrapper around the KisSwatch class.
+/*!
+ * \class Swatch
+ * \inmodule KritaLibKIS
+ * \brief The Swatch class is a color that is part of a Palette.
  *
- * A Swatch is a single color that is part of a palette, that has a name
- * and an id. A Swatch color can be a spot color.
+ * A Swatch is a single color that is part of a Palette, has a name
+ * and an ID, and can be a spot color.
  */
 class KRITALIBKIS_EXPORT Swatch : public QObject
 {
@@ -36,18 +38,46 @@ public:
     bool operator!=(const Swatch &other) const;
 
 public Q_SLOTS:
+    /*!
+     * Returns this swatch's name.
+     */
     QString name() const;
+
+    /*!
+     * Sets this swatch's name to \a name.
+     */
     void setName(const QString &name);
 
+    /*!
+     * Returns this swatch's ID.
+     */
     QString id() const;
+    /*!
+     * Sets this swatch's ID to \a id.
+     */
     void setId(const QString &id);
 
+    /*!
+     * Returns this swatch's color.
+     */
     ManagedColor *color() const;
+    /*!
+     * Sets this swatch's color to \a color.
+     */
     void setColor(ManagedColor *color);
 
+    /*!
+     * Returns whether this swatch is a spot color.
+     */
     bool spotColor() const;
+    /*!
+     * Sets whether this swatch is a spot color to \a spotColor.
+     */
     void setSpotColor(bool spotColor);
 
+    /*!
+     * Returns whether this swatch is valid.
+     */
     bool isValid() const;
 
 private:

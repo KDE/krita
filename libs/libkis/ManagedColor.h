@@ -16,44 +16,46 @@
 
 class KoColor;
 
-/**
- * @brief The ManagedColor class is a class to handle colors that are color managed.
+/*!
+ * \class ManagedColor
+ * \inmodule KritaLibKIS
+ * \brief The ManagedColor class provides a color-managed color.
+ * 
  * A managed color is a color of which we know the model(RGB, LAB, CMYK, etc), the bitdepth and
  * the specific properties of its colorspace, such as the whitepoint, chromaticities, trc, etc, as represented
  * by the color profile.
  *
- * Krita has two color management systems. LCMS and OCIO.
+ * Krita has two color management systems. LCMS (Little CMS) and OCIO (OpenColorIO).
  * LCMS is the one handling the ICC profile stuff, and the major one handling that ManagedColor deals with.
- * OCIO support is only in the display of the colors. ManagedColor has some support for it in colorForCanvas()
+ * OCIO support is only in the display of the colors. ManagedColor has some support for it in colorForCanvas().
  *
  * All colors in Krita are color managed. QColors are understood as RGB-type colors in the sRGB space.
  *
  * We recommend you make a color like this:
  *
- * @code
+ * \code [Python]
  * colorYellow = ManagedColor("RGBA", "U8", "")
- * QVector<float> yellowComponents = colorYellow.components()
+ * yellowComponents: list[float] = colorYellow.components()
  * yellowComponents[0] = 1.0
  * yellowComponents[1] = 1.0
  * yellowComponents[2] = 0
  * yellowComponents[3] = 1.0
  *
  * colorYellow.setComponents(yellowComponents)
- * QColor yellow = colorYellow.colorForCanvas(canvas)
- * @endcode
+ * yellow: QColor = colorYellow.colorForCanvas(canvas)
+ * \endcode
  */
 class KRITALIBKIS_EXPORT ManagedColor : public QObject
 {
     Q_OBJECT
 public:
-    /**
-     * @brief ManagedColor
-     * Create a ManagedColor that is black and transparent.
+    /*!
+     * Creates a ManagedColor that is black and transparent, with parent \a parent.
      */
     explicit ManagedColor(QObject *parent = 0);
-    /**
-     * @brief ManagedColor create a managed color with the given color space properties.
-     * @see setColorModel() for more details.
+    /*!
+     * Creates a managed color with \a colorModel, \a colorDepth, \a colorProfile, and \a parent.
+     * \sa setColorSpace()
      */
     ManagedColor(const QString &colorModel, const QString &colorDepth, const QString &colorProfile, QObject *parent = 0);
     ManagedColor(KoColor color, QObject *parent = 0);
@@ -61,132 +63,94 @@ public:
 
     bool operator==(const ManagedColor &other) const;
 
-    /**
-     * @brief colorForCanvas
-     * @param canvas the canvas whose color management you'd like to use. In Krita, different views have
-     * separate canvasses, and these can have different OCIO configurations active.
-     * @return the QColor as it would be displaying on the canvas. This result can be used to draw widgets with
-     * the correct configuration applied.
+    /*!
+     * Returns this color as it would be managed by the Canvas \a canvas's
+     * active OCIO configuration.
+     * \sa fromQColor
      */
     QColor colorForCanvas(Canvas *canvas) const;
 
-    /**
-     * @brief fromQColor is the (approximate) reverse of colorForCanvas()
-     * @param qcolor the QColor to convert to a KoColor.
-     * @param canvas the canvas whose color management you'd like to use.
-     * @return the approximated ManagedColor, to use for canvas resources.
+    /*!
+     * Returns a ManagedColor from the QColor \a qcolor using the Canvas \a canvas's
+     * color management. This approximately reverses colorForCanvas.
+     * \sa colorForCanvas
      */
     static ManagedColor *fromQColor(const QColor &qcolor, Canvas *canvas = 0);
 
-    /**
-     * colorDepth A string describing the color depth of the image:
-     * <ul>
-     * <li>U8: unsigned 8 bits integer, the most common type</li>
-     * <li>U16: unsigned 16 bits integer</li>
-     * <li>F16: half, 16 bits floating point. Only available if Krita was built with OpenEXR</li>
-     * <li>F32: 32 bits floating point</li>
-     * </ul>
-     * @return the color depth.
+    /*!
+     * Returns a string describing the color depth of this ManagedColor,
+     * which is the size of each channel.
+     * \sa Krita::colorDepths
      */
     QString colorDepth() const;
 
-    /**
-     * @brief colorModel retrieve the current color model of this document:
-     * <ul>
-     * <li>A: Alpha mask</li>
-     * <li>RGBA: RGB with alpha channel (The actual order of channels is most often BGR!)</li>
-     * <li>XYZA: XYZ with alpha channel</li>
-     * <li>LABA: LAB with alpha channel</li>
-     * <li>CMYKA: CMYK with alpha channel</li>
-     * <li>GRAYA: Gray with alpha channel</li>
-     * <li>YCbCrA: YCbCr with alpha channel</li>
-     * </ul>
-     * @return the internal color model string.
+    /*!
+     * Returns a string describing the color model of this ManagedColor,
+     * which is the list of color channels.
+     * \sa Krita::colorModels
      */
     QString colorModel() const;
 
-    /**
-     * @return the name of the current color profile
+    /*!
+     * Returns the name of this ManagedColor's color profile.
      */
     QString colorProfile() const;
 
-    /**
-     * @brief setColorProfile set the color profile of the image to the given profile. The profile has to
-     * be registered with krita and be compatible with the current color model and depth; the image data
-     * is <i>not</i> converted.
-     * @param colorProfile
-     * @return false if the colorProfile name does not correspond to to a registered profile or if assigning
-     * the profile failed.
+    /*!
+     * Sets the color profile of this ManagedCollor to \a colorProfile,
+     * which must be registered with Krita and compatible with
+     * this ManagedColor's color model and depth.
+     * Returns whether the color profile was assigned successfully.
+     * \sa Krita::profiles, colorModel, colorDepth, setColorSpace
      */
     bool setColorProfile(const QString &colorProfile);
 
-    /**
-     * @brief setColorSpace convert the nodes and the image to the given colorspace. The conversion is
-     * done with Perceptual as intent, High Quality and No LCMS Optimizations as flags and no blackpoint
-     * compensation.
-     *
-     * @param colorModel A string describing the color model of the image:
-     * <ul>
-     * <li>A: Alpha mask</li>
-     * <li>RGBA: RGB with alpha channel (The actual order of channels is most often BGR!)</li>
-     * <li>XYZA: XYZ with alpha channel</li>
-     * <li>LABA: LAB with alpha channel</li>
-     * <li>CMYKA: CMYK with alpha channel</li>
-     * <li>GRAYA: Gray with alpha channel</li>
-     * <li>YCbCrA: YCbCr with alpha channel</li>
-     * </ul>
-     * @param colorDepth A string describing the color depth of the image:
-     * <ul>
-     * <li>U8: unsigned 8 bits integer, the most common type</li>
-     * <li>U16: unsigned 16 bits integer</li>
-     * <li>F16: half, 16 bits floating point. Only available if Krita was built with OpenEXR</li>
-     * <li>F32: 32 bits floating point</li>
-     * </ul>
-     * @param colorProfile a valid color profile for this color model and color depth combination.
-     * @return false the combination of these arguments does not correspond to a colorspace.
+    /*!
+     * Converts the ManagedColor to the colorspace given by \a colorModel, \a colorDepth, and \a colorProfile.
+     * The conversion is done with Perceptual as intent, High Quality and No LCMS Optimizations as flags
+     * and no blackpoint compensation.
+     * Returns \c False if setting the colorspace failed.
+     * \sa colorModel, colorDepth, colorProfile
      */
     bool setColorSpace(const QString &colorModel, const QString &colorDepth, const QString &colorProfile);
 
-    /**
-     * @brief components
-     * @return a QVector containing the channel/components of this color normalized. This includes the alphachannel.
+    /*!
+     * Returns the channel components of this color, normalized to values between 0 and 1.
      */
     QVector<float> components() const;
 
-    /**
-     * @brief componentsOrdered()
-     * @return same as Components, except the values are ordered to the display.
+    /*!
+     * Returns the channel components of this color, normalized to values between 0 and 1,
+     * and ordered in the user-visible display order.
      */
     QVector<float> componentsOrdered() const;
 
-    /**
-     * @brief setComponents
-     * Set the channel/components with normalized values. For integer colorspace, this obviously means the limit
-     * is between 0.0-1.0, but for floating point colorspaces, 2.4 or 103.5 are still meaningful (if bright) values.
-     * @param values the QVector containing the new channel/component values. These should be normalized.
+    /*!
+     * Sets the channel components to \a values.
+     * For integer colorspaces, the values should be between 0 and 1,
+     * but for floating point colorspaces, 2.4 or 103.5 are still meaningful (if bright) values.
      */
     void setComponents(const QVector<float> &values);
 
-    /**
-     * Serialize this color following Create's swatch color specification available
+    /*!
+     * Returns this color serialized to an XML string
+     * following Create's swatch color specification available
      * at https://web.archive.org/web/20110826002520/http://create.freedesktop.org/wiki/Swatches_-_color_file_format/Draft
+     * \sa fromXML
      */
     QString toXML() const;
 
-    /**
-     * Unserialize a color following Create's swatch color specification available
+    /*!
+     * Deserializes the color from the XML string \a xml
+     * following Create's swatch color specification available
      * at https://web.archive.org/web/20110826002520/http://create.freedesktop.org/wiki/Swatches_-_color_file_format/Draft
-     *
-     * @param xml an XML color
-     *
-     * @return the unserialized color, or an empty color object if the function failed
-     *         to unserialize the color
+     * \sa toXML
      */
     void fromXML(const QString &xml);
 
-    /**
-     * @brief toQString create a user-visible string of the channel names and the channel values
-     * @return a string that can be used to display the values of this color to the user.
+    /*!
+     * Returns a string which can be used to display this color's channel names
+     * and their values to the user.
      */
     QString toQString();
 

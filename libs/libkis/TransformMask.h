@@ -14,10 +14,11 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief The TransformMask class
- * A transform mask is a mask type node that can be used
- * to store transformations.
+/*!
+ * \class TransformMask
+ * \inmodule KritaLibKIS
+ * \brief The TransformMask class provides a mask Node that stores a transformation.
+ * \sa Document::createTransformMask
  */
 class KRITALIBKIS_EXPORT TransformMask : public Node
 {
@@ -30,60 +31,57 @@ public:
     ~TransformMask() override;
 public Q_SLOTS:
 
-    /**
-     * @brief type Krita has several types of nodes, split in layers and masks. Group
-     * layers can contain other layers, any layer can contain masks.
-     *
-     * @return transformmask
-     *
-     * If the Node object isn't wrapping a valid Krita layer or mask object, and
-     * empty string is returned.
+    /*!
+     * Returns "transformmask", this node's type.
      */
     virtual QString type() const override;
 
+    /*!
+     * Returns the tranformation.
+     */
     QTransform finalAffineTransform() const;
 
-    /**
-     * @brief toXML
-     * @return a string containing XML formatted transform parameters.
+    /*!
+     * Returns a string containing the XML formatted transform parameters.
+     * \sa fromXML
      */
     QString toXML() const;
 
-    /**
-     * @brief fromXML set the transform of the transform mask from XML formatted data.
-     * The xml must have a valid id
-     *
-     * dumbparams - placeholder for static transform masks
-     * tooltransformparams - static transform mask
-     * animatedtransformparams - animated transform mask
-     *
-@code
-<!DOCTYPE transform_params>
-<transform_params>
-  <main id="tooltransformparams"/>
-  <data mode="0">
-   <free_transform>
-    <transformedCenter type="pointf" x="12.3102137276208" y="11.0727768562035"/>
-    <originalCenter type="pointf" x="20" y="20"/>
-    <rotationCenterOffset type="pointf" x="0" y="0"/>
-    <transformAroundRotationCenter value="0" type="value"/>
-    <aX value="0" type="value"/>
-    <aY value="0" type="value"/>
-    <aZ value="0" type="value"/>
-    <cameraPos z="1024" type="vector3d" x="0" y="0"/>
-    <scaleX value="1" type="value"/>
-    <scaleY value="1" type="value"/>
-    <shearX value="0" type="value"/>
-    <shearY value="0" type="value"/>
-    <keepAspectRatio value="0" type="value"/>
-    <flattenedPerspectiveTransform m23="0" m31="0" m32="0" type="transform" m33="1" m12="0" m13="0" m22="1" m11="1" m21="0"/>
-    <filterId value="Bicubic" type="value"/>
-   </free_transform>
-  </data>
-</transform_params>
-@endcode
-     * @param xml a valid formatted XML string with proper main and data elements.
-     * @return a true response if successful, a false response if failed.
+    /*!
+     * Sets this transform mask's transform from the XML formatted data \a xml.
+     * Returns whether it was successful.
+     * The XML must have a valid id:
+     * \list
+     * \li dumbparams - placeholder for static transform masks
+     * \li tooltransformparams - static transform mask
+     * \li animatedtransformparams - animated transform mask
+     * \endlist
+     * \code [XML]
+     * <!DOCTYPE transform_params>
+     * <transform_params>
+     *   <main id="tooltransformparams"/>
+     *   <data mode="0">
+     *    <free_transform>
+     *     <transformedCenter type="pointf" x="12.3102137276208" y="11.0727768562035"/>
+     *     <originalCenter type="pointf" x="20" y="20"/>
+     *     <rotationCenterOffset type="pointf" x="0" y="0"/>
+     *     <transformAroundRotationCenter value="0" type="value"/>
+     *     <aX value="0" type="value"/>
+     *     <aY value="0" type="value"/>
+     *     <aZ value="0" type="value"/>
+     *     <cameraPos z="1024" type="vector3d" x="0" y="0"/>
+     *     <scaleX value="1" type="value"/>
+     *     <scaleY value="1" type="value"/>
+     *     <shearX value="0" type="value"/>
+     *     <shearY value="0" type="value"/>
+     *     <keepAspectRatio value="0" type="value"/>
+     *     <flattenedPerspectiveTransform m23="0" m31="0" m32="0" type="transform" m33="1" m12="0" m13="0" m22="1" m11="1" m21="0"/>
+     *     <filterId value="Bicubic" type="value"/>
+     *    </free_transform>
+     *   </data>
+     * </transform_params>
+     * \endcode
+     * \sa toXML
      */
     bool fromXML(const QString &xml);
 

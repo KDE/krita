@@ -15,22 +15,36 @@ class KoCanvasBase;
 class KisDisplayColorConverter;
 class KoZoomState;
 
-/**
- * Canvas wraps the canvas inside a view on an image/document.
- * It is responsible for the view parameters of the document:
- * zoom, rotation, mirror, wraparound and instant preview.
+/*!
+ * \class Canvas
+ * \inmodule KritaLibKIS
+ * \brief The Canvas controls the View on a Document.
+ *
+ * The class is responsible for the view parameters of the document:
+ * zoom, rotation, mirror, wraparound, and instant preview.
  */
 class KRITALIBKIS_EXPORT Canvas : public QObject
 {
     Q_OBJECT
 
 public:
+    /*!
+     * \enum Canvas::ZoomMode
+     * \value ZOOM_CONSTANT
+     *        Use a specific zoom level 
+     * \value ZOOM_PAGE
+     *        Automatically fit to width and height
+     * \value ZOOM_WIDTH
+     *        Automatically fit to width
+     * \value ZOOM_HEIGHT
+     *        Automatically fit to height
+     */
     enum ZoomMode
     {
-        ZOOM_CONSTANT = 0,  // zoom x %
-        ZOOM_PAGE     = 1,  // zoom to page
-        ZOOM_WIDTH    = 2,  // zoom to width
-        ZOOM_HEIGHT   = 16, // zoom to height
+        ZOOM_CONSTANT = 0,
+        ZOOM_PAGE     = 1,
+        ZOOM_WIDTH    = 2,
+        ZOOM_HEIGHT   = 16,
     };
 
     explicit Canvas(KoCanvasBase *canvas, QObject *parent = 0);
@@ -41,85 +55,85 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @return the current zoomlevel. 1.0 is 100%.
+    /*!
+     * Returns the current zoom level, where 1.0 is 100%.
      */
     qreal zoomLevel() const;
 
-    /**
-     * @brief setZoomLevel set the zoomlevel to the given @p value. 1.0 is 100%.
+    /*!
+     * Sets the zoom level to \a value.
      */
     void setZoomLevel(qreal value);
 
-    /**
-     * @brief setPan Centers the image pixel at \p imagePos in the current view
+    /*!
+     * Centers the image pixel at \a imagePos in the current view.
      */
     void setPreferredCenter(const QPointF& imagePos);
 
-    /**
-     * @brief \return the position of the image pixel that is placed in the center of the current view
+    /*!
+     * Returns the position of the image pixel that the current view is centered on.
      */
     QPointF preferredCenter() const;
 
-    /**
-     * @brief pan the current view in pixels.
+    /*!
+     * Pans the current view by \a offset in pixels.
      */
     void pan(const QPoint& offset);
 
-    /**
-     * @brief resetZoom set the zoomlevel to 100%
+    /*!
+     * Resets the zoom level to 100%.
      */
     void resetZoom();
 
-    /**
-     * @return the rotation of the canvas in degrees.
+    /*!
+     * Returns the rotation of the canvas in degrees.
      */
     qreal rotation() const;
 
-    /**
-     * @brief setRotation set the rotation of the canvas to the given  @param angle in degrees.
+    /*!
+     * Sets the rotation of the canvas to \a angle in degrees.
      */
     void setRotation(qreal angle);
 
-    /**
-     * @brief resetRotation reset the canvas rotation.
+    /*!
+     * Resets the canvas rotation to 0 degrees.
      */
     void resetRotation();
 
-    /**
-     * @return return true if the canvas is mirrored, false otherwise.
+    /*!
+     * Returns whether the canvas is mirrored horizontally.
      */
     bool mirror() const;
 
-    /**
-     * @brief setMirror turn the canvas mirroring on or off depending on @param value
+    /*!
+     * Sets whether the canvas is mirrored horizontally to \a value.
      */
     void setMirror(bool value);
 
-    /**
-     * @return true if the canvas is in wraparound mode, false if not. Only when OpenGL is enabled,
-     * is wraparound mode available.
+    /*!
+     * Returns whether wrap around mode is active.
+     * \note Wrap around mode is only available when OpenGL is enabled.
      */
     bool wrapAroundMode() const;
 
-    /**
-     * @brief setWrapAroundMode set wraparound mode to  @param enable
+    /*!
+     * Sets whether wrap around mode is active to \a enable.
      */
     void setWrapAroundMode(bool enable);
 
-    /**
-     * @return true if the canvas is in Instant Preview mode, false if not. Only when OpenGL is enabled,
-     * is Instant Preview mode available.
+    /*!
+     * Returns whether Instant Preview mode is active.
+     * \note Instant Preview mode is only available when OpenGL is enabled.
      */
     bool levelOfDetailMode() const;
 
-    /**
-     * @brief setLevelOfDetailMode sets Instant Preview to @param enable
+    /*!
+     * Sets whether Instant Preview is active to \a enable.
      */
     void setLevelOfDetailMode(bool enable);
 
-    /**
-     * @return the view that holds this canvas
+    /*!
+     * Returns the View that holds this canvas.
      */
     View *view() const;
 
@@ -128,85 +142,76 @@ private Q_SLOTS:
 
 Q_SIGNALS:
 
-/**
- * Emitted when the canvas is about to be removed.
+/*!
+ * Emitted when this canvas is about to be removed.
  */
 void removed();
 
-/**
+/*!
  * Emitted when the canvas is panned.
- * See \ref documentOffsetChanged
+ * \sa documentOffsetChanged
  */
 void offsetChanged();
 
-/**
- * Emitted when the cursor is moved over the canvas widget.
- * @param position the position in view coordinates (pixels).
+/*!
+ * Emitted when the cursor is moved over the canvas widget to
+ * \a position in view pixel coordinates.
+ * \sa documentCursorPositionChanged
  */
 void cursorPositionChanged(const QPoint &position);
 
-/**
- * Emitted when the cursor is moved over the canvas widget.
- * @param position the position in document coordinates.
- *
- * Use \ref cursorPositionChanged to get the position
- * in view coordinates.
+/*!
+ * Emitted when the cursor is moved over the canvas widget to
+ * \a position in document pixel coordinates.
+ * \sa cursorPositionChanged
  */
 void documentCursorPositionChanged(const QPointF &position);
 
-/**
- * Emitted when the viewport size changes.
- * @param size the size in widget pixels.
+/*!
+ * Emitted when the viewport size changes to \a size in widget pixels.
  */
 void sizeChanged(const QSize &size);
 
-/**
- * Emitted whenever the canvas is panned.
- *
- * @param point the new top-left point from which the document should
- * be drawn.
+/*!
+ * Emitted whenever the canvas is panned from the old top-left point \a oldOffset
+ * to the new top-left point \a newOffset.
  */
 void documentOffsetChanged(const QPointF &oldOffset, const QPointF &newOffset);
 
-/**
- * Emitted whenever the effective zoom level changes.
+/*!
+ * Emitted whenever the effective zoom level changes to \a effectiveZoom.
  *
- * @param effectiveZoom In pixel size display mode, zoom * 1 / display scaling.
- * In print size display mode, zoom * display DPI / image PPI.
+ * In pixel size display mode, \a effectiveZoom = (zoom * 1 / display scaling).
+ * In print size display mode, \a effectiveZoom = (zoom * display DPI / image PPI).
  */
 void effectiveZoomChanged(qreal effectiveZoom);
 
-/**
- * Emitted whenever the zoom state changes.
- *
- * @param zoomMode \ref ZoomMode
- * @param zoom zoom level, 1.0 is 100%
- * @param minZoom the minimum allowed zoom level
- * @param maxZoom the maximum allowed zoom level
+/*!
+ * Emitted whenever the zoom state changes to the ZoomMode \a zoomMode,
+ * zoom level \a zoom, minimum zoom level \a minZoom, and maximum zoom level \a maxZoom.
  */
 void zoomStateChanged(const ZoomMode zoomMode, qreal zoom, qreal minZoom, qreal maxZoom);
 
-/**
+/*!
  * Emitted whenever the document's position or size within the viewport widget changes.
  *
- * @param documentRectInWidgetPixels rect with position of documentOffset and size of document size * effective zoom.
+ * \a documentRectInWidgetPixels is a rect with the position of documentOffset
+ * and size of (document size * effective zoom).
  */
 void documentRectInWidgetPixelsChanged(const QRectF &documentRectInWidgetPixels);
 
-/**
- * Emitted when rotation changes.
- * @param angle the angle in degrees
+/*!
+ * Emitted when rotation changes to \a angle degrees.
  */
 void rotationChanged(qreal angle);
 
-/**
- * Emitted when mirrored status changes.
- * @param mirrorX whether the canvas's view is mirrored horizontally (reversed)
- * @param mirrorY whether the canvas's view is mirrored vertically (inverted)
+/*!
+ * Emitted when the canvas's view's mirrored status changes to
+ * horizontally mirrored (reversed) \a mirrorX, vertically mirrored (inverted) \a mirrorY.
  */
 void mirrorChanged(bool mirrorX, bool mirrorY);
 
-/**
+/*!
  * Emitted when this canvas's zoom, rotation, mirror, offset, or viewport change.
  */
 void stateChanged();

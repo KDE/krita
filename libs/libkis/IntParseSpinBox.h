@@ -12,13 +12,14 @@
 #include "kritalibkis_export.h"
 #include "libkis.h"
 
-/**
- * @brief A wrapper around KisIntParseSpinBox, which is a cleverer SpinBox,
- * able to parse arithmetic expressions. The widget itself is accessed with
- * the widget() function.
+/*!
+ * \class IntParseSpinBox
+ * \inmodule KritaLibKIS
+ * \brief The IntParseSpinBox class provides a spin box that can parse arithmetic expressions.
  *
- * Use this spinbox instead of the basic one from Qt if you want it to be able
- * to parse arithmetic expressions.
+ * IntParseSpinBox provides a spin box that can parse arthimetic expressions.
+ * The widget itself is accessed with the widget() function.
+ * \sa DoubleParseSpinBox, SliderSpinBox
  */
 class KRITALIBKIS_EXPORT IntParseSpinBox : public QObject
 {
@@ -31,56 +32,57 @@ public:
 
 public Q_SLOTS:
 
-    /**
-     * @brief Get the internal KisIntParseSpinBox as a QWidget, so it may be
-     * added to a UI
-     * 
-     * @return the internal KisIntParseSpinBox as a QWidget
+    /*!
+     * Returns the internal KisIntParseSpinBox as a QSpinBox so it may be added to a layout.
      */
     QSpinBox* widget() const;
 
-    /**
-     * @brief This is a reimplementation of @ref QSpinBox::stepBy that
-     * uses @ref setValue
-     * @param steps Number of steps that the value should change
+    /*!
+     * Calls setValue with the value (\a steps * QSpinBox::singleStep).
      */
     void stepBy(int steps);
-    /**
-     * @brief Set the value of the spinbox
+
+    /*!
+     * \fn void IntParseSpinBox::setValue(int value, bool overwriteExpression)
+     * \fn void DoubleParseSpinBox::setValue(double value, bool overwriteExpression)
+     * Sets the value of the spinbox to \a value.
      * 
-     * This reimplementation also tries to clear the current expression and
-     * warning message whenever possible. This will happen when the new value
-     * is different from the current one and the line edit has not the focus
-     * or it is read-only. One can force the reset also by passing true to the
-     * @p overwriteExpression parameter.
-     * 
-     * @param value The new value
-     * @param overwriteExpression Get if the expression in the edit field
-     * (and the warning message) should be reset to reflect the new value.
-     * The default is false so that if the user is editing the expression
-     * it won't be disrupted by any default call to this function
+     * This function clears the current expression and warning message
+     * whenever the new value is different from the current one and the
+     * line edit is not focused or is read-only.
+     *
+     * If \a overwriteExpression is true, the expression and warning message
+     * will be cleared anyway. It is false by default so that a user editing
+     * the expression won't be disrupted by any default call to this function.
      */
     void setValue(int value, bool overwriteExpression = false);
-    /**
-     * @brief Get if the last expression entered is a valid one
-     * @retval true if the last expression entered is valid
-     * @retval false otherwise
+
+    /*!
+     * \fn bool IntParseSpinBox::isLastValid() const
+     * \fn bool DoubleParseSpinBox::isLastValid() const
+     * Returns whether the last expression entered is a valid one.
      */
     bool isLastValid() const;
-    /**
-     * @brief This virtual function is similar to cleanText(). But child classes
-     * may reimplement it to further process ("clean up") the expression.
-     * @return The processed expression
+
+    /*!
+     * \fn QString IntParseSpinBox::veryCleanText() const
+     * \fn QString DoubleParseSpinBox::veryCleanText() const
+     * Returns the result of QSpinBox::cleanText,
+     * but child classes may reimplement it to further process ("clean up") the expression.
      */
     virtual QString veryCleanText() const;
 
 Q_SIGNALS:
-    /**
-     * @brief signal emitted when the last parsed expression is not valid.
+    /*!
+     * \fn void IntParseSpinBox::errorWhileParsing(const QString &expr) const
+     * \fn void DoubleParseSpinBox::errorWhileParsing(const QString &expr) const
+     * Emitted when the last parsed expression \a expr is not valid.
      */
     void errorWhileParsing(const QString &expr) const;
-    /**
-     * @brief signal emitted when the last parsed expression is valid and
+    /*!
+     * \fn void IntParseSpinBox::noMoreParsingError() const
+     * \fn void DoubleParseSpinBox::noMoreParsingError() const
+     * Emitted when the last parsed expression is valid and
      * the expression before was not valid.
      */
     void noMoreParsingError() const;

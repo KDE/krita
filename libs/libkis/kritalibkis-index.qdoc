@@ -1,0 +1,27 @@
+/*!
+    \page kritalibkis-index.html
+    \title KritaLibKIS
+
+    Scripting API for Krita.
+
+    The reference implementation of scripting in Krita is implemented
+    in Python 3. All examples in the documentation for scripting will be
+    provided using Python, although the API documentation is generated
+    from C++ header files and shows C++ syntax for arguments.
+
+    \section1 Using the Module
+
+    The starting point is the \l Krita class, which provides a singleton
+    object for easy reference. From the Krita class, a hierarchy is provided
+    where you can access windows, views, documents, nodes, and channels.
+
+    More information on scripting in Krita is at the
+    \l {https://scripting.krita.org/lessons/introduction}{Krita Scripting School website} and
+    \l {https://docs.krita.org/en/user_manual/python_scripting.html}{Krita Manual: Python Scripting}.
+
+    \section1 API Reference
+
+    \list
+        \li \l{KritaLibKIS Classes}
+    \endlist
+*/

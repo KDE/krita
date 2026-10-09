@@ -14,19 +14,6 @@
 #include "KisToolShapeUtils.h"
 
 
-const QStringList StrokeStyle = {
-    "None",             // 0 = KisToolShapeUtils::StrokeStyle::StrokeStyleNone
-    "ForegroundColor",  //     KisToolShapeUtils::StrokeStyle::StrokeStyleForeground
-    "BackgroundColor"   //     KisToolShapeUtils::StrokeStyle::StrokeStyleBackground
-};
-
-const QStringList FillStyle = {
-    "None",             // 0 = KisToolShapeUtils::FillStyle::FillStyleNone
-    "ForegroundColor",  //     KisToolShapeUtils::FillStyle::FillStyleForegroundColor
-    "BackgroundColor",  //     KisToolShapeUtils::FillStyle::FillStyleBackgroundColor
-    "Pattern"           //     KisToolShapeUtils::FillStyle::FillStylePattern
-};
-
 KisFigurePaintingToolHelper PaintingResources::createHelper(KisImageWSP image,
                                                             KisNodeSP node,
                                                             const QString strokeStyleString,

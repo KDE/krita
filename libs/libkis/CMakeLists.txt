@@ -52,7 +52,9 @@ set(kritalibkis_LIB_SRCS
 
 kis_add_library(kritalibkis SHARED ${kritalibkis_LIB_SRCS})
 generate_export_header(kritalibkis)
-ecm_generate_qdoc(kritalibkis kritalibkis.qdocconf)
+if(${ECM_VERSION} VERSION_GREATER_EQUAL 6.11)
+    ecm_generate_qdoc(kritalibkis kritalibkis.qdocconf)
+endif()
 
 target_link_libraries(kritalibkis kritaui kritaimage kritaversion)
 target_link_libraries(kritalibkis LINK_INTERFACE_LIBRARIES kritaimage kritaui)

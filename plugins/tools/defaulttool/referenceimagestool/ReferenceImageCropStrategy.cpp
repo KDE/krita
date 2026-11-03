@@ -77,25 +77,30 @@ void ReferenceImageCropStrategy::handleMouseMove(const QPointF &mouseLocation, Q
     qreal newRight = r.right();
     qreal newBottom = r.bottom();
 
+    const qreal minSizeMargin = 5.0; // px
+
     if (m_left) {
-        newLeft = qBound(0.0, r.left() + distance.x(), r.right());
+        newLeft = qBound(0.0, r.left() + distance.x(), r.right() - minSizeMargin);
     } else if (m_right) {
-        newRight = qBound(r.left(), r.right() + distance.x(), m_shapeSize.width());
+        newRight = qBound(r.left() + minSizeMargin, r.right() + distance.x(), m_shapeSize.width());
     }
 
     if (m_top) {
-        newTop = qBound(0.0, r.top() + distance.y(), r.bottom());
+        newTop = qBound(0.0, r.top() + distance.y(), r.bottom() - minSizeMargin);
     } else if (m_bottom) {
-        newBottom = qBound(r.top(), r.bottom() + distance.y(), m_shapeSize.height());
+        newBottom = qBound(r.top() + minSizeMargin, r.bottom() + distance.y(), m_shapeSize.height());
     }
 
     QRectF cropRect = QRectF(newLeft / m_shapeSize.width(),
                              newTop / m_shapeSize.height(),
                              (newRight - newLeft) / m_shapeSize.width(),
                              (newBottom - newTop) / m_shapeSize.height());
-    m_finalCropRect = cropRect;
-    m_selectedShape->setCropRect(cropRect);
-    m_selectedShape->update();
+
+    if (cropRect.isValid()) {
+        m_finalCropRect = cropRect;
+        m_selectedShape->setCropRect(cropRect);
+        m_selectedShape->update();
+    }
 }
 
 void ReferenceImageCropStrategy::finishInteraction(Qt::KeyboardModifiers modifiers)
@@ -105,5 +110,7 @@ void ReferenceImageCropStrategy::finishInteraction(Qt::KeyboardModifiers modifie
 
 KUndo2Command *ReferenceImageCropStrategy::createCommand()
 {
-    return new ReferenceImageCropCommand(m_selectedShape, m_initialCropRect, m_finalCropRect);
+    return m_finalCropRect != m_initialCropRect
+        ? new ReferenceImageCropCommand(m_selectedShape, m_initialCropRect, m_finalCropRect)
+        : nullptr;
 }

@@ -13,6 +13,9 @@ public:
     void undo() override;
     void redo() override;
 
+    int id() const override;
+    bool mergeWith(const KUndo2Command *other) override;
+
 private:
     class Private;
     Private *d;

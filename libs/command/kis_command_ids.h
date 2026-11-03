@@ -46,6 +46,7 @@ enum CommandId {
     SvgTextChangeTransformsOnRangeCommandId,
     SvgTextPathInfoChangeCommandId,
     ChangeImageHdrMetadataId,
+    ReferenceImageCropCommandId,
 };
 
 }

@@ -1,6 +1,7 @@
 #include <KisReferenceImage.h>
 
 #include "ReferenceImageCropCommand.h"
+#include <kis_command_ids.h>
 
 class ReferenceImageCropCommand::Private
 {
@@ -21,7 +22,7 @@ ReferenceImageCropCommand::ReferenceImageCropCommand(KisReferenceImage *image,
                                                      const QRectF &oldCropRect,
                                                      const QRectF &newCropRect,
                                                      KUndo2Command *parent)
-    : KUndo2Command(parent)
+    : KUndo2Command(kundo2_i18n("Crop Reference Image"), parent)
     , d(new Private(image, oldCropRect, newCropRect))
 {
 }
@@ -42,3 +43,23 @@ void ReferenceImageCropCommand::undo()
     d->image->setCropRect(d->oldCropRect);
     d->image->update();
 }
+
+int ReferenceImageCropCommand::id() const
+{
+    return KisCommandUtils::ReferenceImageCropCommandId;
+}
+
+bool ReferenceImageCropCommand::mergeWith(const KUndo2Command *other)
+{
+    const ReferenceImageCropCommand *otherCrop = dynamic_cast<const ReferenceImageCropCommand*>(other);
+
+    if (!otherCrop || otherCrop->d->image != d->image) {
+        return false;
+    }
+
+    d->newCropRect = otherCrop->d->newCropRect;
+    return true;
+}
+
+
+

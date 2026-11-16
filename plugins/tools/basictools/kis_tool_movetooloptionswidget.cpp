@@ -9,6 +9,9 @@
 #include <ksharedconfig.h>
 #include <KoUnit.h>
 
+#include "KisOptionButtonStrip.h"
+#include "KoGroupButton.h"
+#include "KisOptionCollectionWidget.h"
 
 MoveToolOptionsWidget::MoveToolOptionsWidget(QWidget *parent, int resolution, QString toolId)
   : QWidget(parent)
@@ -18,15 +21,51 @@ MoveToolOptionsWidget::MoveToolOptionsWidget(QWidget *parent, int resolution, QS
     setupUi(this);
     m_configGroup = KSharedConfig::openConfig()->group(toolId);
 
+    KisOptionButtonStrip *moveToolModeButtonStripAction = new KisOptionButtonStrip;
+    moveToolModeButtonStripAction->addButton(
+        KisIconUtils::loadIcon("current-layer"));
+    moveToolModeButtonStripAction->addButton(
+        KisIconUtils::loadIcon("select"));
+    moveToolModeButtonStripAction->addButton(
+        KisIconUtils::loadIcon("group-layer-16"));
 
-    // load radio button
+    moveToolModeButtonStripAction->button(0)->setToolTip(
+        i18n("Move the layer that you have currently selected in the layerbox with its masks. Shortcut: ctrl-click."));
+    moveToolModeButtonStripAction->button(1)->setToolTip(
+        i18n("Move the first layer with visible content at the place where you click."));
+    moveToolModeButtonStripAction->button(2)->setToolTip(
+        i18n("Move the group containing the first layer that contains visible content. Shortcut: ctrl-click."));
+
+    KisOptionCollectionWidgetWithHeader *moveToolMode =
+        new KisOptionCollectionWidgetWithHeader(
+            i18n("Selection Mode"));
+
+    moveToolMode->setPrimaryWidget(moveToolModeButtonStripAction);
+    qobject_cast<QVBoxLayout*>(layout())->insertWidget(0,moveToolMode);
+
+    connect(moveToolModeButtonStripAction,
+            QOverload<int, bool>::of(&KisOptionButtonStrip::buttonToggled),
+            this,
+            [this](int index, int checked) {
+                if (checked) {
+                    if (index == 0) {
+                        setMoveToolMode(KisToolMove::MoveSelectedLayer);
+                    } else if (index == 1) {
+                        setMoveToolMode(KisToolMove::MoveFirstLayer);
+                    } else {
+                        setMoveToolMode(KisToolMove::MoveGroup);
+                    }
+                }
+            });
+
+    // load button strip
     m_moveToolMode = static_cast<KisToolMove::MoveToolMode>(m_configGroup.readEntry("moveToolMode", 0));
     if(m_moveToolMode == KisToolMove::MoveSelectedLayer)
-        radioSelectedLayer->setChecked(true);
+        moveToolModeButtonStripAction->button(0)->setChecked(true);
     else if (m_moveToolMode == KisToolMove::MoveFirstLayer)
-        radioFirstLayer->setChecked(true);
+        moveToolModeButtonStripAction->button(1)->setChecked(true);
     else
-        radioGroup->setChecked(true);
+        moveToolModeButtonStripAction->button(2)->setChecked(true);
 
     // Keyboard shortcut move step
     m_moveStep = m_configGroup.readEntry<int>("moveToolStep", 1);
@@ -99,24 +138,6 @@ void MoveToolOptionsWidget::on_cmbUnit_currentIndexChanged(int newUnit)
     m_moveStepUnit = newUnit;
     updateUIUnit(newUnit);
     m_configGroup.writeEntry("moveToolUnit", newUnit);
-}
-
-void MoveToolOptionsWidget::on_radioSelectedLayer_toggled(bool checked)
-{
-    Q_UNUSED(checked);
-    setMoveToolMode(KisToolMove::MoveSelectedLayer);
-}
-
-void MoveToolOptionsWidget::on_radioFirstLayer_toggled(bool checked)
-{
-    Q_UNUSED(checked);
-    setMoveToolMode(KisToolMove::MoveFirstLayer);
-}
-
-void MoveToolOptionsWidget::on_radioGroup_toggled(bool checked)
-{
-    Q_UNUSED(checked);
-    setMoveToolMode(KisToolMove::MoveGroup);
 }
 
 void MoveToolOptionsWidget::setMoveToolMode(KisToolMove::MoveToolMode newMode)

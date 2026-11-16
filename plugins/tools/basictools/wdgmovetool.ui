@@ -31,57 +31,6 @@
     <number>0</number>
    </property>
    <item>
-    <widget class="QGroupBox" name="grpSelectionMethod">
-     <property name="minimumSize">
-      <size>
-       <width>221</width>
-       <height>101</height>
-      </size>
-     </property>
-     <property name="title">
-      <string>Selection Mode</string>
-     </property>
-     <layout class="QGridLayout" name="gridLayout_2">
-      <item row="0" column="0">
-       <widget class="QRadioButton" name="radioSelectedLayer">
-        <property name="toolTip">
-         <string>Move the layer that you have currently selected in the layerbox with its masks. Shortcut: ctrl-click.</string>
-        </property>
-        <property name="text">
-         <string>&amp;Move current layer</string>
-        </property>
-        <property name="checked">
-         <bool>true</bool>
-        </property>
-       </widget>
-      </item>
-      <item row="1" column="0">
-       <widget class="QRadioButton" name="radioFirstLayer">
-        <property name="toolTip">
-         <string>Move the first layer with visible content at the place where you click.</string>
-        </property>
-        <property name="text">
-         <string>Mo&amp;ve layer with content</string>
-        </property>
-        <property name="checked">
-         <bool>false</bool>
-        </property>
-       </widget>
-      </item>
-      <item row="2" column="0">
-       <widget class="QRadioButton" name="radioGroup">
-        <property name="toolTip">
-         <string>Move the group containing the first layer that contains visible content. Shortcut: ctrl-click.</string>
-        </property>
-        <property name="text">
-         <string>Move &amp;the whole group</string>
-        </property>
-       </widget>
-      </item>
-     </layout>
-    </widget>
-   </item>
-   <item>
     <widget class="QGroupBox" name="grpMoveStep">
      <property name="minimumSize">
       <size>

@@ -34,12 +34,6 @@ private Q_SLOTS:
 
     void on_cmbUnit_currentIndexChanged(int newUnit);
 
-    void on_radioSelectedLayer_toggled(bool checked);
-
-    void on_radioFirstLayer_toggled(bool checked);
-
-    void on_radioGroup_toggled(bool checked);
-
     void on_chkShowCoordinates_toggled(bool checked);
 
     void on_translateXBox_valueChanged(int arg1);

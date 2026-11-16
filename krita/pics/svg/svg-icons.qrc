@@ -794,5 +794,7 @@
         <file>light_paste-keyframes-22.svg</file>
         <file>light_scripter.svg</file>
         <file>dark_scripter.svg</file>
+        <file>dark_group-layer-16.svg</file>
+        <file>light_group-layer-16.svg</file>
     </qresource>
 </RCC>

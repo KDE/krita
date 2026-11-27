@@ -172,6 +172,7 @@ KisToolTransformConfigWidget::KisToolTransformConfigWidget(TransformTransactionP
     connect(aZBox, SIGNAL(angleChanged(qreal)), this, SLOT(slotSetAZ(qreal)));
     connect(cameraHeightBox, SIGNAL(valueChanged(qreal)), this, SLOT(slotSetCameraHeight(qreal)));
     connect(aspectButton, SIGNAL(keepAspectRatioChanged(bool)), this, SLOT(slotSetKeepAspectRatio(bool)));
+    connect(chkConstrainMovement, SIGNAL(clicked(bool)), this, SLOT(slotSetConstrainMovement(bool)));
     connect(flipXButton, SIGNAL(clicked(bool)), this, SLOT(slotFlipX()));
     connect(flipYButton, SIGNAL(clicked(bool)), this, SLOT(slotFlipY()));
     connect(rotateCWButton, SIGNAL(clicked(bool)), this, SLOT(slotRotateCW()));
@@ -356,6 +357,7 @@ KisToolTransformConfigWidget::KisToolTransformConfigWidget(TransformTransactionP
     connect(cmbWarpType, SIGNAL(currentIndexChanged(int)), this, SLOT(notifyEditingFinished()));
     connect(m_rotationCenterButtons, SIGNAL(idPressed(int)), this, SLOT(notifyEditingFinished()));
     connect(aspectButton, SIGNAL(keepAspectRatioChanged(bool)), this, SLOT(notifyEditingFinished()));
+    connect(chkConstrainMovement, SIGNAL(clicked(bool)), this, SLOT(notifyEditingFinished()));
 
     connect(lockUnlockPointsButton, SIGNAL(clicked()), this, SLOT(notifyEditingFinished()));
     connect(resetPointsButton, SIGNAL(clicked()), this, SLOT(notifyEditingFinished()));
@@ -689,6 +691,7 @@ void KisToolTransformConfigWidget::updateConfig(const ToolTransformArgs &config)
         aZBox->setAngle(normalizeAngleDegrees(kisRadiansToDegrees(config.aZ())));
         cameraHeightBox->setValue(config.cameraPos().z());
         aspectButton->setKeepAspectRatio(config.keepAspectRatio());
+        chkConstrainMovement->setChecked(config.constrainMovement());
         cmbFilter->setCurrent(config.filterId());
 
         QPointF pt = m_transaction->currentConfig()->rotationCenterOffset();
@@ -1270,6 +1273,20 @@ void KisToolTransformConfigWidget::slotSetKeepAspectRatio(bool value)
 
     blockUiSlots();
     aspectButton->setKeepAspectRatio(value);
+    unblockUiSlots();
+
+    notifyConfigChanged();
+}
+
+void KisToolTransformConfigWidget::slotSetConstrainMovement(bool value)
+{
+    if (m_uiSlotsBlocked) return;
+
+    ToolTransformArgs *config = m_transaction->currentConfig();
+    config->setConstrainMovement(value);
+
+    blockUiSlots();
+    chkConstrainMovement->setChecked(value);
     unblockUiSlots();
 
     notifyConfigChanged();

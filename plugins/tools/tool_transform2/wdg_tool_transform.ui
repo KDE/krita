@@ -1101,6 +1101,16 @@
             </item>
            </layout>
           </item>
+          <item>
+           <widget class="QCheckBox" name="chkConstrainMovement">
+            <property name="toolTip">
+             <string>Constrain Movement</string>
+            </property>
+            <property name="text">
+             <string>Constrain Movement</string>
+            </property>
+           </widget>
+          </item>
          </layout>
         </widget>
        </item>

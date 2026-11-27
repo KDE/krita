@@ -473,7 +473,7 @@ void KisFreeTransformStrategy::continuePrimaryAction(const QPointF &mousePos,
     case MOVE: {
         QPointF diff = mousePos - m_d->clickPos;
 
-        if (shiftModifierActive) {
+        if (shiftModifierActive || m_d->currentArgs.constrainMovement()) {
 
             KisTransformUtils::MatricesPack m(m_d->clickArgs);
             QTransform t = m.S * m.projectedP;
@@ -811,7 +811,7 @@ void KisFreeTransformStrategy::continuePrimaryAction(const QPointF &mousePos,
 
         QPointF newRotationCenterOffset = pt - m_d->currentArgs.originalCenter();
 
-        if (shiftModifierActive) {
+        if (shiftModifierActive || m_d->currentArgs.constrainMovement()) {
             if (qAbs(newRotationCenterOffset.x()) > qAbs(newRotationCenterOffset.y())) {
                 newRotationCenterOffset.ry() = 0;
             } else {

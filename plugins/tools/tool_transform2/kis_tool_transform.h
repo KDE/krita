@@ -303,6 +303,7 @@ private:
     KisAction* rotateNinetyCWAction {0};
     KisAction* rotateNinetyCCWAction {0};
     KisAction* keepAspectRatioAction {0};
+    KisAction* constrainMovementAction {0};
 
 
 

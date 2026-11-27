@@ -70,6 +70,7 @@ public Q_SLOTS:
     void slotSetWarpDensity(int value);
 
     void slotSetKeepAspectRatio(bool value);
+    void slotSetConstrainMovement(bool value);
 
     void slotTransformAreaVisible(bool value);
 

@@ -138,6 +138,10 @@ KisToolTransform::KisToolTransform(KoCanvasBase * canvas)
     keepAspectRatioAction->setCheckable(true);
     keepAspectRatioAction->setChecked(false);
 
+    constrainMovementAction = new KisAction(i18n("Constrain Movement"));
+    constrainMovementAction->setCheckable(true);
+    constrainMovementAction->setChecked(false);
+
     applyTransformation = new KisAction(i18n("Apply"));
     resetTransformation = new KisAction(i18n("Reset"));
 
@@ -185,6 +189,7 @@ KisToolTransform::~KisToolTransform()
     delete rotateNinetyCWAction;
     delete rotateNinetyCCWAction;
     delete keepAspectRatioAction;
+    delete constrainMovementAction;
 }
 
 void KisToolTransform::outlineChanged()
@@ -446,6 +451,8 @@ QMenu* KisToolTransform::popupActionsMenu()
             m_contextMenu->addSeparator();
             keepAspectRatioAction->setChecked(m_currentArgs.keepAspectRatio());
             m_contextMenu->addAction(keepAspectRatioAction);
+            constrainMovementAction->setChecked(m_currentArgs.constrainMovement());
+            m_contextMenu->addAction(constrainMovementAction);
         }
 
         m_contextMenu->addSeparator();
@@ -1264,6 +1271,7 @@ QWidget* KisToolTransform::createOptionWidget()
     connect(rotateNinetyCCWAction, SIGNAL(triggered(bool)), m_optionsWidget, SLOT(slotRotateCCW()));
 
     connect(keepAspectRatioAction, SIGNAL(triggered(bool)), m_optionsWidget, SLOT(slotSetKeepAspectRatio(bool)));
+    connect(constrainMovementAction, SIGNAL(triggered(bool)), m_optionsWidget, SLOT(slotSetConstrainMovement(bool)));
 
 
     connect(warpAction, SIGNAL(triggered(bool)), this, SLOT(slotUpdateToWarpType()));

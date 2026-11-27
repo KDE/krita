@@ -70,6 +70,7 @@ void ToolTransformArgs::init(const ToolTransformArgs& args)
     m_alpha = args.alpha();
     m_defaultPoints = args.defaultPoints();
     m_keepAspectRatio = args.keepAspectRatio();
+    m_constrainMovement = args.constrainMovement();
     m_filter = args.m_filter;
     m_flattenedPerspectiveTransform = args.m_flattenedPerspectiveTransform;
     m_editTransformPoints = args.m_editTransformPoints;
@@ -155,6 +156,7 @@ bool ToolTransformArgs::operator==(const ToolTransformArgs& other) const
         m_shearY == other.m_shearY &&
         m_boundsRotation == other.m_boundsRotation &&
         m_keepAspectRatio == other.m_keepAspectRatio &&
+        m_constrainMovement == other.m_constrainMovement &&
         m_flattenedPerspectiveTransform == other.m_flattenedPerspectiveTransform &&
         m_editTransformPoints == other.m_editTransformPoints &&
         (m_liquifyProperties == other.m_liquifyProperties ||
@@ -402,6 +404,7 @@ void ToolTransformArgs::toXML(QDomElement *e) const
         KisDomUtils::saveValue(&freeEl, "boundsRotation", m_boundsRotation);
 
         KisDomUtils::saveValue(&freeEl, "keepAspectRatio", m_keepAspectRatio);
+        KisDomUtils::saveValue(&freeEl, "constrainMovement", m_constrainMovement);
         KisDomUtils::saveValue(&freeEl, "flattenedPerspectiveTransform", m_flattenedPerspectiveTransform);
 
         KisDomUtils::saveValue(&freeEl, "filterId", m_filter->id());
@@ -487,6 +490,11 @@ ToolTransformArgs ToolTransformArgs::fromXML(const QDomElement &e)
         // so it might be not present in older transform masks
         if (!KisDomUtils::loadValue(freeEl, "transformAroundRotationCenter", &args.m_scaleAroundRotationCenter)) {
             args.m_scaleAroundRotationCenter = false;
+        }
+
+        // constrainMovement is a new parameter introduced in Krita 6.1
+        if (!KisDomUtils::loadValue(freeEl, "constrainMovement", &args.m_constrainMovement)) {
+            args.m_constrainMovement = false;
         }
 
         // bounds rotation is currently not supported by transform masks, so it should be null for them

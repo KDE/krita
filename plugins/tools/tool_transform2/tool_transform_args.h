@@ -201,6 +201,9 @@ public:
     inline bool keepAspectRatio() const {
         return m_keepAspectRatio;
     }
+    inline bool constrainMovement() const {
+        return m_constrainMovement;
+    }
     inline double shearX() const {
         return m_shearX;
     }
@@ -242,6 +245,9 @@ public:
     }
     inline void setKeepAspectRatio(bool value) {
         m_keepAspectRatio = value;
+    }
+    inline void setConstrainMovement(bool value) {
+        m_constrainMovement = value;
     }
     inline void setShearX(double shearX) {
         m_shearX = shearX;
@@ -363,6 +369,7 @@ private:
     double m_shearY {0.0};
     double m_boundsRotation {0.0};
     bool m_keepAspectRatio {false};
+    bool m_constrainMovement {false};
 
     // perspective transform related
     QTransform m_flattenedPerspectiveTransform;

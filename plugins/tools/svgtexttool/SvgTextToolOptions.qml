@@ -17,7 +17,6 @@ Control {
 
     onManagerChanged: {
         if (typeof manager == "undefined") return;
-        textType.updateTextTypes();
         updatePresetName();
 
         btnTypeSettingMode.checked = manager.typeSettingMode;
@@ -29,9 +28,6 @@ Control {
         target: manager;
         function onTextPropertiesOpenChanged() {
             updateTextProperties();
-        }
-        function onTextTypeChanged() {
-            textType.updateTextTypes();
         }
         function onTypeSettingModeChanged() {
             btnTypeSettingMode.checked = manager.typeSettingMode;
@@ -57,6 +53,7 @@ Control {
 
     Kis.ThemedControl {
         id: themedControl;
+        readonly property bool useWhiteIcons: palette.buttonText.hslLightness > 0.5;
     }
     palette: themedControl.palette;
     contentItem: ColumnLayout {
@@ -244,21 +241,6 @@ Control {
             id: textType;
 
             exclusive: true;
-            function updateTextTypes() {
-                btnPreFormatted.checked = (manager.textType === btnPreFormatted.type);
-                btnInlineWrapped.checked = (manager.textType === btnInlineWrapped.type);
-                btnPrepositioned.checked = (manager.textType === btnPrepositioned.type);
-
-                if (manager.textType < 0) {
-                    btnPreFormatted.enabled = false;
-                    btnInlineWrapped.enabled = false;
-                    btnPrepositioned.enabled = false;
-                } else {
-                    btnPreFormatted.enabled = true;
-                    btnInlineWrapped.enabled = true;
-                    btnPrepositioned.enabled = true;
-                }
-            }
         }
 
         Button {
@@ -266,9 +248,17 @@ Control {
             property int type: SvgTextToolOptionsManager.PreformattedText;
             text: i18nc("@label:button", "Preformatted");
             Layout.fillWidth: true;
+            icon.source: themedControl.useWhiteIcons
+                                            ? "qrc:///light_text-preformatted.svg"
+                                            : "qrc:///dark_text-preformatted.svg";
+            icon.color: enabled ? "transparent": palette.buttonText;
+            icon.width: 16;
+            icon.height: 16;
             ButtonGroup.group: textType;
+            checked: manager.textType == type;
             onClicked: manager.textType = type;
             hoverEnabled: true;
+            enabled: manager ? manager.textType >= 0 : false;
             Kis.ToolTipBase {
                 parent: btnPreFormatted;
                 text: i18nc("@info:tooltip", "The text will not wrap and preserves spaces and new lines. A line break is inserted so the lines from wrapping or positioning remain separated.");
@@ -284,9 +274,17 @@ Control {
             text: i18nc("@label:button", "Inline Wrapped");
             property int type: SvgTextToolOptionsManager.InlineWrap;
             Layout.fillWidth: true;
+            icon.source: themedControl.useWhiteIcons
+                                            ? "qrc:///light_text-inline-wrapped.svg"
+                                            : "qrc:///dark_text-inline-wrapped.svg";
+            icon.color: enabled ? "transparent": palette.buttonText;
+            icon.width: 16;
+            icon.height: 16;
             ButtonGroup.group: textType;
+            checked: manager.textType == type;
             onClicked: manager.textType = type;
             hoverEnabled: true;
+            enabled: manager ? manager.textType >= 0 : false;
             Kis.ToolTipBase {
                 parent: btnInlineWrapped;
                 text: i18nc("@info:tooltip", "Text wraps inside a fixed length, spaces and new lines are preserved. New lines are not removed.");
@@ -299,9 +297,17 @@ Control {
             text: i18nc("@label:button", "Pre-positioned");
             property int type: SvgTextToolOptionsManager.PrePositionedText;
             Layout.fillWidth: true;
+            icon.source: themedControl.useWhiteIcons
+                                            ? "qrc:///light_text-pre-positioned.svg"
+                                            : "qrc:///dark_text-pre-positioned.svg";
+            icon.color: enabled ? "transparent": palette.buttonText;
+            icon.width: 16;
+            icon.height: 16;
             ButtonGroup.group: textType;
+            checked: manager.textType == type;
             onClicked: manager.textType = type;
             hoverEnabled: true;
+            enabled: manager ? manager.textType >= 0 : false;
             Kis.ToolTipBase {
                 parent: btnPrepositioned;
                 text: i18nc("@info:tooltip", "Text uses SVG 1.1 character transforms to position each line. Spaces and new lines are collapsed. This is for backward compatibility with SVG 1.1.");

@@ -177,7 +177,7 @@ void OverviewDockerPage::setCanvas(KoCanvasBase * canvas)
         m_grayscaleButton->setToolTip(
             i18nc("Show the overview docker preview in shades of gray", "Grayscale preview")
         );
-        m_grayscaleButton->setIcon(KisIconUtils::loadIcon("saturation-decrease"));
+        m_grayscaleButton->setIcon(KisIconUtils::loadIcon("saturation-disable"));
         m_grayscaleButton->setAutoRaise(true);
         connect(m_grayscaleButton, SIGNAL(toggled(bool)), SLOT(setGrayscale(bool)));
 

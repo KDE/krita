@@ -798,5 +798,7 @@
         <file>light_group-layer-16.svg</file>
         <file>dark_time-menu.svg</file>
         <file>light_time-menu.svg</file>
+        <file>dark_saturation-disable.svg</file>
+        <file>light_saturation-disable.svg</file>
     </qresource>
 </RCC>

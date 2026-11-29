@@ -83,7 +83,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:07+0000\n"
-"PO-Revision-Date: 2026-11-24 08:11+0200\n"
+"PO-Revision-Date: 2026-11-28 15:10+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -34050,6 +34050,7 @@ msgstr ""
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
 msgstr ""
+"Скрывать курсор стилуса (обходное решение для устройств Wacom и XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:228
@@ -45941,11 +45942,10 @@ msgid "Pin navigation controls"
 msgstr "Закрепить элементы управления навигацией"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "Градации серого RGB"
+msgstr "Предварительный просмотр в оттенках серого"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57

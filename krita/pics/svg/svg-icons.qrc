@@ -796,5 +796,7 @@
         <file>dark_scripter.svg</file>
         <file>dark_group-layer-16.svg</file>
         <file>light_group-layer-16.svg</file>
+        <file>dark_time-menu.svg</file>
+        <file>light_time-menu.svg</file>
     </qresource>
 </RCC>

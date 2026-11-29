@@ -58,8 +58,9 @@ public:
     QToolButton *btnPasteKeyframe;
 
     QToolButton *btnOnionSkinsMenu;
+    QToolButton *btnAutoKeyMenu;
     QToolButton *btnAudioMenu;
-    QToolButton *btnSettingsMenu;
+    QToolButton *btnTimingMenu;
 
     QString strImportAudio;
     QAction *importAudioAction;
@@ -74,7 +75,7 @@ public:
 
     QToolButton *btnDropFrames;
 
-    QToolButton *btnAutoKey;
+    QAction *autoKey;
     QAction *autoKeyBlank;
     QAction *autoKeyDuplicate;
 
@@ -125,6 +126,8 @@ private:
 
     struct Private;
     const QScopedPointer<Private> m_d;
+
+    KisAction *autoKey;
 };
 
 

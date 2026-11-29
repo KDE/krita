@@ -145,10 +145,56 @@ KisAnimTimelineDockerTitlebar::KisAnimTimelineDockerTitlebar(QWidget* parent) :
         // Onion skins menu.
         btnOnionSkinsMenu = new QToolButton(this);
         btnOnionSkinsMenu->setIcon(KisIconUtils::loadIcon("onion_skin_options"));
-        btnOnionSkinsMenu->setToolTip(i18n("Onion skins menu"));
+        btnOnionSkinsMenu->setToolTip(i18n("Show Onion skins docker"));
         btnOnionSkinsMenu->setIconSize(QSize(22, 22));
         btnOnionSkinsMenu->setAutoRaise(true);
         layout->addWidget(btnOnionSkinsMenu);
+
+        {   // Auto key menu..
+            autoKey = new QAction(i18n("AutoKey"), this);
+            autoKey->setCheckable(true);
+
+            autoKeyBlank = new QAction(i18n("AutoKey Blank"), this);
+            autoKeyBlank->setCheckable(true);
+            autoKeyDuplicate = new QAction(i18n("AutoKey Duplicate"), this);
+            autoKeyDuplicate->setCheckable(true);
+
+            QActionGroup *autoKeyModes = new QActionGroup(this);
+            autoKeyModes->addAction(autoKeyBlank);
+            autoKeyModes->addAction(autoKeyDuplicate);
+            autoKeyModes->setExclusive(true);
+
+            connect(autoKeyModes, &QActionGroup::triggered, this, [this](QAction* modeAction){
+                if (!modeAction) return;
+                {
+                    KisImageConfig  imageCfg(false);
+                    if (modeAction == autoKeyBlank) {
+                        imageCfg.setAutoKeyModeDuplicate(false);
+                    } else if (modeAction == autoKeyDuplicate) {
+                        imageCfg.setAutoKeyModeDuplicate(true);
+                    }
+                }
+                KisImageConfigNotifier::instance()->notifyAutoKeyFrameConfigurationChanged();
+            });
+
+            QMenu *autoKeyModeMenu = new QMenu(this);
+
+            autoKeyModeMenu->addAction(autoKey);
+            
+            autoKeyModeMenu->addSeparator();
+
+            autoKeyModeMenu->addActions(autoKeyModes->actions());
+
+            btnAutoKeyMenu = new QToolButton(this);
+            btnAutoKeyMenu->setToolTip(i18n("auto key menu"));
+            btnAutoKeyMenu->setIconSize(QSize(22, 22));
+            btnAutoKeyMenu->setAutoRaise(true);
+
+            btnAutoKeyMenu->setPopupMode(QToolButton::InstantPopup);
+            btnAutoKeyMenu->setMenu(autoKeyModeMenu);
+
+            layout->addWidget(btnAutoKeyMenu);
+        }
 
         {   // Audio menu..
             QMenu *audioMenu = new QMenu(this);
@@ -195,83 +241,48 @@ KisAnimTimelineDockerTitlebar::KisAnimTimelineDockerTitlebar(QWidget* parent) :
             layout->addWidget(btnAudioMenu);
         }
 
-        {   // Settings menu..
-            btnSettingsMenu = new QToolButton(this);
-            btnSettingsMenu->setIcon(KisIconUtils::loadIcon("view-choose-22"));
-            btnSettingsMenu->setToolTip(i18n("Animation settings menu"));
-            btnSettingsMenu->setIconSize(QSize(22, 22));
-            btnSettingsMenu->setAutoRaise(true);
+        {   // Timing menu..
+            btnTimingMenu = new QToolButton(this);
+            btnTimingMenu->setIcon(KisIconUtils::loadIcon("time-menu"));
+            btnTimingMenu->setToolTip(i18n("duration and timing menu"));
+            btnTimingMenu->setIconSize(QSize(22, 22));
+            btnTimingMenu->setAutoRaise(true);
 
-            QWidget *settingsMenuWidget = new QWidget(this);
-            QHBoxLayout *settingsMenuLayout = new QHBoxLayout(settingsMenuWidget);
+            QWidget *timingMenuWidget = new QWidget(this);
+            QHBoxLayout *timingMenuLayout = new QHBoxLayout(timingMenuWidget);
 
-            QWidget *fields = new QWidget(settingsMenuWidget);
+            QWidget *fields = new QWidget(timingMenuWidget);
             QFormLayout *fieldsLayout = new QFormLayout(fields);
 
-            sbStartFrame = new KisIntParseSpinBox(settingsMenuWidget);
+            sbStartFrame = new KisIntParseSpinBox(timingMenuWidget);
             sbStartFrame->setMaximum(10000);
             fieldsLayout->addRow(i18n("Clip Start: "), sbStartFrame);
 
-            sbEndFrame = new KisIntParseSpinBox(settingsMenuWidget);
+            sbEndFrame = new KisIntParseSpinBox(timingMenuWidget);
             sbEndFrame->setMaximum(10000);
             fieldsLayout->addRow(i18n("Clip End: "), sbEndFrame);
 
-            sbFrameRate = new KisIntParseSpinBox(settingsMenuWidget);
+            sbFrameRate = new KisIntParseSpinBox(timingMenuWidget);
             sbFrameRate->setMinimum(0);
             sbFrameRate->setMaximum(120);
             fieldsLayout->addRow(i18n("Frame Rate: "), sbFrameRate);
 
-            QWidget *buttons = new QWidget(settingsMenuWidget);
+            QWidget *buttons = new QWidget(timingMenuWidget);
             QVBoxLayout *buttonsLayout = new QVBoxLayout(buttons);
             buttonsLayout->setAlignment(Qt::AlignTop);
 
-            {   // AutoKey..
-                // AutoKey Actions & Action Group..
-                autoKeyBlank = new QAction(i18n("AutoKey Blank"), this);
-                autoKeyBlank->setCheckable(true);
-                autoKeyDuplicate = new QAction(i18n("AutoKey Duplicate"), this);
-                autoKeyDuplicate->setCheckable(true);
-                QActionGroup *autoKeyModes = new QActionGroup(this);
-                autoKeyModes->addAction(autoKeyBlank);
-                autoKeyModes->addAction(autoKeyDuplicate);
-                autoKeyModes->setExclusive(true);
+            timingMenuLayout->addWidget(fields);
+            timingMenuLayout->addWidget(buttons);
 
-                connect(autoKeyModes, &QActionGroup::triggered, this, [this](QAction* modeAction){
-                    if (!modeAction) return;
-                    {
-                        KisImageConfig  imageCfg(false);
-                        if (modeAction == autoKeyBlank) {
-                            imageCfg.setAutoKeyModeDuplicate(false);
-                        } else if (modeAction == autoKeyDuplicate) {
-                            imageCfg.setAutoKeyModeDuplicate(true);
-                        }
-                    }
-                    KisImageConfigNotifier::instance()->notifyAutoKeyFrameConfigurationChanged();
-                });
-
-                // AutoKey Mode Menu..
-                QMenu *autoKeyModeMenu = new QMenu(settingsMenuWidget);
-                autoKeyModeMenu->addActions(autoKeyModes->actions());
-
-                // AutoKey Button..
-                btnAutoKey = new QToolButton(settingsMenuWidget);
-                btnAutoKey->setMenu(autoKeyModeMenu);
-                btnAutoKey->setPopupMode(QToolButton::MenuButtonPopup);
-                buttonsLayout->addWidget(btnAutoKey);
-            }
-
-            settingsMenuLayout->addWidget(fields);
-            settingsMenuLayout->addWidget(buttons);
-
-            layout->addWidget(btnSettingsMenu);
+            layout->addWidget(btnTimingMenu);
 
             QMenu *settingsPopMenu = new QMenu(this);
             QWidgetAction *settingsMenuAction = new QWidgetAction(this);
-            settingsMenuAction->setDefaultWidget(settingsMenuWidget);
+            settingsMenuAction->setDefaultWidget(timingMenuWidget);
             settingsPopMenu->addAction(settingsMenuAction);
 
-            btnSettingsMenu->setPopupMode(QToolButton::InstantPopup);
-            btnSettingsMenu->setMenu(settingsPopMenu);
+            btnTimingMenu->setPopupMode(QToolButton::InstantPopup);
+            btnTimingMenu->setMenu(settingsPopMenu);
         }
 
         widgetAreaLayout->addWidget(widget);
@@ -673,7 +684,7 @@ void KisAnimTimelineDocker::setUpFrameOptionButton(const KisAction *action,const
     button->setIcon(KisIconUtils::loadIcon(iconName));
     button->setIconSize(QSize(22, 22));
     button->setToolTip(action->toolTip());
-    QObject::connect(button, SIGNAL(released()), action, SLOT(trigger()));
+    connect(button, SIGNAL(released()), action, SLOT(trigger()));
 }
 
 void KisAnimTimelineDocker::setViewManager(KisViewManager *view)
@@ -713,17 +724,27 @@ void KisAnimTimelineDocker::setViewManager(KisViewManager *view)
 
     {
         action = actionManager->createAction("auto_key");
-        m_d->titlebar->btnAutoKey->setDefaultAction(action);
-        m_d->titlebar->btnAutoKey->setIconSize(QSize(22, 22));
         connect(action, SIGNAL(triggered(bool)), SLOT(setAutoKey(bool)));
+        autoKey = action;
+
+        connect(m_d->titlebar->autoKey, SIGNAL(triggered(bool)), action, SLOT(setChecked(bool)));
+        connect(m_d->titlebar->autoKey, SIGNAL(triggered(bool)), this, SLOT(setAutoKey(bool)));
 
         KisImageConfig config(true);
+        QIcon autoKeyIcon = config.autoKeyEnabled() ? KisIconUtils::loadIcon("auto-key-on") : KisIconUtils::loadIcon("auto-key-off");
+
         action->setChecked(config.autoKeyEnabled());
-        action->setIcon(config.autoKeyEnabled() ? KisIconUtils::loadIcon("auto-key-on") : KisIconUtils::loadIcon("auto-key-off"));
+        action->setIcon(autoKeyIcon);
+
+        m_d->titlebar->autoKey->setChecked(config.autoKeyEnabled());
+        m_d->titlebar->btnAutoKeyMenu->setIcon(autoKeyIcon);
 
         const bool autoKeyModeDuplicate = config.autoKeyModeDuplicate();
         m_d->titlebar->autoKeyBlank->setChecked(!autoKeyModeDuplicate);
         m_d->titlebar->autoKeyDuplicate->setChecked(autoKeyModeDuplicate);
+
+        m_d->titlebar->autoKeyBlank->setEnabled(config.autoKeyEnabled());
+        m_d->titlebar->autoKeyDuplicate->setEnabled(config.autoKeyEnabled());
     }
 
     {
@@ -777,14 +798,17 @@ void KisAnimTimelineDocker::togglePlayback()
 
 void KisAnimTimelineDocker::setAutoKey(bool value)
 {
-    {
-        KisImageConfig cfg(false);
-        if (value != cfg.autoKeyEnabled()) {
-            cfg.setAutoKeyEnabled(value);
-            const QIcon icon = cfg.autoKeyEnabled() ? KisIconUtils::loadIcon("auto-key-on") : KisIconUtils::loadIcon("auto-key-off");
-            QAction* action = m_d->titlebar->btnAutoKey->defaultAction();
-            action->setIcon(icon);
-        }
+    KisImageConfig cfg(false);
+
+    if (value != cfg.autoKeyEnabled()) {
+        cfg.setAutoKeyEnabled(value);
+        const QIcon icon = cfg.autoKeyEnabled() ? KisIconUtils::loadIcon("auto-key-on") : KisIconUtils::loadIcon("auto-key-off");
+        m_d->titlebar->btnAutoKeyMenu->setIcon(icon);
+        m_d->titlebar->autoKey->setChecked(value);
+        autoKey->setIcon(icon);
+
+        m_d->titlebar->autoKeyBlank->setEnabled(value);
+        m_d->titlebar->autoKeyDuplicate->setEnabled(value);
     }
     KisImageConfigNotifier::instance()->notifyAutoKeyFrameConfigurationChanged();
 }

@@ -148,7 +148,20 @@ bool KisToolProxy::forwardEvent(ActionState state, KisTool::ToolAction action, Q
     else if (touchEvent) {
         QPointF docPoint = widgetToDocument(touchEvent->touchPoints().at(0).pos());
         touchEvent->accept();
-        this->touchEvent(touchEvent, docPoint);
+        // The shortcut matcher always just emits update events, so we have to
+        // explicitly translate the action state to the intended touch behavior.
+        switch (state) {
+        case ActionState::BEGIN:
+            touchBeginEvent(touchEvent, docPoint);
+            break;
+        case ActionState::END:
+            touchEndEvent(touchEvent, docPoint);
+            break;
+        default:
+            KIS_SAFE_ASSERT_RECOVER_NOOP(state == ActionState::CONTINUE);
+            touchUpdateEvent(touchEvent, docPoint);
+            break;
+        }
         forwardToTool(state, action, touchEvent, docPoint);
         retval = touchEvent->isAccepted();
     }

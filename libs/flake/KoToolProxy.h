@@ -145,7 +145,10 @@ public:
     /// Set the new active tool.
     virtual void setActiveTool(KoToolBase *tool);
 
-    void touchEvent(QTouchEvent* event, const QPointF& point);
+    // These only handle touch events with single points.
+    void touchBeginEvent(QTouchEvent *event, const QPointF &point);
+    void touchUpdateEvent(QTouchEvent *event, const QPointF &point);
+    void touchEndEvent(QTouchEvent *event, const QPointF &point);
 
     KoPointerEvent* lastDeliveredPointerEvent() const;
 

@@ -414,29 +414,34 @@ void KoToolProxy::setActiveTool(KoToolBase *tool)
     }
 }
 
-void KoToolProxy::touchEvent(QTouchEvent* event, const QPointF& point)
+void KoToolProxy::touchBeginEvent(QTouchEvent* event, const QPointF& point)
 {
-    // only one "touchpoint" events should be here
-    KoPointerEvent ev(event, point);
-
-    if (!d->activeTool) return;
-
-    switch (event->touchPointStates())
-    {
-    case Qt::TouchPointPressed:
+    if (d->activeTool) {
+        KoPointerEvent ev(event, point);
         countMultiClick(&ev, QEvent::TouchBegin);
-        break;
-    case Qt::TouchPointMoved:
-        d->activeTool->mouseMoveEvent(&ev);
-        break;
-    case Qt::TouchPointReleased:
-        d->activeTool->mouseReleaseEvent(&ev);
-        break;
-    default: // don't care
-        ;
+        d->lastPointerEvent = ev.deepCopyEvent();
     }
+}
 
-    d->lastPointerEvent = ev.deepCopyEvent();
+void KoToolProxy::touchUpdateEvent(QTouchEvent* event, const QPointF& point)
+{
+    if (d->activeTool) {
+        KoPointerEvent ev(event, point);
+        // Only makes sense as a mouse move event if we actually have movement.
+        if (event->touchPointStates() == Qt::TouchPointMoved) {
+            d->activeTool->mouseMoveEvent(&ev);
+        }
+        d->lastPointerEvent = ev.deepCopyEvent();
+    }
+}
+
+void KoToolProxy::touchEndEvent(QTouchEvent* event, const QPointF& point)
+{
+    if (d->activeTool) {
+        KoPointerEvent ev(event, point);
+        d->activeTool->mouseReleaseEvent(&ev);
+        d->lastPointerEvent = ev.deepCopyEvent();
+    }
 }
 
 KoPointerEvent *KoToolProxy::lastDeliveredPointerEvent() const

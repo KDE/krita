@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:07+0000\n"
-"PO-Revision-Date: 2026-11-25 13:57+0100\n"
+"PO-Revision-Date: 2026-11-29 08:24+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -35416,7 +35416,7 @@ msgstr "ავტორი: %1"
 #, kde-format
 msgctxt "Splash screen option showing Kiki"
 msgid "Mascot"
-msgstr ""
+msgstr "მასკოტი"
 
 #: libs/ui/kis_splash_screen.cpp:197
 #, kde-format
@@ -44566,11 +44566,10 @@ msgid "Pin navigation controls"
 msgstr "ნავიგაციის კონტროლის ელემენტების მიმაგრება"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "RGB ნაცრისფრის დონეები"
+msgstr "ნაცრისფრის გადახედვა"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57

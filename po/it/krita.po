@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-21 20:21+0100\n"
+"PO-Revision-Date: 2026-11-29 00:14+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -33267,6 +33267,8 @@ msgstr ""
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
 msgstr ""
+"Nascondi il cursore dello stilo (soluzione temporanea per i dispositivi "
+"Wacom e XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221
@@ -63489,10 +63491,8 @@ msgid "Export not Possible"
 msgstr "Esportazione non possibile"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Nessun fotogramma da esportare."
+msgstr "Nessuna pagina da esportare."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."

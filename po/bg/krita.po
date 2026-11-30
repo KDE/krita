@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-28 09:44+0100\n"
+"PO-Revision-Date: 2026-11-29 12:11+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -12413,7 +12413,7 @@ msgstr "Преобразуване в &слой на файл..."
 msgctxt "action"
 msgid "Saves out the layers into a new image and then references that image."
 msgstr ""
-"Записване на слоевете в ново изображение и последващо referencing на това "
+"Запазване на слоевете в ново изображение и последващо referencing на това "
 "изображение."
 
 #. i18n: context: iconText @ Action (convert_to_file_layer), Actions (Layers), ActionCollection (Krita)
@@ -34618,7 +34618,7 @@ msgstr "Преобразуване на група в анимационен с�
 #: libs/ui/kis_layer_manager.cc:556
 #, kde-format
 msgid "Save layers to..."
-msgstr "Записване на слоевете в..."
+msgstr "Запазване на слоевете в..."
 
 #: libs/ui/kis_layer_manager.cc:557
 #, kde-format
@@ -36647,7 +36647,7 @@ msgstr "Палитра на GIMP (GPL)"
 #: libs/ui/KisPaletteEditor.cpp:107
 #, kde-format
 msgid "Save Palette in the Current Document"
-msgstr "Записване на палитрата в текущия документ"
+msgstr "Запазване на палитрата в текущия документ"
 
 #: libs/ui/KisPaletteEditor.cpp:141
 #, kde-format
@@ -41907,7 +41907,7 @@ msgstr "Запазване/Зареждане"
 #: libs/widgetutils/xmlgui/kshortcutschemeseditor.cpp:74
 #, kde-format
 msgid "Save Custom Shortcuts"
-msgstr "Запис на персонализирани клавишни комбинации"
+msgstr "Запазване на персонализирани клавишни комбинации"
 
 #: libs/widgetutils/xmlgui/kshortcutschemeseditor.cpp:76
 #, kde-format
@@ -44564,7 +44564,7 @@ msgstr "Изчистване на лога"
 #: plugins/dockers/logdocker/WdgLogDocker.ui:75
 #, kde-format
 msgid "Save the log"
-msgstr "Записване на дневник"
+msgstr "Запазване на дневник"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, bnSettings)
 #: plugins/dockers/logdocker/WdgLogDocker.ui:101
@@ -46169,7 +46169,7 @@ msgstr "Започване на записа"
 #: plugins/dockers/tasksetdocker/wdgtasksetdocker.ui:53
 #, kde-format
 msgid "Save the taskset"
-msgstr "Записване на комплекта задачи"
+msgstr "Запазване на комплекта задачи"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, clearButton)
 #: plugins/dockers/tasksetdocker/wdgtasksetdocker.ui:66
@@ -48742,7 +48742,7 @@ msgstr "Копиране в клипборда"
 #: plugins/extensions/buginfo/dlg_buginfo.cpp:76
 #, kde-format
 msgid "Save to file"
-msgstr "Запис във файл"
+msgstr "Запазване във файл"
 
 #: plugins/extensions/buginfo/dlg_buginfo.cpp:87
 #, kde-format
@@ -51455,7 +51455,7 @@ msgstr ""
 #: plugins/extensions/resourcemanager/WdgDlgResourceManager.ui:119
 #, kde-format
 msgid "Save Tags to Folder"
-msgstr "Записване на етикетите в папка"
+msgstr "Запазване на етикетите в папка"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/extensions/resourcemanager/WdgDlgResourceManager.ui:212
@@ -54743,7 +54743,7 @@ msgstr "Очакван изход от скрипта: цвят; получен 
 #: plugins/generators/seexpr/kis_wdg_seexpr_presets_save.cpp:69
 #, kde-format
 msgid "Save New SeExpr Preset"
-msgstr "Записване на нов SeExpr пресет"
+msgstr "Запазване на нов SeExpr пресет"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgSeExprSavePreset)
 #: plugins/generators/seexpr/kis_wdg_seexpr_presets_save.cpp:82
@@ -56015,7 +56015,7 @@ msgstr ""
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:40
 #, kde-format
 msgid "Save as:"
-msgstr "Записване като:"
+msgstr "Запазване като:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, flattenLayers)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:46
@@ -57567,7 +57567,7 @@ msgstr ""
 #: plugins/impex/png/kis_wdg_options_png.ui:115
 #, kde-format
 msgid "Save as indexed PNG, if possible"
-msgstr "Запис като индексиран PNG, ако е възможно"
+msgstr "Запазване като индексиран PNG, ако е възможно"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, interlacing)
 #: plugins/impex/png/kis_wdg_options_png.ui:125
@@ -57606,7 +57606,7 @@ msgstr "Малък размер на файла"
 #: plugins/impex/png/kis_wdg_options_png.ui:153
 #, kde-format
 msgid "Save as HDR image (Rec. 2020 PQ)"
-msgstr "Запис като HDR изображение (Rec. 2020 PQ)"
+msgstr "Запазване като HDR изображение (Rec. 2020 PQ)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: plugins/impex/png/kis_wdg_options_png.ui:167
@@ -59023,7 +59023,7 @@ msgstr "Псевдослучайно дизериране"
 #: plugins/impex/webp/kis_wdg_options_webp.ui:37
 #, kde-format
 msgid "Save as animated WebP"
-msgstr "Запис като анимация WebP"
+msgstr "Запазване като анимация WebP"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreset)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:50
@@ -65164,7 +65164,7 @@ msgstr "Изпълнение Ctrl+R"
 #: plugins/python/scripter/ui_scripter/actions/saveaction/saveaction.py:42
 #: plugins/python/scripter/ui_scripter/actions/saveasaction/saveasaction.py:39
 msgid "Save Python File"
-msgstr "Записване на Python файл"
+msgstr "Запазване на Python файл"
 
 #: plugins/python/scripter/ui_scripter/actions/saveasaction/saveasaction.py:27
 msgid "Save As"
@@ -66934,7 +66934,7 @@ msgstr "Неуспешно зареждане на референтни изоб
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:234
 #, kde-format
 msgid "Save Reference Images"
-msgstr "Записване на референтни изображения"
+msgstr "Запазване на референтни изображения"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
 #, kde-format
@@ -67029,7 +67029,7 @@ msgstr "Запазване на съотношението"
 #: plugins/tools/defaulttool/referenceimagestool/WdgToolOptions.ui:46
 #, kde-format
 msgid "Save Location:"
-msgstr "Място за запис:"
+msgstr "Място за запазване:"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnDeleteSelectedImages)
 #: plugins/tools/defaulttool/referenceimagestool/WdgToolOptions.ui:77
@@ -67074,7 +67074,7 @@ msgstr "Калиграфски обект"
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:59
 #, kde-format
 msgid "Save profile as..."
-msgstr "Записване на профила като..."
+msgstr "Запазване на профила като..."
 
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:65
 #, kde-format

@@ -40,7 +40,7 @@ void KoZoomTool::mouseReleaseEvent(KoPointerEvent *event)
 
 void KoZoomTool::mouseMoveEvent(KoPointerEvent *event)
 {
-    updateCursor(event->modifiers() & Qt::ControlModifier);
+    updateCursor(event->modifiers() == Qt::ControlModifier);
 
     KoInteractionTool::mouseMoveEvent(event);
 }
@@ -48,7 +48,7 @@ void KoZoomTool::mouseMoveEvent(KoPointerEvent *event)
 void KoZoomTool::keyPressEvent(QKeyEvent *event)
 {
     event->ignore();
-    updateCursor(event->modifiers() & Qt::ControlModifier);
+    updateCursor(event->modifiers() == Qt::ControlModifier);
 
     KoInteractionTool::keyPressEvent(event);
 }
@@ -56,7 +56,7 @@ void KoZoomTool::keyPressEvent(QKeyEvent *event)
 void KoZoomTool::keyReleaseEvent(QKeyEvent *event)
 {
     event->ignore();
-    updateCursor(event->modifiers() & Qt::ControlModifier);
+    updateCursor(event->modifiers() == Qt::ControlModifier);
 
     KoInteractionTool::keyReleaseEvent(event);
 }
@@ -75,8 +75,7 @@ KoInteractionStrategy *KoZoomTool::createStrategy(KoPointerEvent *event)
 {
     KoZoomStrategy *zs = new KoZoomStrategy(this, m_controller, event->point);
     bool shouldZoomIn = m_zoomInMode;
-    if (event->button() == Qt::RightButton ||
-        event->modifiers() == Qt::ControlModifier) {
+    if (event->modifiers() == Qt::ControlModifier) {
         shouldZoomIn = !shouldZoomIn;
     }
 
@@ -104,6 +103,10 @@ void KoZoomTool::updateCursor(bool swap)
     bool setZoomInCursor = m_zoomInMode;
     if (swap) {
         setZoomInCursor = !setZoomInCursor;
+    }
+
+    if (KoZoomStrategy * strategy = dynamic_cast<KoZoomStrategy*>(currentStrategy())) {
+        setZoomInCursor = !strategy->isZoomOutMode();
     }
 
     if (setZoomInCursor) {

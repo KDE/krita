@@ -27,6 +27,8 @@ public:
      */
     KoZoomStrategy(KoZoomTool *tool, KoCanvasController *controller, const QPointF &clicked);
 
+    bool isZoomOutMode() const;
+
     void forceZoomOut();
     void forceZoomIn();
 

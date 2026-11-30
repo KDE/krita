@@ -35,7 +35,7 @@ void KoZoomStrategy::finishInteraction(Qt::KeyboardModifiers modifiers)
     const QRect pixelRect = documentToWidget.mapRect(d->selectedRect()).toRect();
 
     bool m_zoomOut = m_forceZoomOut;
-    if (modifiers & Qt::ControlModifier) {
+    if (modifiers == Qt::ControlModifier) {
         m_zoomOut = !m_zoomOut;
     }
 
@@ -62,6 +62,11 @@ void KoZoomStrategy::cancelInteraction()
 KoShapeRubberSelectStrategy::SelectionMode KoZoomStrategy::currentMode() const
 {
     return CoveringSelection;
+}
+
+bool KoZoomStrategy::isZoomOutMode() const
+{
+    return m_forceZoomOut;
 }
 
 void KoZoomStrategy::forceZoomOut()

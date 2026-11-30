@@ -653,7 +653,7 @@ void KisFreeTransformStrategy::continuePrimaryAction(const QPointF &mousePos,
         const QPointF targetMovingPointInView = staticPointInView + projNormVector * projLength;
 
         // override scale static point if it is locked
-        if ((m_d->clickArgs.transformAroundRotationCenter() ^ altModifierActive) &&
+        if ((m_d->clickArgs.scaleAroundRotationCenter() ^ altModifierActive) &&
             !qFuzzyCompare(anchorPoint.y(), movingPoint.y())) {
 
             staticPoint = anchorPoint;
@@ -706,7 +706,7 @@ void KisFreeTransformStrategy::continuePrimaryAction(const QPointF &mousePos,
         const QPointF targetMovingPointInView = staticPointInView + projNormVector * projLength;
 
         // override scale static point if it is locked
-        if ((m_d->currentArgs.transformAroundRotationCenter() ^ altModifierActive) &&
+        if ((m_d->currentArgs.scaleAroundRotationCenter() ^ altModifierActive) &&
             !qFuzzyCompare(anchorPoint.x(), movingPoint.x())) {
 
             staticPoint = anchorPoint;
@@ -755,7 +755,7 @@ void KisFreeTransformStrategy::continuePrimaryAction(const QPointF &mousePos,
         }
 
         // override scale static point if it is locked
-        if ((m_d->currentArgs.transformAroundRotationCenter() ^ altModifierActive) &&
+        if ((m_d->currentArgs.scaleAroundRotationCenter() ^ altModifierActive) &&
             !(qFuzzyCompare(anchorPoint.x(), movingPoint.x()) ||
               qFuzzyCompare(anchorPoint.y(), movingPoint.y()))) {
 

@@ -64,7 +64,7 @@ public:
     ToolTransformArgs(TransformMode mode,
                       QPointF transformedCenter,
                       QPointF originalCenter,
-                      QPointF rotationCenterOffset, bool transformAroundRotationCenter,
+                      QPointF rotationCenterOffset, bool scaleAroundRotationCenter,
                       double aX, double aY, double aZ,
                       double scaleX, double scaleY,
                       double shearX, double shearY,
@@ -177,8 +177,8 @@ public:
     inline QPointF rotationCenterOffset() const {
         return m_rotationCenterOffset;
     }
-    inline bool transformAroundRotationCenter() const {
-        return m_transformAroundRotationCenter;
+    inline bool scaleAroundRotationCenter() const {
+        return m_scaleAroundRotationCenter;
     }
     inline double aX() const {
         return m_aX;
@@ -220,7 +220,7 @@ public:
     inline void setRotationCenterOffset(QPointF rotationCenterOffset) {
         m_rotationCenterOffset = rotationCenterOffset;
     }
-    void setTransformAroundRotationCenter(bool value);
+    void setScaleAroundRotationCenter(bool value);
 
     inline void setAX(double aX) {
         m_aX = aX;
@@ -350,8 +350,8 @@ private:
     QPointF m_rotationCenterOffset; // the position of the rotation center relative to
                                     // the original top left corner of the selection
                                     // before any transformation
-    bool m_transformAroundRotationCenter {false}; // In freehand mode makes the scaling and other transformations
-                                          // be anchored to the rotation center point.
+    bool m_scaleAroundRotationCenter {false}; // In freehand mode makes the scaling ransformation
+                                              // be anchored to the rotation center point.
 
     double m_aX {0};
     double m_aY {0};

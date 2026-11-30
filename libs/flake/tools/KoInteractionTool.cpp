@@ -73,12 +73,13 @@ void KoInteractionTool::mouseReleaseEvent(KoPointerEvent *event)
 {
     Q_D(KoInteractionTool);
     if (d->currentStrategy) {
-        d->currentStrategy->finishInteraction(event->modifiers());
-        KUndo2Command *command = d->currentStrategy->createCommand();
+        KoInteractionStrategy *strategy = d->currentStrategy;
+        d->currentStrategy = nullptr;
+        strategy->finishInteraction(event->modifiers());
+        KUndo2Command *command = strategy->createCommand();
         if (command)
             d->canvas->addCommand(command);
-        delete d->currentStrategy;
-        d->currentStrategy = 0;
+        delete strategy;
         repaintDecorations();
     } else
         event->ignore();

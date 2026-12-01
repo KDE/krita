@@ -230,6 +230,18 @@ bool KisInputManager::Private::CanvasSwitcher::eventFilter(QObject* object, QEve
         case QEvent::MouseButtonRelease:
         case QEvent::TabletPress:
         case QEvent::TabletRelease:
+#if defined Q_OS_LINUX && !KRITA_QT_HAS_ENTER_LEAVE_PATCH
+            // The focus change happens before KisInputManager sees this event.
+            // We must sync while the canvas is still unfocused or the input
+            // managers consistency check will only notice standard modifiers Shift/Ctrl/Alt/Meta
+            // and not custom ones (eg "Numpad +" for brush resize or so).
+            // This is only a workaround for Qt versions without the Enter/Leave
+            // patch; with the patch the FocusIn event arrives as expected.
+            if (QWidget *widget = qobject_cast<QWidget *>(object); widget && !widget->hasFocus()) {
+                d->fixShortcutMatcherModifiersState();
+            }
+#endif
+
             focusSwitchThreshold.forceDone();
 
             if (eatOneMouseStroke) {

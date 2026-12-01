@@ -220,7 +220,6 @@ Q_SIGNALS:
 
 public Q_SLOTS:
     void slotSelectedNodesChanged(const KisNodeList &nodes);
-    void slotRestartStrokeAfterSelectionChange();
     void requestUndoDuringStroke() override;
     void requestRedoDuringStroke() override;
     void requestStrokeEnd() override;
@@ -257,6 +256,7 @@ private:
 
     void initThumbnailImage(KisPaintDeviceSP previewDevice);
     void updateApplyResetAvailability();
+    void restartStrokeAfterNodeSelectionChange(const KisNodeList &oldRoots, ToolTransformArgs::TransformMode oldMode);
 
 private:
     ToolTransformArgs m_currentArgs;
@@ -283,9 +283,6 @@ private:
     TransformTransactionProperties m_transaction;
     KisToolChangesTracker m_changesTracker;
     KisSignalAutoConnectionsStore m_actionConnections;
-    bool m_restartStrokeAfterSelectionChangePending {false};
-    KisNodeList m_rootsBeforeSelectionChange;
-    ToolTransformArgs::TransformMode m_modeBeforeSelectionChange {ToolTransformArgs::FREE_TRANSFORM};
 
     TransformToolMode nextActivationTransformMode {FreeTransformMode};
 

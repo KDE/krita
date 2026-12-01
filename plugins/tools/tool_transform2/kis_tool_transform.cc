@@ -864,8 +864,6 @@ void KisToolTransform::activate(const QSet<KoShape*> &shapes)
 
 void KisToolTransform::deactivate()
 {
-    m_restartStrokeAfterSelectionChangePending = false;
-    m_rootsBeforeSelectionChange.clear();
     endStroke();
     m_canvas->updateCanvas();
     m_actionConnections.clear();
@@ -901,30 +899,23 @@ void KisToolTransform::slotSelectedNodesChanged(const KisNodeList &nodes)
 {
     if (!isActive() || !m_strokeId) return;
 
-    KisNodeList roots = nodes;
-    KisLayerUtils::filterMergeableNodes(roots, true);
+    KisNodeList newRoots = nodes;
+    ToolTransformArgs::TransformMode mode = m_currentArgs.mode();
+    KisLayerUtils::filterMergeableNodes(newRoots, true);
 
-    if (KritaUtils::compareListsUnordered(roots, m_transaction.rootNodes())) return;
+    if (KritaUtils::compareListsUnordered(newRoots, m_transaction.rootNodes())) return;
 
-    if (!m_restartStrokeAfterSelectionChangePending) {
-        m_rootsBeforeSelectionChange = m_transaction.rootNodes();
-        m_modeBeforeSelectionChange = m_currentArgs.mode();
-        m_restartStrokeAfterSelectionChangePending = true;
-        QMetaObject::invokeMethod(this, "slotRestartStrokeAfterSelectionChange", Qt::QueuedConnection);
-    }
+    QTimer::singleShot(0, this, [this, oldRoots = m_transaction.rootNodes(), mode] () {
+        this->restartStrokeAfterNodeSelectionChange(oldRoots, mode);
+    });
 }
 
-void KisToolTransform::slotRestartStrokeAfterSelectionChange()
+void KisToolTransform::restartStrokeAfterNodeSelectionChange(const KisNodeList &oldRoots, ToolTransformArgs::TransformMode oldMode)
 {
-    if (!m_restartStrokeAfterSelectionChangePending) return;
-
-    m_restartStrokeAfterSelectionChangePending = false;
-
     KisNodeList roots = selectedNodes();
     KisLayerUtils::filterMergeableNodes(roots, true);
 
-    const bool targetChanged = !KritaUtils::compareListsUnordered(roots, m_rootsBeforeSelectionChange);
-    m_rootsBeforeSelectionChange.clear();
+    const bool targetChanged = !KritaUtils::compareListsUnordered(roots, oldRoots);
 
     if (!isActive()) return;
 
@@ -934,15 +925,12 @@ void KisToolTransform::slotRestartStrokeAfterSelectionChange()
     }
 
     if (!roots.isEmpty()) {
-        startStroke(m_modeBeforeSelectionChange, false);
+        startStroke(oldMode, false);
     }
 }
 
 void KisToolTransform::requestStrokeCancellation()
 {
-    m_restartStrokeAfterSelectionChangePending = false;
-    m_rootsBeforeSelectionChange.clear();
-
     if (m_transaction.rootNodes().isEmpty() || m_currentArgs.isIdentity()) {
         cancelStroke();
     } else {
@@ -1327,8 +1315,6 @@ void KisToolTransform::slotUiChangedConfig(bool needsPreviewRecalculation)
 void KisToolTransform::slotApplyTransform()
 {
     KisCursorOverrideLock cursorLock(KisCursor::waitCursor());
-    m_restartStrokeAfterSelectionChangePending = false;
-    m_rootsBeforeSelectionChange.clear();
     endStroke();
 }
 

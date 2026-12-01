@@ -68,7 +68,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:07+0000\n"
+"POT-Creation-Date: 2026-12-01 00:58+0000\n"
 "PO-Revision-Date: 2020-06-05 21:40+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -22666,8 +22666,8 @@ msgstr "Suurus"
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:51
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:52
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:90
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:91
 #: plugins/tools/basictools/kis_tool_multihand.cpp:481
 #: plugins/tools/basictools/kis_tool_multihand.cpp:492
 #: plugins/tools/basictools/kis_tool_multihand.cpp:494
@@ -57961,7 +57961,7 @@ msgstr "Teistpidi:"
 #. i18n: ectx: property (title), widget (QGroupBox, moveGroup)
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
-#: plugins/tools/basictools/wdgmovetool.ui:200
+#: plugins/tools/basictools/wdgmovetool.ui:149
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
 #, kde-format
 msgid "Position"
@@ -70493,6 +70493,41 @@ msgctxt "floating message in move tool"
 msgid "Selected area has no pixels"
 msgstr ""
 
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:33
+#, kde-format
+msgid ""
+"Move the layer that you have currently selected in the layerbox with its "
+"masks. Shortcut: ctrl-click."
+msgstr ""
+"Kihikastis valitud kihi liigutamine koos maskidega. Kiirklahv: Ctrl+klõps."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35
+#, fuzzy, kde-format
+#| msgid ""
+#| "Move the first layer with visible content at the place where you click. "
+#| "This will also select that layer in the layerbox."
+msgid "Move the first layer with visible content at the place where you click."
+msgstr ""
+"Esimese nähtava sisuga kihi liigutamine kohta, kuhu klõpsad. See valib "
+"ühtlasi kihi kihikastis."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:37
+#, fuzzy, kde-format
+#| msgid ""
+#| "Move the group containing the first layer that contains visible content. "
+#| "Shortcut: ctrl-shift-click."
+msgid ""
+"Move the group containing the first layer that contains visible content. "
+"Shortcut: ctrl-click."
+msgstr ""
+"Esimest nähtava sisuga kihti sisaldava rühma liigutamine. Kiirklahv: Ctrl"
+"+Shift+klõps."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
+#, kde-format
+msgid "Selection Mode"
+msgstr "Valikurežiim"
+
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 msgctxt "(qtundo-format)"
 msgid "Multibrush Stroke"
@@ -70710,90 +70745,33 @@ msgstr "Värvi uuendamine"
 msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
-#: plugins/tools/basictools/wdgmovetool.ui:42
-#, kde-format
-msgid "Selection Mode"
-msgstr "Valikurežiim"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:48
-#, kde-format
-msgid ""
-"Move the layer that you have currently selected in the layerbox with its "
-"masks. Shortcut: ctrl-click."
-msgstr ""
-"Kihikastis valitud kihi liigutamine koos maskidega. Kiirklahv: Ctrl+klõps."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:51
-#, kde-format
-msgid "&Move current layer"
-msgstr "Aktiivse kihi liiguta&mine"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:61
-#, fuzzy, kde-format
-#| msgid ""
-#| "Move the first layer with visible content at the place where you click. "
-#| "This will also select that layer in the layerbox."
-msgid "Move the first layer with visible content at the place where you click."
-msgstr ""
-"Esimese nähtava sisuga kihi liigutamine kohta, kuhu klõpsad. See valib "
-"ühtlasi kihi kihikastis."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:64
-#, kde-format
-msgid "Mo&ve layer with content"
-msgstr "Ki&hi liigutamine koos sisuga"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:74
-#, fuzzy, kde-format
-#| msgid ""
-#| "Move the group containing the first layer that contains visible content. "
-#| "Shortcut: ctrl-shift-click."
-msgid ""
-"Move the group containing the first layer that contains visible content. "
-"Shortcut: ctrl-click."
-msgstr ""
-"Esimest nähtava sisuga kihti sisaldava rühma liigutamine. Kiirklahv: Ctrl"
-"+Shift+klõps."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:77
-#, kde-format
-msgid "Move &the whole group"
-msgstr "Ko&gu rühma liigutamine"
-
 #. i18n: ectx: property (title), widget (QGroupBox, grpMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:93
+#: plugins/tools/basictools/wdgmovetool.ui:42
 #, kde-format
 msgid "Move Shortcut"
 msgstr "Liigutamise kiirklahv"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveScale)
-#: plugins/tools/basictools/wdgmovetool.ui:105
+#: plugins/tools/basictools/wdgmovetool.ui:54
 #, kde-format
 msgid "When holding shift, move keyboard shortcuts scale up by this amount."
 msgstr ""
 "Shift-klahvi allhoidmisel skaleerib liigutamise kiirklahv selle koguse võrra."
 
 #. i18n: ectx: property (text), widget (QLabel, scaleLabel)
-#: plugins/tools/basictools/wdgmovetool.ui:127
+#: plugins/tools/basictools/wdgmovetool.ui:76
 #, kde-format
 msgid "Multiplier:"
 msgstr "Kordisti:"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:143
+#: plugins/tools/basictools/wdgmovetool.ui:92
 #, kde-format
 msgid "Number of units to move after move shortcut keypress."
 msgstr "Liigutatavate ühikute arv pärast liigutamise kiirklahvi vajutamist."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: plugins/tools/basictools/wdgmovetool.ui:165
+#: plugins/tools/basictools/wdgmovetool.ui:114
 #, fuzzy, kde-format
 #| msgid "Amount:"
 msgctxt "Amount of shortcut key movement for Move Tool"
@@ -70801,15 +70779,15 @@ msgid "Amount:"
 msgstr "Kogus:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: plugins/tools/basictools/wdgmovetool.ui:178
+#: plugins/tools/basictools/wdgmovetool.ui:127
 #, kde-format
 msgid "Unit:"
 msgstr "Ühik:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
-#: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/basictools/wdgmovetool.ui:272
+#: plugins/tools/basictools/wdgmovetool.ui:199
+#: plugins/tools/basictools/wdgmovetool.ui:221
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
 #, kde-format
@@ -70818,7 +70796,7 @@ msgstr "Rõhtne lüke"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: plugins/tools/basictools/wdgmovetool.ui:256
+#: plugins/tools/basictools/wdgmovetool.ui:205
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
 #, kde-format
 msgid "&x:"
@@ -70826,8 +70804,8 @@ msgstr "&x:"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
-#: plugins/tools/basictools/wdgmovetool.ui:288
-#: plugins/tools/basictools/wdgmovetool.ui:301
+#: plugins/tools/basictools/wdgmovetool.ui:237
+#: plugins/tools/basictools/wdgmovetool.ui:250
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
 #, kde-format
@@ -70836,7 +70814,7 @@ msgstr "Püstine lüke"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: plugins/tools/basictools/wdgmovetool.ui:304
+#: plugins/tools/basictools/wdgmovetool.ui:253
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
 #, kde-format
 msgid "&y:"
@@ -70844,8 +70822,8 @@ msgstr "&y:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowCoordinates)
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowCoordinates)
-#: plugins/tools/basictools/wdgmovetool.ui:319
-#: plugins/tools/basictools/wdgmovetool.ui:322
+#: plugins/tools/basictools/wdgmovetool.ui:268
+#: plugins/tools/basictools/wdgmovetool.ui:271
 #, kde-format
 msgid "Show coordinates on canvas"
 msgstr "Koordinaatide näitamine lõuendil"
@@ -74884,6 +74862,15 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#~ msgid "&Move current layer"
+#~ msgstr "Aktiivse kihi liiguta&mine"
+
+#~ msgid "Mo&ve layer with content"
+#~ msgstr "Ki&hi liigutamine koos sisuga"
+
+#~ msgid "Move &the whole group"
+#~ msgstr "Ko&gu rühma liigutamine"
 
 #, fuzzy
 #~| msgid "&Docker"

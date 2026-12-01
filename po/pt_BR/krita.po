@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:07+0000\n"
+"POT-Creation-Date: 2026-12-01 00:58+0000\n"
 "PO-Revision-Date: 2026-11-28 07:25-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -21229,8 +21229,8 @@ msgstr "Tamanho"
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:51
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:52
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:90
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:91
 #: plugins/tools/basictools/kis_tool_multihand.cpp:481
 #: plugins/tools/basictools/kis_tool_multihand.cpp:492
 #: plugins/tools/basictools/kis_tool_multihand.cpp:494
@@ -55038,7 +55038,7 @@ msgstr "Inverter:"
 #. i18n: ectx: property (title), widget (QGroupBox, moveGroup)
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
-#: plugins/tools/basictools/wdgmovetool.ui:200
+#: plugins/tools/basictools/wdgmovetool.ui:149
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
 #, kde-format
 msgid "Position"
@@ -67293,6 +67293,35 @@ msgctxt "floating message in move tool"
 msgid "Selected area has no pixels"
 msgstr "A área selecionada não contém pixels"
 
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:33
+#, kde-format
+msgid ""
+"Move the layer that you have currently selected in the layerbox with its "
+"masks. Shortcut: ctrl-click."
+msgstr ""
+"Move a camada atualmente selecionada na área de camadas com as suas "
+"máscaras. Atalho: ctrl-clique."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35
+#, kde-format
+msgid "Move the first layer with visible content at the place where you click."
+msgstr ""
+"Move a primeira camada com conteúdo visível para o local onde você clicar."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:37
+#, kde-format
+msgid ""
+"Move the group containing the first layer that contains visible content. "
+"Shortcut: ctrl-click."
+msgstr ""
+"Move o grupo que contém a primeira camada com conteúdo visível. Atalho: ctrl-"
+"clique."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
+#, kde-format
+msgid "Selection Mode"
+msgstr "Modo de seleção"
+
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 msgctxt "(qtundo-format)"
 msgid "Multibrush Stroke"
@@ -67524,65 +67553,14 @@ msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr ""
 "Estilo para a janela pop-up na tela para comparação de cores amostradas"
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
-#: plugins/tools/basictools/wdgmovetool.ui:42
-#, kde-format
-msgid "Selection Mode"
-msgstr "Modo de seleção"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:48
-#, kde-format
-msgid ""
-"Move the layer that you have currently selected in the layerbox with its "
-"masks. Shortcut: ctrl-click."
-msgstr ""
-"Move a camada atualmente selecionada na área de camadas com as suas "
-"máscaras. Atalho: ctrl-clique."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:51
-#, kde-format
-msgid "&Move current layer"
-msgstr "&Mover a camada atual"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:61
-#, kde-format
-msgid "Move the first layer with visible content at the place where you click."
-msgstr ""
-"Move a primeira camada com conteúdo visível para o local onde você clicar."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:64
-#, kde-format
-msgid "Mo&ve layer with content"
-msgstr "Mo&ver a camada com o conteúdo"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:74
-#, kde-format
-msgid ""
-"Move the group containing the first layer that contains visible content. "
-"Shortcut: ctrl-click."
-msgstr ""
-"Move o grupo que contém a primeira camada com conteúdo visível. Atalho: ctrl-"
-"clique."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:77
-#, kde-format
-msgid "Move &the whole group"
-msgstr "Mover o grupo inteiro"
-
 #. i18n: ectx: property (title), widget (QGroupBox, grpMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:93
+#: plugins/tools/basictools/wdgmovetool.ui:42
 #, kde-format
 msgid "Move Shortcut"
 msgstr "Mover Atalho"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveScale)
-#: plugins/tools/basictools/wdgmovetool.ui:105
+#: plugins/tools/basictools/wdgmovetool.ui:54
 #, kde-format
 msgid "When holding shift, move keyboard shortcuts scale up by this amount."
 msgstr ""
@@ -67590,34 +67568,34 @@ msgstr ""
 "por este valor."
 
 #. i18n: ectx: property (text), widget (QLabel, scaleLabel)
-#: plugins/tools/basictools/wdgmovetool.ui:127
+#: plugins/tools/basictools/wdgmovetool.ui:76
 #, kde-format
 msgid "Multiplier:"
 msgstr "Multiplicador:"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:143
+#: plugins/tools/basictools/wdgmovetool.ui:92
 #, kde-format
 msgid "Number of units to move after move shortcut keypress."
 msgstr "Número de unidades a serem movidas após pressionar a tecla de atalho."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: plugins/tools/basictools/wdgmovetool.ui:165
+#: plugins/tools/basictools/wdgmovetool.ui:114
 #, kde-format
 msgctxt "Amount of shortcut key movement for Move Tool"
 msgid "Amount:"
 msgstr "Quantidade:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: plugins/tools/basictools/wdgmovetool.ui:178
+#: plugins/tools/basictools/wdgmovetool.ui:127
 #, kde-format
 msgid "Unit:"
 msgstr "Unidade: "
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
-#: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/basictools/wdgmovetool.ui:272
+#: plugins/tools/basictools/wdgmovetool.ui:199
+#: plugins/tools/basictools/wdgmovetool.ui:221
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
 #, kde-format
@@ -67626,7 +67604,7 @@ msgstr "Translação horizontal"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: plugins/tools/basictools/wdgmovetool.ui:256
+#: plugins/tools/basictools/wdgmovetool.ui:205
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
 #, kde-format
 msgid "&x:"
@@ -67634,8 +67612,8 @@ msgstr "&x:"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
-#: plugins/tools/basictools/wdgmovetool.ui:288
-#: plugins/tools/basictools/wdgmovetool.ui:301
+#: plugins/tools/basictools/wdgmovetool.ui:237
+#: plugins/tools/basictools/wdgmovetool.ui:250
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
 #, kde-format
@@ -67644,7 +67622,7 @@ msgstr "Translação vertical"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: plugins/tools/basictools/wdgmovetool.ui:304
+#: plugins/tools/basictools/wdgmovetool.ui:253
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
 #, kde-format
 msgid "&y:"
@@ -67652,8 +67630,8 @@ msgstr "&y:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowCoordinates)
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowCoordinates)
-#: plugins/tools/basictools/wdgmovetool.ui:319
-#: plugins/tools/basictools/wdgmovetool.ui:322
+#: plugins/tools/basictools/wdgmovetool.ui:268
+#: plugins/tools/basictools/wdgmovetool.ui:271
 #, kde-format
 msgid "Show coordinates on canvas"
 msgstr "Mostrar coordenadas na tela de pintura"
@@ -71487,6 +71465,15 @@ msgstr ""
 "Alternar entre o intervalo completo e o subintervalo.\n"
 "Intervalo completo: [%1, %2]\n"
 "Subintervalo: [%3, %4]"
+
+#~ msgid "&Move current layer"
+#~ msgstr "&Mover a camada atual"
+
+#~ msgid "Mo&ve layer with content"
+#~ msgstr "Mo&ver a camada com o conteúdo"
+
+#~ msgid "Move &the whole group"
+#~ msgstr "Mover o grupo inteiro"
 
 #~ msgid "&Docker Box"
 #~ msgstr "Caixa de &painéis"

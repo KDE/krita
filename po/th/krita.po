@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:07+0000\n"
+"POT-Creation-Date: 2026-12-01 00:58+0000\n"
 "PO-Revision-Date: 2010-05-20 14:01+0700\n"
 "Last-Translator: Phuwanat Sakornsakolpat <narachai@gmail.com>\n"
 "Language-Team: Thai <thai-l10n@googlegroups.com>\n"
@@ -21145,8 +21145,8 @@ msgstr "ลิงค์"
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:51
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:52
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:90
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:91
 #: plugins/tools/basictools/kis_tool_multihand.cpp:481
 #: plugins/tools/basictools/kis_tool_multihand.cpp:492
 #: plugins/tools/basictools/kis_tool_multihand.cpp:494
@@ -53932,7 +53932,7 @@ msgstr "ลบรูปภาพ"
 #. i18n: ectx: property (title), widget (QGroupBox, moveGroup)
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
-#: plugins/tools/basictools/wdgmovetool.ui:200
+#: plugins/tools/basictools/wdgmovetool.ui:149
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
 #, fuzzy, kde-format
 msgid "Position"
@@ -65867,6 +65867,30 @@ msgctxt "floating message in move tool"
 msgid "Selected area has no pixels"
 msgstr ""
 
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:33
+#, kde-format
+msgid ""
+"Move the layer that you have currently selected in the layerbox with its "
+"masks. Shortcut: ctrl-click."
+msgstr ""
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35
+#, kde-format
+msgid "Move the first layer with visible content at the place where you click."
+msgstr ""
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:37
+#, kde-format
+msgid ""
+"Move the group containing the first layer that contains visible content. "
+"Shortcut: ctrl-click."
+msgstr ""
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
+#, fuzzy, kde-format
+msgid "Selection Mode"
+msgstr "การเลือก"
+
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 #, fuzzy
 msgctxt "(qtundo-format)"
@@ -66083,85 +66107,39 @@ msgstr "อยู่เหนือ %1 ตัวปัจจุบัน"
 msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
-#: plugins/tools/basictools/wdgmovetool.ui:42
-#, fuzzy, kde-format
-msgid "Selection Mode"
-msgstr "การเลือก"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:48
-#, kde-format
-msgid ""
-"Move the layer that you have currently selected in the layerbox with its "
-"masks. Shortcut: ctrl-click."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:51
-#, fuzzy, kde-format
-msgid "&Move current layer"
-msgstr "ลบเลเยอร์ปัจจุบัน"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:61
-#, kde-format
-msgid "Move the first layer with visible content at the place where you click."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:64
-#, fuzzy, kde-format
-msgid "Mo&ve layer with content"
-msgstr "ลบเลเยอร์แล้ว"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:74
-#, kde-format
-msgid ""
-"Move the group containing the first layer that contains visible content. "
-"Shortcut: ctrl-click."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:77
-#, fuzzy, kde-format
-msgid "Move &the whole group"
-msgstr "ลบเลเยอร์แล้ว"
-
 #. i18n: ectx: property (title), widget (QGroupBox, grpMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:93
+#: plugins/tools/basictools/wdgmovetool.ui:42
 #, fuzzy, kde-format
 msgid "Move Shortcut"
 msgstr "ยืนยันการบันทึก"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveScale)
-#: plugins/tools/basictools/wdgmovetool.ui:105
+#: plugins/tools/basictools/wdgmovetool.ui:54
 #, kde-format
 msgid "When holding shift, move keyboard shortcuts scale up by this amount."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, scaleLabel)
-#: plugins/tools/basictools/wdgmovetool.ui:127
+#: plugins/tools/basictools/wdgmovetool.ui:76
 #, fuzzy, kde-format
 msgid "Multiplier:"
 msgstr "แปรงทาสี"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:143
+#: plugins/tools/basictools/wdgmovetool.ui:92
 #, kde-format
 msgid "Number of units to move after move shortcut keypress."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: plugins/tools/basictools/wdgmovetool.ui:165
+#: plugins/tools/basictools/wdgmovetool.ui:114
 #, fuzzy, kde-format
 msgctxt "Amount of shortcut key movement for Move Tool"
 msgid "Amount:"
 msgstr "มุม:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: plugins/tools/basictools/wdgmovetool.ui:178
+#: plugins/tools/basictools/wdgmovetool.ui:127
 #, fuzzy, kde-format
 #| msgid "Unit:"
 msgid "Unit:"
@@ -66169,8 +66147,8 @@ msgstr "หน่วย:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
-#: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/basictools/wdgmovetool.ui:272
+#: plugins/tools/basictools/wdgmovetool.ui:199
+#: plugins/tools/basictools/wdgmovetool.ui:221
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
 #, fuzzy, kde-format
@@ -66179,7 +66157,7 @@ msgstr "เส้นทแยง"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: plugins/tools/basictools/wdgmovetool.ui:256
+#: plugins/tools/basictools/wdgmovetool.ui:205
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
 #, fuzzy, kde-format
 msgid "&x:"
@@ -66187,8 +66165,8 @@ msgstr "ลิงค์"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
-#: plugins/tools/basictools/wdgmovetool.ui:288
-#: plugins/tools/basictools/wdgmovetool.ui:301
+#: plugins/tools/basictools/wdgmovetool.ui:237
+#: plugins/tools/basictools/wdgmovetool.ui:250
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
 #, fuzzy, kde-format
@@ -66197,7 +66175,7 @@ msgstr "ค่า"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: plugins/tools/basictools/wdgmovetool.ui:304
+#: plugins/tools/basictools/wdgmovetool.ui:253
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
 #, fuzzy, kde-format
 msgid "&y:"
@@ -66205,8 +66183,8 @@ msgstr "ลิงค์"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowCoordinates)
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowCoordinates)
-#: plugins/tools/basictools/wdgmovetool.ui:319
-#: plugins/tools/basictools/wdgmovetool.ui:322
+#: plugins/tools/basictools/wdgmovetool.ui:268
+#: plugins/tools/basictools/wdgmovetool.ui:271
 #, fuzzy, kde-format
 msgid "Show coordinates on canvas"
 msgstr "ซ่อนส่วนที่เลือก"
@@ -69995,6 +69973,18 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#, fuzzy
+#~ msgid "&Move current layer"
+#~ msgstr "ลบเลเยอร์ปัจจุบัน"
+
+#, fuzzy
+#~ msgid "Mo&ve layer with content"
+#~ msgstr "ลบเลเยอร์แล้ว"
+
+#, fuzzy
+#~ msgid "Move &the whole group"
+#~ msgstr "ลบเลเยอร์แล้ว"
 
 #, fuzzy
 #~ msgid "&Docker Box"

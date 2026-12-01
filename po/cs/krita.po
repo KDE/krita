@@ -49,7 +49,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:07+0000\n"
+"POT-Creation-Date: 2026-12-01 00:58+0000\n"
 "PO-Revision-Date: 2026-09-19 00:04+0200\n"
 "Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
 "Language-Team: Czech <kde-i18n-cs@kde.org>\n"
@@ -21122,8 +21122,8 @@ msgstr "Velikost"
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:51
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:52
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:90
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:91
 #: plugins/tools/basictools/kis_tool_multihand.cpp:481
 #: plugins/tools/basictools/kis_tool_multihand.cpp:492
 #: plugins/tools/basictools/kis_tool_multihand.cpp:494
@@ -54032,7 +54032,7 @@ msgstr "Opačné:"
 #. i18n: ectx: property (title), widget (QGroupBox, moveGroup)
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
-#: plugins/tools/basictools/wdgmovetool.ui:200
+#: plugins/tools/basictools/wdgmovetool.ui:149
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
 #, kde-format
 msgid "Position"
@@ -65683,6 +65683,34 @@ msgctxt "floating message in move tool"
 msgid "Selected area has no pixels"
 msgstr "Vybraná oblast nemá žádné pixely"
 
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:33
+#, kde-format
+msgid ""
+"Move the layer that you have currently selected in the layerbox with its "
+"masks. Shortcut: ctrl-click."
+msgstr ""
+"Přesunout vrstvu, která je v současnosti vybrána v panelu vrstev, s jejími "
+"maskami. Zkratka: ctrl-kliknutí."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35
+#, kde-format
+msgid "Move the first layer with visible content at the place where you click."
+msgstr "Přesunout první vrstvu s viditelným obsahem na místo, kam kliknete."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:37
+#, kde-format
+msgid ""
+"Move the group containing the first layer that contains visible content. "
+"Shortcut: ctrl-click."
+msgstr ""
+"Přesunout skupinu obsahující první vrstvu s viditelným obsahem. Zkratka: "
+"ctrl-kliknutí."
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
+#, kde-format
+msgid "Selection Mode"
+msgstr "Režim označování"
+
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 msgctxt "(qtundo-format)"
 msgid "Multibrush Stroke"
@@ -65911,98 +65939,48 @@ msgstr "Aktualizovat barvu"
 msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr "Styl vyskakovacích bublin na plátně v porovnání vzorkovaných barev"
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
-#: plugins/tools/basictools/wdgmovetool.ui:42
-#, kde-format
-msgid "Selection Mode"
-msgstr "Režim označování"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:48
-#, kde-format
-msgid ""
-"Move the layer that you have currently selected in the layerbox with its "
-"masks. Shortcut: ctrl-click."
-msgstr ""
-"Přesunout vrstvu, která je v současnosti vybrána v panelu vrstev, s jejími "
-"maskami. Zkratka: ctrl-kliknutí."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:51
-#, kde-format
-msgid "&Move current layer"
-msgstr "Posu&nout aktuální vrstvu"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:61
-#, kde-format
-msgid "Move the first layer with visible content at the place where you click."
-msgstr "Přesunout první vrstvu s viditelným obsahem na místo, kam kliknete."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:64
-#, kde-format
-msgid "Mo&ve layer with content"
-msgstr "Posunout &vrstvu bez obsahu"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:74
-#, kde-format
-msgid ""
-"Move the group containing the first layer that contains visible content. "
-"Shortcut: ctrl-click."
-msgstr ""
-"Přesunout skupinu obsahující první vrstvu s viditelným obsahem. Zkratka: "
-"ctrl-kliknutí."
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:77
-#, kde-format
-msgid "Move &the whole group"
-msgstr "Přesunout &celou skupinu"
-
 #. i18n: ectx: property (title), widget (QGroupBox, grpMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:93
+#: plugins/tools/basictools/wdgmovetool.ui:42
 #, kde-format
 msgid "Move Shortcut"
 msgstr "Zkratka přesunu"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveScale)
-#: plugins/tools/basictools/wdgmovetool.ui:105
+#: plugins/tools/basictools/wdgmovetool.ui:54
 #, kde-format
 msgid "When holding shift, move keyboard shortcuts scale up by this amount."
 msgstr ""
 "Když podržíte shift, klávesové zkratky pohybu se navýší o tuto hodnotu."
 
 #. i18n: ectx: property (text), widget (QLabel, scaleLabel)
-#: plugins/tools/basictools/wdgmovetool.ui:127
+#: plugins/tools/basictools/wdgmovetool.ui:76
 #, kde-format
 msgid "Multiplier:"
 msgstr "Násobič:"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:143
+#: plugins/tools/basictools/wdgmovetool.ui:92
 #, kde-format
 msgid "Number of units to move after move shortcut keypress."
 msgstr "Počet jednotek k přesunu po stisknutí klávesové zkratky na přesun."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: plugins/tools/basictools/wdgmovetool.ui:165
+#: plugins/tools/basictools/wdgmovetool.ui:114
 #, kde-format
 msgctxt "Amount of shortcut key movement for Move Tool"
 msgid "Amount:"
 msgstr "Množství:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: plugins/tools/basictools/wdgmovetool.ui:178
+#: plugins/tools/basictools/wdgmovetool.ui:127
 #, kde-format
 msgid "Unit:"
 msgstr "Jednotka:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
-#: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/basictools/wdgmovetool.ui:272
+#: plugins/tools/basictools/wdgmovetool.ui:199
+#: plugins/tools/basictools/wdgmovetool.ui:221
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
 #, kde-format
@@ -66011,7 +65989,7 @@ msgstr "Vodorovný posun"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: plugins/tools/basictools/wdgmovetool.ui:256
+#: plugins/tools/basictools/wdgmovetool.ui:205
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
 #, kde-format
 msgid "&x:"
@@ -66019,8 +65997,8 @@ msgstr "&x:"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
-#: plugins/tools/basictools/wdgmovetool.ui:288
-#: plugins/tools/basictools/wdgmovetool.ui:301
+#: plugins/tools/basictools/wdgmovetool.ui:237
+#: plugins/tools/basictools/wdgmovetool.ui:250
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
 #, kde-format
@@ -66029,7 +66007,7 @@ msgstr "Svislý posun"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: plugins/tools/basictools/wdgmovetool.ui:304
+#: plugins/tools/basictools/wdgmovetool.ui:253
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
 #, kde-format
 msgid "&y:"
@@ -66037,8 +66015,8 @@ msgstr "&y:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowCoordinates)
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowCoordinates)
-#: plugins/tools/basictools/wdgmovetool.ui:319
-#: plugins/tools/basictools/wdgmovetool.ui:322
+#: plugins/tools/basictools/wdgmovetool.ui:268
+#: plugins/tools/basictools/wdgmovetool.ui:271
 #, kde-format
 msgid "Show coordinates on canvas"
 msgstr "Zobrazovat na plátně souřadnice"
@@ -69805,6 +69783,15 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#~ msgid "&Move current layer"
+#~ msgstr "Posu&nout aktuální vrstvu"
+
+#~ msgid "Mo&ve layer with content"
+#~ msgstr "Posunout &vrstvu bez obsahu"
+
+#~ msgid "Move &the whole group"
+#~ msgstr "Přesunout &celou skupinu"
 
 #, fuzzy
 #~| msgid "&Docker Box"

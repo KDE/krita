@@ -97,7 +97,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:07+0000\n"
+"POT-Creation-Date: 2026-12-01 00:58+0000\n"
 "PO-Revision-Date: 2012-11-26 15:40+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -21777,8 +21777,8 @@ msgstr "Μέγεθος"
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:51
-#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:52
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:90
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:91
 #: plugins/tools/basictools/kis_tool_multihand.cpp:481
 #: plugins/tools/basictools/kis_tool_multihand.cpp:492
 #: plugins/tools/basictools/kis_tool_multihand.cpp:494
@@ -56103,7 +56103,7 @@ msgstr "Αντιστροφή"
 #. i18n: ectx: property (title), widget (QGroupBox, moveGroup)
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
-#: plugins/tools/basictools/wdgmovetool.ui:200
+#: plugins/tools/basictools/wdgmovetool.ui:149
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
 #, fuzzy, kde-format
 msgid "Position"
@@ -68588,6 +68588,30 @@ msgctxt "floating message in move tool"
 msgid "Selected area has no pixels"
 msgstr ""
 
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:33
+#, fuzzy, kde-format
+msgid ""
+"Move the layer that you have currently selected in the layerbox with its "
+"masks. Shortcut: ctrl-click."
+msgstr "Αντίγραφο του επιλεγμένου στρώματος ή μάσκας"
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35
+#, kde-format
+msgid "Move the first layer with visible content at the place where you click."
+msgstr ""
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:37
+#, fuzzy, kde-format
+msgid ""
+"Move the group containing the first layer that contains visible content. "
+"Shortcut: ctrl-click."
+msgstr "Αντίγραφο του επιλεγμένου στρώματος ή μάσκας"
+
+#: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:41
+#, kde-format
+msgid "Selection Mode"
+msgstr "Λειτουργία επιλογής"
+
 #: plugins/tools/basictools/kis_tool_multihand.cpp:49
 #, fuzzy
 msgctxt "(qtundo-format)"
@@ -68813,81 +68837,32 @@ msgstr "Ενημέρωση τρέχοντος χρώματος"
 msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
-#: plugins/tools/basictools/wdgmovetool.ui:42
-#, kde-format
-msgid "Selection Mode"
-msgstr "Λειτουργία επιλογής"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:48
-#, fuzzy, kde-format
-msgid ""
-"Move the layer that you have currently selected in the layerbox with its "
-"masks. Shortcut: ctrl-click."
-msgstr "Αντίγραφο του επιλεγμένου στρώματος ή μάσκας"
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioSelectedLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:51
-#, fuzzy, kde-format
-#| msgid "Move current layer"
-msgid "&Move current layer"
-msgstr "Μετακίνηση τρέχοντος στρώματος"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:61
-#, kde-format
-msgid "Move the first layer with visible content at the place where you click."
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioFirstLayer)
-#: plugins/tools/basictools/wdgmovetool.ui:64
-#, fuzzy, kde-format
-#| msgid "Move layer with content"
-msgid "Mo&ve layer with content"
-msgstr "Μετακίνηση στρώματος με περιεχόμενο"
-
-#. i18n: ectx: property (toolTip), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:74
-#, fuzzy, kde-format
-msgid ""
-"Move the group containing the first layer that contains visible content. "
-"Shortcut: ctrl-click."
-msgstr "Αντίγραφο του επιλεγμένου στρώματος ή μάσκας"
-
-#. i18n: ectx: property (text), widget (QRadioButton, radioGroup)
-#: plugins/tools/basictools/wdgmovetool.ui:77
-#, fuzzy, kde-format
-#| msgid "Move the whole group"
-msgid "Move &the whole group"
-msgstr "Μετακίνηση όλης της ομάδας"
-
 #. i18n: ectx: property (title), widget (QGroupBox, grpMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:93
+#: plugins/tools/basictools/wdgmovetool.ui:42
 #, fuzzy, kde-format
 msgid "Move Shortcut"
 msgstr "Διαμόρφωση..."
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveScale)
-#: plugins/tools/basictools/wdgmovetool.ui:105
+#: plugins/tools/basictools/wdgmovetool.ui:54
 #, kde-format
 msgid "When holding shift, move keyboard shortcuts scale up by this amount."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, scaleLabel)
-#: plugins/tools/basictools/wdgmovetool.ui:127
+#: plugins/tools/basictools/wdgmovetool.ui:76
 #, fuzzy, kde-format
 msgid "Multiplier:"
 msgstr "Περίγραμμα:"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleParseSpinBox, spinMoveStep)
-#: plugins/tools/basictools/wdgmovetool.ui:143
+#: plugins/tools/basictools/wdgmovetool.ui:92
 #, kde-format
 msgid "Number of units to move after move shortcut keypress."
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: plugins/tools/basictools/wdgmovetool.ui:165
+#: plugins/tools/basictools/wdgmovetool.ui:114
 #, fuzzy, kde-format
 #| msgid "Amount:"
 msgctxt "Amount of shortcut key movement for Move Tool"
@@ -68895,7 +68870,7 @@ msgid "Amount:"
 msgstr "Ποσότητα:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: plugins/tools/basictools/wdgmovetool.ui:178
+#: plugins/tools/basictools/wdgmovetool.ui:127
 #, fuzzy, kde-format
 #| msgid "Unit:"
 msgid "Unit:"
@@ -68903,8 +68878,8 @@ msgstr "Μονάδα:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
-#: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/basictools/wdgmovetool.ui:272
+#: plugins/tools/basictools/wdgmovetool.ui:199
+#: plugins/tools/basictools/wdgmovetool.ui:221
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
 #, kde-format
@@ -68913,7 +68888,7 @@ msgstr "Οριζόντια μετάφραση"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
-#: plugins/tools/basictools/wdgmovetool.ui:256
+#: plugins/tools/basictools/wdgmovetool.ui:205
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
 #, fuzzy, kde-format
 msgid "&x:"
@@ -68921,8 +68896,8 @@ msgstr "Κλειδί:"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
-#: plugins/tools/basictools/wdgmovetool.ui:288
-#: plugins/tools/basictools/wdgmovetool.ui:301
+#: plugins/tools/basictools/wdgmovetool.ui:237
+#: plugins/tools/basictools/wdgmovetool.ui:250
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
 #, kde-format
@@ -68931,7 +68906,7 @@ msgstr "Κατακόρυφη μετάφραση"
 
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
-#: plugins/tools/basictools/wdgmovetool.ui:304
+#: plugins/tools/basictools/wdgmovetool.ui:253
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
 #, fuzzy, kde-format
 msgid "&y:"
@@ -68939,8 +68914,8 @@ msgstr "Κλειδί:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkShowCoordinates)
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowCoordinates)
-#: plugins/tools/basictools/wdgmovetool.ui:319
-#: plugins/tools/basictools/wdgmovetool.ui:322
+#: plugins/tools/basictools/wdgmovetool.ui:268
+#: plugins/tools/basictools/wdgmovetool.ui:271
 #, fuzzy, kde-format
 msgid "Show coordinates on canvas"
 msgstr "Απόκρυψη επιλογής"
@@ -72907,6 +72882,21 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Move current layer"
+#~ msgid "&Move current layer"
+#~ msgstr "Μετακίνηση τρέχοντος στρώματος"
+
+#, fuzzy
+#~| msgid "Move layer with content"
+#~ msgid "Mo&ve layer with content"
+#~ msgstr "Μετακίνηση στρώματος με περιεχόμενο"
+
+#, fuzzy
+#~| msgid "Move the whole group"
+#~ msgid "Move &the whole group"
+#~ msgstr "Μετακίνηση όλης της ομάδας"
 
 #, fuzzy
 #~ msgid "&Docker Box"

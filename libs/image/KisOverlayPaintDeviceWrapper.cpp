@@ -25,7 +25,7 @@ struct KisChangeOverlayWrapperCommand;
 
 struct KisOverlayPaintDeviceWrapper::Private
 {
-    KisPaintDeviceSP source;
+    KisPaintDeviceWSP source;
     QVector<KisPaintDeviceSP> overlays;
     KisRectsGrid grid;
     bool usePreciseMode = false;
@@ -145,12 +145,13 @@ KisPaintDeviceSP KisOverlayPaintDeviceWrapper::externalDestination() const
 
 KisPaintDeviceSP KisOverlayPaintDeviceWrapper::source() const
 {
-    return m_d->source;
+    KIS_ASSERT(m_d->source.isValid());
+    return m_d->source.toStrongRef();
 }
 
 KisPaintDeviceSP KisOverlayPaintDeviceWrapper::overlay(int index) const
 {
-    return !m_d->overlays.isEmpty() ? m_d->overlays[index] : m_d->source;
+    return !m_d->overlays.isEmpty() ? m_d->overlays[index] : source();
 }
 
 void KisOverlayPaintDeviceWrapper::readRect(const QRect &rc)
@@ -168,13 +169,15 @@ void KisOverlayPaintDeviceWrapper::readRects(const QVector<QRect> &rects)
     if (rects.isEmpty()) return;
     if (m_d->overlays.isEmpty()) return;
 
-    QRect cropRect = m_d->source->extent();
+    KisPaintDeviceSP source = this->source();
+
+    QRect cropRect = source->extent();
     QVector<QRect> rectsToRead;
 
     Q_FOREACH (const QRect &rc, rects) {
-        if (m_d->source->defaultBounds()->wrapAroundMode()) {
-            const QRect wrapRect = m_d->source->defaultBounds()->imageBorderRect();
-            KisWrappedRect wrappedRect(rc, wrapRect, m_d->source->defaultBounds()->wrapAroundModeAxis());
+        if (source->defaultBounds()->wrapAroundMode()) {
+            const QRect wrapRect = source->defaultBounds()->imageBorderRect();
+            KisWrappedRect wrappedRect(rc, wrapRect, source->defaultBounds()->wrapAroundModeAxis());
             Q_FOREACH (const QRect &wrc, wrappedRect) {
                 rectsToRead += m_d->grid.addRect(wrc);
             }
@@ -194,13 +197,13 @@ void KisOverlayPaintDeviceWrapper::readRects(const QVector<QRect> &rects)
                 const QRect croppedRect = rect & cropRect;
                 if (croppedRect.isEmpty()) continue;
 
-                KisPainter::copyAreaOptimized(croppedRect.topLeft(), m_d->source, overlay, croppedRect);
+                KisPainter::copyAreaOptimized(croppedRect.topLeft(), source, overlay, croppedRect);
             }
         }
     } else {
         KisPaintDeviceSP overlay = m_d->overlays.first();
 
-        KisRandomConstAccessorSP srcIt = m_d->source->createRandomConstAccessorNG();
+        KisRandomConstAccessorSP srcIt = source->createRandomConstAccessorNG();
         KisRandomAccessorSP dstIt = overlay->createRandomAccessorNG();
 
         auto rectIter = rectsToRead.begin();
@@ -236,12 +239,14 @@ void KisOverlayPaintDeviceWrapper::writeRects(const QVector<QRect> &rects, int i
     if (rects.isEmpty()) return;
     if (m_d->overlays.isEmpty()) return;
 
+    KisPaintDeviceSP source = this->source(); 
+
     KisPaintDeviceSP destinationDevice =
-        m_d->externalDestination ? m_d->externalDestination : m_d->source;
+        m_d->externalDestination ? m_d->externalDestination : source;
 
     if (!m_d->scaler ||
-        (destinationDevice != m_d->source &&
-         *destinationDevice->colorSpace() != *m_d->source->colorSpace())) {
+        (destinationDevice != source &&
+         *destinationDevice->colorSpace() != *source->colorSpace())) {
 
         Q_FOREACH (const QRect &rc, rects) {
             KIS_SAFE_ASSERT_RECOVER_NOOP(m_d->grid.contains(rc));
@@ -271,7 +276,7 @@ void KisOverlayPaintDeviceWrapper::writeRects(const QVector<QRect> &rects, int i
 
 const KoColorSpace *KisOverlayPaintDeviceWrapper::overlayColorSpace() const
 {
-    return !m_d->overlays.isEmpty() ? m_d->overlays.first()->colorSpace() : m_d->source->colorSpace();
+    return !m_d->overlays.isEmpty() ? m_d->overlays.first()->colorSpace() : source()->colorSpace();
 }
 
 KisPaintDeviceSP KisOverlayPaintDeviceWrapper::createPreciseCompositionSourceDevice()
@@ -281,13 +286,15 @@ KisPaintDeviceSP KisOverlayPaintDeviceWrapper::createPreciseCompositionSourceDev
      *       feature is used
      */
 
+    KisPaintDeviceSP source = this->source();
+
     KisPaintDeviceSP result;
 
     if (!m_d->usePreciseMode) {
-        result = source()->createCompositionSourceDevice();
+        result = source->createCompositionSourceDevice();
     } else {
         const KoColorSpace *compositionColorSpace =
-            m_d->source->compositionSourceColorSpace();
+            source->compositionSourceColorSpace();
 
         const KoColorSpace *preciseCompositionColorSpace =
                 KoColorSpaceRegistry::instance()->colorSpace(
@@ -296,7 +303,7 @@ KisPaintDeviceSP KisOverlayPaintDeviceWrapper::createPreciseCompositionSourceDev
                     compositionColorSpace->profile());
 
         KisPaintDeviceSP device = new KisPaintDevice(preciseCompositionColorSpace);
-        device->setDefaultBounds(m_d->source->defaultBounds());
+        device->setDefaultBounds(source->defaultBounds());
         result = device;
     }
 

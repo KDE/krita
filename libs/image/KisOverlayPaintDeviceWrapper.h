@@ -88,7 +88,7 @@ public:
      * overlay will be created only in case when precise color space is
      * needed. Otherwise, the mode behaves like `PreciseMode`
      *
-     * \param device source device
+     * \param device source device, the overlay wrapper does not own the device, it must be owned externally
      * \param numOverlays the number of overlays to create
      * \param mode mode to use
      * \param forcedOverlayColorSpace forced color space to use for overlay. Passing non-

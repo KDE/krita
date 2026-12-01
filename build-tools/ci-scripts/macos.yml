@@ -84,7 +84,7 @@
 
 .macos-qt6-base:
   extends:
-  - .macos-base
+    - .macos-base
   variables:
     EFFECTIVE_DEPS_REPO_BRANCH_NAME: $DEPS_QT6_REPO_BRANCH_NAME_MACOS
     EFFECTIVE_DEPS_BRANCH_NAME: $DEPS_QT6_BRANCH_NAME_MACOS
@@ -101,30 +101,30 @@
 
 macos-build-qt5:
   extends:
-  - .macos-base
-  - .ci-manual-job-mixin
+    - .macos-base
+    - .ci-manual-job-mixin
 
 macos-build-qt6:
   extends:
-  - .macos-qt6-base
-  - .ci-manual-job-mixin
+    - .macos-qt6-base
+    - .ci-manual-job-mixin
 
 macos-build-qt5-nightly:
   extends:
-  - .macos-base
-  - .weekly-job-mixin
-  - .upload-packages-to-cdn-base-mixin
+    - .macos-base
+    - .weekly-job-mixin
+    - .upload-packages-to-cdn-base-mixin
 
 macos-build-qt6-nightly:
   extends:
-  - .macos-qt6-base
-  - .weekly-job-mixin
-  - .upload-packages-to-cdn-base-mixin
+    - .macos-qt6-base
+    - .weekly-job-mixin
+    - .upload-packages-to-cdn-base-mixin
 
 macos-release-qt5:
   extends:
-  - .macos-base
-  - .ci-release-job-mixin
+    - .macos-base
+    - .ci-release-job-mixin
   variables:
     KRITACI_RELEASE_PACKAGE_NAMING: True
     KDECI_EXTRA_CMAKE_ARGS: >
@@ -133,8 +133,8 @@ macos-release-qt5:
 
 macos-release-qt6:
   extends:
-  - .macos-qt6-base
-  - .ci-release-job-mixin
+    - .macos-qt6-base
+    - .ci-release-job-mixin
   variables:
     KRITACI_RELEASE_PACKAGE_NAMING: True
     KDECI_EXTRA_CMAKE_ARGS: >

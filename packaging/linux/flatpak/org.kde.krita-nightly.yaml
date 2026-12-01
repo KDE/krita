@@ -43,13 +43,13 @@ modules:
       arch:
         x86-64:
           config-opts:
-          - -reduce-relocations
-          - -force-debug-info
+            - -reduce-relocations
+            - -force-debug-info
         aarch64:
           config-opts:
-          - -no-reduce-relocations
-          - -optimize-size
-          - -opengl desktop
+            - -no-reduce-relocations
+            - -optimize-size
+            - -opengl desktop
     config-opts:
       - -confirm-license
       - -opensource
@@ -107,7 +107,7 @@ modules:
           - processed=`sed -e 's/--/-/g ; s/=/ /g' <<< $@`
           - ./configure.qt $processed
         dest-filename: configure
-        
+
   - name: qt5svg
     buildsystem: qmake
     cleanup:
@@ -116,13 +116,13 @@ modules:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qtsvg-everywhere-src-5.12.9.tar.xz
         sha256: 32ec251e411d31734b873dd82fd68b6a3142227fdf06fe6ad879f16997fb98d2
-        
+
   - name: qttools
     buildsystem: qmake
-    cleanup: 
+    cleanup:
       - /bin
       - /phrasebooks
-    sources: 
+    sources:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qttools-everywhere-src-5.12.9.tar.xz
         sha256: 002dc23410a9d1af6f1cfc696ee18fd3baeddbbfeb9758ddb04bbdb17b2fffdf
@@ -131,7 +131,7 @@ modules:
     buildsystem: qmake
     cleanup:
       - /bin
-    sources: 
+    sources:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qtx11extras-everywhere-src-5.12.9.tar.xz
         sha256: 09432392641b56205cbcda6be89d0835bfecad64ad61713a414b951b740c9cec
@@ -141,16 +141,16 @@ modules:
     cleanup:
       - /bin
       - /lib/plugins/qmltooling
-    sources: 
+    sources:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qtdeclarative-everywhere-src-5.12.9.tar.xz
         sha256: c11ae68aedcdea7e721ec22a95265ac91b5e128a5c12d3b61b5b732d3a02be80
 
   - name: qtquickcontrols
     buildsystem: qmake
-    cleanup: 
-      -  /bin
-    sources: 
+    cleanup:
+      - /bin
+    sources:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qtquickcontrols-everywhere-src-5.12.9.tar.xz
         sha256: d89084ebccf155f4c966d4a2a188e6e870c37535a7751740960f5c38088373f6
@@ -159,16 +159,16 @@ modules:
     buildsystem: qmake
     cleanup:
       - /bin
-    sources: 
+    sources:
       - type: archive
         url: http://download.qt.io/archive/qt/5.12/5.12.9/submodules/qtimageformats-everywhere-src-5.12.9.tar.xz
-        sha256: cd8193698f830cce30959564c191e7bb698877aca3a263c652b4a23907c72b6a     
-        
+        sha256: cd8193698f830cce30959564c191e7bb698877aca3a263c652b4a23907c72b6a
+
   - name: extra-cmake-modules
     buildsystem: cmake-ninja
     builddir: true
     config-opts:
-       - -DBUILD_TESTING=OFF
+      - -DBUILD_TESTING=OFF
     sources:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/extra-cmake-modules-5.74.0.tar.xz
@@ -178,12 +178,12 @@ modules:
     buildsystem: cmake-ninja
     builddir: true
     config-opts:
-       - -DBUILD_TESTING=OFF
+      - -DBUILD_TESTING=OFF
     sources:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/kconfig-5.74.0.tar.xz
         sha256: dfeff0649f8987f88a01827c06468b87547509d9e46920902a55f6a0d6adc5db
-  
+
   - name: kwidgetsaddons
     buildsystem: cmake-ninja
     builddir: true
@@ -203,7 +203,7 @@ modules:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/kcompletion-5.74.0.tar.xz
         sha256: 5bec7f31bab8eb724bfb01690bd1585b43eccca4e37c80cc3729af2f7c7b2875
-  
+
   - name: kcoreaddons
     buildsystem: cmake-ninja
     builddir: true
@@ -227,7 +227,7 @@ modules:
   - name: ki18n
     buildsystem: cmake-ninja
     builddir: true
-    config-opts: 
+    config-opts:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
@@ -243,7 +243,7 @@ modules:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/kitemmodels-5.74.0.tar.xz
         sha256: 89c91051445137959e3dd7276d428adaff09b1ca9980f37d4a66d0c34c7b36c1
-        
+
   - name: kitemviews
     buildsystem: cmake-ninja
     builddir: true
@@ -258,12 +258,12 @@ modules:
     buildsystem: cmake-ninja
     builddir: true
     config-opts:
-     - -DBUILD_TESTING=OFF
+      - -DBUILD_TESTING=OFF
     sources:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/kwindowsystem-5.74.0.tar.xz
         sha256: 33da54b0f76a661919445c9352c04cc23f9b6a0f4c842a76aa810091ca09b12f
-  
+
   - name: kcrash
     buildsystem: cmake-ninja
     builddir: true
@@ -277,23 +277,23 @@ modules:
   - name: karchive
     buildsystem: cmake-ninja
     builddir: true
-    config-opts: 
+    config-opts:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/karchive-5.74.0.tar.xz
         sha256: deba7aedd9cbf707a56cabeb33d231d64db36c3e5ff866b543c374613be1fc21
-        
+
   - name: kimageformats
     buildsystem: cmake-ninja
     builddir: true
-    config-opts: 
+    config-opts:
       - -DBUILD_TESTING=OFF
     sources:
       - type: archive
         url: https://download.kde.org/stable/frameworks/5.74/kimageformats-5.74.0.tar.xz
         sha256: 732c94512a26ff4c4fcdea46ce26fcd7c700c129188c181115fbb0facac937fe
-       
+
   - name: python-toml
     buildsystem: simple
     build-commands:
@@ -301,12 +301,12 @@ modules:
     cleanup:
       - /bin
     sources:
-      - type : archive
+      - type: archive
         url: https://files.pythonhosted.org/packages/be/ba/1f744cdc819428fc6b5084ec34d9b30660f6f9daaf70eead706e3203ec3c/toml-0.10.2.tar.gz
         sha256: b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f
 
   - name: python-pyparsing
-    ensure-writable: 
+    ensure-writable:
       - /lib/python3.8/site-packages/easy-install.pth
     buildsystem: simple
     build-commands:
@@ -314,12 +314,12 @@ modules:
     cleanup:
       - /bin
     sources:
-      - type : archive
+      - type: archive
         url: https://files.pythonhosted.org/packages/2a/55/640c081b8b9d974665aa991be7b55ac75faa0e608a4125e03a96c253c1a1/pyparsing-3.0.0b2.tar.gz
         sha256: 1c6409312ce2ce2997896af5756753778d5f1603666dba5587804f09ad82ed27
-        
+
   - name: python-packaging
-    ensure-writable: 
+    ensure-writable:
       - /lib/python3.8/site-packages/easy-install.pth
     buildsystem: simple
     build-commands:
@@ -327,19 +327,19 @@ modules:
     cleanup:
       - /bin
     sources:
-      - type : archive
+      - type: archive
         url: https://files.pythonhosted.org/packages/df/86/aef78bab3afd461faecf9955a6501c4999933a48394e90f03cd512aad844/packaging-21.0.tar.gz
         sha256: 7dc96269f53a4ccec5c0670940a4281106dd0bb343f47b7471f779df49c2fbe7
 
   - name: sip
-    ensure-writable: 
+    ensure-writable:
       - /lib/python3.8/site-packages/easy-install.pth
     buildsystem: simple
     build-options:
       env:
         PYTHONPATH: /app/lib/python3.8/site-packages
     build-commands:
-      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS 
+      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS
       - python setup.py install --prefix=/app --skip-build --optimize=1
     cleanup:
       - /bin
@@ -349,14 +349,14 @@ modules:
         sha256: 52d25af2fcd764c4e15cc9cd1350bdb0e63f52dfa2aa3c5e7679af7fde9f7e20
 
   - name: pyqt-builder
-    ensure-writable: 
+    ensure-writable:
       - /lib/python3.8/site-packages/easy-install.pth
     buildsystem: simple
     build-options:
       env:
         PYTHONPATH: /app/lib/python3.8/site-packages
     build-commands:
-      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS 
+      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS
       - python setup.py install  --prefix=/app --skip-build  --optimize=1
     cleanup:
       - /bin
@@ -364,9 +364,9 @@ modules:
       - type: archive
         url: https://pypi.io/packages/source/P/PyQt-builder/PyQt-builder-1.10.0.tar.gz
         sha256: 86bd19fde83d92beaefacdeac1e26c6e1918c300ff78d7ec2a19973bf2cf21b5
-        
+
   - name: pyqt5
-    ensure-writable: 
+    ensure-writable:
       - /lib/python3.8/site-packages/PyQt5
     buildsystem: simple
     build-options:
@@ -380,19 +380,19 @@ modules:
       - type: archive
         url: https://pypi.python.org/packages/source/P/PyQt5/PyQt5-5.15.4.tar.gz
         sha256: 2a69597e0dd11caabe75fae133feca66387819fc9bc050f547e5551bce97e5be
-  
+
   - name: pyqt5_sip
     buildsystem: simple
     build-options:
       env:
         PYTHONPATH: /app/lib/python3.8/site-packages
     build-commands:
-      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS 
+      - python setup.py build -j $FLATPAK_BUILDER_N_JOBS
       - python setup.py install --prefix "." --root=/app --optimize=1
-    sources: 
-    - type: archive
-      url: https://pypi.python.org/packages/source/P/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz
-      sha256: d3e4489d7c2b0ece9d203ae66e573939f7f60d4d29e089c9f11daa17cfeaae32
+    sources:
+      - type: archive
+        url: https://pypi.python.org/packages/source/P/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz
+        sha256: d3e4489d7c2b0ece9d203ae66e573939f7f60d4d29e089c9f11daa17cfeaae32
 
   - name: boost
     buildsystem: simple
@@ -439,7 +439,7 @@ modules:
       - type: archive
         url: https://exiv2.org/builds/exiv2-0.27.3-Source.tar.gz
         sha256: a79f5613812aa21755d578a297874fb59a85101e793edc64ec2c6bd994e3e778
-  
+
   - name: openexr
     buildsystem: cmake-ninja
     builddir: true
@@ -454,7 +454,7 @@ modules:
         url: https://github.com/AcademySoftwareFoundation/openexr.git
         commit: 4212416433a230334cef0ac122cb8d722746035d
         tag: v2.5.5
-        
+
   - name: libraw
     config-opts:
       - --disable-static
@@ -465,7 +465,7 @@ modules:
       - type: archive
         url: https://www.libraw.org/data/LibRaw-0.20.0.tar.gz
         sha256: 1f0a383da2ce9f409087facd28261decbf6be72cc90c78cd003b0766e4d694a3
-        
+
   - name: opencolorio
     buildsystem: cmake
     builddir: true
@@ -473,10 +473,10 @@ modules:
       arch:
         arm:
           config-opts:
-          - -DOCIO_USE_SSE=OFF
+            - -DOCIO_USE_SSE=OFF
         aarch64:
           config-opts:
-          - -DOCIO_USE_SSE=OFF
+            - -DOCIO_USE_SSE=OFF
     config-opts:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
       - -DOCIO_BUILD_STATIC=OFF
@@ -493,7 +493,7 @@ modules:
         url: https://github.com/AcademySoftwareFoundation/OpenColorIO.git
         commit: ebdec4111f449bea995d01ecd9693b7e704498fe
         tag: v1.1.1
-        
+
   - name: vc
     skip-arches:
       - aarch64
@@ -537,7 +537,7 @@ modules:
       - type: archive
         url: https://poppler.freedesktop.org/poppler-21.03.0.tar.xz
         sha256: fd51ead4aac1d2f4684fa6e7b0ec06f0233ed21667e720a4e817e4455dd63d27
-        
+
   - name: openjpeg
     buildsystem: cmake
     config-opts:
@@ -547,7 +547,7 @@ modules:
       - type: archive
         url: https://github.com/uclouvain/openjpeg/archive/v2.4.0.tar.gz
         sha256: 8702ba68b442657f11aaeb2b338443ca8d5fb95b0d845757968a7be31ef7f16d
-  
+
   - name: lcms2
     buildsystem: cmake
     cleanup:
@@ -606,7 +606,7 @@ modules:
       - type: archive
         url: https://www.ffmpeg.org/releases/ffmpeg-4.3.2.tar.xz
         sha256: 46e4e64f1dd0233cbc0934b9f1c0da676008cad34725113fb7f802cfa84ccddb
-        
+
   - name: kseexpr
     buildsystem: cmake-ninja
     builddir: true
@@ -617,14 +617,14 @@ modules:
       - type: archive
         url: https://download.kde.org/stable/kseexpr/4.0.1/kseexpr-4.0.1.0.tar.gz
         sha256: 13b8455883001668f5d79c5734821c1ad2a0fbc91d019af085bb7e31cf6ce926
-        
+
   - name: json-c
     buildsystem: cmake-ninja
     sources:
       - type: archive
         url: https://github.com/json-c/json-c/archive/json-c-0.15-20200726.tar.gz
         sha256: 4ba9a090a42cf1e12b84c64e4464bb6fb893666841d5843cc5bef90774028882
-        
+
   - name: intltool
     cleanup:
       - '*'
@@ -641,7 +641,7 @@ modules:
       - type: archive
         url: https://github.com/mypaint/libmypaint/releases/download/v1.6.1/libmypaint-1.6.1.tar.xz
         sha256: 741754f293f6b7668f941506da07cd7725629a793108bb31633fb6c3eae5315f
-  
+
   - name: webp
     buildsystem: cmake
     builddir: true
@@ -655,7 +655,7 @@ modules:
       - type: patch
         paths:
           - ../../../3rdparty/ext_webp/0001-Fix-CMake-targets-install-directory.patch
-        
+
   - name: libheif
     buildsystem: cmake-ninja
     builddir: true
@@ -673,7 +673,7 @@ modules:
           - type: archive
             url: https://downloads.videolan.org/pub/videolan/dav1d/0.9.0/dav1d-0.9.0.tar.xz
             sha256: cfae88e8067c9b2e5b96d95a7a00155c353376fe9b992a96b4336e0eab19f9f6
-              
+
       - name: rav1e
         buildsystem: simple
         ensure-writable:
@@ -681,7 +681,7 @@ modules:
         build-options:
           append-path: /usr/lib/sdk/rust-stable/bin
           env:
-              CARGO_HOME: /run/build/rav1e/cargo
+            CARGO_HOME: /run/build/rav1e/cargo
         sources:
           - type: archive
             url: https://files.kde.org/krita/build/dependencies/flatpak/cargo-c-0.8.1.tar.gz
@@ -696,7 +696,7 @@ modules:
           - cargo install --path cargo-c/  --verbose
           - cd rav1e && cargo cbuild --release --prefix=/app --library-type=cdylib -j $FLATPAK_BUILDER_N_JOBS --verbose
           - cd rav1e && cargo cinstall --release --library-type=cdylib --prefix=/app
-          
+
       - name: libde265
         cleanup:
           - /bin
@@ -707,9 +707,9 @@ modules:
             url: https://github.com/strukturag/libde265/releases/download/v1.0.8/libde265-1.0.8.tar.gz
             sha256: 24c791dd334fa521762320ff54f0febfd3c09fc978880a8c5fbc40a88f21d905
           - type: patch
-            paths: 
-              - ../../../3rdparty/ext_heif/0001-Quick-check-for-SSE-support.patch   
-      
+            paths:
+              - ../../../3rdparty/ext_heif/0001-Quick-check-for-SSE-support.patch
+
       - name: libx265
         buildsystem: cmake
         subdir: source
@@ -730,21 +730,21 @@ modules:
               - ../../../3rdparty/ext_heif/A02-threads-priority.patch
               - ../../../3rdparty/ext_heif/0001-Silence-nasm-2.15-warnings.patch
               - ../../../3rdparty/ext_heif/0002-Fix-rc-versioning.patch
- 
+
         modules:
           - name: libx265-10bit
             buildsystem: cmake
             subdir: source
             config-opts:
-            - -DCMAKE_BUILD_TYPE=RelWithDebInfo
-            - -DHIGH_BIT_DEPTH=TRUE
-            - -DEXPORT_C_API=FALSE
-            - -DENABLE_CLI=FALSE
-            - -DENABLE_SHARED=FALSE
+              - -DCMAKE_BUILD_TYPE=RelWithDebInfo
+              - -DHIGH_BIT_DEPTH=TRUE
+              - -DEXPORT_C_API=FALSE
+              - -DENABLE_CLI=FALSE
+              - -DENABLE_SHARED=FALSE
             sources:
               - type: archive
                 url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz
-                sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c 
+                sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c
               - type: patch
                 paths:
                   - ../../../3rdparty/ext_heif/A02-threads-priority.patch
@@ -752,7 +752,7 @@ modules:
                   - ../../../3rdparty/ext_heif/0002-Fix-rc-versioning.patch
             post-install:
               - mv ${FLATPAK_DEST}/lib/libx265.a ${FLATPAK_DEST}/lib/libx265_main10.a
-          
+
           - name: libx265-12bit
             buildsystem: cmake
             subdir: source
@@ -766,7 +766,7 @@ modules:
             sources:
               - type: archive
                 url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz
-                sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c 
+                sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c
               - type: patch
                 paths:
                   - ../../../3rdparty/ext_heif/A02-threads-priority.patch
@@ -798,8 +798,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
       - -DGMIC_QT_HOST=krita-plugin
       - -DCMAKE_CXX_FLAGS=-lfftw3_threads
-      
-    modules: 
+
+    modules:
       - name: fftw3
         buildsystem: cmake
         config-opts:
@@ -812,7 +812,7 @@ modules:
         sources:
           - type: archive
             url: http://fftw.org/fftw-3.3.9.tar.gz
-            sha256: bf2c7ce40b04ae811af714deb512510cc2c17b9ab9d6ddcf49fe4487eea7af3d 
+            sha256: bf2c7ce40b04ae811af714deb512510cc2c17b9ab9d6ddcf49fe4487eea7af3d
 
     sources:
       - type: archive

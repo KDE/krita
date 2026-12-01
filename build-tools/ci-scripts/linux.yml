@@ -51,7 +51,7 @@
 
 .linux-qt6-base:
   extends:
-  - .linux-base
+    - .linux-base
   variables:
     EFFECTIVE_DEPS_REPO_BRANCH_NAME: $DEPS_QT6_REPO_BRANCH_NAME_LINUX
     EFFECTIVE_DEPS_BRANCH_NAME: $DEPS_QT6_BRANCH_NAME_LINUX
@@ -64,19 +64,19 @@
 
 linux-build-qt5:
   extends:
-  - .linux-base
-  - .ci-always-job-mixin
+    - .linux-base
+    - .ci-always-job-mixin
 
 linux-build-qt6:
   extends:
-  - .linux-qt6-base
-  - .ci-manual-job-mixin
+    - .linux-qt6-base
+    - .ci-manual-job-mixin
 
 linux-build-qt5-nightly:
   extends:
-  - .linux-base
-  - .weekly-job-mixin
-  - .upload-packages-to-cdn-base-mixin
+    - .linux-base
+    - .weekly-job-mixin
+    - .upload-packages-to-cdn-base-mixin
   variables:
     KDECI_EXTRA_CMAKE_ARGS: >
       -DHIDE_SAFE_ASSERTS=OFF
@@ -84,9 +84,9 @@ linux-build-qt5-nightly:
 
 linux-build-qt6-nightly:
   extends:
-  - .linux-qt6-base
-  - .nightly-job-mixin
-  - .upload-packages-to-cdn-base-mixin
+    - .linux-qt6-base
+    - .nightly-job-mixin
+    - .upload-packages-to-cdn-base-mixin
   variables:
     KDECI_EXTRA_CMAKE_ARGS: >
       -DHIDE_SAFE_ASSERTS=OFF
@@ -96,9 +96,9 @@ linux-build-qt6-nightly:
 
 linux-qt5-debug-weekly:
   extends:
-  - .linux-base
-  - .weekly-job-mixin
-  - .ci-artifacts-with-packages-mixin
+    - .linux-base
+    - .weekly-job-mixin
+    - .ci-artifacts-with-packages-mixin
   interruptible: false
   variables:
     KDECI_ONLY_BUILD: "True"
@@ -111,9 +111,9 @@ linux-qt5-debug-weekly:
 
 linux-qt5-asan-weekly:
   extends:
-  - .linux-base
-  - .weekly-job-mixin
-  - .ci-artifacts-with-packages-mixin
+    - .linux-base
+    - .weekly-job-mixin
+    - .ci-artifacts-with-packages-mixin
   interruptible: false
   variables:
     # TODO: Currently building gmic does not respect job count limitations, which causes it to be oomkilled
@@ -135,13 +135,13 @@ linux-qt5-asan-weekly:
 
 linux-qt5-asan-manual:
   extends:
-  - linux-qt5-asan-weekly
-  - .ci-manual-job-mixin
+    - linux-qt5-asan-weekly
+    - .ci-manual-job-mixin
 
 linux-release-qt5:
   extends:
-  - .linux-base
-  - .ci-release-job-mixin
+    - .linux-base
+    - .ci-release-job-mixin
   variables:
     KDECI_ONLY_BUILD: True
     KDECI_EXTRA_CMAKE_ARGS: >
@@ -150,8 +150,8 @@ linux-release-qt5:
 
 linux-release-qt6:
   extends:
-  - .linux-qt6-base
-  - .ci-release-job-mixin
+    - .linux-qt6-base
+    - .ci-release-job-mixin
   variables:
     KDECI_ONLY_BUILD: True
     KDECI_EXTRA_CMAKE_ARGS: >

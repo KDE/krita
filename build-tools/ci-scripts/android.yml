@@ -75,8 +75,8 @@
 
 .android-release-base:
   extends:
-  - .android-base
-  - .ci-release-job-mixin
+    - .android-base
+    - .ci-release-job-mixin
   variables:
     KRITACI_ANDROID_PACKAGE_TYPE: release
     KRITACI_ANDROID_RELEASE_MODE: 1
@@ -142,48 +142,48 @@ android-build-appbundle:
 
 android-build-x86_64:
   extends:
-  - .android-base
-  - .android-x86_64-mixin
+    - .android-base
+    - .android-x86_64-mixin
 
 android-build-arm64-v8a:
   extends:
-  - .android-base
-  - .android-arm64-v8a-mixin
+    - .android-base
+    - .android-arm64-v8a-mixin
 
 android-build-armeabi-v7a:
   extends:
-  - .android-base
-  - .android-armeabi-v7a-mixin
+    - .android-base
+    - .android-armeabi-v7a-mixin
 
 android-build-x86_64-nightly:
   extends:
-  - .android-nightly-base
-  - .android-x86_64-mixin
+    - .android-nightly-base
+    - .android-x86_64-mixin
 
 android-build-arm64-v8a-nightly:
   extends:
-  - .android-nightly-base
-  - .android-arm64-v8a-mixin
+    - .android-nightly-base
+    - .android-arm64-v8a-mixin
 
 android-build-armeabi-v7a-nightly:
   extends:
-  - .android-nightly-base
-  - .android-armeabi-v7a-mixin
+    - .android-nightly-base
+    - .android-armeabi-v7a-mixin
 
 android-build-x86_64-release:
   extends:
-  - .android-release-base
-  - .android-x86_64-mixin
+    - .android-release-base
+    - .android-x86_64-mixin
 
 android-build-arm64-v8a-release:
   extends:
-  - .android-release-base
-  - .android-arm64-v8a-mixin
+    - .android-release-base
+    - .android-arm64-v8a-mixin
 
 android-build-armeabi-v7a-release:
   extends:
-  - .android-release-base
-  - .android-armeabi-v7a-mixin
+    - .android-release-base
+    - .android-armeabi-v7a-mixin
 
 android-build-appbundle-release:
   extends:

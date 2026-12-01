@@ -55,7 +55,7 @@ extraction:
                 - libkf5kiocore5
                 - libqt5svg5-dev
                 - libqt5x11extras5-dev
-                - libqt5opengl5-dev                
+                - libqt5opengl5-dev
                 - libquazip5-dev
         configure:
             command:

@@ -49,7 +49,7 @@
 
 .windows-qt6-base:
   extends:
-  - .windows-base
+    - .windows-base
   variables:
     EFFECTIVE_DEPS_REPO_BRANCH_NAME: $DEPS_QT6_REPO_BRANCH_NAME_WINDOWS
     EFFECTIVE_DEPS_BRANCH_NAME: $DEPS_QT6_BRANCH_NAME_WINDOWS
@@ -62,13 +62,13 @@
 
 windows-build-qt5:
   extends:
-  - .windows-base
-  - .ci-manual-job-mixin
+    - .windows-base
+    - .ci-manual-job-mixin
 
 windows-build-qt6:
   extends:
-  - .windows-qt6-base
-  - .ci-always-job-mixin
+    - .windows-qt6-base
+    - .ci-always-job-mixin
 
 windows-build-qt5-nightly:
   extends:
@@ -84,9 +84,9 @@ windows-build-qt5-nightly:
 
 windows-build-qt6-nightly:
   extends:
-  - .windows-qt6-base
-  - .weekly-job-mixin
-  - .upload-packages-to-cdn-base-mixin
+    - .windows-qt6-base
+    - .weekly-job-mixin
+    - .upload-packages-to-cdn-base-mixin
   variables:
     KDECI_SIGN_BINARIES: True
     KDECI_BUILD_TYPE: RelWithDebInfo
@@ -100,9 +100,9 @@ windows-build-qt6-nightly:
 # TODO: disable for now, we need to update to clang-21 to support ASAN on Win11
 .windows-qt5-asan-weekly:
   extends:
-  - .windows-base
-  - .weekly-job-mixin
-  - .ci-artifacts-with-packages-mixin
+    - .windows-base
+    - .weekly-job-mixin
+    - .ci-artifacts-with-packages-mixin
   interruptible: false
   variables:
     KDECI_ONLY_BUILD: "True"

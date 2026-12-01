@@ -113,7 +113,7 @@ modules:
       - type: archive
         url: http://files.kde.org/krita/build/dependencies/exiv2-0.26-trunk.tar.gz
         sha256: c75e3c4a0811bf700d92c82319373b7a825a2331c12b8b37d41eb58e4f18eafb
-  
+
   - name: ilmbase
     config-opts:
       - --disable-static
@@ -151,10 +151,10 @@ modules:
       arch:
         arm:
           config-opts:
-          - -DOCIO_USE_SSE=OFF
+            - -DOCIO_USE_SSE=OFF
         aarch64:
           config-opts:
-          - -DOCIO_USE_SSE=OFF
+            - -DOCIO_USE_SSE=OFF
     config-opts:
       - -DCMAKE_BUILD_TYPE=RelWithDebInfo
       - -DOCIO_BUILD_STATIC=OFF

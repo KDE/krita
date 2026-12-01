@@ -1,3 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2025 443 eb9 <443eb9@gmail.com>
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
 #include <KisReferenceImage.h>
 #include <KoCanvasBase.h>
 #include <KoSelection.h>

@@ -1,3 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2025 443 eb9 <443eb9@gmail.com>
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
 #ifndef REFERENCE_IMAGE_CROP_COMMAND_H
 #define REFERENCE_IMAGE_CROP_COMMAND_H
 

@@ -273,6 +273,7 @@ private:
     bool m_currentlyUsingOverlayPreviewStyle {false};
     bool m_preferOverlayPreviewStyle {false};
     bool m_forceLodMode {false};
+    bool m_restartOnLayerChange {true};
 
 
     QPainterPath m_selectionPath; // original (unscaled) selection outline, used for painting decorations

@@ -208,6 +208,7 @@ void KisToolTransform::slotGlobalConfigChanged()
     KConfigGroup group = KSharedConfig::openConfig()->group(toolId());
     m_preferOverlayPreviewStyle = group.readEntry("useOverlayPreviewStyle", false);
     m_forceLodMode = group.readEntry("forceLodMode", true);
+    m_restartOnLayerChange = group.readEntry("restartOnLayerChange", true);
 }
 
 void KisToolTransform::resetRotationCenterButtonsRequested()
@@ -901,6 +902,9 @@ void KisToolTransform::slotSelectedNodesChanged(const KisNodeList &nodes)
      * We restart the trasnformation unconditionally, even m_strokeId was null
      */
     if (!isActive()) return;
+
+    // the user opted-out from this behavior
+    if (!m_restartOnLayerChange) return;
 
     KisNodeList newRoots = nodes;
     ToolTransformArgs::TransformMode mode = m_currentArgs.mode();

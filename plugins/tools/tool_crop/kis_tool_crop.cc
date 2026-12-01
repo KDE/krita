@@ -113,16 +113,16 @@ KisToolCrop::KisToolCrop(KoCanvasBase * canvas)
 
     centerToggleOption = new KisAction(i18n("Center"));
     centerToggleOption->setCheckable(true);
-    
+
     growToggleOption = new KisAction(i18nc("Grow as in crop tool", "Grow"));
     growToggleOption->setCheckable(true);
-    
+
     lockWidthToggleOption = new KisAction(i18n("Lock Width"));
     lockWidthToggleOption->setCheckable(true);
-    
+
     lockHeightToggleOption = new KisAction(i18n("Lock Height"));
     lockHeightToggleOption->setCheckable(true);
-    
+
     lockRatioToggleOption = new KisAction(i18n("Lock Ratio"));
     lockRatioToggleOption->setCheckable(true);
 
@@ -251,7 +251,7 @@ QMenu *KisToolCrop::popupActionsMenu()
         lockWidthToggleOption->setChecked(lockWidth());
         lockHeightToggleOption->setChecked(lockHeight());
         lockRatioToggleOption->setChecked(lockRatio());
-      
+
         m_contextMenu->clear();
 
         m_contextMenu->addSection(i18n("Crop Tool Actions"));
@@ -264,9 +264,9 @@ QMenu *KisToolCrop::popupActionsMenu()
 
         m_contextMenu->addAction(centerToggleOption);
         m_contextMenu->addAction(growToggleOption);
-        
+
         m_contextMenu->addSeparator();
-        
+
         m_contextMenu->addAction(lockWidthToggleOption);
         m_contextMenu->addAction(lockHeightToggleOption);
         m_contextMenu->addAction(lockRatioToggleOption);
@@ -277,6 +277,14 @@ QMenu *KisToolCrop::popupActionsMenu()
 
 void KisToolCrop::beginPrimaryAction(KoPointerEvent *event)
 {
+    beginPrimaryActionImpl(event, false);
+}
+
+void KisToolCrop::beginPrimaryActionImpl(KoPointerEvent *event, bool keepAspectRatio)
+{
+    // the aspect ratio is taken from m_initialDragRect, set below, so it stays fixed for the whole stroke
+    Q_UNUSED(keepAspectRatio);
+
     m_finalRect.setCropRect(image()->bounds());
     setMode(KisTool::PAINT_MODE);
 
@@ -312,12 +320,44 @@ void KisToolCrop::beginPrimaryAction(KoPointerEvent *event)
 
 void KisToolCrop::continuePrimaryAction(KoPointerEvent *event)
 {
+    continuePrimaryActionImpl(event, false);
+}
+
+void KisToolCrop::continuePrimaryActionImpl(KoPointerEvent *event, bool keepAspectRatio)
+{
     CHECK_MODE_SANITY_OR_RETURN(KisTool::PAINT_MODE);
 
     const QPointF pos = convertToPixelCoordAndSnap(event, m_dragOffsetDoc);
     const QPoint drag = pos.toPoint() - m_dragStart;
 
-    m_finalRect.moveHandle(KisConstrainedRect::HandleType(m_mouseOnHandleType), drag, m_initialDragRect);
+    m_finalRect.moveHandle(KisConstrainedRect::HandleType(m_mouseOnHandleType), drag, m_initialDragRect, keepAspectRatio);
+}
+
+void KisToolCrop::beginAlternateAction(KoPointerEvent *event, AlternateAction action)
+{
+    if (action == ChangeSize) {
+        beginPrimaryActionImpl(event, true);
+    } else {
+        KisTool::beginAlternateAction(event, action);
+    }
+}
+
+void KisToolCrop::continueAlternateAction(KoPointerEvent *event, AlternateAction action)
+{
+    if (action == ChangeSize) {
+        continuePrimaryActionImpl(event, true);
+    } else {
+        KisTool::continueAlternateAction(event, action);
+    }
+}
+
+void KisToolCrop::endAlternateAction(KoPointerEvent *event, AlternateAction action)
+{
+    if (action == ChangeSize) {
+        endPrimaryAction(event);
+    } else {
+        KisTool::endAlternateAction(event, action);
+    }
 }
 
 bool KisToolCrop::tryContinueLastCropAction()

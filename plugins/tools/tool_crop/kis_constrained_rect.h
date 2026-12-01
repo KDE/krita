@@ -48,7 +48,7 @@ public:
 
     qreal ratio() const;
 
-    void moveHandle(HandleType handle, const QPoint &offset, const QRect &oldRect);
+    void moveHandle(HandleType handle, const QPoint &offset, const QRect &oldRect, bool keepRatio = false);
     QPointF handleSnapPoint(HandleType handle, const QPointF &cursorPos);
 
     void setRatio(qreal value);

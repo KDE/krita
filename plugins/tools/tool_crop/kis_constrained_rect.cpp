@@ -55,9 +55,16 @@ qreal KisConstrainedRect::ratio() const {
     return qAbs(m_ratio);
 }
 
-void KisConstrainedRect::moveHandle(HandleType handle, const QPoint &offset, const QRect &oldRect)
+void KisConstrainedRect::moveHandle(HandleType handle, const QPoint &offset, const QRect &oldRect, bool keepRatio)
 {
     const QSize oldSize = oldRect.size();
+
+    keepRatio = keepRatio && handle != Inside && !m_ratioLocked && !m_widthLocked && !m_heightLocked;
+    if (keepRatio) {
+        // a new crop (HandleType::Creation) starts as 1x1, so it becomes a square
+        m_ratio = oldSize.isEmpty() ? 1.0 : qAbs(qreal(oldSize.width()) / oldSize.height());
+    }
+    const bool useRatio = m_ratioLocked || keepRatio;
     QSize newSize = oldSize;
     QPoint newOffset = oldRect.topLeft();
 
@@ -144,7 +151,7 @@ void KisConstrainedRect::moveHandle(HandleType handle, const QPoint &offset, con
         QSize tempSize = baseSizeCoeff * oldSize + sizeDiff;
         bool widthPreferable = qAbs(tempSize.width()) > qAbs(tempSize.height() * m_ratio);
 
-        if (ratioLocked()) {
+        if (useRatio) {
             if ((widthPreferable && xSizeCoeff != 0) || ySizeCoeff == 0) {
                 newSize.setWidth(tempSize.width());
                 newSize.setHeight(heightFromWidthUnsignedRatio(newSize.width(), m_ratio, tempSize.height()));
@@ -205,7 +212,7 @@ void KisConstrainedRect::moveHandle(HandleType handle, const QPoint &offset, con
         }
     }
 
-    if (!m_ratioLocked && !useMoveOnly) {
+    if (!useRatio && !useMoveOnly) {
         newOffset = prevOffset;
     }
 
@@ -214,7 +221,7 @@ void KisConstrainedRect::moveHandle(HandleType handle, const QPoint &offset, con
     if (!m_canGrow) {
         m_rect &= m_cropRect;
 
-        if (ratioLocked() && m_rect.height()) {
+        if (useRatio && m_rect.height()) {
             qreal newRatio = m_rect.width() / (qreal)(m_rect.height());
 
             if (newRatio > m_ratio) {

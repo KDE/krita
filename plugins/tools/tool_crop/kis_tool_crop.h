@@ -66,6 +66,9 @@ public:
     void beginPrimaryAction(KoPointerEvent *event) override;
     void continuePrimaryAction(KoPointerEvent *event) override;
     void endPrimaryAction(KoPointerEvent *event) override;
+    void beginAlternateAction(KoPointerEvent *event, AlternateAction action) override;
+    void continueAlternateAction(KoPointerEvent *event, AlternateAction action) override;
+    void endAlternateAction(KoPointerEvent *event, AlternateAction action) override;
     void beginPrimaryDoubleClickAction(KoPointerEvent *event) override;
 
     void mouseMoveEvent(KoPointerEvent *e) override;
@@ -160,6 +163,8 @@ private:
     QRectF upperHandleRect(QRectF cropBorderRect);
     QRectF leftHandleRect(QRectF cropBorderRect);
     void drawDecorationLine(QPainter *p, DecorationLine *decorLine, QRectF rect);
+    void beginPrimaryActionImpl(KoPointerEvent *event, bool keepAspectRatio);
+    void continuePrimaryActionImpl(KoPointerEvent *event, bool keepAspectRatio);
 
     bool tryContinueLastCropAction();
 
@@ -238,4 +243,3 @@ public:
 
 
 #endif // KIS_TOOL_CROP_H_
-

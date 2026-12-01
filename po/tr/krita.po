@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-24 17:34+0300\n"
+"PO-Revision-Date: 2026-11-30 21:20+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -33107,6 +33107,7 @@ msgstr ""
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
 msgstr ""
+"Dış kalem imlecini gizle (Wacom ve XP-Pen aygıtlar için geçici sorun çözümü)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221

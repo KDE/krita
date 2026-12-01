@@ -897,7 +897,10 @@ void KisToolTransform::requestStrokeEnd()
 
 void KisToolTransform::slotSelectedNodesChanged(const KisNodeList &nodes)
 {
-    if (!isActive() || !m_strokeId) return;
+    /**
+     * We restart the trasnformation unconditionally, even m_strokeId was null
+     */
+    if (!isActive()) return;
 
     KisNodeList newRoots = nodes;
     ToolTransformArgs::TransformMode mode = m_currentArgs.mode();

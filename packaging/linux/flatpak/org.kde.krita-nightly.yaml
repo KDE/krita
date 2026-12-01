@@ -302,7 +302,7 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/be/ba/1f744cdc819428fc6b5084ec34d9b30660f6f9daaf70eead706e3203ec3c/toml-0.10.2.tar.gz
+        url: https://files.pythonhosted.org/packages/be/ba/1f744cdc819428fc6b5084ec34d9b30660f6f9daaf70eead706e3203ec3c/toml-0.10.2.tar.gz  # yamllint disable-line rule:line-length
         sha256: b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f
 
   - name: python-pyparsing
@@ -315,7 +315,7 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/2a/55/640c081b8b9d974665aa991be7b55ac75faa0e608a4125e03a96c253c1a1/pyparsing-3.0.0b2.tar.gz
+        url: https://files.pythonhosted.org/packages/2a/55/640c081b8b9d974665aa991be7b55ac75faa0e608a4125e03a96c253c1a1/pyparsing-3.0.0b2.tar.gz  # yamllint disable-line rule:line-length
         sha256: 1c6409312ce2ce2997896af5756753778d5f1603666dba5587804f09ad82ed27
 
   - name: python-packaging
@@ -328,7 +328,7 @@ modules:
       - /bin
     sources:
       - type: archive
-        url: https://files.pythonhosted.org/packages/df/86/aef78bab3afd461faecf9955a6501c4999933a48394e90f03cd512aad844/packaging-21.0.tar.gz
+        url: https://files.pythonhosted.org/packages/df/86/aef78bab3afd461faecf9955a6501c4999933a48394e90f03cd512aad844/packaging-21.0.tar.gz  # yamllint disable-line rule:line-length
         sha256: 7dc96269f53a4ccec5c0670940a4281106dd0bb343f47b7471f779df49c2fbe7
 
   - name: sip
@@ -373,7 +373,8 @@ modules:
       env:
         PYTHONPATH: /app/lib/python3.8/site-packages
     build-commands:
-      - sip-build --confirm-license --no-designer-plugin --target-dir /app/lib/python3.8/site-packages --no-qml-plugin --no-dbus-python --no-tools --no-make --jobs $FLATPAK_BUILDER_N_JOBS
+      - sip-build --confirm-license --no-designer-plugin --target-dir /app/lib/python3.8/site-packages --no-qml-plugin
+          --no-dbus-python --no-tools --no-make --jobs $FLATPAK_BUILDER_N_JOBS
       - make -C build -j $FLATPAK_BUILDER_N_JOBS
       - make -C build -j 1 install
     sources:
@@ -398,7 +399,8 @@ modules:
     buildsystem: simple
     build-commands:
       - ./bootstrap.sh --prefix=/app --with-libraries=system
-      - ./b2 variant=release link=shared runtime-link=shared cxxflags="$CXXFLAGS" linkflags="$LDFLAGS" -j $FLATPAK_BUILDER_N_JOBS install
+      - ./b2 variant=release link=shared runtime-link=shared cxxflags="$CXXFLAGS" linkflags="$LDFLAGS"
+          -j $FLATPAK_BUILDER_N_JOBS install
     sources:
       - type: archive
         url: https://boostorg.jfrog.io/artifactory/main/release/1.74.0/source/boost_1_74_0.tar.bz2
@@ -651,7 +653,7 @@ modules:
     sources:
       - type: archive
         url: https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.2.0.tar.gz
-        sha512: c46b41899a543cc80914c89646dd607dbb5d025a9727dd83ef70994b9310eedc697666bd812141a90aa16632a9a354a031d9360a9ee1112295c7e154e69f0b74
+        sha512: c46b41899a543cc80914c89646dd607dbb5d025a9727dd83ef70994b9310eedc697666bd812141a90aa16632a9a354a031d9360a9ee1112295c7e154e69f0b74  # yamllint disable-line rule:line-length
       - type: patch
         paths:
           - ../../../3rdparty/ext_webp/0001-Fix-CMake-targets-install-directory.patch
@@ -723,7 +725,7 @@ modules:
           - -DLINKED_12BIT=TRUE
         sources:
           - type: archive
-            url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz
+            url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz  # yamllint disable-line rule:line-length
             sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c
           - type: patch
             paths:
@@ -743,7 +745,7 @@ modules:
               - -DENABLE_SHARED=FALSE
             sources:
               - type: archive
-                url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz
+                url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz  # yamllint disable-line rule:line-length
                 sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c
               - type: patch
                 paths:
@@ -765,7 +767,7 @@ modules:
               - -DENABLE_SHARED=FALSE
             sources:
               - type: archive
-                url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz
+                url: https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs/x265-snapshot-20210203-12666.tar.gz  # yamllint disable-line rule:line-length
                 sha256: a4a712c9fbe724c263f4506e19aeca74e0259b33126d2e60c813352483f5110c
               - type: patch
                 paths:

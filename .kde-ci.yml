@@ -5,14 +5,14 @@ PostInstallScripts:
     krita-plugins: build-tools/ci-scripts/build-plugins.py
 
 Options:
-    use-ccache: True
-    use-asan: False
-    run-gcovr: False
+    use-ccache: true
+    use-asan: false
+    run-gcovr: false
     per-test-timeout: 4:00
     cmake-options: '-DKRITA_ENABLE_PCH=OFF -DFOUNDATION_BUILD=ON'
-    tests-run-in-parallel: True
-    ccache-large-cache: True
-    run-cppcheck: True
+    tests-run-in-parallel: true
+    ccache-large-cache: true
+    run-cppcheck: true
     cppcheck-ignore-files:
         - libs/pigment/KoAlphaMaskApplicatorFactory.cpp
     force-build-target: all

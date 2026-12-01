@@ -24,7 +24,7 @@ apps:
 plugs:
   ffmpeg-2404:
     interface: content
-    target: ffmpeg-platform # the folder where this content snap will be mounted
+    target: ffmpeg-platform  # the folder where this content snap will be mounted
     default-provider: ffmpeg-2404
 slots:
   session-dbus-interface:
@@ -308,6 +308,7 @@ parts:
       - libxkbcommon0
       - libsharpyuv0
     build-environment:
+      # yamllint disable rule:line-length
       - DICPATH: "$SNAP/usr/share/hunspell"
       - PYSIDE_DESIGNER_PLUGINS: /snap/kde-pyside6-core24-sdk/current/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/qt6/plugins/designer
       - PYTHONPATH: $CRAFT_STAGE/usr/lib/python3.12:$CRAFT_STAGE/usr/lib/python3/dist-packages:/snap/kde-qt6-core24-sdk/current/usr/lib/python3.12:/snap/kde-qt6-core24-sdk/current/usr/lib/python3/dist-packages:/snap/kde-pyside6-core24-sdk/current/usr/lib/python3.12:/snap/kde-pyside6-core24-sdk/current/usr/lib/python3/dist-packages${PYTHONPATH:+:$PYTHONPATH}
@@ -319,6 +320,7 @@ parts:
       - QML_IMPORT_PATH: "$CRAFT_STAGE/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/qml:/snap/kf6-core24-sdk/current/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/qml:/snap/kde-qt6-core24-sdk/current/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/qml"
       - QT_INSTALL_QML: $QML_IMPORT_PATH
       - LD_LIBRARY_PATH: "$CRAFT_STAGE/lib:$CRAFT_STAGE/usr/lib:$CRAFT_STAGE/usr/lib/${CRAFT_ARCH_TRIPLET_BUILD_FOR}/snap/kde-qt6-core24-sdk/current/usr/lib:/snap/kde-qt6-core24-sdk/current/usr/lib/${CRAFT_ARCH_TRIPLET_BUILD_FOR}:/snap/kde-qt6-core24-sdk/current/usr/lib:/snap/kde-qt6-core24-sdk/current/usr/lib/${CRAFT_ARCH_TRIPLET_BUILD_FOR}:/snap/kde-pyside6-core24-sdk/current/usr/lib:/snap/kde-qt6-core24-sdk/current/usr/lib/${CRAFT_ARCH_TRIPLET_BUILD_FOR}/libproxy:/snap/ffmpeg-2404-sdk/current/usr/lib/${CRAFT_ARCH_TRIPLET_BUILD_FOR}/:${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+    # yamllint enable rule:line-length
     prime:
       - -usr/lib/*/cmake/*
       - -usr/include/*

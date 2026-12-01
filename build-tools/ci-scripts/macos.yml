@@ -21,14 +21,14 @@
     # TODO: clear the folder
     KDECI_CRAFT_DOWNLOADS: /Users/gitlab/caches/krita-macos/craft-downloads
 
-    #KDECI_REMOVE_INSTALL_FOLDERS_AFTER_BUILD: True
+    # KDECI_REMOVE_INSTALL_FOLDERS_AFTER_BUILD: true
 
-    KDECI_COMPRESS_PACKAGES_ON_DOWNLOAD: False
-    KRITACI_SKIP_UPLOAD_NIGHTLY_PACKAGE: True
+    KDECI_COMPRESS_PACKAGES_ON_DOWNLOAD: false
+    KRITACI_SKIP_UPLOAD_NIGHTLY_PACKAGE: true
     KRITACI_PUBLISH_BUILD_CONFIG: upstream-ci-utilities/signing/publishbuild.ini
 
     # TODO: temporarily disable unittests runs on MacOS, since they flood the logs on GitLab
-    KDECI_ONLY_BUILD: True
+    KDECI_ONLY_BUILD: true
 
     EFFECTIVE_DEPS_REPO_BRANCH_NAME: $DEPS_REPO_BRANCH_NAME_MACOS
     EFFECTIVE_DEPS_BRANCH_NAME: $DEPS_BRANCH_NAME_MACOS
@@ -56,26 +56,36 @@
     - git config --global --add safe.directory $CI_PROJECT_DIR
 
   script:
-    - python3 -u krita-deps-management/tools/replace-branch-in-seed-file.py krita-deps-management/latest/krita-deps.yml -p -o branch-corrected-deps.yml -d $EFFECTIVE_DEPS_BRANCH_NAME
+    - python3 -u krita-deps-management/tools/replace-branch-in-seed-file.py krita-deps-management/latest/krita-deps.yml
+        -p -o branch-corrected-deps.yml -d $EFFECTIVE_DEPS_BRANCH_NAME
     - python3 -u krita-deps-management/tools/generate-deps-file.py -s branch-corrected-deps.yml -o .kde-ci.yml
-    - python3 -u krita-deps-management/ci-utilities/run-ci-build.py --project $CI_PROJECT_NAME --branch $CI_COMMIT_REF_NAME --platform MacOS/Qt5/Shared --skip-publishing 2>&1 | tee build-krita.log
+    - python3 -u krita-deps-management/ci-utilities/run-ci-build.py --project $CI_PROJECT_NAME
+        --branch $CI_COMMIT_REF_NAME --platform MacOS/Qt5/Shared --skip-publishing 2>&1 | tee build-krita.log
 
     # firstly, build .app bundle and sign it
-    - python3 -u packaging/macos/macos-deploy.py --install-dir ./_install --output-dir $CI_PROJECT_DIR/_dmg --krita-source ./ | tee build-app.log
+    - python3 -u packaging/macos/macos-deploy.py --install-dir ./_install --output-dir $CI_PROJECT_DIR/_dmg
+        --krita-source ./ | tee build-app.log
 
-    - python3 -u ci-notary-service/signmacapp.py --config upstream-ci-utilities/signing/signmacapp.ini $CI_PROJECT_DIR/_dmg/*.app 2>&1 | tee app-sign.log
+    - python3 -u ci-notary-service/signmacapp.py
+        --config upstream-ci-utilities/signing/signmacapp.ini $CI_PROJECT_DIR/_dmg/*.app 2>&1 | tee app-sign.log
     - python3 -u build-tools/ci-scripts/move-signing-logs.py --prefix app-sign_ --directory _dmg
-    - python3 -u ci-notary-service/notarizemacapp.py --config upstream-ci-utilities/signing/notarizemacapp.ini $CI_PROJECT_DIR/_dmg/*.app 2>&1 | tee app-notarize.log
+    - python3 -u ci-notary-service/notarizemacapp.py
+        --config upstream-ci-utilities/signing/notarizemacapp.ini $CI_PROJECT_DIR/_dmg/*.app 2>&1 | tee app-notarize.log
     - python3 -u build-tools/ci-scripts/move-signing-logs.py --prefix app-notarize_ --directory _dmg
 
     # secondly, build .dmg image and sign it as well
-    - python3 -u packaging/macos/macos-apptodmg.py $CI_PROJECT_DIR/_dmg/*.app --media-path ./packaging/macos/ 2>&1 | tee build-dmg.log
+    - python3 -u packaging/macos/macos-apptodmg.py $CI_PROJECT_DIR/_dmg/*.app --media-path ./packaging/macos/
+        2>&1 | tee build-dmg.log
 
-    - python3 -u ci-notary-service/signmacapp.py --config upstream-ci-utilities/signing/signmacapp.ini $CI_PROJECT_DIR/_packaging/*.dmg 2>&1 | tee dmg-sign.log
+    - python3 -u ci-notary-service/signmacapp.py
+        --config upstream-ci-utilities/signing/signmacapp.ini $CI_PROJECT_DIR/_packaging/*.dmg 2>&1 | tee dmg-sign.log
     - python3 -u build-tools/ci-scripts/move-signing-logs.py --prefix dmg-sign_ --directory _packaging
-    - python3 -u ci-notary-service/notarizemacapp.py --config upstream-ci-utilities/signing/notarizemacapp.ini $CI_PROJECT_DIR/_packaging/*.dmg 2>&1 | tee dmg-notarize.log
+    - python3 -u ci-notary-service/notarizemacapp.py
+        --config upstream-ci-utilities/signing/notarizemacapp.ini $CI_PROJECT_DIR/_packaging/*.dmg
+        2>&1 | tee dmg-notarize.log
     - python3 -u build-tools/ci-scripts/move-signing-logs.py --prefix dmg-notarize_ --directory _packaging
-    - python3 -u build-tools/ci-scripts/upload-nightly-packages.py --platform $EFFECTIVE_PUBLISH_PLATFORM_NAME --folder _packaging 2>&1 | tee dmg-publish.log
+    - python3 -u build-tools/ci-scripts/upload-nightly-packages.py --platform $EFFECTIVE_PUBLISH_PLATFORM_NAME
+        --folder _packaging 2>&1 | tee dmg-publish.log
 
   after_script:
     # try to fetch signing errors from the task log
@@ -97,7 +107,7 @@
       -DBUILD_WITH_QT6=ON
       -DALLOW_UNSTABLE=QT6
     # TODO: temporarily disable unittests runs on MacOS, since they flood the logs on GitLab
-    KDECI_ONLY_BUILD: True
+    KDECI_ONLY_BUILD: true
 
 macos-build-qt5:
   extends:
@@ -126,7 +136,7 @@ macos-release-qt5:
     - .macos-base
     - .ci-release-job-mixin
   variables:
-    KRITACI_RELEASE_PACKAGE_NAMING: True
+    KRITACI_RELEASE_PACKAGE_NAMING: true
     KDECI_EXTRA_CMAKE_ARGS: >
       -DHIDE_SAFE_ASSERTS=ON
       -DBUILD_TESTING=OFF
@@ -136,7 +146,7 @@ macos-release-qt6:
     - .macos-qt6-base
     - .ci-release-job-mixin
   variables:
-    KRITACI_RELEASE_PACKAGE_NAMING: True
+    KRITACI_RELEASE_PACKAGE_NAMING: true
     KDECI_EXTRA_CMAKE_ARGS: >
       -DHIDE_SAFE_ASSERTS=ON
       -DBUILD_TESTING=OFF

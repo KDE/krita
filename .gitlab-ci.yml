@@ -71,7 +71,7 @@ variables:
     expire_in: 10 days
     when: always
     paths:
-      - "**/failed_test_shot_*.png" # deprecated use appium_artifact_ instead
+      - "**/failed_test_shot_*.png"  # deprecated use appium_artifact_ instead
       - "**/appium_artifact_*"
       - "*.log"
       - "_build/CMakeFiles/CMakeConfigureLog.yaml"
@@ -98,7 +98,7 @@ variables:
     expire_in: 10 days
     when: always
     paths:
-      - "**/failed_test_shot_*.png" # deprecated use appium_artifact_ instead
+      - "**/failed_test_shot_*.png"  # deprecated use appium_artifact_ instead
       - "**/appium_artifact_*"
       - "*.log"
       - "_packaging/*.log"
@@ -115,15 +115,16 @@ variables:
     - .ci-artifacts-without-packages-mixin
   interruptible: false
   variables:
-    KDECI_ONLY_BUILD: True
-    KRITACI_SKIP_DEBUG_PACKAGE: False
-    KRITACI_SKIP_UPLOAD_NIGHTLY_PACKAGE: False
-    KRITACI_BUILD_INSTALLERS: True
+    KDECI_ONLY_BUILD: true
+    KRITACI_SKIP_DEBUG_PACKAGE: false
+    KRITACI_SKIP_UPLOAD_NIGHTLY_PACKAGE: false
+    KRITACI_BUILD_INSTALLERS: true
 
 workflow:
   rules:
     # Prevent branch pipelines if an MR is open on the branch.
-    - if: $CI_COMMIT_BRANCH && $CI_PIPELINE_SOURCE == "push" && $CI_OPEN_MERGE_REQUESTS && $CI_COMMIT_BRANCH !~ $release_branch_pattern
+    - if: $CI_COMMIT_BRANCH && $CI_PIPELINE_SOURCE == "push" && $CI_OPEN_MERGE_REQUESTS
+          && $CI_COMMIT_BRANCH !~ $release_branch_pattern
       when: never
     # Allow merge request pipelines.
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
@@ -145,7 +146,9 @@ workflow:
     - git clone https://invent.kde.org/sysadmin/ci-utilities.git --depth=1
   script:
     - git config --global --add safe.directory $CI_PROJECT_DIR
-    - if [[ ! -f .clang-format && ! -f _clang-format ]]; then wget -O .clang-format https://invent.kde.org/frameworks/extra-cmake-modules/-/raw/master/kde-modules/clang-format.cmake; fi
+    - if [[ ! -f .clang-format && ! -f _clang-format ]]; then
+        wget -O .clang-format
+        https://invent.kde.org/frameworks/extra-cmake-modules/-/raw/master/kde-modules/clang-format.cmake; fi
     - ./ci-utilities/run-clang-format.py
 
 

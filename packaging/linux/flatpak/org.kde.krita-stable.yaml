@@ -145,7 +145,7 @@ modules:
         sha256: 400d47969292291d297873a06fb0535ccce70728117463927ddd9452aa849644
 
   - name: opencolorio
-    buildsystem: cmake # ninja build broken (fixed in 2.0)
+    buildsystem: cmake  # ninja build broken (fixed in 2.0)
     builddir: true
     build-options:
       arch:

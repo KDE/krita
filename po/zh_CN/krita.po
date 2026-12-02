@@ -32726,9 +32726,9 @@ msgid ""
 "Krita should be restarted.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>某些数位板只能分配一个笔身按钮给右键/中键，另一个按钮被"
-"锁定为橡皮擦。可以安装 Wacom Feel Driver 或者第三方程序将两个笔身按钮模拟为鼠"
-"标键。勾选此项后，Krita 将尝试通过鼠标事件来获取右键/中键点击。</p></body></"
-"html>"
+"锁定为橡皮擦。常见于变形本。可安装 Wacom Feel Driver 或者第三方程序将两个笔身"
+"按钮模拟为鼠标键。勾选此项后，Krita 将尝试通过鼠标事件来获取右键/中键点击。</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseRightMiddleClickWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:180
@@ -32736,7 +32736,7 @@ msgstr ""
 msgid ""
 "Use mouse events for right- and middle-clicks (workaround for convertible "
 "devices, needs restart)"
-msgstr "使用鼠标事件读取右键/中键 (需要重启)"
+msgstr "使用鼠标事件读取右键/中键 (用于兼容变形本压感笔，需要重启)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUsePageUpDownMouseButtonEmulationWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:194
@@ -32744,7 +32744,7 @@ msgstr "使用鼠标事件读取右键/中键 (需要重启)"
 msgid ""
 "Treat page up/down keys as right/middle mouse buttons (workaround for Xiaomi "
 "styluses)"
-msgstr "将上下翻页键用作鼠标右键/中键 (用于兼容小米压感笔按钮)"
+msgstr "将上下翻页键用作鼠标右键/中键 (用于兼容小米压感笔，恢复笔身按钮功能)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseIgnoreHistoricTabletEventsWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:201
@@ -32752,13 +32752,13 @@ msgstr "将上下翻页键用作鼠标右键/中键 (用于兼容小米压感笔
 msgid ""
 "Disregard tablet position history (workaround for jagged lines with Xiaomi "
 "styluses)"
-msgstr "无视数位板位置历史记录 (用于应对小米压感笔线条起角问题)"
+msgstr "无视数位板位置历史记录 (用于兼容小米压感笔，减轻线条棱角)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkHideTouchAndStylusCursorsWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:208
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "隐藏压感笔光标 (用于兼容 Wacom 和 XP-PEN 设备)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221
@@ -42201,10 +42201,10 @@ msgid ""
 "values are set to 'rec 709'."
 msgstr ""
 "HSY'模型的亮度数值叫做“光度” (Luma, Y')，但习惯上也叫做明度，其性质与 HSL/"
-"HSI 模型的亮度相近。HSY'模型通过实际测量颜色反射的光量来决定光度，本拾色器为"
-"此提供了一组可调整的明度系数。HSY'模型最符合人眼对亮度/色调变化的感知，常见于"
-"电影行业，它也是 Krita 许多混合模式的内部色彩模型。本拾色器的明度系数默认值按"
-"照 Rec. 709 规范设定。"
+"HSI 模型的亮度相近。HSY'模型通过实际测量颜色反射的光量来确定光度，本拾色器为"
+"此提供可调的明度系数。相比HSL/HSI，HSY'更符合人眼对亮度和色调变化的感知，广泛"
+"用于电影行业，也是 Krita 许多混合模式的内部色彩模型。本拾色器的默认明度系数遵"
+"循 Rec. 709 规范。"
 
 #: plugins/dockers/advancedcolorselector/kis_common_colors.cpp:36
 #, kde-format

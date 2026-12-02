@@ -81,6 +81,35 @@ QString DlgColorManagementInfo::replacementWarningText()
 #include <kis_canvas2.h>
 #include <KisPlatformPluginInterfaceFactory.h>
 
+#include <config-use-surface-color-management-api.h>
+#if KRITA_USE_SURFACE_COLOR_MANAGEMENT_API
+#include <KisRootSurfaceInfoProxy.h>
+#endif
+
+namespace {
+/**
+ * Return user-facing information about color management status of the
+ * main window surface. The information is intentionally left untranslated,
+ * since it is supposed to be used for bugreports.
+ */
+QString colorManagementReportForWidget(QWidget *widget)
+{
+#if KRITA_USE_SURFACE_COLOR_MANAGEMENT_API
+    if (KisPlatformPluginInterfaceFactory::instance()->surfaceColorManagedByOS()) {
+        KisRootSurfaceInfoProxy proxy(widget);
+        KIS_SAFE_ASSERT_RECOVER_NOOP(proxy.isReady());
+        return proxy.colorManagementReport();
+    } else {
+        return "Surface color management is not supported on this platform\n";
+    }
+#else
+    Q_UNUSED(widget);
+    return "Surface color management is disabled\n";
+#endif
+}
+
+}
+
 QString DlgColorManagementInfo::infoText(QSettings& kritarc)
 {
     Q_UNUSED(kritarc)
@@ -97,7 +126,7 @@ QString DlgColorManagementInfo::infoText(QSettings& kritarc)
     s << "Native window handle:" << mainWindow->windowHandle() << Qt::endl;
     s << Qt::endl;
 
-    s.noquote().nospace() << KisPlatformPluginInterfaceFactory::instance()->colorManagementReport(mainWindow);
+    s.noquote().nospace() << colorManagementReportForWidget(mainWindow);
     s.space().quote();
     s << Qt::endl;
 

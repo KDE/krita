@@ -90,6 +90,12 @@
 #include <KisWidgetConnectionUtils.h>
 #include <dialogs/KisFrameRateLimitModel.h>
 #include <KisPlatformPluginInterfaceFactory.h>
+
+#include <config-use-surface-color-management-api.h>
+#if KRITA_USE_SURFACE_COLOR_MANAGEMENT_API
+#include <KisRootSurfaceInfoProxy.h>
+#endif
+
 #ifdef Q_OS_LINUX
 #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
 #include <surfacecolormanagement/KisSurfaceColorimetry.h>
@@ -1320,6 +1326,31 @@ void ShortcutSettingsTab::cancelChanges()
     m_page->undo();
 }
 
+namespace {
+
+/**
+ * Return user-facing information about the preferred color space of the
+ * operating system. This information is supposed to be used in the
+ * preferences dialog, so it is supposed to be translated.
+ */
+QString osPreferredColorSpaceReport(QWidget *widget)
+{
+#if KRITA_USE_SURFACE_COLOR_MANAGEMENT_API
+    if (KisPlatformPluginInterfaceFactory::instance()->surfaceColorManagedByOS()) {
+        KisRootSurfaceInfoProxy proxy(widget);
+        KIS_SAFE_ASSERT_RECOVER_NOOP(proxy.isReady());
+        return proxy.osPreferredColorSpaceReport();
+    } else {
+        return "Surface color management is not supported on this platform\n";
+    }
+#else
+    Q_UNUSED(widget);
+    return "Surface color management is disabled\n";
+#endif
+}
+
+} // namespace
+
 ColorSettingsTab::ColorSettingsTab(QWidget *parent, const char *name)
     : QWidget(parent)
     , m_proofModel(new KisProofingConfigModel())
@@ -1472,7 +1503,7 @@ ColorSettingsTab::ColorSettingsTab(QWidget *parent, const char *name)
 
         KisMainWindow *mainWindow = KisPart::instance()->currentMainwindow();
         QTextBrowser *preferredLbl = new QTextBrowser(this);
-        preferredLbl->setText(i18n("Color space preferred by the operating system:\n%1", KisPlatformPluginInterfaceFactory::instance()->osPreferredColorSpaceReport(mainWindow)));
+        preferredLbl->setText(i18n("Color space preferred by the operating system:\n%1", osPreferredColorSpaceReport(mainWindow)));
         preferredLbl->setReadOnly(true);
 
         QHBoxLayout *colorDescriptionChoice = new QHBoxLayout();

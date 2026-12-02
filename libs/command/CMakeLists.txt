@@ -3,8 +3,6 @@ add_subdirectory( tests )
 set(kritacommand_LIB_SRCS
 	kundo2stack.cpp
 	kundo2group.cpp
-	kundo2view.cpp
-	kundo2model.cpp
 	kundo2magicstring.cpp
 	kundo2commandextradata.cpp
         kis_undo_store.cpp
@@ -18,7 +16,7 @@ generate_export_header(kritacommand BASE_NAME kritacommand)
 
 target_link_libraries(kritacommand
     PUBLIC
-        kritawidgetutils 
+        kritawidgetutils
         KF${KF_MAJOR}::I18n 
         KF${KF_MAJOR}::ConfigGui
         Qt${QT_MAJOR_VERSION}::Core 

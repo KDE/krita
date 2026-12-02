@@ -1002,7 +1002,7 @@
              <string>Use pivot point when scaling using handles on the canvas as well. Press Alt key to override the current choice.</string>
             </property>
             <property name="text">
-             <string>Scale around pivot point</string>
+             <string>Mouse actions scale around the pivot point</string>
             </property>
            </widget>
           </item>

@@ -109,7 +109,7 @@ windows-build-qt6-nightly:
     - .ci-artifacts-with-packages-mixin
   interruptible: false
   variables:
-    KDECI_ONLY_BUILD: "True"
+    KDECI_ONLY_BUILD: true
     KDECI_BUILD_TYPE: RelWithDebInfo
     KRITACI_SKIP_SPLIT_DEBUG: true
     KRITACI_SKIP_DEBUG_PACKAGE: true

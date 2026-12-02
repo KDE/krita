@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:58+0000\n"
+"POT-Creation-Date: 2026-12-02 01:03+0000\n"
 "PO-Revision-Date: 2024-04-22 16:03\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -16724,7 +16724,7 @@ msgstr "分布形状"
 
 #: libs/flake/commands/KoShapeGroupCommand.cpp:67
 #: libs/libkis/VectorLayer.cpp:225
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1611
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1588
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "编组形状"
@@ -16811,7 +16811,7 @@ msgid "Unclip Shapes"
 msgstr "取消剪贴形状"
 
 #: libs/flake/commands/KoShapeUngroupCommand.cpp:42
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1639
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1616
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "取消编组形状"
@@ -22644,7 +22644,7 @@ msgstr "Radiance RGBE 图像"
 msgid "Import frames"
 msgstr "导入帧"
 
-#: libs/libkis/PaintingResources.cpp:61
+#: libs/libkis/PaintingResources.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Scripted Brush Stroke"
 msgstr "脚本编程的笔画"
@@ -24042,7 +24042,7 @@ msgstr "本地资源"
 #: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2376
 #: libs/ui/KisMainWindow.cpp:2395 libs/ui/KisMainWindow.cpp:3038
 #: libs/ui/KisPart.cpp:554 libs/ui/KisPart.cpp:557
-#: libs/ui/KisReferenceImage.cpp:197 libs/ui/KisRemoteFileFetcher.cpp:40
+#: libs/ui/KisReferenceImage.cpp:198 libs/ui/KisRemoteFileFetcher.cpp:40
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
@@ -24079,11 +24079,11 @@ msgstr "本地资源"
 #: plugins/filters/colorsfilters/kis_multichannel_filter_base.cpp:488
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:163
 #: plugins/tools/defaulttool/referenceimagestool/KisReferenceImageCollection.cpp:95
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:227
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:388
 #: plugins/tools/tool_transform2/kis_free_transform_strategy_gsl_helpers.cpp:437
@@ -25726,7 +25726,7 @@ msgstr "添加到此的 FFmpeg 的过滤选项将插入到来源数据和 FFmpeg
 #: plugins/filters/colorsfilters/wdg_hsv_adjustment.ui:337
 #: plugins/filters/colorsfilters/wdg_perchannel.ui:346
 #: plugins/tools/basictools/wdgmultihandtool.ui:192
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:142
 #, kde-format
 msgid "Reset"
 msgstr "重置"
@@ -33157,9 +33157,9 @@ msgid ""
 "Krita should be restarted.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>某些数位板只能分配一个笔身按钮给右键/中键，另一个按钮被"
-"锁定为橡皮擦。可以安装 Wacom Feel Driver 或者第三方程序将两个笔身按钮模拟为鼠"
-"标键。勾选此项后，Krita 将尝试通过鼠标事件来获取右键/中键点击。</p></body></"
-"html>"
+"锁定为橡皮擦。常见于变形本。可安装 Wacom Feel Driver 或者第三方程序将两个笔身"
+"按钮模拟为鼠标键。勾选此项后，Krita 将尝试通过鼠标事件来获取右键/中键点击。</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseRightMiddleClickWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:180
@@ -33167,7 +33167,7 @@ msgstr ""
 msgid ""
 "Use mouse events for right- and middle-clicks (workaround for convertible "
 "devices, needs restart)"
-msgstr "使用鼠标事件读取右键/中键 (需要重启)"
+msgstr "使用鼠标事件读取右键/中键 (用于兼容变形本压感笔，需要重启)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUsePageUpDownMouseButtonEmulationWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:194
@@ -33175,7 +33175,7 @@ msgstr "使用鼠标事件读取右键/中键 (需要重启)"
 msgid ""
 "Treat page up/down keys as right/middle mouse buttons (workaround for Xiaomi "
 "styluses)"
-msgstr "将上下翻页键用作鼠标右键/中键 (用于兼容小米压感笔按钮)"
+msgstr "将上下翻页键用作鼠标右键/中键 (用于兼容小米压感笔，恢复笔身按钮功能)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseHighFunctionKeyMouseButtonEmulationWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:201
@@ -33189,13 +33189,13 @@ msgstr "将 F13 键用作鼠标中键 (用于兼容一加压感笔按钮)"
 msgid ""
 "Disregard tablet position history (workaround for jagged lines with Xiaomi "
 "styluses)"
-msgstr "无视数位板位置历史记录 (用于应对小米压感笔线条起角问题)"
+msgstr "无视数位板位置历史记录 (用于兼容小米压感笔，减轻线条棱角)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkHideTouchAndStylusCursorsWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:215
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "隐藏压感笔光标 (用于兼容 Wacom 和 XP-PEN 设备)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:228
@@ -36720,12 +36720,12 @@ msgstr ""
 "%1\n"
 "原因如下：%2"
 
-#: libs/ui/KisReferenceImage.cpp:135
+#: libs/ui/KisReferenceImage.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Set saturation"
 msgstr "设置饱和度"
 
-#: libs/ui/KisReferenceImage.cpp:197
+#: libs/ui/KisReferenceImage.cpp:198
 #, kde-format
 msgid "Could not load %1."
 msgstr "无法加载 %1。"
@@ -38106,8 +38106,8 @@ msgstr "选区操作"
 #. i18n: ectx: attribute (title), widget (QWidget, tabTransform)
 #: libs/ui/tool/kis_selection_tool_helper.cpp:386
 #: plugins/generators/pattern/wdgpatternoptions.ui:51
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2271
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:338
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:339
 #, kde-format
 msgid "Transform"
 msgstr "变形"
@@ -42655,10 +42655,10 @@ msgid ""
 "values are set to 'rec 709'."
 msgstr ""
 "HSY'模型的亮度数值叫做“光度” (Luma, Y')，但习惯上也叫做明度，其性质与 HSL/"
-"HSI 模型的亮度相近。HSY'模型通过实际测量颜色反射的光量来决定光度，本拾色器为"
-"此提供了一组可调整的明度系数。HSY'模型最符合人眼对亮度/色调变化的感知，常见于"
-"电影行业，它也是 Krita 许多混合模式的内部色彩模型。本拾色器的明度系数默认值按"
-"照 Rec. 709 规范设定。"
+"HSI 模型的亮度相近。HSY'模型通过实际测量颜色反射的光量来确定光度，本拾色器为"
+"此提供可调的明度系数。相比HSL/HSI，HSY'更符合人眼对亮度和色调变化的感知，广泛"
+"用于电影行业，也是 Krita 许多混合模式的内部色彩模型。本拾色器的默认明度系数遵"
+"循 Rec. 709 规范。"
 
 #: plugins/dockers/advancedcolorselector/kis_common_colors.cpp:36
 #, kde-format
@@ -44592,11 +44592,10 @@ msgid "Pin navigation controls"
 msgstr "始终显示导航控件"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "RGB 灰阶"
+msgstr "灰阶预览"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57
@@ -45211,7 +45210,7 @@ msgstr "0 B"
 #: plugins/dockers/recorder/recorder_writer.cpp:631
 #, kde-format
 msgid "Stopping recording"
-msgstr "正在结束录像"
+msgstr "录像工具正在处理末尾帧"
 
 #. i18n: ectx: property (text), widget (QLabel, labelDirectory)
 #: plugins/dockers/recorder/recorderdocker.ui:95
@@ -45347,13 +45346,13 @@ msgstr "自动开始录制"
 msgid ""
 "<html><head/><body><p>Record only the visible area of the canvas.</p></"
 "body></html>"
-msgstr "<html><head/><body><p>仅录制画布视图的可见区域。</p></body></html>"
+msgstr "<html><head/><body><p>录制时跟踪聚焦画布视图区域。</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxFocusedRecord)
 #: plugins/dockers/recorder/recorderdocker.ui:377
 #, kde-format
 msgid "Record focused area"
-msgstr "仅录制画布视图显示的区域"
+msgstr "录制时跟踪聚焦画布视图区域"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonRecordToggle)
 #: plugins/dockers/recorder/recorderdocker.ui:396
@@ -45952,7 +45951,7 @@ msgstr "模板文件："
 
 #. i18n: ectx: property (title), widget (QGroupBox, textGroupBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:341
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2317
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2298
 #, kde-format
 msgid "Text"
 msgstr "文本"
@@ -50811,7 +50810,7 @@ msgstr "您想要覆盖已有资源包吗？"
 
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:359
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:375
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
 #, kde-format
 msgid "Could not open '%1' for saving."
 msgstr "无法打开“%1”进行保存。"
@@ -65323,7 +65322,7 @@ msgid "Multibrush Tool"
 msgstr "多路笔刷工具"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:41
-#: plugins/tools/tool_transform2/kis_tool_transform.h:371
+#: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, kde-format
 msgid "Transform Tool"
 msgstr "变形工具"
@@ -65336,8 +65335,8 @@ msgid "Move Tool"
 msgstr "移动工具"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:43
-#: plugins/tools/tool_crop/kis_tool_crop.h:221
-#: plugins/tools/tool_crop/kis_tool_crop.h:222
+#: plugins/tools/tool_crop/kis_tool_crop.h:226
+#: plugins/tools/tool_crop/kis_tool_crop.h:227
 #, kde-format
 msgid "Crop Tool"
 msgstr "裁剪工具"
@@ -65379,8 +65378,8 @@ msgid "Measurement Tool"
 msgstr "测量工具"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:52
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:96
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:97
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:98
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:99
 #, kde-format
 msgid "Reference Images Tool"
 msgstr "参考图像工具"
@@ -66591,139 +66590,139 @@ msgstr "间隔 X："
 msgid "Interval Y:"
 msgstr "间隔 Y："
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:589
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:566
 msgctxt "(qtundo-format)"
 msgid "Add shapes to text flow."
 msgstr "添加形状到文本流。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:631
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:608
 msgctxt "(qtundo-format)"
 msgid "Put Text On Path"
 msgstr "文本跟随路径"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:691
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:668
 msgctxt "(qtundo-format)"
 msgid "Subtract shapes from text flow."
 msgstr "从文本编排区域中减去形状。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:724
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:701
 msgctxt "(qtundo-format)"
 msgid "Remove shapes from text flow."
 msgstr "从文本流移除子轮廓形状。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:745
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:722
 msgctxt "(qtundo-format)"
 msgid "Toggle Flow Shape Type"
 msgstr "切换文本流形状类型"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:771
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:748
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as First"
 msgstr "设置文本流形状为第一个"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:773
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:750
 msgctxt "(qtundo-format)"
 msgid "Decrease Flow Shape Index"
 msgstr "降低文本流形状索引"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:775
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:752
 msgctxt "(qtundo-format)"
 msgid "Increase Flow Shape Index"
 msgstr "提高文本流形状索引"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:777
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:754
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as Last"
 msgstr "设置文本流形状为最后一个"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1048
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1025
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr "左键点击绕中心旋转，右键点击绕高亮显示的位置旋转。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1051
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1028
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "点击并拖动以斜切选区。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1056
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1033
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "点击并拖动以调整选区大小。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1091
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1068
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "点击并拖动以移动选区。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1095
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1072
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
 msgstr "点击并拖动以调整选区大小。中键点击以设定高亮显示的位置。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1171
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1148
 #, kde-format
 msgid "This tool only works on vector layers. You probably want the move tool."
 msgstr "此工具只适用于矢量图层。要移动颜料图层，请使用移动工具。"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1673
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1650
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CW"
 msgstr "旋转对象 (顺时针 90°)"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1677
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1654
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CCW"
 msgstr "旋转对象 (逆时针 90°)"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1681
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1658
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 180°"
 msgstr "旋转对象 (180°)"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1685
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1662
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Horizontally"
 msgstr "翻转对象 (水平)"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1689
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1666
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Vertically"
 msgstr "翻转对象 (垂直)"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1693
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1670
 msgctxt "(qtundo-format)"
 msgid "Reset Object Transformations"
 msgstr "重置对象变形"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1767
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1744
 msgctxt "(qtundo-format)"
 msgid "Unite Shapes"
 msgstr "形状并集"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1781
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1758
 msgctxt "(qtundo-format)"
 msgid "Intersect Shapes"
 msgstr "形状交集"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1791
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1768
 msgctxt "(qtundo-format)"
 msgid "Subtract Shapes"
 msgstr "形状差集"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1836
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1813
 msgctxt "(qtundo-format)"
 msgid "Split Shapes"
 msgstr "形状拆分"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2249
 #, kde-format
 msgid "Vector Shape Actions"
 msgstr "矢量形状操作"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2287
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
 #, kde-format
 msgid "Logical Operations"
 msgstr "布尔逻辑操作"
@@ -66863,42 +66862,49 @@ msgstr ""
 "无法加载下列参考图像：\n"
 "%1"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:105
+#: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
+#, fuzzy
+#| msgid "Load Reference Images"
+msgctxt "(qtundo-format)"
+msgid "Crop Reference Image"
+msgstr "打开参考图像集合"
+
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
 msgid "Select a Reference Image"
 msgstr "打开一张参考图像"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
 #, kde-format
 msgid "Could not load reference image from clipboard"
 msgstr "无法从剪贴板加载参考图像"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:182
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:183
 #, kde-format
 msgid "Load Reference Images"
 msgstr "打开参考图像集合"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
 #, kde-format
 msgid "Could not open '%1'."
 msgstr "无法打开“%1”。"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
 #, kde-format
 msgid "Could not load reference images from '%1'."
 msgstr "无法加载来自“%1”的参考图像。"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:234
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:235
 #, kde-format
 msgid "Save Reference Images"
 msgstr "保存参考图像集合"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #, kde-format
 msgid "Failed to save reference images."
 msgstr "保存参考图像失败。"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:335
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:336
 #, kde-format
 msgid "Reference Image Actions"
 msgstr "参考图像操作"
@@ -68468,7 +68474,7 @@ msgstr "锁定宽高比"
 msgid "Crop Tool Actions"
 msgstr "裁剪工具操作"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:747
+#: plugins/tools/tool_crop/kis_tool_crop.cc:787
 #, kde-format
 msgid ""
 "X: %1\n"
@@ -68477,7 +68483,7 @@ msgstr ""
 "X：%1\n"
 "Y：%2"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:752
+#: plugins/tools/tool_crop/kis_tool_crop.cc:792
 #, kde-format
 msgid ""
 "Width: %1\n"
@@ -69209,108 +69215,108 @@ msgstr ""
 "缩放对象。请在工具选项面板手动输入数值，或在启用了该程序库的环境下重新构建 "
 "Krita。"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:123
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
 #, kde-format
 msgctxt "Warp Transform Tab Label"
 msgid "Warp"
 msgstr "操控变形 - 网格"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
 #, kde-format
 msgctxt "Liquify Transform Tab Label"
 msgid "Liquify"
 msgstr "液化变形"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
 #, kde-format
 msgctxt "Mesh Transform Tab Label"
 msgid "Mesh"
 msgstr "曲线网格变形"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
 #, kde-format
 msgctxt "Cage Transform Tab Label"
 msgid "Cage"
 msgstr "操控变形 - 外框"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
 #, kde-format
 msgctxt "Free Transform Tab Label"
 msgid "Free"
 msgstr "自由变形"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:129
 #, kde-format
 msgctxt "Perspective Transform Tab Label"
 msgid "Perspective"
 msgstr "透视变形"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:131
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
 #, kde-format
 msgid "Mirror Horizontal"
 msgstr "翻转 (水平)"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
 #, kde-format
 msgid "Mirror Vertical"
 msgstr "翻转 (垂直)"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
 #, kde-format
 msgid "Rotate 90 degrees Clockwise"
 msgstr "旋转 (顺时针 90 度)"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:135
 #, kde-format
 msgid "Rotate 90 degrees CounterClockwise"
 msgstr "旋转 (逆时针 90 度)"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:136
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:137
 #, kde-format
 msgid "Keep Aspect Ratio"
 msgstr "保持宽高比"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:140
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #, kde-format
 msgid "Apply"
 msgstr "应用"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:427
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:429
 #, kde-format
 msgid "Transform Tool Actions"
 msgstr "变形工具操作"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:938
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:986
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform locked layers"
 msgstr "无法对锁定的图层进行变形操作"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:944
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform hidden layers"
 msgstr "无法对隐藏的图层进行变形操作"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:950
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:998
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot use transform tool on this set of layers"
 msgstr "无法在这组图层上使用变形工具"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:966
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1014
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool"
 msgstr "图层类型不支持变形工具"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:973
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1021
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool. Use transform mask instead."
 msgstr "该图层类型不支持变形工具。请改用变形蒙版。"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1040
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -69318,20 +69324,20 @@ msgid ""
 "transformation."
 msgstr "图层包含变形蒙版子图层。请在进行变形之前禁用这些子图层。"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1005
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1053
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Selections are not used when editing transform masks "
 msgstr "编辑变形蒙版时，选区不被使用"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1090
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1129
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1138
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1177
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform empty layer "
 msgstr "无法对空图层进行变形操作"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1116
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1164
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -69339,7 +69345,7 @@ msgid ""
 "them to be transformed "
 msgstr "不可见的子图层也将被变形。请锁定不想被变形的图层 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.h:370
+#: plugins/tools/tool_transform2/kis_tool_transform.h:373
 #, kde-format
 msgid "Transform a layer or a selection"
 msgstr "变形工具：对图层或选区生效"
@@ -70279,12 +70285,3 @@ msgstr ""
 "切换全范围/子范围模式。\n"
 "全范围：[%1, %2]\n"
 "子范围：[%3, %4]"
-
-#~ msgid "&Move current layer"
-#~ msgstr "移动当前图层(&M)"
-
-#~ msgid "Mo&ve layer with content"
-#~ msgstr "移动点击内容所在图层(&V)"
-
-#~ msgid "Move &the whole group"
-#~ msgstr "移动点击内容所在图层组(&T)"

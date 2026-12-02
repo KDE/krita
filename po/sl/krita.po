@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Krita trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:58+0000\n"
+"POT-Creation-Date: 2026-12-02 01:03+0000\n"
 "PO-Revision-Date: 2026-11-12 10:38+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -16776,7 +16776,7 @@ msgstr "Razporedi like"
 
 #: libs/flake/commands/KoShapeGroupCommand.cpp:67
 #: libs/libkis/VectorLayer.cpp:225
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1611
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1588
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Združi like"
@@ -16863,7 +16863,7 @@ msgid "Unclip Shapes"
 msgstr "Odpni lik"
 
 #: libs/flake/commands/KoShapeUngroupCommand.cpp:42
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1639
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1616
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Razdruži like"
@@ -22804,7 +22804,7 @@ msgstr "Slika RGBE Radiance"
 msgid "Import frames"
 msgstr "Uvozi sličice"
 
-#: libs/libkis/PaintingResources.cpp:61
+#: libs/libkis/PaintingResources.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Scripted Brush Stroke"
 msgstr "Poteza s čopičem po skriptu"
@@ -24217,7 +24217,7 @@ msgstr "Krajevni viri"
 #: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2376
 #: libs/ui/KisMainWindow.cpp:2395 libs/ui/KisMainWindow.cpp:3038
 #: libs/ui/KisPart.cpp:554 libs/ui/KisPart.cpp:557
-#: libs/ui/KisReferenceImage.cpp:197 libs/ui/KisRemoteFileFetcher.cpp:40
+#: libs/ui/KisReferenceImage.cpp:198 libs/ui/KisRemoteFileFetcher.cpp:40
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
@@ -24254,11 +24254,11 @@ msgstr "Krajevni viri"
 #: plugins/filters/colorsfilters/kis_multichannel_filter_base.cpp:488
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:163
 #: plugins/tools/defaulttool/referenceimagestool/KisReferenceImageCollection.cpp:95
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:227
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:388
 #: plugins/tools/tool_transform2/kis_free_transform_strategy_gsl_helpers.cpp:437
@@ -25929,7 +25929,7 @@ msgstr ""
 #: plugins/filters/colorsfilters/wdg_hsv_adjustment.ui:337
 #: plugins/filters/colorsfilters/wdg_perchannel.ui:346
 #: plugins/tools/basictools/wdgmultihandtool.ui:192
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:142
 #, kde-format
 msgid "Reset"
 msgstr "Ponastavi"
@@ -37134,12 +37134,12 @@ msgstr ""
 "%1\n"
 "Razlog: %2"
 
-#: libs/ui/KisReferenceImage.cpp:135
+#: libs/ui/KisReferenceImage.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Set saturation"
 msgstr "Določite nasičenost"
 
-#: libs/ui/KisReferenceImage.cpp:197
+#: libs/ui/KisReferenceImage.cpp:198
 #, kde-format
 msgid "Could not load %1."
 msgstr "Ni bilo mogoče naložiti %1."
@@ -38553,8 +38553,8 @@ msgstr "Dejanja izbora"
 #. i18n: ectx: attribute (title), widget (QWidget, tabTransform)
 #: libs/ui/tool/kis_selection_tool_helper.cpp:386
 #: plugins/generators/pattern/wdgpatternoptions.ui:51
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2271
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:338
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:339
 #, kde-format
 msgid "Transform"
 msgstr "Preoblikuj"
@@ -46616,7 +46616,7 @@ msgstr "Datoteka predloge:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, textGroupBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:341
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2317
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2298
 #, kde-format
 msgid "Text"
 msgstr "Besedilo"
@@ -51471,7 +51471,7 @@ msgstr "Ali želite prepisati obstoječi sveženj?"
 
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:359
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:375
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
 #, kde-format
 msgid "Could not open '%1' for saving."
 msgstr "Ni bilo mogoče odpreti »%1« za shranjevanje."
@@ -66286,7 +66286,7 @@ msgid "Multibrush Tool"
 msgstr "Orodje Več čopičev"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:41
-#: plugins/tools/tool_transform2/kis_tool_transform.h:371
+#: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, kde-format
 msgid "Transform Tool"
 msgstr "Orodje Preoblikovanje"
@@ -66299,8 +66299,8 @@ msgid "Move Tool"
 msgstr "Orodje Premakni"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:43
-#: plugins/tools/tool_crop/kis_tool_crop.h:221
-#: plugins/tools/tool_crop/kis_tool_crop.h:222
+#: plugins/tools/tool_crop/kis_tool_crop.h:226
+#: plugins/tools/tool_crop/kis_tool_crop.h:227
 #, kde-format
 msgid "Crop Tool"
 msgstr "Orodje Obreži"
@@ -66342,8 +66342,8 @@ msgid "Measurement Tool"
 msgstr "Orodje za merjenje"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:52
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:96
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:97
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:98
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:99
 #, kde-format
 msgid "Reference Images Tool"
 msgstr "Orodje Referenčne slike"
@@ -67582,74 +67582,74 @@ msgstr "Interval X:"
 msgid "Interval Y:"
 msgstr "Interval Y:"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:589
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:566
 msgctxt "(qtundo-format)"
 msgid "Add shapes to text flow."
 msgstr "Dodajte like v potek besedila."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:631
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:608
 msgctxt "(qtundo-format)"
 msgid "Put Text On Path"
 msgstr "Postavi besedilo na pot"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:691
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:668
 msgctxt "(qtundo-format)"
 msgid "Subtract shapes from text flow."
 msgstr "Odštejte like od toka besedila."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:724
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:701
 msgctxt "(qtundo-format)"
 msgid "Remove shapes from text flow."
 msgstr "Odstranite like iz poteka besedila."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:745
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:722
 msgctxt "(qtundo-format)"
 msgid "Toggle Flow Shape Type"
 msgstr "Preklopi vrsto lika poteka"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:771
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:748
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as First"
 msgstr "Lik poteka nastavi kot prvega"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:773
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:750
 msgctxt "(qtundo-format)"
 msgid "Decrease Flow Shape Index"
 msgstr "Zmanjšaj indeks lika poteka"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:775
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:752
 msgctxt "(qtundo-format)"
 msgid "Increase Flow Shape Index"
 msgstr "Povečaj indeks lika poteka"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:777
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:754
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as Last"
 msgstr "Lik poteka nastavi kot zadnjega"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1048
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1025
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr ""
 "Levi klik se vrti okoli središča, desni klik okoli označenega položaja."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1051
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1028
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "Kliknite in povlecite za striženje oz. nagib."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1056
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1033
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "Kliknite in povlecite da spremenite velikost izbire."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1091
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1068
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "Kliknite in povlecite da premaknete izbiro."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1095
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1072
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
@@ -67657,69 +67657,69 @@ msgstr ""
 "Kliknite in povlecite da spremenite velikost izbire. Kliknite s srednjo "
 "tipko da nastavite položaj poudarka."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1171
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1148
 #, kde-format
 msgid "This tool only works on vector layers. You probably want the move tool."
 msgstr ""
 "To orodje deluje samo na vektorskih plasteh. Verjetno želite orodje za "
 "premikanje."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1673
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1650
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CW"
 msgstr "Zavrti predmet za 90° v SUK"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1677
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1654
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CCW"
 msgstr "Zasukaj predmet za 90° nasprotno SUK"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1681
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1658
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 180°"
 msgstr "Zavrti predmet za 180°"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1685
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1662
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Horizontally"
 msgstr "Zrcali predmet vodoravno"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1689
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1666
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Vertically"
 msgstr "Zrcali predmet navpično"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1693
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1670
 msgctxt "(qtundo-format)"
 msgid "Reset Object Transformations"
 msgstr "Ponastavi preoblikovanja predmetov"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1767
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1744
 msgctxt "(qtundo-format)"
 msgid "Unite Shapes"
 msgstr "Združi like"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1781
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1758
 msgctxt "(qtundo-format)"
 msgid "Intersect Shapes"
 msgstr "Presekaj like"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1791
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1768
 msgctxt "(qtundo-format)"
 msgid "Subtract Shapes"
 msgstr "Odštej like"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1836
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1813
 msgctxt "(qtundo-format)"
 msgid "Split Shapes"
 msgstr "Razdeli like"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2249
 #, kde-format
 msgid "Vector Shape Actions"
 msgstr "Dejanja vektorskega lika"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2287
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
 #, kde-format
 msgid "Logical Operations"
 msgstr "Logične operacije"
@@ -67862,42 +67862,49 @@ msgstr ""
 "Naslednjih referenčnih slik ni bilo mogoče naložiti:\n"
 "%1"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:105
+#: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
+#, fuzzy
+#| msgid "Load Reference Images"
+msgctxt "(qtundo-format)"
+msgid "Crop Reference Image"
+msgstr "Naloži referenčne slike"
+
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
 msgid "Select a Reference Image"
 msgstr "Izberite referenčno sliko"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
 #, kde-format
 msgid "Could not load reference image from clipboard"
 msgstr "Referenčne slike z odložišča ni mogoče naložiti."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:182
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:183
 #, kde-format
 msgid "Load Reference Images"
 msgstr "Naloži referenčne slike"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
 #, kde-format
 msgid "Could not open '%1'."
 msgstr "Ni mogoče odpreti »%1«."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
 #, kde-format
 msgid "Could not load reference images from '%1'."
 msgstr "Referenčnih slik iz »%1« ni mogoče naložiti."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:234
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:235
 #, kde-format
 msgid "Save Reference Images"
 msgstr "Shrani referenčne slike"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #, kde-format
 msgid "Failed to save reference images."
 msgstr "Shranjevanje referenčnih slik ni uspelo."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:335
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:336
 #, kde-format
 msgid "Reference Image Actions"
 msgstr "Dejanja referenčnih slik"
@@ -69489,7 +69496,7 @@ msgstr "Zakleni razmerje stranic"
 msgid "Crop Tool Actions"
 msgstr "Dejanja orodja Obreži"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:747
+#: plugins/tools/tool_crop/kis_tool_crop.cc:787
 #, kde-format
 msgid ""
 "X: %1\n"
@@ -69498,7 +69505,7 @@ msgstr ""
 "X: %1\n"
 "Y: %2"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:752
+#: plugins/tools/tool_crop/kis_tool_crop.cc:792
 #, kde-format
 msgid ""
 "Width: %1\n"
@@ -70241,102 +70248,102 @@ msgstr ""
 "podporo za knjižnico GNU Scientific Library ali pa uporabite možnosti "
 "gradnika za urejanje vrednosti spremembe merila ročno."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:123
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
 #, kde-format
 msgctxt "Warp Transform Tab Label"
 msgid "Warp"
 msgstr "Ukrivi"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
 #, kde-format
 msgctxt "Liquify Transform Tab Label"
 msgid "Liquify"
 msgstr "Utekočini"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
 #, kde-format
 msgctxt "Mesh Transform Tab Label"
 msgid "Mesh"
 msgstr "Mreževina"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
 #, kde-format
 msgctxt "Cage Transform Tab Label"
 msgid "Cage"
 msgstr "Kletka"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
 #, kde-format
 msgctxt "Free Transform Tab Label"
 msgid "Free"
 msgstr "Prosto"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:129
 #, kde-format
 msgctxt "Perspective Transform Tab Label"
 msgid "Perspective"
 msgstr "Perspektiva"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:131
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
 #, kde-format
 msgid "Mirror Horizontal"
 msgstr "Zrcali vodoravno"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
 #, kde-format
 msgid "Mirror Vertical"
 msgstr "Zrcali navpično"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
 #, kde-format
 msgid "Rotate 90 degrees Clockwise"
 msgstr "Zasukaj za 90° v SUK"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:135
 #, kde-format
 msgid "Rotate 90 degrees CounterClockwise"
 msgstr "Zasukaj za 90° v obratni SUK"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:136
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:137
 #, kde-format
 msgid "Keep Aspect Ratio"
 msgstr "Ohrani razmerje velikosti"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:140
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #, kde-format
 msgid "Apply"
 msgstr "Uporabi"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:427
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:429
 #, kde-format
 msgid "Transform Tool Actions"
 msgstr "Dejanja orodja Preoblikovanje"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:938
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:986
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform locked layers"
 msgstr "Zaklenjenih plasti ni možno preoblikovati"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:944
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform hidden layers"
 msgstr "Skritih plasti ni možno preoblikovati"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:950
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:998
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot use transform tool on this set of layers"
 msgstr "Orodja za preoblikovanje ni možno uporabiti na tem naboru plasti"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:966
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1014
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool"
 msgstr "Vrsta plasti ne more uporabiti orodja za preoblikovanje"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:973
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1021
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool. Use transform mask instead."
@@ -70344,7 +70351,7 @@ msgstr ""
 "Vrsta plasti ne more uporabiti orodja za preoblikovanje. Namesto tega "
 "uporabite masko za preoblikovanje."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1040
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -70354,20 +70361,20 @@ msgstr ""
 "Plast ima z maskami preoblikovanja izvedene (hčerinske) plasti. Pred "
 "preoblikovanjem jih onemogočite."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1005
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1053
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Selections are not used when editing transform masks "
 msgstr "Izbori se ne uporabijo pri urejanju mask transformacije "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1090
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1129
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1138
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1177
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform empty layer "
 msgstr "Prazne plasti ni mogoče preoblikovati"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1116
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1164
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -70377,7 +70384,7 @@ msgstr ""
 "Preoblikovale se bodo tudi nevidne podplasti. Zaklenite plasti, če ne "
 "želite, da se preoblikujejo "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.h:370
+#: plugins/tools/tool_transform2/kis_tool_transform.h:373
 #, kde-format
 msgid "Transform a layer or a selection"
 msgstr "Preoblikuj plast ali izbor"

@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:58+0000\n"
+"POT-Creation-Date: 2026-12-02 01:03+0000\n"
 "PO-Revision-Date: 2024-08-20 23:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17792,7 +17792,7 @@ msgstr "모양 분배"
 
 #: libs/flake/commands/KoShapeGroupCommand.cpp:67
 #: libs/libkis/VectorLayer.cpp:225
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1611
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1588
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "모양 그룹"
@@ -17885,7 +17885,7 @@ msgid "Unclip Shapes"
 msgstr "모양 클립 해제"
 
 #: libs/flake/commands/KoShapeUngroupCommand.cpp:42
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1639
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1616
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "모양 그룹 해제"
@@ -24125,7 +24125,7 @@ msgstr "이미지 교체"
 msgid "Import frames"
 msgstr "프레임 가져오기"
 
-#: libs/libkis/PaintingResources.cpp:61
+#: libs/libkis/PaintingResources.cpp:48
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Freehand Brush Stroke"
@@ -25545,7 +25545,7 @@ msgstr "로컬 리소스"
 #: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2376
 #: libs/ui/KisMainWindow.cpp:2395 libs/ui/KisMainWindow.cpp:3038
 #: libs/ui/KisPart.cpp:554 libs/ui/KisPart.cpp:557
-#: libs/ui/KisReferenceImage.cpp:197 libs/ui/KisRemoteFileFetcher.cpp:40
+#: libs/ui/KisReferenceImage.cpp:198 libs/ui/KisRemoteFileFetcher.cpp:40
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
@@ -25582,11 +25582,11 @@ msgstr "로컬 리소스"
 #: plugins/filters/colorsfilters/kis_multichannel_filter_base.cpp:488
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:163
 #: plugins/tools/defaulttool/referenceimagestool/KisReferenceImageCollection.cpp:95
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:227
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:388
 #: plugins/tools/tool_transform2/kis_free_transform_strategy_gsl_helpers.cpp:437
@@ -27338,7 +27338,7 @@ msgstr ""
 #: plugins/filters/colorsfilters/wdg_hsv_adjustment.ui:337
 #: plugins/filters/colorsfilters/wdg_perchannel.ui:346
 #: plugins/tools/basictools/wdgmultihandtool.ui:192
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:142
 #, kde-format
 msgid "Reset"
 msgstr "초기화"
@@ -38827,12 +38827,12 @@ msgstr ""
 "%1\n"
 "이유: %2"
 
-#: libs/ui/KisReferenceImage.cpp:135
+#: libs/ui/KisReferenceImage.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Set saturation"
 msgstr "채도 설정"
 
-#: libs/ui/KisReferenceImage.cpp:197
+#: libs/ui/KisReferenceImage.cpp:198
 #, kde-format
 msgid "Could not load %1."
 msgstr "%1을(를) 불러올 수 없습니다."
@@ -40220,8 +40220,8 @@ msgstr "선택 작업"
 #. i18n: ectx: attribute (title), widget (QWidget, tabTransform)
 #: libs/ui/tool/kis_selection_tool_helper.cpp:386
 #: plugins/generators/pattern/wdgpatternoptions.ui:51
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2271
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:338
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:339
 #, kde-format
 msgid "Transform"
 msgstr "변형"
@@ -48374,7 +48374,7 @@ msgstr "서식 폴더:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, textGroupBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:341
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2317
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2298
 #, fuzzy, kde-format
 #| msgctxt "Text label in SVG Text Tool"
 #| msgid "Text"
@@ -53475,7 +53475,7 @@ msgstr "존재하는 번들에 덮어쓰시겠습니까?"
 
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:359
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:375
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
 #, kde-format
 msgid "Could not open '%1' for saving."
 msgstr "저장할 파일 '%1'을(를) 열 수 없습니다."
@@ -68420,7 +68420,7 @@ msgid "Multibrush Tool"
 msgstr "다중 브러시 도구"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:41
-#: plugins/tools/tool_transform2/kis_tool_transform.h:371
+#: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Transform Tool"
@@ -68435,8 +68435,8 @@ msgid "Move Tool"
 msgstr "이동 도구"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:43
-#: plugins/tools/tool_crop/kis_tool_crop.h:221
-#: plugins/tools/tool_crop/kis_tool_crop.h:222
+#: plugins/tools/tool_crop/kis_tool_crop.h:226
+#: plugins/tools/tool_crop/kis_tool_crop.h:227
 #, kde-format
 msgid "Crop Tool"
 msgstr "자르기 도구"
@@ -68485,8 +68485,8 @@ msgid "Measurement Tool"
 msgstr "측정 도구"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:52
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:96
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:97
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:98
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:99
 #, kde-format
 msgid "Reference Images Tool"
 msgstr "참조 이미지 도구"
@@ -69855,7 +69855,7 @@ msgstr "내부"
 msgid "Interval Y:"
 msgstr "내부"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:589
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:566
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Add shapes to group"
@@ -69863,14 +69863,14 @@ msgctxt "(qtundo-format)"
 msgid "Add shapes to text flow."
 msgstr "모양을 그룹에 추가"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:631
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:608
 #, fuzzy
 #| msgid "Text On Path"
 msgctxt "(qtundo-format)"
 msgid "Put Text On Path"
 msgstr "텍스트: 경로에 있음"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:691
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:668
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Subtract Shapes"
@@ -69878,24 +69878,24 @@ msgctxt "(qtundo-format)"
 msgid "Subtract shapes from text flow."
 msgstr "모양 빼기"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:724
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:701
 #, fuzzy
 #| msgid "Remove Shape Collection"
 msgctxt "(qtundo-format)"
 msgid "Remove shapes from text flow."
 msgstr "모양 모음 삭제"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:745
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:722
 msgctxt "(qtundo-format)"
 msgid "Toggle Flow Shape Type"
 msgstr ""
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:771
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:748
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as First"
 msgstr ""
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:773
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:750
 #, fuzzy
 #| msgctxt "Blending mode - Decrease Value HSV"
 #| msgid "Decrease Value"
@@ -69903,7 +69903,7 @@ msgctxt "(qtundo-format)"
 msgid "Decrease Flow Shape Index"
 msgstr "명도 감소"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:775
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:752
 #, fuzzy
 #| msgctxt "Blending mode - Increase Value HSV"
 #| msgid "Increase Value"
@@ -69911,12 +69911,12 @@ msgctxt "(qtundo-format)"
 msgid "Increase Flow Shape Index"
 msgstr "명도 증가"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:777
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:754
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as Last"
 msgstr ""
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1048
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1025
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
@@ -69924,22 +69924,22 @@ msgstr ""
 "마우스 왼쪽 단추 클릭은 중앙을 중심으로 회전하고, 오른쪽 단추 클릭은 강조 표"
 "시된 위치를 중심으로 회전합니다."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1051
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1028
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "선택 영역을 기울이려면 클릭한 후 드래그하십시오."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1056
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1033
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "선택 영역의 크기를 변경하려면 클릭한 후 드래그하십시오."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1091
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1068
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "선택 영역을 이동하려면 클릭한 후 드래그하십시오."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1095
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1072
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
@@ -69947,44 +69947,44 @@ msgstr ""
 "선택 영역의 크기를 조절하려면 클릭하고 드래그하십시오. 가운데 단추로 클릭하"
 "면 위치를 강조 표시할 수 있습니다."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1171
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1148
 #, kde-format
 msgid "This tool only works on vector layers. You probably want the move tool."
 msgstr ""
 "이 도구는 벡터 레이어에서만 작동합니다. 이동 도구를 사용해야 할 수도 있습니"
 "다."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1673
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1650
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CW"
 msgstr "객체 90° 시계 방향 회전"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1677
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1654
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CCW"
 msgstr "객체 90° 반시계 방향 회전"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1681
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1658
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 180°"
 msgstr "객체 180° 회전"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1685
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1662
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Horizontally"
 msgstr "객체 좌우 반전"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1689
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1666
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Vertically"
 msgstr "객체 상하 반전"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1693
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1670
 msgctxt "(qtundo-format)"
 msgid "Reset Object Transformations"
 msgstr "객체 변형 초기화"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1767
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1744
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Unclip Shapes"
@@ -69992,27 +69992,27 @@ msgctxt "(qtundo-format)"
 msgid "Unite Shapes"
 msgstr "모양 클립 해제"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1781
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1758
 msgctxt "(qtundo-format)"
 msgid "Intersect Shapes"
 msgstr "모양 교차하기"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1791
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1768
 msgctxt "(qtundo-format)"
 msgid "Subtract Shapes"
 msgstr "모양 빼기"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1836
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1813
 msgctxt "(qtundo-format)"
 msgid "Split Shapes"
 msgstr "모양 분할하기"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2249
 #, kde-format
 msgid "Vector Shape Actions"
 msgstr "벡터 모양 작업"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2287
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
 #, kde-format
 msgid "Logical Operations"
 msgstr "논리 연산"
@@ -70156,42 +70156,49 @@ msgstr ""
 "다음 참조 이미지를 불러올 수 없습니다:\n"
 "%1"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:105
+#: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
+#, fuzzy
+#| msgid "Load Reference Images"
+msgctxt "(qtundo-format)"
+msgid "Crop Reference Image"
+msgstr "참조 이미지 불러오기"
+
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
 msgid "Select a Reference Image"
 msgstr "참조 이미지 선택"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
 #, kde-format
 msgid "Could not load reference image from clipboard"
 msgstr "클립보드에서 참조 이미지를 불러올 수 없음"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:182
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:183
 #, kde-format
 msgid "Load Reference Images"
 msgstr "참조 이미지 불러오기"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
 #, kde-format
 msgid "Could not open '%1'."
 msgstr "'%1'을(를) 열 수 없습니다."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
 #, kde-format
 msgid "Could not load reference images from '%1'."
 msgstr "'%1'에서 참조 이미지를 불러올 수 없습니다."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:234
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:235
 #, kde-format
 msgid "Save Reference Images"
 msgstr "참조 이미지 저장"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #, kde-format
 msgid "Failed to save reference images."
 msgstr "참조 이미지를 저장할 수 없습니다."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:335
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:336
 #, kde-format
 msgid "Reference Image Actions"
 msgstr "참조 이미지 도구"
@@ -71877,7 +71884,7 @@ msgstr "비율 잠금"
 msgid "Crop Tool Actions"
 msgstr "자르기 도구 작업"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:747
+#: plugins/tools/tool_crop/kis_tool_crop.cc:787
 #, kde-format
 msgid ""
 "X: %1\n"
@@ -71886,7 +71893,7 @@ msgstr ""
 "X: %1\n"
 "Y: %2"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:752
+#: plugins/tools/tool_crop/kis_tool_crop.cc:792
 #, kde-format
 msgid ""
 "Width: %1\n"
@@ -72698,80 +72705,80 @@ msgstr ""
 "을 활성화하여 다시 컴파일하거나 스케일 값을 수동으로 편집하려면 옵션 위젯을 "
 "사용하십시오."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:123
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
 #, kde-format
 msgctxt "Warp Transform Tab Label"
 msgid "Warp"
 msgstr "휨"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
 #, kde-format
 msgctxt "Liquify Transform Tab Label"
 msgid "Liquify"
 msgstr "유동화"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
 #, kde-format
 msgctxt "Mesh Transform Tab Label"
 msgid "Mesh"
 msgstr "메시"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
 #, kde-format
 msgctxt "Cage Transform Tab Label"
 msgid "Cage"
 msgstr "케이지"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
 #, kde-format
 msgctxt "Free Transform Tab Label"
 msgid "Free"
 msgstr "자유"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:129
 #, kde-format
 msgctxt "Perspective Transform Tab Label"
 msgid "Perspective"
 msgstr "원근법"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:131
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
 #, kde-format
 msgid "Mirror Horizontal"
 msgstr "좌우 반전"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
 #, kde-format
 msgid "Mirror Vertical"
 msgstr "상하 반전"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
 #, kde-format
 msgid "Rotate 90 degrees Clockwise"
 msgstr "시계 방향으로 90° 회전"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:135
 #, kde-format
 msgid "Rotate 90 degrees CounterClockwise"
 msgstr "반시계 방향으로 90° 회전"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:136
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:137
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Keep Aspect Ratio"
 msgid "Keep Aspect Ratio"
 msgstr "화면 비율 유지"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:140
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #, kde-format
 msgid "Apply"
 msgstr "적용"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:427
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:429
 #, kde-format
 msgid "Transform Tool Actions"
 msgstr "변형 도구 동작"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:938
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:986
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -72779,7 +72786,7 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot transform locked layers"
 msgstr "빈 레이어를 변환할 수 없음 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:944
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -72787,7 +72794,7 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot transform hidden layers"
 msgstr "빈 레이어를 변환할 수 없음 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:950
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:998
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -72795,13 +72802,13 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot use transform tool on this set of layers"
 msgstr "빈 레이어를 변환할 수 없음 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:966
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1014
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool"
 msgstr "레이어 형식에서 변형 도구를 사용할 수 없음"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:973
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1021
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool. Use transform mask instead."
@@ -72809,7 +72816,7 @@ msgstr ""
 "레이어 형식에서 변형 도구를 사용할 수 없습니다. 대신 변형 마스크를 사용하십시"
 "오."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1040
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -72819,20 +72826,20 @@ msgstr ""
 "레이어에 변형 마스크가 있는 자식 레이어가 있습니다. 변형을 실행하기 전에 비활"
 "성화하십시오."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1005
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1053
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Selections are not used when editing transform masks "
 msgstr "변형 마스크를 편집할 때는 선택 항목이 사용되지 않습니다 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1090
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1129
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1138
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1177
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform empty layer "
 msgstr "빈 레이어를 변환할 수 없음 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1116
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1164
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -72842,7 +72849,7 @@ msgstr ""
 "보이지 않는 하위 레이어도 같이 변형됩니다. 레이어를 변형시키지 않으려면 레이"
 "어를 잠그십시오 "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.h:370
+#: plugins/tools/tool_transform2/kis_tool_transform.h:373
 #, kde-format
 msgid "Transform a layer or a selection"
 msgstr "레이어 또는 선택 영역 변형"

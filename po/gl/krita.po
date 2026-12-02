@@ -79,7 +79,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 00:58+0000\n"
+"POT-Creation-Date: 2026-12-02 01:03+0000\n"
 "PO-Revision-Date: 2025-06-21 12:08+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -16920,7 +16920,7 @@ msgstr "Distribuír os obxectos"
 
 #: libs/flake/commands/KoShapeGroupCommand.cpp:67
 #: libs/libkis/VectorLayer.cpp:225
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1611
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1588
 msgctxt "(qtundo-format)"
 msgid "Group shapes"
 msgstr "Agrupar as formas"
@@ -17007,7 +17007,7 @@ msgid "Unclip Shapes"
 msgstr "Desagrupar as formas"
 
 #: libs/flake/commands/KoShapeUngroupCommand.cpp:42
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1639
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1616
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
 msgstr "Desagrupar as formas"
@@ -23027,7 +23027,7 @@ msgstr "Imaxe RGBE"
 msgid "Import frames"
 msgstr "Importar fotogramas"
 
-#: libs/libkis/PaintingResources.cpp:61
+#: libs/libkis/PaintingResources.cpp:48
 msgctxt "(qtundo-format)"
 msgid "Scripted Brush Stroke"
 msgstr "Trazo de pincel guionizado"
@@ -24443,7 +24443,7 @@ msgstr "Recursos locais"
 #: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2376
 #: libs/ui/KisMainWindow.cpp:2395 libs/ui/KisMainWindow.cpp:3038
 #: libs/ui/KisPart.cpp:554 libs/ui/KisPart.cpp:557
-#: libs/ui/KisReferenceImage.cpp:197 libs/ui/KisRemoteFileFetcher.cpp:40
+#: libs/ui/KisReferenceImage.cpp:198 libs/ui/KisRemoteFileFetcher.cpp:40
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
@@ -24480,11 +24480,11 @@ msgstr "Recursos locais"
 #: plugins/filters/colorsfilters/kis_multichannel_filter_base.cpp:488
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:163
 #: plugins/tools/defaulttool/referenceimagestool/KisReferenceImageCollection.cpp:95
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:227
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:388
 #: plugins/tools/tool_transform2/kis_free_transform_strategy_gsl_helpers.cpp:437
@@ -26173,7 +26173,7 @@ msgstr ""
 #: plugins/filters/colorsfilters/wdg_hsv_adjustment.ui:337
 #: plugins/filters/colorsfilters/wdg_perchannel.ui:346
 #: plugins/tools/basictools/wdgmultihandtool.ui:192
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:142
 #, kde-format
 msgid "Reset"
 msgstr "Restaurar"
@@ -37481,12 +37481,12 @@ msgstr ""
 "%1\n"
 "Motivo: %2"
 
-#: libs/ui/KisReferenceImage.cpp:135
+#: libs/ui/KisReferenceImage.cpp:136
 msgctxt "(qtundo-format)"
 msgid "Set saturation"
 msgstr "Definir a saturación"
 
-#: libs/ui/KisReferenceImage.cpp:197
+#: libs/ui/KisReferenceImage.cpp:198
 #, kde-format
 msgid "Could not load %1."
 msgstr "Non foi posíbel cargar %1."
@@ -38896,8 +38896,8 @@ msgstr "Accións de selección"
 #. i18n: ectx: attribute (title), widget (QWidget, tabTransform)
 #: libs/ui/tool/kis_selection_tool_helper.cpp:386
 #: plugins/generators/pattern/wdgpatternoptions.ui:51
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2271
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:338
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2252
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:339
 #, kde-format
 msgid "Transform"
 msgstr "Transformar"
@@ -46981,7 +46981,7 @@ msgstr "Cartafol dos modelos:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, textGroupBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:341
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2317
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2298
 #, fuzzy, kde-format
 #| msgctxt "Text label in SVG Text Tool"
 #| msgid "Text"
@@ -52022,7 +52022,7 @@ msgstr "Quere substituír o lote existente?"
 
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:359
 #: plugins/extensions/resourcemanager/dlg_create_bundle.cpp:375
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:251
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:252
 #, kde-format
 msgid "Could not open '%1' for saving."
 msgstr "Non foi posíbel abrir «%1» para gardar."
@@ -66953,7 +66953,7 @@ msgid "Multibrush Tool"
 msgstr "Ferramenta de pinceis combinados"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:41
-#: plugins/tools/tool_transform2/kis_tool_transform.h:371
+#: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Transform Tool"
@@ -66968,8 +66968,8 @@ msgid "Move Tool"
 msgstr "Ferramenta de mover"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:43
-#: plugins/tools/tool_crop/kis_tool_crop.h:221
-#: plugins/tools/tool_crop/kis_tool_crop.h:222
+#: plugins/tools/tool_crop/kis_tool_crop.h:226
+#: plugins/tools/tool_crop/kis_tool_crop.h:227
 #, kde-format
 msgid "Crop Tool"
 msgstr "Ferramenta de recorte"
@@ -67017,8 +67017,8 @@ msgid "Measurement Tool"
 msgstr "Ferramenta de medición"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:52
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:96
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:97
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:98
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.h:99
 #, kde-format
 msgid "Reference Images Tool"
 msgstr "Ferramenta de imaxes de referencia"
@@ -68334,7 +68334,7 @@ msgstr "Intervalo en X:"
 msgid "Interval Y:"
 msgstr "Intervalo en Y:"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:589
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:566
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Add shapes to group"
@@ -68342,14 +68342,14 @@ msgctxt "(qtundo-format)"
 msgid "Add shapes to text flow."
 msgstr "Engadirlle formas ao grupo"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:631
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:608
 #, fuzzy
 #| msgid "Text On Path"
 msgctxt "(qtundo-format)"
 msgid "Put Text On Path"
 msgstr "Texto na ruta"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:691
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:668
 #, fuzzy
 #| msgctxt "(qtundo-format)"
 #| msgid "Subtract Shapes"
@@ -68357,26 +68357,26 @@ msgctxt "(qtundo-format)"
 msgid "Subtract shapes from text flow."
 msgstr "Subtraer as formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:724
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:701
 #, fuzzy
 #| msgid "Remove Shape Collection"
 msgctxt "(qtundo-format)"
 msgid "Remove shapes from text flow."
 msgstr "Eliminar a colección de formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:745
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:722
 #, fuzzy
 #| msgid "Toggle Rotate Mode"
 msgctxt "(qtundo-format)"
 msgid "Toggle Flow Shape Type"
 msgstr "Alternar o modo de rotación"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:771
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:748
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as First"
 msgstr ""
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:773
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:750
 #, fuzzy
 #| msgctxt "action"
 #| msgid "Decrease Flow"
@@ -68384,7 +68384,7 @@ msgctxt "(qtundo-format)"
 msgid "Decrease Flow Shape Index"
 msgstr "Diminuír o fluxo"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:775
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:752
 #, fuzzy
 #| msgctxt "action"
 #| msgid "Increase Flow"
@@ -68392,34 +68392,34 @@ msgctxt "(qtundo-format)"
 msgid "Increase Flow Shape Index"
 msgstr "Aumentar o fluxo"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:777
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:754
 msgctxt "(qtundo-format)"
 msgid "Set Flow Shape as Last"
 msgstr ""
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1048
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1025
 #, kde-format
 msgid ""
 "Left click rotates around center, right click around highlighted position."
 msgstr ""
 "Os clic no esquerdo rota arredor do centro e co dereito na posición realzada."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1051
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1028
 #, kde-format
 msgid "Click and drag to shear selection."
 msgstr "Faga clic e arrastre para tallar a selección."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1056
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1033
 #, kde-format
 msgid "Click and drag to resize selection."
 msgstr "Faga clic e arrastre para redimensionar a selección."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1091
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1068
 #, kde-format
 msgid "Click and drag to move selection."
 msgstr "Faga clic e arrastre para mover a selección."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1095
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1072
 #, kde-format
 msgid ""
 "Click and drag to resize selection. Middle click to set highlighted position."
@@ -68427,69 +68427,69 @@ msgstr ""
 "Faga clic e arrastre para redimensionar a selección. O clic no medio realza "
 "unha posición."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1171
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1148
 #, kde-format
 msgid "This tool only works on vector layers. You probably want the move tool."
 msgstr ""
 "Esta ferramenta só funciona en capas vectoriais. Probabelmente o que queira "
 "é a ferramenta de mover."
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1673
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1650
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CW"
 msgstr "Rotar o obxecto 90º á dereita"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1677
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1654
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 90° CCW"
 msgstr "Rotar o obxecto 90° á esquerda"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1681
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1658
 msgctxt "(qtundo-format)"
 msgid "Rotate Object 180°"
 msgstr "Rotar o obxecto 180°"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1685
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1662
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Horizontally"
 msgstr "Reflectir o obxecto horizontalmente"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1689
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1666
 msgctxt "(qtundo-format)"
 msgid "Mirror Object Vertically"
 msgstr "Reflectir o obxecto verticalmente"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1693
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1670
 msgctxt "(qtundo-format)"
 msgid "Reset Object Transformations"
 msgstr "Restabelecer as transformacións do obxecto"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1767
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1744
 msgctxt "(qtundo-format)"
 msgid "Unite Shapes"
 msgstr "Unir as formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1781
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1758
 msgctxt "(qtundo-format)"
 msgid "Intersect Shapes"
 msgstr "Cruzar as formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1791
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1768
 msgctxt "(qtundo-format)"
 msgid "Subtract Shapes"
 msgstr "Subtraer as formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1836
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1813
 msgctxt "(qtundo-format)"
 msgid "Split Shapes"
 msgstr "Dividir as formas"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2249
 #, kde-format
 msgid "Vector Shape Actions"
 msgstr "Accións de formas vectoriais"
 
-#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2287
+#: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:2268
 #, kde-format
 msgid "Logical Operations"
 msgstr "Operacións lóxicas"
@@ -68633,42 +68633,49 @@ msgstr ""
 "Non foi posíbel cargar as seguintes imaxes de referencia:\n"
 "%1"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:105
+#: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
+#, fuzzy
+#| msgid "Load Reference Images"
+msgctxt "(qtundo-format)"
+msgid "Crop Reference Image"
+msgstr "Cargar as imaxes de referencia"
+
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
 msgid "Select a Reference Image"
 msgstr "Seleccionar unha imaxe de referencia"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:152
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:153
 #, kde-format
 msgid "Could not load reference image from clipboard"
 msgstr "Non foi posíbel cargar a imaxe de referencia do portapapeis."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:182
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:183
 #, kde-format
 msgid "Load Reference Images"
 msgstr "Cargar as imaxes de referencia"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:195
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:196
 #, kde-format
 msgid "Could not open '%1'."
 msgstr "Non foi posíbel abrir: «%1»."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:216
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:217
 #, kde-format
 msgid "Could not load reference images from '%1'."
 msgstr "Non foi posíbel cargar as imaxes de referencia de «%1»."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:234
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:235
 #, kde-format
 msgid "Save Reference Images"
 msgstr "Gardar as imaxes de referencia"
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:260
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:261
 #, kde-format
 msgid "Failed to save reference images."
 msgstr "Non foi posíbel gardar as imaxes de referencia."
 
-#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:335
+#: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:336
 #, kde-format
 msgid "Reference Image Actions"
 msgstr "Accións da imaxe de referencia"
@@ -70317,7 +70324,7 @@ msgstr "Bloquear a proporción"
 msgid "Crop Tool Actions"
 msgstr "Accións da ferramenta de recortar"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:747
+#: plugins/tools/tool_crop/kis_tool_crop.cc:787
 #, kde-format
 msgid ""
 "X: %1\n"
@@ -70326,7 +70333,7 @@ msgstr ""
 "X: %1\n"
 "Y: %2"
 
-#: plugins/tools/tool_crop/kis_tool_crop.cc:752
+#: plugins/tools/tool_crop/kis_tool_crop.cc:792
 #, kde-format
 msgid ""
 "Width: %1\n"
@@ -71105,80 +71112,80 @@ msgstr ""
 "Krita con compatibilidade coa biblioteca científica de GNU, ou use o "
 "trebello de opcións para editar manualmente os valores das dimensións."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:123
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
 #, kde-format
 msgctxt "Warp Transform Tab Label"
 msgid "Warp"
 msgstr "Deformar"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:124
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
 #, kde-format
 msgctxt "Liquify Transform Tab Label"
 msgid "Liquify"
 msgstr "Licuar"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:125
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
 #, kde-format
 msgctxt "Mesh Transform Tab Label"
 msgid "Mesh"
 msgstr "Malla"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:126
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
 #, kde-format
 msgctxt "Cage Transform Tab Label"
 msgid "Cage"
 msgstr "Gaiola"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:127
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
 #, kde-format
 msgctxt "Free Transform Tab Label"
 msgid "Free"
 msgstr "Libre"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:128
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:129
 #, kde-format
 msgctxt "Perspective Transform Tab Label"
 msgid "Perspective"
 msgstr "Perspectiva"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:131
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
 #, kde-format
 msgid "Mirror Horizontal"
 msgstr "Reflectir horizontalmente"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:132
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
 #, kde-format
 msgid "Mirror Vertical"
 msgstr "Reflectir verticalmente"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:133
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
 #, kde-format
 msgid "Rotate 90 degrees Clockwise"
 msgstr "Rotar 90 graos á dereita"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:134
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:135
 #, kde-format
 msgid "Rotate 90 degrees CounterClockwise"
 msgstr "Rotar 90 graos á esquerda"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:136
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:137
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Keep Aspect Ratio"
 msgid "Keep Aspect Ratio"
 msgstr "Manter as proporcións"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:140
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #, kde-format
 msgid "Apply"
 msgstr "Aplicar"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:427
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:429
 #, kde-format
 msgid "Transform Tool Actions"
 msgstr "Accións da ferramenta de transformación"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:938
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:986
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -71186,7 +71193,7 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot transform locked layers"
 msgstr "Non pode transformarse unha capa baleira. "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:944
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -71194,7 +71201,7 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot transform hidden layers"
 msgstr "Non pode transformarse unha capa baleira. "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:950
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:998
 #, fuzzy, kde-format
 #| msgctxt "floating message in transformation tool"
 #| msgid "Cannot transform empty layer "
@@ -71202,13 +71209,13 @@ msgctxt "floating message in transformation tool"
 msgid "Cannot use transform tool on this set of layers"
 msgstr "Non pode transformarse unha capa baleira. "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:966
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1014
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool"
 msgstr "O tipo de capa non pode usar a ferramenta de transformación"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:973
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1021
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool. Use transform mask instead."
@@ -71216,7 +71223,7 @@ msgstr ""
 "O tipo de capa non pode usar a ferramenta de transformación. Usar mellor "
 "unha máscara de transformación."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1040
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -71226,20 +71233,20 @@ msgstr ""
 "A capa ten capas aniñadas con máscaras de transformación. Desactíveas antes "
 "de facer a transformación."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1005
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1053
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Selections are not used when editing transform masks "
 msgstr "As seleccións non se usan ao editar máscaras de transformación. "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1090
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1129
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1138
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1177
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform empty layer "
 msgstr "Non pode transformarse unha capa baleira. "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1116
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1164
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -71249,7 +71256,7 @@ msgstr ""
 "Tamén se transformarán as subcapas invisíbeis. Bloquee as capas se non quere "
 "transformalas."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.h:370
+#: plugins/tools/tool_transform2/kis_tool_transform.h:373
 #, kde-format
 msgid "Transform a layer or a selection"
 msgstr "Transforma unha capa ou unha selección"

@@ -37,6 +37,7 @@ configure_file(config-qt-wayland-patches-present.h.cmake ${CMAKE_CURRENT_BINARY_
 set(kritaplatformpluginwayland_LIB_SRCS
     KisWaylandKeyboardWatcher.cpp
     KisExtendedModifiersMapperWayland.cpp
+    KisWaylandPopupPositionInterface.cpp
     KritaPlatformPluginWayland.cpp
     KisWaylandRegistry.cpp
 )
@@ -70,18 +71,12 @@ qt6_generate_wayland_protocol_client_sources(kritaplatformpluginwayland
     ${kritaplatformpluginwayland_WAYLAND_PROTOCOLS}
 )
 
-set_source_files_properties(
-    KisWaylandKeyboardWatcher.cpp
-    PROPERTIES
-    INCLUDE_DIRECTORIES
-    "${Qt6WaylandGlobalPrivate_INCLUDE_DIRS};${Qt6WaylandClient_PRIVATE_INCLUDE_DIRS};${Qt6Gui_PRIVATE_INCLUDE_DIRS}"
-    )
-
 target_link_libraries(kritaplatformpluginwayland
     PRIVATE
         Qt::Gui
         Qt::GuiPrivate
         Qt::WaylandClient
+        Qt::WaylandClientPrivate
         kritaglobal
         kritaui
 )
@@ -94,4 +89,3 @@ if (KRITA_USE_SURFACE_COLOR_MANAGEMENT_API)
 endif()
 
 install(TARGETS kritaplatformpluginwayland DESTINATION ${KRITA_PLUGIN_INSTALL_DIR})
-

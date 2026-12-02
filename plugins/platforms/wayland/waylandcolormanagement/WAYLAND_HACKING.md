@@ -151,12 +151,7 @@ private API:
 
 ```cpp
 
-// for HAVE_WAYLAND
-#include <KoConfig.h>
-
-#ifdef HAVE_WAYLAND
-#include <QtWaylandClient/private/qwaylandwindow_p.h>
-#endif
+#include <KisPlatformPopupPositionInterface.h>
 
 QPoint gpos = somePreferredPointInGlobalCoordinates;
 const QSize size = somePreferredSizeOfThePopup;
@@ -172,15 +167,16 @@ create();
 
 #ifdef HAVE_WAYLAND
 
-if (auto waylandWindow =
-    dynamic_cast<QNativeInterface::Private::QWaylandWindow *>(windowHandle()->handle())) {
+QScopedPointer<KisPlatformPopupPositionInterface> popupInterface(
+            KisPlatformPopupPositionInterface::create());
+
+if (popupInterface && popupInterface->supportsPopupPositionApi(this)) {
 
     // the positioner rect is measured in the coordinates of the nearest
     // native parent window
     const QPoint parentPos = parentWidget()->window()->mapFromGlobal(gpos);
     QRect gravityRect(parentPos.x() - 20, parentPos.y() - 20, 40, 40);
-    waylandWindow->setParentControlGeometry(gravityRect);
-    waylandWindow->setExtendedWindowType(QNativeInterface::Private::QWaylandWindow::ToolTip);
+    popupInterface->positionPopup(this, gravityRect, KisPlatformPopupPositionInterface::ToolTip);
 
 } else
 
@@ -196,18 +192,4 @@ if (auto waylandWindow =
     move(newSize.topLeft());
 }
 
-```
-
-In the corresponding CMakeLists.txt you should also add the private include
-directories path to this compilation unit:
-
-```cmake
-if (HAVE_WAYLAND)
-    set_source_files_properties(
-        KoItemToolTip.cpp
-        PROPERTIES
-        INCLUDE_DIRECTORIES
-        "${Qt6WaylandGlobalPrivate_INCLUDE_DIRS};${Qt6WaylandClient_PRIVATE_INCLUDE_DIRS};${Qt6Gui_PRIVATE_INCLUDE_DIRS}"
-    )
-endif()
 ```

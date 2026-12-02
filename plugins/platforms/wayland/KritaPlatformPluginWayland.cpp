@@ -11,6 +11,7 @@
 #include <kis_assert.h>
 
 #include <KisExtendedModifiersMapperWayland.h>
+#include <KisWaylandPopupPositionInterface.h>
 
 #include <config-use-surface-color-management-api.h>
 
@@ -86,6 +87,7 @@ public:
 K_PLUGIN_FACTORY_WITH_JSON(KritaPlatformPluginWaylandFactory, "kritaplatformwayland.json",
     (
         registerPlugin<KisExtendedModifiersMapperWayland>()
+        , registerPlugin<KisWaylandPopupPositionInterface>()
 #if KRITA_USE_SURFACE_COLOR_MANAGEMENT_API
         , registerPlugin<detail::KisWaylandSurfaceColorManagerWrapper>()
         , registerPlugin<KisWaylandOutputColorInfo>()

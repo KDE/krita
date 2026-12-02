@@ -33,17 +33,7 @@
 
 #include <resources/KoGamutMask.h>
 
-// for HAVE_WAYLAND
-#include <KoConfig.h>
-
-#if defined HAVE_WAYLAND && QT_VERSION >= QT_VERSION_CHECK(6, 11, 0)
-#define HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#endif
-
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#include <QtWaylandClient/private/qwaylandwindow_p.h>
-#endif
-
+#include <KisPlatformPopupPositionInterface.h>
 
 namespace {
     QWidget* findNearestDockerOrNativeParent(QWidget *w) {
@@ -83,8 +73,10 @@ public:
         // via `windowHandle()->handle()`
         create();
 
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-        if (auto waylandWindow = dynamic_cast<QNativeInterface::Private::QWaylandWindow *>(windowHandle()->handle())) {
+        QScopedPointer<KisPlatformPopupPositionInterface> popupInterface(
+            KisPlatformPopupPositionInterface::createForCurrentPlatform());
+
+        if (popupInterface && popupInterface->supportsPopupPositionApi(this)) {
             QWidget *referenceWidget = findNearestDockerOrNativeParent(parentWidget());
             if (!referenceWidget) {
                 referenceWidget = parentWidget();
@@ -93,14 +85,10 @@ public:
             const QPoint parentPos = parentWidget()->window()->mapFromGlobal(referenceWidget->mapToGlobal(QPoint()));
             const QRect gravityRect(QRect(parentPos, QSize(referenceWidget->width(), 10)));
 
-            waylandWindow->setParentControlGeometry(gravityRect);
-
             // well, it is technically not a "submenu", but this is the way
             // to make qt position it "around" the docker widget
-            waylandWindow->setExtendedWindowType(QNativeInterface::Private::QWaylandWindow::SubMenu);
-        } else
-#endif /* HAVE_QT_PRIVATE_TOOLTIP_POSITION_API */
-        {
+            popupInterface->positionPopup(this, gravityRect, KisPlatformPopupPositionInterface::SubMenu);
+        } else {
             QPoint parentPos = m_parent->mapToGlobal(QPoint(0,0));
             const QRect availRect = this->screen()->availableGeometry();
             QPoint targetPos;

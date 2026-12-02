@@ -16,16 +16,10 @@
 #include <QToolTip>
 #include <QScreen>
 
-// for HAVE_WAYLAND
-#include <KoConfig.h>
-
-#if defined HAVE_WAYLAND && QT_VERSION >= QT_VERSION_CHECK(6, 11, 0)
-#define HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#endif
-
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#include <QtWaylandClient/private/qwaylandwindow_p.h>
-#endif
+#include <KisPlatformPopupPositionInterface.h>
+#include <KoPluginLoader.h>
+#include <kpluginfactory.h>
+#include <QApplication>
 
 #include <kis_assert.h>
 
@@ -95,18 +89,14 @@ void KoItemToolTip::updatePosition(const QPoint &pos, const QStyleOptionViewItem
     // via `windowHandle()->handle()`
     create();
 
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
+    QScopedPointer<KisPlatformPopupPositionInterface> popupInterface(
+            KisPlatformPopupPositionInterface::createForCurrentPlatform());
 
-    if (auto waylandWindow = dynamic_cast<QNativeInterface::Private::QWaylandWindow *>(windowHandle()->handle())) {
-
+    if (popupInterface && popupInterface->supportsPopupPositionApi(this)) {
         const QPoint parentPos = widget->window()->mapFromGlobal(gpos);
         const QRect gravityRect(parentPos.x() - 20, parentPos.y() - 20, 40, 40);
-        waylandWindow->setParentControlGeometry(gravityRect);
-        waylandWindow->setExtendedWindowType(QNativeInterface::Private::QWaylandWindow::ToolTip);
-    } else
-#endif /* HAVE_QT_PRIVATE_TOOLTIP_POSITION_API */
-
-    {
+        popupInterface->positionPopup(this, gravityRect, KisPlatformPopupPositionInterface::ToolTip);
+    } else {
         QScreen *screen = widget->screen();
         const QRect availableRect = screen->availableGeometry();
         const int width = size.width(), height = size.height();

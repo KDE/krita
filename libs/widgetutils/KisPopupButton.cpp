@@ -21,16 +21,7 @@
 #include "kis_global.h"
 #include <kis_debug.h>
 
-// for HAVE_WAYLAND
-#include <KoConfig.h>
-
-#if defined HAVE_WAYLAND && QT_VERSION >= QT_VERSION_CHECK(6, 11, 0)
-#define HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#endif
-
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-#include <QtWaylandClient/private/qwaylandwindow_p.h>
-#endif
+#include <KisPlatformPopupPositionInterface.h>
 
 
 class KisPopupButtonFrame : public QFrame
@@ -231,8 +222,10 @@ void KisPopupButton::adjustPositionAndShow()
     // via `windowHandle()->handle()`
     m_d->frame->winId();
 
-#ifdef HAVE_QT_PRIVATE_TOOLTIP_POSITION_API
-    if (auto waylandWindow = dynamic_cast<QNativeInterface::Private::QWaylandWindow *>(m_d->frame->windowHandle()->handle())) {
+    QScopedPointer<KisPlatformPopupPositionInterface> popupInterface(
+        KisPlatformPopupPositionInterface::createForCurrentPlatform());
+
+    if (popupInterface && popupInterface->supportsPopupPositionApi(m_d->frame)) {
         if (m_d->isPopupDetached) {
             // one cannot control dialog position on Wayland, sorry :(
         } else {
@@ -241,23 +234,18 @@ void KisPopupButton::adjustPositionAndShow()
 
                 const QRect gravityRect(parentWidget->window()->mapFromGlobal(mapToGlobal(QPoint())), size());
 
-                waylandWindow->setParentControlGeometry(gravityRect);
-                waylandWindow->setExtendedWindowType(QNativeInterface::Private::QWaylandWindow::ComboBox);
+                popupInterface->positionPopup(m_d->frame, gravityRect, KisPlatformPopupPositionInterface::ComboBox);
             } else {
                 QWidget *parentWidget = m_d->frame->parentWidget();
                 const QPoint parentPos = parentWidget->window()->mapFromGlobal(QCursor::pos());
                 const QRect gravityRect(parentPos.x() - popupSize.width() / 2, parentPos.y() - popupSize.height() / 2, popupSize.width(), popupSize.height());
 
-                waylandWindow->setParentControlGeometry(gravityRect);
-                waylandWindow->setExtendedWindowType(QNativeInterface::Private::QWaylandWindow::Default);
+                popupInterface->positionPopup(m_d->frame, gravityRect, KisPlatformPopupPositionInterface::Default);
             }
         }
 
         m_d->frame->show();
-    } else
-#endif /* HAVE_QT_PRIVATE_TOOLTIP_POSITION_API */
-
-    {
+    } else {
         // Get the available geometry of the screen which contains the popup.
         QScreen *screen = this->parentWidget() ? this->screen() : qApp->screenAt(QCursor::pos());
         const QRect screenRect = screen ? screen->availableGeometry() : QRect();

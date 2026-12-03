@@ -6,6 +6,8 @@
 #ifndef _KOCOMPOSITEOP_GENERIC_H_
 #define _KOCOMPOSITEOP_GENERIC_H_
 
+#include <KoConfig.h>
+
 #include "KoCompositeOpBase.h"
 #include "KoCompositeOpGenericFunctorBase.h"
 
@@ -38,11 +40,35 @@ struct CompositeFunctionWrapperHSL : KoCompositeOpGenericFunctorBase<typename Tr
     }
 };
 
+template<typename T>
+struct SafeCalculationTypeT {
+    using type = T;
+};
+
+#ifdef HAVE_OPENEXR
+
+template<>
+struct SafeCalculationTypeT<half> {
+    using type = float;
+};
+
+#endif /* HAVE_OPENEXR */
+
+/**
+ * A special metatype that switches `half` type into `float` to make
+ * pixel processing more precise. All other types are kept the same.
+ *
+ * TODO: consider moving it to KoColorSpaceMathsTraits; it will require
+ *       porting other blend modes to use it as well
+ */
+template<typename T>
+using SafeCalculationType = typename SafeCalculationTypeT<T>::type;
+
 }
 
 /**
  * Generic CompositeOp for separable channel compositing functions
- * 
+ *
  * A template to generate a KoCompositeOp class by just specifying a
  * blending/compositing function. This template works with compositing functions
  * for separable channels (means each channel of a pixel can be processed separately)
@@ -70,36 +96,53 @@ public:
                                                      channels_type*       dst, channels_type dstAlpha, channels_type maskAlpha,
                                                      channels_type opacity, const QBitArray& channelFlags) {
         using namespace Arithmetic;
-        
+
         srcAlpha = mul(srcAlpha, maskAlpha, opacity);
 
-        if (isZeroValueFuzzy(srcAlpha)) {
+        /**
+         * F16 spaces have very low precision near zero and unit values.
+         * I.e. if we try to multiply some random number by 1.0/255.0 and
+         * then divide by this same value, most probably we get a huge error.
+         *
+         * HALF_NRM_MIN is ~0.00006, which means that any value below 0.0153
+         * (3.9 in 0...255 range) cannot pass a round-trip test for
+         * premultiplication operation, when alpha channel is 1.0/255.0.
+         *
+         * That is why we process F16 spaces directly in F32 space to lift the
+         * precision and avoid numerical instabilities.
+         */
+        using safe_calculation_type = detail::SafeCalculationType<channels_type>;
+
+        safe_calculation_type srcAlphaSafe = srcAlpha;
+        safe_calculation_type dstAlphaSafe = dstAlpha;
+
+        if (isZeroValueFuzzy(srcAlphaSafe)) {
             return dstAlpha;
         }
 
         if(alphaLocked) {
-            if(!isZeroValueFuzzy(dstAlpha)) {
+            if(!isZeroValueFuzzy(dstAlphaSafe)) {
                 for(qint32 i=0; i <channels_nb; i++) {
                     if(i != alpha_pos && (allChannelFlags || channelFlags.testBit(i))) {
-                        const channels_type srcInBlendSpace =
+                        const safe_calculation_type srcInBlendSpace =
                                 CompositeOpFunctor::clampSourceChannelValue(
                                     BlendingPolicy::toAdditiveSpace(
                                         src[i]));
-                        const channels_type dstInBlendSpace =
+                        const safe_calculation_type dstInBlendSpace =
                                 CompositeOpFunctor::clampDestinationChannelValue(
                                     BlendingPolicy::toAdditiveSpace(
                                         dst[i]));
 
                         dst[i] = BlendingPolicy::fromAdditiveSpace(
                             lerp(dstInBlendSpace,
-                                 CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace),
-                                 srcAlpha));
+                                 safe_calculation_type(CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace)),
+                                 srcAlphaSafe));
                     }
                 }
             }
-            
+
             return dstAlpha;
-        } else if (isZeroValueFuzzy(dstAlpha)) {
+        } else if (isZeroValueFuzzy(dstAlphaSafe)) {
             for(qint32 i=0; i <channels_nb; i++) {
                 if(i != alpha_pos && (allChannelFlags || channelFlags.testBit(i))) {
                     dst[i] = BlendingPolicy::fromAdditiveSpace(
@@ -108,70 +151,70 @@ public:
                 }
             }
             return srcAlpha;
-        } else if (isUnitValueFuzzy(dstAlpha)) {
+        } else if (isUnitValueFuzzy(dstAlphaSafe)) {
             for(qint32 i=0; i <channels_nb; i++) {
                 if(i != alpha_pos && (allChannelFlags || channelFlags.testBit(i))) {
-                    const channels_type srcInBlendSpace =
+                    const safe_calculation_type srcInBlendSpace =
                             CompositeOpFunctor::clampSourceChannelValue(
                                 BlendingPolicy::toAdditiveSpace(
                                     src[i]));
-                    const channels_type dstInBlendSpace =
+                    const safe_calculation_type dstInBlendSpace =
                             CompositeOpFunctor::clampDestinationChannelValue(
                                 BlendingPolicy::toAdditiveSpace(
                                     dst[i]));
 
                     dst[i] = BlendingPolicy::fromAdditiveSpace(
                         lerp(dstInBlendSpace,
-                             CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace),
-                             srcAlpha));
+                             safe_calculation_type(CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace)),
+                             srcAlphaSafe));
                 }
             }
             return unitValue<channels_type>();
-        }  else if (isUnitValueFuzzy(srcAlpha)) {
+        }  else if (isUnitValueFuzzy(srcAlphaSafe)) {
             for(qint32 i=0; i <channels_nb; i++) {
                 if(i != alpha_pos && (allChannelFlags || channelFlags.testBit(i))) {
-                    const channels_type srcInBlendSpace =
+                    const safe_calculation_type srcInBlendSpace =
                             CompositeOpFunctor::clampSourceChannelValue(
                                 BlendingPolicy::toAdditiveSpace(
                                     src[i]));
-                    const channels_type dstInBlendSpace =
+                    const safe_calculation_type dstInBlendSpace =
                             CompositeOpFunctor::clampDestinationChannelValue(
                                 BlendingPolicy::toAdditiveSpace(
                                     dst[i]));
 
                     dst[i] = BlendingPolicy::fromAdditiveSpace(
                         lerp(srcInBlendSpace,
-                             CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace),
-                             dstAlpha));
+                             safe_calculation_type(CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace)),
+                             dstAlphaSafe));
                 }
             }
             return unitValue<channels_type>();
         } else {
-            channels_type newDstAlpha = unionShapeOpacity(srcAlpha, dstAlpha);
+            safe_calculation_type newDstAlpha = unionShapeOpacity(srcAlphaSafe, dstAlphaSafe);
 
             if (!isZeroValueFuzzy(newDstAlpha)) {
 
                 for(qint32 i=0; i <channels_nb; i++) {
                     if(i != alpha_pos && (allChannelFlags || channelFlags.testBit(i))) {
-                        const channels_type srcInBlendSpace =
+                        const safe_calculation_type srcInBlendSpace =
                                 CompositeOpFunctor::clampSourceChannelValue(
                                     BlendingPolicy::toAdditiveSpace(
                                         src[i]));
-                        const channels_type dstInBlendSpace =
+                        const safe_calculation_type dstInBlendSpace =
                                 CompositeOpFunctor::clampDestinationChannelValue(
                                     BlendingPolicy::toAdditiveSpace(
                                         dst[i]));
 
-                        channels_type result =
-                            blend(srcInBlendSpace, srcAlpha,
-                                  dstInBlendSpace, dstAlpha,
-                                  CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace));
+                        safe_calculation_type result =
+                            blend(srcInBlendSpace, srcAlphaSafe,
+                                  dstInBlendSpace, dstAlphaSafe,
+                                  safe_calculation_type(CompositeOpFunctor::composeChannel(srcInBlendSpace, dstInBlendSpace)));
 
                         dst[i] = BlendingPolicy::fromAdditiveSpace(div(result, newDstAlpha));
                     }
                 }
             }
-            
+
             return newDstAlpha;
         }
     }

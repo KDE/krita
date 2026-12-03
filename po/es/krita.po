@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-26 23:50+0100\n"
+"PO-Revision-Date: 2026-12-02 00:45+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -33218,6 +33218,8 @@ msgstr ""
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
 msgstr ""
+"Ocultar el cursor del lápiz (solución alternativa para dispositivos Wacom y "
+"XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221

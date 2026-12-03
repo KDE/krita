@@ -287,7 +287,7 @@ void KisShapeLayer::initShapeLayerImpl(KoShapeControllerBase* controller,
 
     if (this->image()) {
         m_d->imageConnections.addUniqueConnection(this->image(), SIGNAL(sigResolutionChanged(double, double)), this, SLOT(slotImageResolutionChanged()));
-        slotImageResolutionChanged();
+        updateImageResolutionInternal(false);
     }
 }
 
@@ -306,7 +306,7 @@ void KisShapeLayer::setImage(KisImageWSP _image)
     }
     if (_image) {
         m_d->imageConnections.addUniqueConnection(_image, SIGNAL(sigResolutionChanged(double, double)), this, SLOT(slotImageResolutionChanged()));
-        slotImageResolutionChanged();
+        updateImageResolutionInternal(true);
     }
 }
 
@@ -796,15 +796,23 @@ KisShapeLayerCanvasBase *KisShapeLayer::canvas() const
     return m_d->canvas;
 }
 
-void KisShapeLayer::slotImageResolutionChanged()
+void KisShapeLayer::updateImageResolutionInternal(bool shouldUpdateCanvas)
 {
     ShapeLayerContainerModel *model = dynamic_cast<ShapeLayerContainerModel*>(this->model());
     KIS_SAFE_ASSERT_RECOVER_RETURN(model);
     if (this->image()) {
-        if (model->setResolution(image()->xRes() * 72.0, image()->yRes() * 72.0)) {
-            resetCache(nullptr);
+        const bool resolutionChanged =
+            model->setResolution(image()->xRes() * 72.0, image()->yRes() * 72.0);
+
+        if (resolutionChanged && shouldUpdateCanvas) {
+                resetCache(nullptr);
         }
     }
+}
+
+void KisShapeLayer::slotImageResolutionChanged()
+{
+    updateImageResolutionInternal(true);
 }
 
 

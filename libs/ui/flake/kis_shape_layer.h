@@ -217,6 +217,7 @@ private Q_SLOTS:
 
 private:
     QList<KoShape*> shapesToBeTransformed();
+    void updateImageResolutionInternal(bool shouldUpdateCanvas);
 
 private:
     struct Private;

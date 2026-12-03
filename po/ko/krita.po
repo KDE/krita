@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:03+0000\n"
+"POT-Creation-Date: 2026-12-03 00:59+0000\n"
 "PO-Revision-Date: 2024-08-20 23:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17635,12 +17635,6 @@ msgstr "다시 실행"
 msgid "Redo %1"
 msgstr "%1 다시 실행"
 
-#: libs/command/kundo2model.cpp:54
-#: plugins/dockers/historydocker/KisUndoModel.cpp:57
-#, kde-format
-msgid "<empty>"
-msgstr "<비어 있음>"
-
 #: libs/command/kundo2stack.cpp:1397 libs/ui/input/KisTouchGestureAction.cpp:22
 #: libs/widgetutils/xmlgui/kundoactions.cpp:31
 #, kde-format
@@ -17650,7 +17644,7 @@ msgstr "다시 실행"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyUndo)
 #: libs/command/kundo2stack.cpp:1416 libs/ui/input/KisTouchGestureAction.cpp:21
 #: libs/widgetutils/xmlgui/kundoactions.cpp:50
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1930
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1889
 #, kde-format
 msgid "Undo"
 msgstr "실행 취소"
@@ -22398,7 +22392,7 @@ msgstr "크기"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1417
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1420
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1483
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2045
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2076
 #: libs/ui/forms/wdgdisplaysettings.ui:379
 #: libs/ui/forms/wdggeneralsettings.ui:361
 #: libs/ui/forms/wdgrectangleconstraints.ui:59
@@ -22736,8 +22730,8 @@ msgid "<%1> (embedded)"
 msgstr "<%1>(임베드됨)"
 
 #: libs/image/kis_base_mask_generator.h:22
-#: libs/ui/dialogs/kis_dlg_preferences.cc:581
-#: libs/ui/dialogs/kis_dlg_preferences.cc:640
+#: libs/ui/dialogs/kis_dlg_preferences.cc:587
+#: libs/ui/dialogs/kis_dlg_preferences.cc:646
 #: libs/ui/kis_bookmarked_configurations_model.cc:54
 #, kde-format
 msgid "Default"
@@ -25528,7 +25522,7 @@ msgstr "로컬 리소스"
 #: libs/ui/animation/KisDlgImportVideoAnimation.cpp:703
 #: libs/ui/animation/KisDlgImportVideoAnimation.cpp:773
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:401
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1234
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1240
 #: libs/ui/input/kis_tablet_debugger.cpp:121 libs/ui/kis_clipboard.cc:506
 #: libs/ui/kis_custom_pattern.cc:126 libs/ui/kis_filter_manager.cc:234
 #: libs/ui/kis_filter_manager.cc:243 libs/ui/kis_layer_manager.cc:327
@@ -25828,8 +25822,8 @@ msgstr ""
 #. i18n: ectx: attribute (title), widget (QWidget, tab_hsx)
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentRenderer)
 #: libs/resources/KisResourceStorage.h:117
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2432
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2436
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2463
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2467
 #: libs/ui/forms/wdgdisplaysettings.ui:77 libs/ui/KoDocumentInfo.cpp:37
 #: libs/widgets/KisDlgInternalColorSelector.cpp:336
 #: libs/widgets/WdgDlgInternalColorSelector.ui:89
@@ -26739,7 +26733,7 @@ msgid "Dimensions larger than 1920 pixels are not widely supported."
 msgstr ""
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:721
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2469
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2500
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Warning"
@@ -27799,8 +27793,8 @@ msgstr "비디오 애니메이션 가져오기"
 #. i18n: ectx: attribute (title), widget (QWidget, general)
 #: libs/ui/animation/VideoImportDialog.ui:34
 #: libs/ui/animation/wdg_animationrenderer.ui:24
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2737
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2739
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2768
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2770
 #: libs/ui/forms/wdgcolorsettings.ui:40 libs/ui/forms/wdggeneralsettings.ui:311
 #: libs/ui/forms/wdgperformancesettings.ui:49 libs/ui/KoDocumentInfoDlg.cpp:91
 #: libs/ui/KoDocumentInfoDlg.cpp:92
@@ -27980,7 +27974,7 @@ msgstr "문서"
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:44
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:80
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:329
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:960
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:909
 #, kde-format
 msgid "Width:"
 msgstr "너비:"
@@ -28018,7 +28012,7 @@ msgstr "너비:"
 #: plugins/python/documenttools/tools/canvassizetool/canvassizetool.py:39
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:45
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:231
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1020
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:969
 #, kde-format
 msgid "Height:"
 msgstr "높이:"
@@ -28790,13 +28784,13 @@ msgstr "레이어 속성"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1487
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1490
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1493
-#: libs/ui/dialogs/kis_dlg_preferences.cc:349
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1958
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1962
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1966
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2051
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2520
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2578 libs/ui/kis_paintop_box.cc:280
+#: libs/ui/dialogs/kis_dlg_preferences.cc:355
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1989
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1993
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1997
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2082
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2551
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2609 libs/ui/kis_paintop_box.cc:280
 #: libs/ui/kis_paintop_box.cc:281
 #: libs/ui/widgets/kis_custom_image_widget.cc:105
 #: libs/ui/widgets/KisAutoLevelsWidget.cpp:19
@@ -28958,77 +28952,77 @@ msgctxt "@title:window"
 msgid "Multiple Paste Sources Detected"
 msgstr "(다중 선택)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:257
+#: libs/ui/dialogs/kis_dlg_preferences.cc:263
 #, kde-format
 msgid "No Cursor"
 msgstr "커서 없음"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:258
+#: libs/ui/dialogs/kis_dlg_preferences.cc:264
 #, kde-format
 msgid "Tool Icon"
 msgstr "도구 아이콘"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:259
+#: libs/ui/dialogs/kis_dlg_preferences.cc:265
 #, kde-format
 msgid "Arrow"
 msgstr "화살표"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:260
+#: libs/ui/dialogs/kis_dlg_preferences.cc:266
 #, kde-format
 msgid "Small Circle"
 msgstr "작은 원"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbDecor)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:261
+#: libs/ui/dialogs/kis_dlg_preferences.cc:267
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:467
 #, kde-format
 msgid "Crosshair"
 msgstr "십자선"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:262
+#: libs/ui/dialogs/kis_dlg_preferences.cc:268
 #, kde-format
 msgid "Triangle Righthanded"
 msgstr "삼각형(오른손)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:263
+#: libs/ui/dialogs/kis_dlg_preferences.cc:269
 #, kde-format
 msgid "Triangle Lefthanded"
 msgstr "삼각형(왼손)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:264
+#: libs/ui/dialogs/kis_dlg_preferences.cc:270
 #, kde-format
 msgid "Black Pixel"
 msgstr "검정 픽셀"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:265
+#: libs/ui/dialogs/kis_dlg_preferences.cc:271
 #, kde-format
 msgid "White Pixel"
 msgstr "흰색 픽셀"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:268
+#: libs/ui/dialogs/kis_dlg_preferences.cc:274
 #, kde-format
 msgctxt "Display options label to not DISPLAY brush outline"
 msgid "No Outline"
 msgstr "외곽선 사용 안 함"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:269
+#: libs/ui/dialogs/kis_dlg_preferences.cc:275
 #, kde-format
 msgid "Circle Outline"
 msgstr "원 외곽선"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:270
+#: libs/ui/dialogs/kis_dlg_preferences.cc:276
 #, kde-format
 msgid "Preview Outline"
 msgstr "미리 보기 외곽선"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:271
+#: libs/ui/dialogs/kis_dlg_preferences.cc:277
 #, kde-format
 msgid "Tilt Outline"
 msgstr "기울기 외곽선"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnEraser)
 #. i18n: ectx: property (text), widget (QCheckBox, eraserBox)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:295
+#: libs/ui/dialogs/kis_dlg_preferences.cc:301
 #: plugins/paintops/libpaintop/forms/wdgCompositeOpOption.ui:88
 #: plugins/paintops/mypaint/wdgmypaintoptions.ui:41
 #, kde-format
@@ -29036,137 +29030,137 @@ msgid "Eraser"
 msgstr "지우개"
 
 #. i18n: ectx: property (text), widget (QCheckBox, boolCenter)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:342
+#: libs/ui/dialogs/kis_dlg_preferences.cc:348
 #: plugins/tools/tool_crop/kis_tool_crop.cc:114
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:69
 #, kde-format
 msgid "Center"
 msgstr "중앙"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:343
+#: libs/ui/dialogs/kis_dlg_preferences.cc:349
 #, fuzzy, kde-format
 #| msgctxt "toolbar position string"
 #| msgid "Top"
 msgid "Top"
 msgstr "위"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:344
+#: libs/ui/dialogs/kis_dlg_preferences.cc:350
 #, fuzzy, kde-format
 #| msgid "Top Left"
 msgid "Top Left"
 msgstr "왼쪽 위"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:345
+#: libs/ui/dialogs/kis_dlg_preferences.cc:351
 #, fuzzy, kde-format
 #| msgid "Top Right"
 msgid "Top Right"
 msgstr "오른쪽 위"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:416
+#: libs/ui/dialogs/kis_dlg_preferences.cc:422
 #, fuzzy, kde-format
 #| msgid "Cut Off Disabled"
 msgctxt "touch painting"
 msgid "Auto (Disabled)"
 msgstr "차단 비활성화"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:423
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "touch painting"
 msgid "Auto (Enabled)"
 msgstr "활성화"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:418
+#: libs/ui/dialogs/kis_dlg_preferences.cc:424
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "touch painting"
 msgid "Enabled"
 msgstr "활성화"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:419
+#: libs/ui/dialogs/kis_dlg_preferences.cc:425
 #, fuzzy, kde-format
 msgctxt "touch painting"
 msgid "Disabled"
 msgstr "사용 안 함"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:433
+#: libs/ui/dialogs/kis_dlg_preferences.cc:439
 #, kde-format
 msgid "On Touch Drag"
 msgstr "터치 드래그"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:434
+#: libs/ui/dialogs/kis_dlg_preferences.cc:440
 #, kde-format
 msgid "On Click Drag"
 msgstr "클릭 드래그"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:435
+#: libs/ui/dialogs/kis_dlg_preferences.cc:441
 #, kde-format
 msgid "On Middle-Click Drag"
 msgstr "마우스 가운데 단추를 클릭하면서 드래그"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:487
+#: libs/ui/dialogs/kis_dlg_preferences.cc:493
 #, fuzzy, kde-format
 #| msgid "All supported formats"
 msgid "All Supported Files"
 msgstr "모든 지원하는 형식"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:522
+#: libs/ui/dialogs/kis_dlg_preferences.cc:528
 #, kde-format
 msgid "Open default window"
 msgstr "기본 창 열기"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:523
+#: libs/ui/dialogs/kis_dlg_preferences.cc:529
 #, kde-format
 msgid "Load previous session"
 msgstr "이전 세션 불러오기"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:524
+#: libs/ui/dialogs/kis_dlg_preferences.cc:530
 #, kde-format
 msgid "Show session manager"
 msgstr "세션 관리자 표시"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:582
+#: libs/ui/dialogs/kis_dlg_preferences.cc:588
 #: plugins/dockers/layerdocker/NodeToolTip.cpp:48
 #, kde-format
 msgid "Yes"
 msgstr "예"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:583
+#: libs/ui/dialogs/kis_dlg_preferences.cc:589
 #: plugins/dockers/layerdocker/NodeToolTip.cpp:48
 #, kde-format
 msgid "No"
 msgstr "아니요"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:605
+#: libs/ui/dialogs/kis_dlg_preferences.cc:611
 #, fuzzy, kde-format
 #| msgid "Note: Krita will need to be restarted for changes to take effect"
 msgid "You will need to Restart Krita for the changes to take an effect."
 msgstr "참고: 변경 사항을 적용하려면 Krita를 다시 시작해야 합니다"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:611
+#: libs/ui/dialogs/kis_dlg_preferences.cc:617
 #, kde-format
 msgid ""
 "Saving at a Location picked from the File Picker may slow down the startup!"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:643
+#: libs/ui/dialogs/kis_dlg_preferences.cc:649
 #, fuzzy, kde-format
 #| msgid "Internal error"
 msgid "Internal Storage"
 msgstr "내부 오류"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:645
+#: libs/ui/dialogs/kis_dlg_preferences.cc:651
 #, kde-format
 msgid "SD-Card"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:683
+#: libs/ui/dialogs/kis_dlg_preferences.cc:689
 #, fuzzy, kde-format
 #| msgid "User Manual"
 msgid "Choose Manually"
 msgstr "사용자 설명서"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:748
+#: libs/ui/dialogs/kis_dlg_preferences.cc:754
 #, kde-format
 msgctxt "@info resource folder"
 msgid ""
@@ -29181,61 +29175,61 @@ msgid ""
 "%2</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1186
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1192
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "Preview option for no color sampler"
 msgid "None"
 msgstr "없음"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1187
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1193
 #, fuzzy, kde-format
 #| msgid "Circle"
 msgctxt "Preview option for a circular/ring-shaped color sampler"
 msgid "Circle"
 msgstr "원"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1188
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1194
 #, fuzzy, kde-format
 #| msgid "Rectangle"
 msgctxt "Preview option for a rectangular color sampler left of the cursor"
 msgid "Rectangle Left"
 msgstr "사각형"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1189
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1195
 #, fuzzy, kde-format
 #| msgid "Rectangle"
 msgctxt "Preview option for a rectangular color sampler right of the cursor"
 msgid "Rectangle Right"
 msgstr "사각형"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1190
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1196
 #, fuzzy, kde-format
 #| msgid "Rectangle Tool"
 msgctxt "Preview option for a rectangular color sampler above the cursor"
 msgid "Rectangle Above"
 msgstr "사각형 도구"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1222
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1228
 #, kde-format
 msgid "Select a Background Image"
 msgstr "배경 이미지 선택"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1234
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1240
 #: libs/ui/KisTemplateCreateDia.cpp:390
 #, kde-format
 msgid "%1 is not a valid image file!"
 msgstr "%1은(는) 올바른 이미지 파일이 아닙니다!"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1254
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1260
 #, fuzzy, kde-format
 #| msgid "2. The resource location at %1 is not writable."
 msgctxt "@info resource folder"
 msgid "<b>Warning:</b> this location is not writable."
 msgstr "2. 리소스 위치 %1에 쓸 수 없습니다."
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1386
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1696
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1727
 #, kde-format
 msgctxt ""
 "The number of the screen (ordinal) and shortened 'name' of the screen (model "
@@ -29243,18 +29237,18 @@ msgctxt ""
 msgid "Screen %1 (%2):"
 msgstr "화면 %1(%2):"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1407
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1438
 #, kde-format
 msgid "Display's color space is managed by the operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1414
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1445
 #, fuzzy, kde-format
 #| msgid "Color Management"
 msgid "Enable canvas color management"
 msgstr "색 관리"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1448
 #, kde-format
 msgid ""
 "<p>Enabling canvas color management automatically creates a separate native "
@@ -29266,47 +29260,47 @@ msgid ""
 "\",         i.e. paper white proofing will become impossible</li></ol></p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1437
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1468
 #, fuzzy, kde-format
 #| msgid "Uncalibrated color space"
 msgid "Canvas surface color space:"
 msgstr "교정되지 않은 색 공간"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1440
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1471
 #, kde-format
 msgid "Preferred by operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1441
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1472
 #, kde-format
 msgid "Rec 709 Gamma 2.2"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1442
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1473
 #, kde-format
 msgid "Rec 709 Linear"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1443
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1474
 #, fuzzy, kde-format
 #| msgctxt "Color space name"
 #| msgid "Rec 2100 PQ"
 msgid "Rec 2020 PQ"
 msgstr "Rec 2100 PQ"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1444
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1475
 #, kde-format
 msgid "Unmanaged (testing only)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1447
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1478
 #, kde-format
 msgid ""
 "<p>Color space of the pixels that are transferred to the window compositor. "
 "Use \"preferred\" space unless you know what you are doing</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1454
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1485
 #, fuzzy, kde-format
 #| msgid "Brush Flow Mode (needs restart):"
 msgid "Canvas surface bit depth (needs restart):"
@@ -29315,7 +29309,7 @@ msgstr "브러시 플로 모드(다시 시작 필요):"
 #. i18n: ectx: property (text), item, widget (QComboBox, patternValueModeComboBox)
 #. i18n: ectx: property (text), widget (QCheckBox, autoPrecisionCheckBox)
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoMidPoint)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1457
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1488
 #: libs/ui/widgets/KisDitherWidget.ui:119
 #: plugins/paintops/libpaintop/forms/wdgbrushchooser.ui:72
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:244
@@ -29323,19 +29317,19 @@ msgstr "브러시 플로 모드(다시 시작 필요):"
 msgid "Auto"
 msgstr "자동"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1458
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1466
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
 #, kde-format
 msgid "8-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1459
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1466
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1490
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
 #, kde-format
 msgid "10-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1462
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1493
 #, kde-format
 msgid ""
 "<p>The bit depth of the color that is passed to the window compositor. You "
@@ -29343,64 +29337,64 @@ msgid ""
 "display</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1467
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1498
 #, fuzzy, kde-format
 #| msgid "Uncalibrated color space"
 msgid "Current canvas surface bit depth:"
 msgstr "교정되지 않은 색 공간"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1475
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1506
 #, kde-format
 msgid ""
 "Color space preferred by the operating system:\n"
 "%1"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1481
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1512
 #, fuzzy, kde-format
 #| msgid "Emboss Diagonal"
 msgid "Diagram:"
 msgstr "대각선 엠보스"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1484
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1515
 #, fuzzy, kde-format
 #| msgid "Preferences"
 msgctxt "@info:radiobutton"
 msgid "Preferred Space"
 msgstr "환경 설정"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1486
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1517
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space preferred by the operating system."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1520
 #, fuzzy, kde-format
 #| msgid "Current Display Format"
 msgctxt "@info:radiobutton"
 msgid "Current Display"
 msgstr "현재 디스플레이 형식"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1492
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space representing the currently active display."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1589
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1620
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:799
 #: libs/ui/widgets/kis_color_space_selector.cc:197
 #, kde-format
 msgid "Install Color Profiles"
 msgstr "색 프로필 설치"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1842
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1873
 #, kde-format
 msgid "Tablet Input API (currently active API: \"%1\")"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1856
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1887
 #, kde-format
 msgid ""
 "Use tablet driver timestamps for brush speed (may cause severe artifacts "
@@ -29409,7 +29403,7 @@ msgstr ""
 "브러시 속도에 태블릿 드라이버 타임스탬프 사용(WinTab 태블릿 API 사용 시 아티"
 "팩트가 발생할 수 있음)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1858
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1889
 #, kde-format
 msgid "Use tablet driver timestamps for brush speed"
 msgstr "브러시 속도에 태블릿 드라이버 타임스탬프 사용"
@@ -29417,7 +29411,7 @@ msgstr "브러시 속도에 태블릿 드라이버 타임스탬프 사용"
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1898
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1929
 #, fuzzy, kde-format
 #| msgid "Maximum brush size:"
 msgid "Maximum brush speed: {n} px/ms"
@@ -29427,7 +29421,7 @@ msgstr[0] "최대 브러시 크기:"
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1907
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1938
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Brush Smoothing: Disabled"
@@ -29435,7 +29429,7 @@ msgid "Brush speed smoothing: {n} sample"
 msgid_plural "Brush speed smoothing: {n} samples"
 msgstr[0] "손떨림 보정: 사용 안 함"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1914
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1945
 #, fuzzy, kde-format
 #| msgctxt "Context: dynamic sensors"
 #| msgid "Tilt direction"
@@ -29443,13 +29437,13 @@ msgid "Pen tilt direction offset: "
 msgstr "기울기 방향"
 
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, intSwapSize)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2012
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2043
 #: libs/ui/forms/wdgperformancesettings.ui:214
 #, kde-format
 msgid " GiB"
 msgstr " GiB"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2033
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2064
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:59
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:81
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:93
@@ -29458,30 +29452,30 @@ msgctxt "suffix for \"seconds\""
 msgid " sec"
 msgstr "초"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2036
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2067
 #, kde-format
 msgid " fps"
 msgstr " fps"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2275
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2306
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2276
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2307
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Software Renderer (very slow)"
 msgstr "소프트웨어 렌더러(매우 느림)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2280
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2311
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Direct3D 11 via ANGLE"
 msgstr "Direct3D 11(ANGLE 사용)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2281
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2312
 #, fuzzy, kde-format
 #| msgctxt "canvas renderer"
 #| msgid "OpenGL ES"
@@ -29489,52 +29483,52 @@ msgctxt "canvas renderer"
 msgid "OpenGL via ANGLE"
 msgstr "OpenGL ES"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2283
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2314
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL ES"
 msgstr "OpenGL ES"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2290
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2321
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Unknown"
 msgstr "알 수 없음"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2310
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2341
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Auto (%1)"
 msgstr "자동(%1)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2369
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2400
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "GLX (current)"
 msgstr "현재"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2370
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2401
 #, fuzzy, kde-format
 #| msgid "GNX"
 msgctxt "@item:inlistbox"
 msgid "GLX"
 msgstr "GNX"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2371
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2402
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "EGL (current)"
 msgstr "현재"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2372
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2403
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EGL"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2378
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2409
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -29542,79 +29536,79 @@ msgid ""
 "switching between EGL and GLX</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2418
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2449
 #, kde-format
 msgid "Display Id: %1"
 msgstr "디스플레이 ID: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2419
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2450
 #, kde-format
 msgid "Display Name: %1 %2"
 msgstr "디스플레이 이름: %1 %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2420
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2451
 #, kde-format
 msgid "Min Luminance: %1"
 msgstr "최소 휘도: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2421
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2452
 #, kde-format
 msgid "Max Luminance: %1"
 msgstr "최대 휘도: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2422
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2453
 #, kde-format
 msgid "Max Full Frame Luminance: %1"
 msgstr "최대 풀 프레임 휘도: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2423
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2454
 #, kde-format
 msgid "Red Primary: %1, %2"
 msgstr "기본 빨간색: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2424
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2455
 #, kde-format
 msgid "Green Primary: %1, %2"
 msgstr "기본 녹색: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2425
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2456
 #, kde-format
 msgid "Blue Primary: %1, %2"
 msgstr "기본 파란색: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2426
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2457
 #, kde-format
 msgid "White Point: %1, %2"
 msgstr "백색 점: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2607
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2638
 #, fuzzy, kde-format
 #| msgid "WARNING: current display doesn't support HDR rendering"
 msgid "<b>Warning:</b> current display doesn't support HDR rendering"
 msgstr "경고: 현재 디스플레이에서 HDR 렌더링을 지원하지 않음"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2730
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2761
 #, kde-format
 msgid "Configure Krita"
 msgstr "Krita 설정"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2747
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2778
 #, kde-format
 msgid "Keyboard Shortcuts"
 msgstr "키보드 단축키"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2749
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2780
 #: libs/widgetutils/xmlgui/KisShortcutsEditor_p.cpp:282
 #, kde-format
 msgid "Shortcuts"
 msgstr "단축키"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2759
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2790
 #, kde-format
 msgid "Canvas Input Settings"
 msgstr "캔버스 입력 설정"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2760
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2791
 #, kde-format
 msgid "Canvas Input"
 msgstr "캔버스 입력"
@@ -29622,8 +29616,8 @@ msgstr "캔버스 입력"
 #. i18n: ectx: attribute (title), widget (QWidget, Display)
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgDisplaySettings)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2767
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2769
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2798
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2800
 #: libs/ui/forms/wdgcolorsettings.ui:172 libs/ui/forms/wdgdisplaysettings.ui:24
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:444
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:234
@@ -29631,65 +29625,65 @@ msgstr "캔버스 입력"
 msgid "Display"
 msgstr "디스플레이"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2777
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2808
 #: plugins/dockers/logdocker/LogDockerDock.cpp:324
 #, kde-format
 msgid "Color Management"
 msgstr "색 관리"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2779
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2810
 #, kde-format
 msgctxt "Label of color as in Color Management"
 msgid "Color"
 msgstr "색상"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2787
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2789
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2818
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2820
 #: plugins/dockers/logdocker/LogDockerDock.cpp:320
 #, kde-format
 msgid "Performance"
 msgstr "성능"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2797
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2828
 #, kde-format
 msgid "Tablet settings"
 msgstr "태블릿 설정"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2799
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2830
 #, kde-format
 msgid "Tablet"
 msgstr "태블릿"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2807
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2838
 #, kde-format
 msgid "Canvas-only settings"
 msgstr "캔버스만 보기 설정"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2809
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2840
 #, kde-format
 msgid "Canvas-only"
 msgstr "캔버스만 보기"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2817
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2819
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2848
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2850
 #, kde-format
 msgid "Pop-up Palette"
 msgstr "팝업 팔레트"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2827
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2858
 #, kde-format
 msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "작성자"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2829
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2860
 #: libs/ui/KoDocumentInfoDlg.cpp:114
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 #, kde-format
 msgid "Author"
 msgstr "작성자"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2836
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2867
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Defaults"
@@ -31580,7 +31574,7 @@ msgstr "색상:"
 #: plugins/generators/pattern/wdgpatternoptions.ui:248
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:414
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:172
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2010
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1969
 #, kde-format
 msgid "Size:"
 msgstr "크기:"
@@ -33032,7 +33026,7 @@ msgstr "회전:"
 #: plugins/paintops/gridbrush/wdggridoptions.ui:75
 #: plugins/paintops/hairy/wdgbristleoptions.ui:134
 #: plugins/paintops/libpaintop/forms/wdgBrushSizeOptions.ui:121
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2164
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2123
 #, kde-format
 msgid "Scale:"
 msgstr "크기 조정:"
@@ -33187,8 +33181,8 @@ msgstr "파랑:"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_shearX)
 #: libs/ui/forms/wdgimageproperties.ui:510
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1088
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1186
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1047
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1145
 #, kde-format
 msgid "x:"
 msgstr "x:"
@@ -33206,8 +33200,8 @@ msgstr "빨강:"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_shearY)
 #: libs/ui/forms/wdgimageproperties.ui:524
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1136
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1227
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1095
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1186
 #, kde-format
 msgid "y:"
 msgstr "y:"
@@ -35209,7 +35203,7 @@ msgstr "비율 잠금"
 #. i18n: ectx: property (title), widget (QGroupBox, grpAngle)
 #: libs/ui/imagesize/wdg_canvassize.ui:148
 #: plugins/extensions/offsetimage/wdg_offsetimage.ui:24
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1908
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1867
 #, kde-format
 msgid "Offset"
 msgstr "오프셋"
@@ -37136,7 +37130,7 @@ msgstr "흐름:"
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:529
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:165
 #: plugins/tools/basictools/wdgmultihandtool.ui:129
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2099
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2058
 #, kde-format
 msgid "Rotation:"
 msgstr "회전:"
@@ -37162,7 +37156,7 @@ msgstr "불투명도:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFlow)
 #: libs/ui/kis_paintop_box.cc:275
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2057
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2016
 #, kde-format
 msgid "Flow:"
 msgstr "흐름:"
@@ -42615,7 +42609,7 @@ msgstr "누름 단추"
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:646
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:824
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:219
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2411
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2370
 #, kde-format
 msgid "Rows:"
 msgstr "줄:"
@@ -42630,7 +42624,7 @@ msgstr "줄:"
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:986
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:296
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:122
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2401
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2360
 #, kde-format
 msgid "Columns:"
 msgstr "칸:"
@@ -45415,7 +45409,6 @@ msgid "Zoom vertically"
 msgstr "좌우 반전"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
 #, kde-format
 msgid "Onion skins menu"
 msgstr "어니언 스킨 메뉴"
@@ -45426,25 +45419,24 @@ msgid "Audio menu"
 msgstr "오디오 메뉴"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:201
 #, kde-format
 msgid "Animation settings menu"
 msgstr "애니메이션 설정 메뉴"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:213
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
 #, kde-format
 msgid "Clip Start: "
 msgstr "클립 시작: "
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:203
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:217
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:263
 #, kde-format
 msgid "Clip End: "
 msgstr "클립 끝: "
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:208
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:222
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:268
 #, kde-format
 msgid "Frame Rate: "
 msgstr "프레임 레이트: "
@@ -45512,25 +45504,53 @@ msgid_plural "Adjust %1 Keyframes"
 msgstr[0] "키프레임 %1개 조정"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:62
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:315
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:326
 #, kde-format
 msgid "Animation Timeline"
 msgstr "애니메이션 타임라인"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:156
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
+#, fuzzy, kde-format
+#| msgid "Onion skins menu"
+msgid "Show Onion skins docker"
+msgstr "어니언 스킨 메뉴"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
+#, fuzzy, kde-format
+#| msgid "Auto"
+msgid "AutoKey"
+msgstr "자동"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
+#, kde-format
+msgid "AutoKey Blank"
+msgstr "AutoKey 공백"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:159
+#, kde-format
+msgid "AutoKey Duplicate"
+msgstr "AutoKey 복제"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
+#, fuzzy, kde-format
+#| msgid "Audio menu"
+msgid "auto key menu"
+msgstr "오디오 메뉴"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, fuzzy, kde-format
 #| msgid "Import Bundles..."
 msgctxt "@item:inmenu Load audio file into Krita from disk."
 msgid "Import Audio..."
 msgstr "번들 가져오기..."
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:158
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:204
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Remove audio"
 msgstr "오디오 삭제"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:160
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:206
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu"
 #| msgid "Mute"
@@ -45538,7 +45558,7 @@ msgctxt "@item:inmenu Mute audio playback."
 msgid "Mute"
 msgstr "음소거"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:167
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:213
 #, fuzzy, kde-format
 #| msgid "Volume:"
 msgctxt ""
@@ -45546,38 +45566,34 @@ msgctxt ""
 msgid "Volume: {n}%"
 msgstr "권:"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:187
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:233
 #, fuzzy, kde-format
 #| msgid "Animation settings menu"
 msgid "Animation audio menu"
 msgstr "애니메이션 설정 메뉴"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:230
-#, kde-format
-msgid "AutoKey Blank"
-msgstr "AutoKey 공백"
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
+#, fuzzy, kde-format
+#| msgid "Animation settings menu"
+msgid "duration and timing menu"
+msgstr "애니메이션 설정 메뉴"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:232
-#, kde-format
-msgid "AutoKey Duplicate"
-msgstr "AutoKey 복제"
-
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:641
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
 msgid "Enable to preserve playback timing."
 msgstr "재생 시간을 유지하려면 활성화하십시오."
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:651
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:662
 #, kde-format
 msgid "Effective FPS:\t%1"
 msgstr "유효 FPS:\t%1"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:663
 #, kde-format
 msgid "Real FPS:\t%1"
 msgstr "실제 FPS:\t%1"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:653
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:664
 #, kde-format
 msgid "Frames dropped:\t%1%"
 msgstr "손실된 프레임:\t%1\\%"
@@ -46426,6 +46442,11 @@ msgstr "색상 기록 표시"
 #, kde-format
 msgid "Undo History"
 msgstr "실행 취소 기록"
+
+#: plugins/dockers/historydocker/KisUndoModel.cpp:57
+#, kde-format
+msgid "<empty>"
+msgstr "<비어 있음>"
 
 #: plugins/dockers/layerdocker/LayerBox.cpp:161
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:254
@@ -55538,7 +55559,7 @@ msgstr "독립된 채널"
 #. i18n: ectx: property (text), widget (QLabel, labelMode)
 #: plugins/filters/halftone/KisHalftoneConfigWidget.ui:50
 #: plugins/python/highpass/highpass.py:67
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1991
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1950
 #, kde-format
 msgid "Mode:"
 msgstr "모드:"
@@ -57082,7 +57103,7 @@ msgstr "앤티에일리어싱 임곗값:"
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, labelReverse)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:139
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2092
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2051
 #, kde-format
 msgid "Reverse:"
 msgstr "반전:"
@@ -57091,7 +57112,7 @@ msgstr "반전:"
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
 #: plugins/tools/basictools/wdgmovetool.ui:149
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1015
 #, kde-format
 msgid "Position"
 msgstr "위치"
@@ -57341,7 +57362,7 @@ msgstr "기울이기:"
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: plugins/generators/pattern/wdgpatternoptions.ui:269
 #: plugins/paintops/libpaintop/KisStandardOptionData.h:60
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:750
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:699
 #, kde-format
 msgid "Rotation"
 msgstr "회전"
@@ -57799,8 +57820,8 @@ msgstr "증분"
 #. i18n: ectx: property (text), widget (QToolButton, liquifySizePressureBox)
 #: plugins/impex/brush/KisWdgOptionsBrush.h:46
 #: plugins/paintops/mypaint/MyPaintSensorPack.h:17
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2017
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2339
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1976
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2298
 #, kde-format
 msgid "Pressure"
 msgstr "압력"
@@ -57831,7 +57852,7 @@ msgstr "등위"
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:206
 #: plugins/paintops/libpaintop/forms/wdgtextbrush.ui:152
 #: plugins/paintops/roundmarker/kis_roundmarker_option.ui:36
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2367
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2326
 #, kde-format
 msgid "Spacing:"
 msgstr "간격:"
@@ -59122,7 +59143,7 @@ msgstr ""
 #. i18n: ectx: property (whatsThis), widget (QFrame, liquifyOptionsLayout)
 #. i18n: ectx: property (toolTip), widget (QTabWidget, advancedParameters)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:364
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1809
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1768
 #, kde-format
 msgid "<html><head/><body><p><br/></p></body></html>"
 msgstr "<html><head/><body><p><br/></p></body></html>"
@@ -62673,7 +62694,7 @@ msgstr "반시계 방향 소용돌이"
 #: plugins/paintops/deform/kis_deform_paintop_settings.cpp:143
 #: plugins/paintops/deform/wdgdeformoptions.ui:79
 #: plugins/tools/basictools/wdgmultihandtool.ui:173
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1839
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1798
 #, kde-format
 msgid "Move"
 msgstr "이동"
@@ -63617,7 +63638,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:62
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2328
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2287
 #, kde-format
 msgid "Wash"
 msgstr "워시"
@@ -67251,7 +67272,7 @@ msgstr "선택한 문서의 속성을 변경하는 플러그인입니다."
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRotate)
 #: plugins/python/documenttools/tools/rotatetool/rotatetool.py:15
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1864
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1823
 #, kde-format
 msgid "Rotate"
 msgstr "회전"
@@ -67267,8 +67288,8 @@ msgstr "각도:"
 #. i18n: ectx: property (title), widget (QGroupBox, scaleGroup)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyScale)
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:16
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:926
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1886
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:875
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1845
 #, kde-format
 msgid "Scale"
 msgstr "크기 조정"
@@ -69744,8 +69765,8 @@ msgstr "단위:"
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
 #: plugins/tools/basictools/wdgmovetool.ui:199
 #: plugins/tools/basictools/wdgmovetool.ui:221
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1041
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1063
 #, kde-format
 msgid "Horizontal Translation"
 msgstr "수평 변환"
@@ -69753,7 +69774,7 @@ msgstr "수평 변환"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
 #: plugins/tools/basictools/wdgmovetool.ui:205
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:732
 #, kde-format
 msgid "&x:"
 msgstr "x(&X):"
@@ -69762,8 +69783,8 @@ msgstr "x(&X):"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
 #: plugins/tools/basictools/wdgmovetool.ui:237
 #: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1079
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1092
 #, kde-format
 msgid "Vertical Translation"
 msgstr "수직 변환"
@@ -69771,7 +69792,7 @@ msgstr "수직 변환"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
 #: plugins/tools/basictools/wdgmovetool.ui:253
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:767
 #, kde-format
 msgid "&y:"
 msgstr "y(&Y):"
@@ -72999,26 +73020,26 @@ msgctxt "@info:tooltip"
 msgid "Keep simple stretch or squash while removing shear-like distortion"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:737
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:734
 #, kde-format
 msgid "Switch between editing and deforming cage"
 msgstr "케이지 편집과 왜곡을 전환"
 
 #. i18n: ectx: property (text), widget (QPushButton, lockUnlockPointsButton)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:801
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1629
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:798
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1588
 #, kde-format
 msgid "Lock Points"
 msgstr "점 잠금"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:803
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:800
 #, kde-format
 msgid "Unlock Points"
 msgstr "점 잠금 해제"
 
 #. i18n: ectx: property (text), widget (QLabel, cageTransformDirections)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:880
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1682
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:877
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1641
 #, kde-format
 msgid "Create 3 points on the canvas to begin"
 msgstr "시작할 캔버스에 점 3개 생성"
@@ -73155,235 +73176,243 @@ msgid "Mesh"
 msgstr "메시"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:370
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:345
 #, kde-format
 msgid "&Filter:"
 msgstr "필터(&F):"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, btnTransformAroundPivotPoint)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:389
-#, kde-format
-msgid "Transform around pivot point (Alt)"
-msgstr "변형 기준점 주변 변환(Alt)"
-
 #. i18n: ectx: property (text), widget (QRadioButton, freeMoveRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:642
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:601
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Position"
 msgstr "위치"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeRotationRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:655
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:611
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Rotate"
 msgstr "회전"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeScaleRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:665
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:618
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Scale"
 msgstr "크기 조정"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeShearRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:675
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:625
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Shear"
 msgstr "기울이기"
 
 #. i18n: ectx: property (text), widget (QLabel, tooBigLabelWidget)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:711
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:658
 #, kde-format
 msgid "off canvas"
 msgstr "캔버스 밖"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateX)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:777
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:793
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:726
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:742
 #, kde-format
 msgid "Rotate around X-Axis"
 msgstr "X축을 따라 회전"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateY)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aYBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:812
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:828
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:761
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:777
 #, kde-format
 msgid "Rotate around Y-Axis"
 msgstr "Y축을 따라 회전"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateZ)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aZBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:847
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:872
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:796
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:821
 #, kde-format
 msgid "Rotate around Z-Axis"
 msgstr "Z축을 따라 회전"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateZ)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:853
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:802
 #, kde-format
 msgid "&z:"
 msgstr "&z:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblCameraHeight)
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, cameraHeightBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:891
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:916
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:840
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:865
 #, kde-format
 msgid "Z-coordinate of the camera position over the scene"
 msgstr "장면을 촬영하는 카메라의 Z축 위치"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCameraHeight)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:897
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:846
 #, kde-format
 msgid "Camera height:"
 msgstr "카메라 높이:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_width)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, scaleXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:957
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:979
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:906
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:928
 #, kde-format
 msgid "Horizontal Scale"
 msgstr "수평 크기 조절"
 
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, scaleXBox)
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, scaleYBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:982
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:998
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:931
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:947
 #, no-c-format, kde-format
 msgid " %"
 msgstr " %"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, scaleYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_height)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:995
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1017
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:944
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:966
 #, kde-format
 msgid "Vertical Scale"
 msgstr "수직 크기 조절"
 
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkScaleAroundAnchor)
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1002
+#, kde-format
+msgid ""
+"Use pivot point when scaling using handles on the canvas as well. Press Alt "
+"key to override the current choice."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
+#, kde-format
+msgid "Mouse actions scale around the pivot point"
+msgstr ""
+
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1154
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
 #, kde-format
 msgid "Shear"
 msgstr "기울이기"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearX)
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1183
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1246
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1142
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1205
 #, kde-format
 msgid "Horizontal Shear"
 msgstr "수평 기울이기"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearY)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1205
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1224
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1164
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1183
 #, kde-format
 msgid "Vertical Shear"
 msgstr "수직 기울이기"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipXButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1279
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1238
 #, kde-format
 msgid "Flip selection horizontally"
 msgstr "선택 영역 수평으로 뒤집기"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipYButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1304
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1263
 #, kde-format
 msgid "Flip selection vertically"
 msgstr "선택 영역 수직으로 뒤집기"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1345
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1304
 #, kde-format
 msgid "Rotate selection counter-clockwise 90 degrees"
 msgstr "선택 영역을 반시계 방향으로 90도 회전"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1370
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1329
 #, kde-format
 msgid "Rotate the selection clockwise 90 degrees"
 msgstr "선택 영역을 시계 방향으로 90도 회전"
 
 #. i18n: ectx: property (text), widget (QLabel, flexibilityLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1449
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1408
 #, kde-format
 msgid "Fle&xibility:"
 msgstr "유동성(&X):"
 
 #. i18n: ectx: property (text), widget (QLabel, warpTypeLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1478
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1437
 #, kde-format
 msgid "Anc&hor Strength:"
 msgstr "고정 강도(&H):"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1496
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1455
 #, kde-format
 msgid "Anchor Points"
 msgstr "고정 점"
 
 #. i18n: ectx: property (text), widget (QRadioButton, defaultRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1531
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1490
 #, kde-format
 msgid "Subdi&vide"
 msgstr "세분화(&V)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1588
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1547
 #, kde-format
 msgid "Draw"
 msgstr "그리기"
 
 #. i18n: ectx: property (text), widget (QPushButton, resetPointsButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1622
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1581
 #, kde-format
 msgid "Clear Points"
 msgstr "점 지우기"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageAddEditRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1689
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1648
 #, kde-format
 msgid "Add/Ed&it Anchor Points"
 msgstr "고정 점 추가/편집(&I)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageDeformRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1705
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1664
 #, kde-format
 msgid "Defor&m Selection"
 msgstr "선택 변형(&M)"
 
 #. i18n: ectx: property (text), widget (QLabel, adjustGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1736
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1695
 #, kde-format
 msgid "Adjust Granularity :"
 msgstr "정밀도 조정:"
 
 #. i18n: ectx: property (text), widget (QLabel, previewGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1745
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1704
 #, kde-format
 msgctxt "The Granularity value for Cage Transformation Preview"
 msgid "Preview"
 msgstr "미리 보기"
 
 #. i18n: ectx: property (text), widget (QLabel, realGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1762
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1721
 #, kde-format
 msgctxt "The Granularity value for Cage Transformation Result"
 msgid "Real"
 msgstr "실수"
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShape)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1952
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1911
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Reorder shapes"
@@ -73393,9 +73422,9 @@ msgstr "모양 재정렬"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScaleOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchOriginal)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2117
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2182
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2247
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2076
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2141
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2206
 #, fuzzy, kde-format
 #| msgid "Original"
 msgid "To original"
@@ -73404,54 +73433,54 @@ msgstr "원본"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationPreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScalePreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchPreserve)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2136
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2201
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2266
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2095
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2160
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2225
 #, fuzzy, kde-format
 #| msgid "Pressure"
 msgid "Preserve"
 msgstr "압력"
 
 #. i18n: ectx: property (text), widget (QLabel, lblLiquifyShapeStretch)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2229
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2188
 #, fuzzy, kde-format
 #| msgid "Stretched"
 msgid "Stretch:"
 msgstr "늘임"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAmount)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2306
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2265
 #, kde-format
 msgctxt "Amount of transformation"
 msgid "Amount:"
 msgstr "양:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2323
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2282
 #, kde-format
 msgid "Build Up"
 msgstr "덧칠"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2395
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2354
 #, kde-format
 msgid "Mesh size"
 msgstr "메시 크기"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowControlPoints)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2424
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2383
 #, kde-format
 msgid "Show handles"
 msgstr "핸들 표시"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSymmetricalHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2431
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2390
 #, kde-format
 msgid "Lock handles symmetrically"
 msgstr "대칭적으로 핸들 잠그기"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2438
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2397
 #, kde-format
 msgid "Scale handles proportionally"
 msgstr "비율을 유지하며 핸들 크기 조정"
@@ -73810,6 +73839,9 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#~ msgid "Transform around pivot point (Alt)"
+#~ msgstr "변형 기준점 주변 변환(Alt)"
 
 #~ msgid "&Move current layer"
 #~ msgstr "현재 레이어 이동(&M)"

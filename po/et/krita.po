@@ -68,7 +68,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 01:03+0000\n"
+"POT-Creation-Date: 2026-12-03 00:59+0000\n"
 "PO-Revision-Date: 2020-06-05 21:40+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -17854,12 +17854,6 @@ msgstr "Tee uuesti"
 msgid "Redo %1"
 msgstr "Tee uuesti: %1"
 
-#: libs/command/kundo2model.cpp:54
-#: plugins/dockers/historydocker/KisUndoModel.cpp:57
-#, kde-format
-msgid "<empty>"
-msgstr "<tühi>"
-
 #: libs/command/kundo2stack.cpp:1397 libs/ui/input/KisTouchGestureAction.cpp:22
 #: libs/widgetutils/xmlgui/kundoactions.cpp:31
 #, kde-format
@@ -17869,7 +17863,7 @@ msgstr "Tee uuesti"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyUndo)
 #: libs/command/kundo2stack.cpp:1416 libs/ui/input/KisTouchGestureAction.cpp:21
 #: libs/widgetutils/xmlgui/kundoactions.cpp:50
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1930
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1889
 #, kde-format
 msgid "Undo"
 msgstr "Võta tagasi"
@@ -22607,7 +22601,7 @@ msgstr "Suurus"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1417
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1420
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1483
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2045
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2076
 #: libs/ui/forms/wdgdisplaysettings.ui:379
 #: libs/ui/forms/wdggeneralsettings.ui:361
 #: libs/ui/forms/wdgrectangleconstraints.ui:59
@@ -22957,8 +22951,8 @@ msgid "<%1> (embedded)"
 msgstr "<%1> (põimitud)"
 
 #: libs/image/kis_base_mask_generator.h:22
-#: libs/ui/dialogs/kis_dlg_preferences.cc:581
-#: libs/ui/dialogs/kis_dlg_preferences.cc:640
+#: libs/ui/dialogs/kis_dlg_preferences.cc:587
+#: libs/ui/dialogs/kis_dlg_preferences.cc:646
 #: libs/ui/kis_bookmarked_configurations_model.cc:54
 #, kde-format
 msgid "Default"
@@ -25930,7 +25924,7 @@ msgstr "Kohalikud ressurssid"
 #: libs/ui/animation/KisDlgImportVideoAnimation.cpp:703
 #: libs/ui/animation/KisDlgImportVideoAnimation.cpp:773
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:401
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1234
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1240
 #: libs/ui/input/kis_tablet_debugger.cpp:121 libs/ui/kis_clipboard.cc:506
 #: libs/ui/kis_custom_pattern.cc:126 libs/ui/kis_filter_manager.cc:234
 #: libs/ui/kis_filter_manager.cc:243 libs/ui/kis_layer_manager.cc:327
@@ -26225,8 +26219,8 @@ msgstr ""
 #. i18n: ectx: attribute (title), widget (QWidget, tab_hsx)
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentRenderer)
 #: libs/resources/KisResourceStorage.h:117
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2432
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2436
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2463
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2467
 #: libs/ui/forms/wdgdisplaysettings.ui:77 libs/ui/KoDocumentInfo.cpp:37
 #: libs/widgets/KisDlgInternalColorSelector.cpp:336
 #: libs/widgets/WdgDlgInternalColorSelector.ui:89
@@ -27149,7 +27143,7 @@ msgid "Dimensions larger than 1920 pixels are not widely supported."
 msgstr ""
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:721
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2469
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2500
 #, fuzzy, kde-format
 #| msgid "Warning"
 msgid "Warning:"
@@ -28217,8 +28211,8 @@ msgstr "Viimase kihi eemaldamine"
 #. i18n: ectx: attribute (title), widget (QWidget, general)
 #: libs/ui/animation/VideoImportDialog.ui:34
 #: libs/ui/animation/wdg_animationrenderer.ui:24
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2737
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2739
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2768
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2770
 #: libs/ui/forms/wdgcolorsettings.ui:40 libs/ui/forms/wdggeneralsettings.ui:311
 #: libs/ui/forms/wdgperformancesettings.ui:49 libs/ui/KoDocumentInfoDlg.cpp:91
 #: libs/ui/KoDocumentInfoDlg.cpp:92
@@ -28405,7 +28399,7 @@ msgstr "Dokument"
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:44
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:80
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:329
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:960
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:909
 #, kde-format
 msgid "Width:"
 msgstr "Laius:"
@@ -28443,7 +28437,7 @@ msgstr "Laius:"
 #: plugins/python/documenttools/tools/canvassizetool/canvassizetool.py:39
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:45
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:231
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1020
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:969
 #, kde-format
 msgid "Height:"
 msgstr "Kõrgus:"
@@ -29148,13 +29142,13 @@ msgstr "Kihi omadused"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1487
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1490
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1493
-#: libs/ui/dialogs/kis_dlg_preferences.cc:349
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1958
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1962
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1966
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2051
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2520
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2578 libs/ui/kis_paintop_box.cc:280
+#: libs/ui/dialogs/kis_dlg_preferences.cc:355
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1989
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1993
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1997
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2082
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2551
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2609 libs/ui/kis_paintop_box.cc:280
 #: libs/ui/kis_paintop_box.cc:281
 #: libs/ui/widgets/kis_custom_image_widget.cc:105
 #: libs/ui/widgets/KisAutoLevelsWidget.cpp:19
@@ -29315,78 +29309,78 @@ msgctxt "@title:window"
 msgid "Multiple Paste Sources Detected"
 msgstr "Valitud maski kloonimine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:257
+#: libs/ui/dialogs/kis_dlg_preferences.cc:263
 #, kde-format
 msgid "No Cursor"
 msgstr "Kursor puudub"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:258
+#: libs/ui/dialogs/kis_dlg_preferences.cc:264
 #, kde-format
 msgid "Tool Icon"
 msgstr "Tööriista ikoon"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:259
+#: libs/ui/dialogs/kis_dlg_preferences.cc:265
 #, kde-format
 msgid "Arrow"
 msgstr "Nool"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:260
+#: libs/ui/dialogs/kis_dlg_preferences.cc:266
 #, kde-format
 msgid "Small Circle"
 msgstr "Väike ring"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbDecor)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:261
+#: libs/ui/dialogs/kis_dlg_preferences.cc:267
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:467
 #, kde-format
 msgid "Crosshair"
 msgstr "Rist"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:262
+#: libs/ui/dialogs/kis_dlg_preferences.cc:268
 #, kde-format
 msgid "Triangle Righthanded"
 msgstr "Parempoolne kolmnurk"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:263
+#: libs/ui/dialogs/kis_dlg_preferences.cc:269
 #, kde-format
 msgid "Triangle Lefthanded"
 msgstr "Vasakpoolne kolmnurk"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:264
+#: libs/ui/dialogs/kis_dlg_preferences.cc:270
 #, kde-format
 msgid "Black Pixel"
 msgstr "Must piksel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:265
+#: libs/ui/dialogs/kis_dlg_preferences.cc:271
 #, kde-format
 msgid "White Pixel"
 msgstr "Valge piksel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:268
+#: libs/ui/dialogs/kis_dlg_preferences.cc:274
 #, fuzzy, kde-format
 #| msgid "No Outline"
 msgctxt "Display options label to not DISPLAY brush outline"
 msgid "No Outline"
 msgstr "Kontuur puudub"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:269
+#: libs/ui/dialogs/kis_dlg_preferences.cc:275
 #, kde-format
 msgid "Circle Outline"
 msgstr "Ringjas kontuur"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:270
+#: libs/ui/dialogs/kis_dlg_preferences.cc:276
 #, kde-format
 msgid "Preview Outline"
 msgstr "Eelvaatluse kontuur"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:271
+#: libs/ui/dialogs/kis_dlg_preferences.cc:277
 #, kde-format
 msgid "Tilt Outline"
 msgstr "Kalde kontuur"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnEraser)
 #. i18n: ectx: property (text), widget (QCheckBox, eraserBox)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:295
+#: libs/ui/dialogs/kis_dlg_preferences.cc:301
 #: plugins/paintops/libpaintop/forms/wdgCompositeOpOption.ui:88
 #: plugins/paintops/mypaint/wdgmypaintoptions.ui:41
 #, kde-format
@@ -29394,138 +29388,138 @@ msgid "Eraser"
 msgstr "Kustutaja"
 
 #. i18n: ectx: property (text), widget (QCheckBox, boolCenter)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:342
+#: libs/ui/dialogs/kis_dlg_preferences.cc:348
 #: plugins/tools/tool_crop/kis_tool_crop.cc:114
 #: plugins/tools/tool_crop/wdg_tool_crop.ui:69
 #, kde-format
 msgid "Center"
 msgstr "Tsenter"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:343
+#: libs/ui/dialogs/kis_dlg_preferences.cc:349
 #, fuzzy, kde-format
 #| msgctxt "toolbar position string"
 #| msgid "Top"
 msgid "Top"
 msgstr "Ülal"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:344
+#: libs/ui/dialogs/kis_dlg_preferences.cc:350
 #, fuzzy, kde-format
 #| msgid "Top Left"
 msgid "Top Left"
 msgstr "Ülal vasakul"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:345
+#: libs/ui/dialogs/kis_dlg_preferences.cc:351
 #, fuzzy, kde-format
 #| msgid "Top Right"
 msgid "Top Right"
 msgstr "Ülal paremal"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:416
+#: libs/ui/dialogs/kis_dlg_preferences.cc:422
 #, fuzzy, kde-format
 #| msgid "Cut Off Disabled"
 msgctxt "touch painting"
 msgid "Auto (Disabled)"
 msgstr "Lõige keelatud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:423
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "touch painting"
 msgid "Auto (Enabled)"
 msgstr "Lubatud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:418
+#: libs/ui/dialogs/kis_dlg_preferences.cc:424
 #, fuzzy, kde-format
 #| msgid "Enabled"
 msgctxt "touch painting"
 msgid "Enabled"
 msgstr "Lubatud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:419
+#: libs/ui/dialogs/kis_dlg_preferences.cc:425
 #, fuzzy, kde-format
 #| msgid "Disabled"
 msgctxt "touch painting"
 msgid "Disabled"
 msgstr "Keelatud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:433
+#: libs/ui/dialogs/kis_dlg_preferences.cc:439
 #, kde-format
 msgid "On Touch Drag"
 msgstr "Puutega lohistamisel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:434
+#: libs/ui/dialogs/kis_dlg_preferences.cc:440
 #, kde-format
 msgid "On Click Drag"
 msgstr "Klõpsuga lohistamisel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:435
+#: libs/ui/dialogs/kis_dlg_preferences.cc:441
 #, kde-format
 msgid "On Middle-Click Drag"
 msgstr "Keskklõpsuga lohistamisel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:487
+#: libs/ui/dialogs/kis_dlg_preferences.cc:493
 #, fuzzy, kde-format
 #| msgid "All supported formats"
 msgid "All Supported Files"
 msgstr "Kõik toetatud vormingud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:522
+#: libs/ui/dialogs/kis_dlg_preferences.cc:528
 #, kde-format
 msgid "Open default window"
 msgstr "Vaikimisi akna avamine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:523
+#: libs/ui/dialogs/kis_dlg_preferences.cc:529
 #, kde-format
 msgid "Load previous session"
 msgstr "Eelmise seansi laadimine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:524
+#: libs/ui/dialogs/kis_dlg_preferences.cc:530
 #, kde-format
 msgid "Show session manager"
 msgstr "Seansihalduri näitamine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:582
+#: libs/ui/dialogs/kis_dlg_preferences.cc:588
 #: plugins/dockers/layerdocker/NodeToolTip.cpp:48
 #, kde-format
 msgid "Yes"
 msgstr "Jah"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:583
+#: libs/ui/dialogs/kis_dlg_preferences.cc:589
 #: plugins/dockers/layerdocker/NodeToolTip.cpp:48
 #, kde-format
 msgid "No"
 msgstr "Ei"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:605
+#: libs/ui/dialogs/kis_dlg_preferences.cc:611
 #, fuzzy, kde-format
 #| msgid "Note: Krita will need to be restarted for changes to take effect"
 msgid "You will need to Restart Krita for the changes to take an effect."
 msgstr "Märkus: muudatuste jõustamiseks tuleb Krita taaskäivitada."
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:611
+#: libs/ui/dialogs/kis_dlg_preferences.cc:617
 #, kde-format
 msgid ""
 "Saving at a Location picked from the File Picker may slow down the startup!"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:643
+#: libs/ui/dialogs/kis_dlg_preferences.cc:649
 #, fuzzy, kde-format
 #| msgid "Internal error"
 msgid "Internal Storage"
 msgstr "Sisemine viga"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:645
+#: libs/ui/dialogs/kis_dlg_preferences.cc:651
 #, kde-format
 msgid "SD-Card"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:683
+#: libs/ui/dialogs/kis_dlg_preferences.cc:689
 #, fuzzy, kde-format
 #| msgid "User Manual"
 msgid "Choose Manually"
 msgstr "Kasutaja käsiraamat "
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:748
+#: libs/ui/dialogs/kis_dlg_preferences.cc:754
 #, kde-format
 msgctxt "@info resource folder"
 msgid ""
@@ -29540,61 +29534,61 @@ msgid ""
 "%2</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1186
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1192
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "Preview option for no color sampler"
 msgid "None"
 msgstr "Puudub"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1187
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1193
 #, fuzzy, kde-format
 #| msgid "Circle"
 msgctxt "Preview option for a circular/ring-shaped color sampler"
 msgid "Circle"
 msgstr "Ring"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1188
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1194
 #, fuzzy, kde-format
 #| msgid "Rectangle"
 msgctxt "Preview option for a rectangular color sampler left of the cursor"
 msgid "Rectangle Left"
 msgstr "Ristkülik"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1189
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1195
 #, fuzzy, kde-format
 #| msgid "Rectangle"
 msgctxt "Preview option for a rectangular color sampler right of the cursor"
 msgid "Rectangle Right"
 msgstr "Ristkülik"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1190
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1196
 #, fuzzy, kde-format
 #| msgid "Rectangle Tool"
 msgctxt "Preview option for a rectangular color sampler above the cursor"
 msgid "Rectangle Above"
 msgstr "Ristkülikutööriist"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1222
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1228
 #, kde-format
 msgid "Select a Background Image"
 msgstr "Taustapildi valimine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1234
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1240
 #: libs/ui/KisTemplateCreateDia.cpp:390
 #, kde-format
 msgid "%1 is not a valid image file!"
 msgstr "%1 ei ole korrektne pildifail!"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1254
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1260
 #, fuzzy, kde-format
 #| msgid "2. The resource location at %1 is not writable."
 msgctxt "@info resource folder"
 msgid "<b>Warning:</b> this location is not writable."
 msgstr "2. Ressursi asukohta %1 ei ole lubatud kirjutada."
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1386
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1696
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1727
 #, fuzzy, kde-format
 #| msgctxt "The number of the screen"
 #| msgid "Screen %1:"
@@ -29604,18 +29598,18 @@ msgctxt ""
 msgid "Screen %1 (%2):"
 msgstr "Ekraan %1:"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1407
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1438
 #, kde-format
 msgid "Display's color space is managed by the operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1414
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1445
 #, fuzzy, kde-format
 #| msgid "Color Management"
 msgid "Enable canvas color management"
 msgstr "Värvihaldus"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1417
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1448
 #, kde-format
 msgid ""
 "<p>Enabling canvas color management automatically creates a separate native "
@@ -29627,46 +29621,46 @@ msgid ""
 "\",         i.e. paper white proofing will become impossible</li></ol></p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1437
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1468
 #, fuzzy, kde-format
 #| msgid "Change colorspace"
 msgid "Canvas surface color space:"
 msgstr "Värviruumi muutmine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1440
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1471
 #, kde-format
 msgid "Preferred by operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1441
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1472
 #, kde-format
 msgid "Rec 709 Gamma 2.2"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1442
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1473
 #, kde-format
 msgid "Rec 709 Linear"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1443
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1474
 #, fuzzy, kde-format
 #| msgid "Rec. 2100 PQ"
 msgid "Rec 2020 PQ"
 msgstr "Rec. 2100 PQ"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1444
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1475
 #, kde-format
 msgid "Unmanaged (testing only)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1447
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1478
 #, kde-format
 msgid ""
 "<p>Color space of the pixels that are transferred to the window compositor. "
 "Use \"preferred\" space unless you know what you are doing</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1454
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1485
 #, fuzzy, kde-format
 #| msgid "Kinetic Scrolling (needs restart)"
 msgid "Canvas surface bit depth (needs restart):"
@@ -29675,7 +29669,7 @@ msgstr "Kineetiline kerimine (vajab taaskäivitust)"
 #. i18n: ectx: property (text), item, widget (QComboBox, patternValueModeComboBox)
 #. i18n: ectx: property (text), widget (QCheckBox, autoPrecisionCheckBox)
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoMidPoint)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1457
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1488
 #: libs/ui/widgets/KisDitherWidget.ui:119
 #: plugins/paintops/libpaintop/forms/wdgbrushchooser.ui:72
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:244
@@ -29683,19 +29677,19 @@ msgstr "Kineetiline kerimine (vajab taaskäivitust)"
 msgid "Auto"
 msgstr "Automaatne"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1458
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1466
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
 #, kde-format
 msgid "8-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1459
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1466
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1490
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
 #, kde-format
 msgid "10-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1462
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1493
 #, kde-format
 msgid ""
 "<p>The bit depth of the color that is passed to the window compositor. You "
@@ -29703,71 +29697,71 @@ msgid ""
 "display</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1467
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1498
 #, fuzzy, kde-format
 #| msgid "Change colorspace"
 msgid "Current canvas surface bit depth:"
 msgstr "Värviruumi muutmine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1475
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1506
 #, kde-format
 msgid ""
 "Color space preferred by the operating system:\n"
 "%1"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1481
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1512
 #, fuzzy, kde-format
 #| msgid "Emboss Diagonal"
 msgid "Diagram:"
 msgstr "Diagonaalkohrutus"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1484
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1515
 #, fuzzy, kde-format
 #| msgid "Preferences"
 msgctxt "@info:radiobutton"
 msgid "Preferred Space"
 msgstr "Seadistused"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1486
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1517
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space preferred by the operating system."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1520
 #, fuzzy, kde-format
 #| msgid "Current Output Format:"
 msgctxt "@info:radiobutton"
 msgid "Current Display"
 msgstr "Praegune väljundvorming:"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1492
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space representing the currently active display."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1589
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1620
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:799
 #: libs/ui/widgets/kis_color_space_selector.cc:197
 #, kde-format
 msgid "Install Color Profiles"
 msgstr "Värviprofiilide paigaldamine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1842
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1873
 #, kde-format
 msgid "Tablet Input API (currently active API: \"%1\")"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1856
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1887
 #, kde-format
 msgid ""
 "Use tablet driver timestamps for brush speed (may cause severe artifacts "
 "when using WinTab tablet API)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1858
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1889
 #, kde-format
 msgid "Use tablet driver timestamps for brush speed"
 msgstr ""
@@ -29775,7 +29769,7 @@ msgstr ""
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1898
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1929
 #, fuzzy, kde-format
 #| msgid "Maximum brush size:"
 msgid "Maximum brush speed: {n} px/ms"
@@ -29786,7 +29780,7 @@ msgstr[1] "Maks. pintsli suurus:"
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1907
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1938
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Brush Smoothing: Disabled"
@@ -29795,7 +29789,7 @@ msgid_plural "Brush speed smoothing: {n} samples"
 msgstr[0] "Pintsli pehmendamine: keelatud"
 msgstr[1] "Pintsli pehmendamine: keelatud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1914
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1945
 #, fuzzy, kde-format
 #| msgctxt "Context: dynamic sensors"
 #| msgid "Tilt direction"
@@ -29803,13 +29797,13 @@ msgid "Pen tilt direction offset: "
 msgstr "Kalde suund"
 
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, intSwapSize)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2012
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2043
 #: libs/ui/forms/wdgperformancesettings.ui:214
 #, kde-format
 msgid " GiB"
 msgstr " GiB"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2033
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2064
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:59
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:81
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:93
@@ -29820,30 +29814,30 @@ msgctxt "suffix for \"seconds\""
 msgid " sec"
 msgstr "%1 sekund"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2036
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2067
 #, kde-format
 msgid " fps"
 msgstr " fps"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2275
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2306
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL"
 msgstr "OpenGL"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2276
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2307
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Software Renderer (very slow)"
 msgstr "Tarkvaraline renderdaja (väga aeglane)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2280
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2311
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Direct3D 11 via ANGLE"
 msgstr "Direct3D 11 ANGLE vahendusel"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2281
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2312
 #, fuzzy, kde-format
 #| msgctxt "canvas renderer"
 #| msgid "OpenGL ES"
@@ -29851,52 +29845,52 @@ msgctxt "canvas renderer"
 msgid "OpenGL via ANGLE"
 msgstr "OpenGL ES"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2283
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2314
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL ES"
 msgstr "OpenGL ES"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2290
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2321
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Unknown"
 msgstr "Tundmatu"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2310
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2341
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Auto (%1)"
 msgstr "Automaatne (%1)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2369
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2400
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "GLX (current)"
 msgstr "Aktiivne"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2370
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2401
 #, fuzzy, kde-format
 #| msgid "GNX"
 msgctxt "@item:inlistbox"
 msgid "GLX"
 msgstr "GNX"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2371
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2402
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "EGL (current)"
 msgstr "Aktiivne"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2372
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2403
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EGL"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2378
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2409
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -29904,79 +29898,79 @@ msgid ""
 "switching between EGL and GLX</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2418
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2449
 #, kde-format
 msgid "Display Id: %1"
 msgstr "Ekraani ID: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2419
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2450
 #, kde-format
 msgid "Display Name: %1 %2"
 msgstr "Ekraani nimi: %1 %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2420
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2451
 #, kde-format
 msgid "Min Luminance: %1"
 msgstr "Min heledus: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2421
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2452
 #, kde-format
 msgid "Max Luminance: %1"
 msgstr "Maks. heledus: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2422
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2453
 #, kde-format
 msgid "Max Full Frame Luminance: %1"
 msgstr "Maks. täiskaadri heledus: %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2423
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2454
 #, kde-format
 msgid "Red Primary: %1, %2"
 msgstr "Primaarpunane: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2424
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2455
 #, kde-format
 msgid "Green Primary: %1, %2"
 msgstr "Primaarroheline: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2425
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2456
 #, kde-format
 msgid "Blue Primary: %1, %2"
 msgstr "Primaarsinine: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2426
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2457
 #, kde-format
 msgid "White Point: %1, %2"
 msgstr "Valgepunkt: %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2607
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2638
 #, fuzzy, kde-format
 #| msgid "WARNING: current display doesn't support HDR rendering"
 msgid "<b>Warning:</b> current display doesn't support HDR rendering"
 msgstr "HOIATUS: praegune ekraan ei toeta HDR renderdamist"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2730
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2761
 #, kde-format
 msgid "Configure Krita"
 msgstr "Krita seadistamine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2747
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2778
 #, kde-format
 msgid "Keyboard Shortcuts"
 msgstr "Kiirklahvid"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2749
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2780
 #: libs/widgetutils/xmlgui/KisShortcutsEditor_p.cpp:282
 #, kde-format
 msgid "Shortcuts"
 msgstr "Kiirklahvid"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2759
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2790
 #, kde-format
 msgid "Canvas Input Settings"
 msgstr "Lõuendi sisestusseadistused"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2760
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2791
 #, kde-format
 msgid "Canvas Input"
 msgstr "Lõuendi sisestus"
@@ -29984,8 +29978,8 @@ msgstr "Lõuendi sisestus"
 #. i18n: ectx: attribute (title), widget (QWidget, Display)
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgDisplaySettings)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2767
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2769
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2798
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2800
 #: libs/ui/forms/wdgcolorsettings.ui:172 libs/ui/forms/wdgdisplaysettings.ui:24
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:444
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:234
@@ -29993,67 +29987,67 @@ msgstr "Lõuendi sisestus"
 msgid "Display"
 msgstr "Kuva"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2777
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2808
 #: plugins/dockers/logdocker/LogDockerDock.cpp:324
 #, kde-format
 msgid "Color Management"
 msgstr "Värvihaldus"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2779
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2810
 #, fuzzy, kde-format
 #| msgid "Color"
 msgctxt "Label of color as in Color Management"
 msgid "Color"
 msgstr "Värv"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2787
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2789
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2818
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2820
 #: plugins/dockers/logdocker/LogDockerDock.cpp:320
 #, kde-format
 msgid "Performance"
 msgstr "Jõudlus"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2797
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2828
 #, kde-format
 msgid "Tablet settings"
 msgstr "Graafikalaua seadistused"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2799
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2830
 #, kde-format
 msgid "Tablet"
 msgstr "Graafikalaud"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2807
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2838
 #, kde-format
 msgid "Canvas-only settings"
 msgstr "Lõuendirežiimi seadistused"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2809
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2840
 #, kde-format
 msgid "Canvas-only"
 msgstr "Lõuendirežiim"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2817
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2819
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2848
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2850
 #, fuzzy, kde-format
 #| msgid "Show Popup Palette"
 msgid "Pop-up Palette"
 msgstr "Hüpikpaleti näitamine"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2827
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2858
 #, kde-format
 msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "Autor"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2829
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2860
 #: libs/ui/KoDocumentInfoDlg.cpp:114
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 #, kde-format
 msgid "Author"
 msgstr "Autor"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2836
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2867
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Defaults"
@@ -31980,7 +31974,7 @@ msgstr "Värv:"
 #: plugins/generators/pattern/wdgpatternoptions.ui:248
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:414
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:172
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2010
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1969
 #, kde-format
 msgid "Size:"
 msgstr "Suurus:"
@@ -33411,7 +33405,7 @@ msgstr "Pööramine"
 #: plugins/paintops/gridbrush/wdggridoptions.ui:75
 #: plugins/paintops/hairy/wdgbristleoptions.ui:134
 #: plugins/paintops/libpaintop/forms/wdgBrushSizeOptions.ui:121
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2164
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2123
 #, kde-format
 msgid "Scale:"
 msgstr "Skaleerimine:"
@@ -33568,8 +33562,8 @@ msgstr "Sinine:"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_shearX)
 #: libs/ui/forms/wdgimageproperties.ui:510
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1088
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1186
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1047
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1145
 #, kde-format
 msgid "x:"
 msgstr "x:"
@@ -33587,8 +33581,8 @@ msgstr "Punane:"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_shearY)
 #: libs/ui/forms/wdgimageproperties.ui:524
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1136
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1227
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1095
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1186
 #, kde-format
 msgid "y:"
 msgstr "y:"
@@ -35595,7 +35589,7 @@ msgstr "Proportsioonid säilitatakse"
 #. i18n: ectx: property (title), widget (QGroupBox, grpAngle)
 #: libs/ui/imagesize/wdg_canvassize.ui:148
 #: plugins/extensions/offsetimage/wdg_offsetimage.ui:24
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1908
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1867
 #, kde-format
 msgid "Offset"
 msgstr "Nihe"
@@ -37551,7 +37545,7 @@ msgstr "Tihedus:"
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:529
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:165
 #: plugins/tools/basictools/wdgmultihandtool.ui:129
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2099
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2058
 #, kde-format
 msgid "Rotation:"
 msgstr "Pööramine:"
@@ -37578,7 +37572,7 @@ msgstr "Läbipaistmatus:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFlow)
 #: libs/ui/kis_paintop_box.cc:275
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2057
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2016
 #, kde-format
 msgid "Flow:"
 msgstr "Tihedus:"
@@ -43178,7 +43172,7 @@ msgstr "Nupp"
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:646
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:824
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:219
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2411
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2370
 #, kde-format
 msgid "Rows:"
 msgstr "Read:"
@@ -43193,7 +43187,7 @@ msgstr "Read:"
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:986
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:296
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:122
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2401
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2360
 #, kde-format
 msgid "Columns:"
 msgstr "Veerud:"
@@ -46019,7 +46013,6 @@ msgid "Zoom vertically"
 msgstr "Sobel püstiselt"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
 #, fuzzy, kde-format
 #| msgid "Onion Skins"
 msgid "Onion skins menu"
@@ -46032,28 +46025,27 @@ msgid "Audio menu"
 msgstr "Studio Regen"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:201
 #, fuzzy, kde-format
 #| msgid "Animated"
 msgid "Animation settings menu"
 msgstr "Animeeritud"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:213
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
 #, fuzzy, kde-format
 #| msgid "Start:"
 msgid "Clip Start: "
 msgstr "Algus:"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:203
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:217
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:263
 #, fuzzy, kde-format
 #| msgid "Start:"
 msgid "Clip End: "
 msgstr "Algus:"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:208
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:222
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:268
 #, fuzzy, kde-format
 #| msgid "Frame Rate:"
 msgid "Frame Rate: "
@@ -46126,26 +46118,56 @@ msgstr[0] "Kohanda võtmekaadrit"
 msgstr[1] "Kohanda %1 võtmekaadrit"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:62
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:315
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:326
 #, fuzzy, kde-format
 #| msgid "Animated"
 msgid "Animation Timeline"
 msgstr "Animeeritud"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:156
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
+#, fuzzy, kde-format
+#| msgid "Onion Skins"
+msgid "Show Onion skins docker"
+msgstr "Sibulakoor"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
+#, fuzzy, kde-format
+#| msgid "Auto"
+msgid "AutoKey"
+msgstr "Automaatne"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
+#, fuzzy, kde-format
+#| msgid "Duplicate"
+msgid "AutoKey Blank"
+msgstr "Klooni"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:159
+#, fuzzy, kde-format
+#| msgid "Duplicate"
+msgid "AutoKey Duplicate"
+msgstr "Klooni"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
+#, fuzzy, kde-format
+#| msgid "Studio Regen"
+msgid "auto key menu"
+msgstr "Studio Regen"
+
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, fuzzy, kde-format
 #| msgid "Import Bundles..."
 msgctxt "@item:inmenu Load audio file into Krita from disk."
 msgid "Import Audio..."
 msgstr "Impordi kimpe..."
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:158
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:204
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Remove audio"
 msgstr "Eemalda heli"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:160
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:206
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu"
 #| msgid "Mute"
@@ -46153,7 +46175,7 @@ msgctxt "@item:inmenu Mute audio playback."
 msgid "Mute"
 msgstr "Heli maha"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:167
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:213
 #, fuzzy, kde-format
 #| msgid "Volume:"
 msgctxt ""
@@ -46161,40 +46183,34 @@ msgctxt ""
 msgid "Volume: {n}%"
 msgstr "Köide:"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:187
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:233
 #, fuzzy, kde-format
 #| msgid "Animated"
 msgid "Animation audio menu"
 msgstr "Animeeritud"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:230
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
 #, fuzzy, kde-format
-#| msgid "Duplicate"
-msgid "AutoKey Blank"
-msgstr "Klooni"
+#| msgid "Animated"
+msgid "duration and timing menu"
+msgstr "Animeeritud"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:232
-#, fuzzy, kde-format
-#| msgid "Duplicate"
-msgid "AutoKey Duplicate"
-msgstr "Klooni"
-
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:641
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
 msgid "Enable to preserve playback timing."
 msgstr ""
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:651
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:662
 #, kde-format
 msgid "Effective FPS:\t%1"
 msgstr "Ametlik FPS:\t%1"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:663
 #, kde-format
 msgid "Real FPS:\t%1"
 msgstr "Tegelik FPS:\t%1"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:653
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:664
 #, kde-format
 msgid "Frames dropped:\t%1%"
 msgstr "Hüljatud kaadreid:\t%1%"
@@ -47074,6 +47090,11 @@ msgstr "Näita värviajalugu"
 #, kde-format
 msgid "Undo History"
 msgstr "Tagasivõtmise ajalugu"
+
+#: plugins/dockers/historydocker/KisUndoModel.cpp:57
+#, kde-format
+msgid "<empty>"
+msgstr "<tühi>"
 
 #: plugins/dockers/layerdocker/LayerBox.cpp:161
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:254
@@ -56402,7 +56423,7 @@ msgstr "Sõltumatus"
 #. i18n: ectx: property (text), widget (QLabel, labelMode)
 #: plugins/filters/halftone/KisHalftoneConfigWidget.ui:50
 #: plugins/python/highpass/highpass.py:67
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1991
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1950
 #, kde-format
 msgid "Mode:"
 msgstr "Režiim:"
@@ -57953,7 +57974,7 @@ msgstr "Antialiase lävi: "
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, labelReverse)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:139
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2092
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2051
 #, kde-format
 msgid "Reverse:"
 msgstr "Teistpidi:"
@@ -57962,7 +57983,7 @@ msgstr "Teistpidi:"
 #. i18n: ectx: attribute (title), widget (QWidget, tabPosition)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:169
 #: plugins/tools/basictools/wdgmovetool.ui:149
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1056
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1015
 #, kde-format
 msgid "Position"
 msgstr "Asukoht"
@@ -58240,7 +58261,7 @@ msgstr "Kalle:"
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: plugins/generators/pattern/wdgpatternoptions.ui:269
 #: plugins/paintops/libpaintop/KisStandardOptionData.h:60
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:750
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:699
 #, kde-format
 msgid "Rotation"
 msgstr "Pööramine"
@@ -58726,8 +58747,8 @@ msgstr "Kasvav"
 #. i18n: ectx: property (text), widget (QToolButton, liquifySizePressureBox)
 #: plugins/impex/brush/KisWdgOptionsBrush.h:46
 #: plugins/paintops/mypaint/MyPaintSensorPack.h:17
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2017
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2339
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1976
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2298
 #, kde-format
 msgid "Pressure"
 msgstr "Surve"
@@ -58758,7 +58779,7 @@ msgstr ""
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:206
 #: plugins/paintops/libpaintop/forms/wdgtextbrush.ui:152
 #: plugins/paintops/roundmarker/kis_roundmarker_option.ui:36
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2367
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2326
 #, kde-format
 msgid "Spacing:"
 msgstr "Vahe:"
@@ -60032,7 +60053,7 @@ msgstr ""
 #. i18n: ectx: property (whatsThis), widget (QFrame, liquifyOptionsLayout)
 #. i18n: ectx: property (toolTip), widget (QTabWidget, advancedParameters)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:364
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1809
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1768
 #, kde-format
 msgid "<html><head/><body><p><br/></p></body></html>"
 msgstr "<html><head/><body><p><br/></p></body></html>"
@@ -63633,7 +63654,7 @@ msgstr "Keeris vastupäeva"
 #: plugins/paintops/deform/kis_deform_paintop_settings.cpp:143
 #: plugins/paintops/deform/wdgdeformoptions.ui:79
 #: plugins/tools/basictools/wdgmultihandtool.ui:173
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1839
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1798
 #, kde-format
 msgid "Move"
 msgstr "Liigutamine"
@@ -64587,7 +64608,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:62
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2328
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2287
 #, kde-format
 msgid "Wash"
 msgstr "Uhtmine"
@@ -68290,7 +68311,7 @@ msgstr "Plugin valitud dokumentide omaduste käitlemiseks."
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRotate)
 #: plugins/python/documenttools/tools/rotatetool/rotatetool.py:15
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1864
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1823
 #, kde-format
 msgid "Rotate"
 msgstr "Pööramine"
@@ -68306,8 +68327,8 @@ msgstr "Kraadid:"
 #. i18n: ectx: property (title), widget (QGroupBox, scaleGroup)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyScale)
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:16
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:926
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1886
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:875
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1845
 #, kde-format
 msgid "Scale"
 msgstr "Skaleerimine"
@@ -70788,8 +70809,8 @@ msgstr "Ühik:"
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, translateXBox)
 #: plugins/tools/basictools/wdgmovetool.ui:199
 #: plugins/tools/basictools/wdgmovetool.ui:221
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1082
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1104
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1041
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1063
 #, kde-format
 msgid "Horizontal Translation"
 msgstr "Rõhtne lüke"
@@ -70797,7 +70818,7 @@ msgstr "Rõhtne lüke"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetX)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateX)
 #: plugins/tools/basictools/wdgmovetool.ui:205
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:783
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:732
 #, kde-format
 msgid "&x:"
 msgstr "&x:"
@@ -70806,8 +70827,8 @@ msgstr "&x:"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_offsetY)
 #: plugins/tools/basictools/wdgmovetool.ui:237
 #: plugins/tools/basictools/wdgmovetool.ui:250
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1120
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1133
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1079
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1092
 #, kde-format
 msgid "Vertical Translation"
 msgstr "Püstine lüke"
@@ -70815,7 +70836,7 @@ msgstr "Püstine lüke"
 #. i18n: ectx: property (text), widget (QLabel, label_offsetY)
 #. i18n: ectx: property (text), widget (QLabel, label_rotateY)
 #: plugins/tools/basictools/wdgmovetool.ui:253
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:818
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:767
 #, kde-format
 msgid "&y:"
 msgstr "&y:"
@@ -74044,26 +74065,26 @@ msgctxt "@info:tooltip"
 msgid "Keep simple stretch or squash while removing shear-like distortion"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:737
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:734
 #, kde-format
 msgid "Switch between editing and deforming cage"
 msgstr "Muutmis- ja deformeerimispuuri lülitamine"
 
 #. i18n: ectx: property (text), widget (QPushButton, lockUnlockPointsButton)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:801
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1629
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:798
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1588
 #, kde-format
 msgid "Lock Points"
 msgstr "Lukusta punktid"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:803
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:800
 #, kde-format
 msgid "Unlock Points"
 msgstr "Lase punktid lukust lahti"
 
 #. i18n: ectx: property (text), widget (QLabel, cageTransformDirections)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:880
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1682
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:877
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1641
 #, kde-format
 msgid "Create 3 points on the canvas to begin"
 msgstr "Alustamiseks loo lõuendil 3 punkti"
@@ -74202,91 +74223,85 @@ msgid "Mesh"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:370
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:345
 #, kde-format
 msgid "&Filter:"
 msgstr "&Filter:"
 
-#. i18n: ectx: property (toolTip), widget (QToolButton, btnTransformAroundPivotPoint)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:389
-#, kde-format
-msgid "Transform around pivot point (Alt)"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QRadioButton, freeMoveRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:642
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:601
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Position"
 msgstr "Asukoht"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeRotationRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:655
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:611
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Rotate"
 msgstr "Pööramine"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeScaleRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:665
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:618
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Scale"
 msgstr "Skaleerimine"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeShearRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:675
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:625
 #, kde-format
 msgctxt "@option:radio Type of transformation"
 msgid "Shear"
 msgstr "Kallutamine"
 
 #. i18n: ectx: property (text), widget (QLabel, tooBigLabelWidget)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:711
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:658
 #, kde-format
 msgid "off canvas"
 msgstr "lõuendilt väljas"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateX)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:777
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:793
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:726
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:742
 #, kde-format
 msgid "Rotate around X-Axis"
 msgstr "Pööramine ümber X-telje"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateY)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aYBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:812
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:828
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:761
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:777
 #, kde-format
 msgid "Rotate around Y-Axis"
 msgstr "Pööramine ümber Y-telje"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_rotateZ)
 #. i18n: ectx: property (toolTip), widget (KisAngleSelector, aZBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:847
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:872
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:796
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:821
 #, kde-format
 msgid "Rotate around Z-Axis"
 msgstr "Pööramine ümber Z-telje"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rotateZ)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:853
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:802
 #, kde-format
 msgid "&z:"
 msgstr "&z:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblCameraHeight)
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, cameraHeightBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:891
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:916
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:840
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:865
 #, kde-format
 msgid "Z-coordinate of the camera position over the scene"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, lblCameraHeight)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:897
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:846
 #, fuzzy, kde-format
 #| msgid "Grid height:"
 msgid "Camera height:"
@@ -74294,131 +74309,145 @@ msgstr "Alusvõrgu kõrgus:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_width)
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, scaleXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:957
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:979
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:906
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:928
 #, kde-format
 msgid "Horizontal Scale"
 msgstr "Rõhtne skaleerimine"
 
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, scaleXBox)
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, scaleYBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:982
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:998
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:931
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:947
 #, no-c-format, kde-format
 msgid " %"
 msgstr " %"
 
 #. i18n: ectx: property (toolTip), widget (KisIntParseSpinBox, scaleYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_height)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:995
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1017
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:944
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:966
 #, kde-format
 msgid "Vertical Scale"
 msgstr "Püstine skaleerimine"
 
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkScaleAroundAnchor)
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1002
+#, kde-format
+msgid ""
+"Use pivot point when scaling using handles on the canvas as well. Press Alt "
+"key to override the current choice."
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
+#, kde-format
+msgid "Mouse actions scale around the pivot point"
+msgstr ""
+
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1154
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
 #, kde-format
 msgid "Shear"
 msgstr "Kallutamine"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearX)
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1183
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1246
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1142
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1205
 #, kde-format
 msgid "Horizontal Shear"
 msgstr "Rõhtne kallutamine"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearY)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1205
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1224
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1164
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1183
 #, kde-format
 msgid "Vertical Shear"
 msgstr "Püstine kallutamine"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipXButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1279
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1238
 #, kde-format
 msgid "Flip selection horizontally"
 msgstr "Valiku peegeldamine rõhtsalt"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipYButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1304
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1263
 #, kde-format
 msgid "Flip selection vertically"
 msgstr "Valiku peegeldamine püstselt"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1345
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1304
 #, kde-format
 msgid "Rotate selection counter-clockwise 90 degrees"
 msgstr "Valiku pööramine 90 kraadi vastupäeva"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1370
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1329
 #, kde-format
 msgid "Rotate the selection clockwise 90 degrees"
 msgstr "Valiku pööramine 90 kraadi päripäeva"
 
 #. i18n: ectx: property (text), widget (QLabel, flexibilityLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1449
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1408
 #, kde-format
 msgid "Fle&xibility:"
 msgstr "&Painduvus:"
 
 #. i18n: ectx: property (text), widget (QLabel, warpTypeLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1478
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1437
 #, kde-format
 msgid "Anc&hor Strength:"
 msgstr "An&kru tugevus:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1496
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1455
 #, kde-format
 msgid "Anchor Points"
 msgstr "Ankurpunktid"
 
 #. i18n: ectx: property (text), widget (QRadioButton, defaultRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1531
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1490
 #, kde-format
 msgid "Subdi&vide"
 msgstr "Ala&jaotus"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1588
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1547
 #, kde-format
 msgid "Draw"
 msgstr "Joonistamine"
 
 #. i18n: ectx: property (text), widget (QPushButton, resetPointsButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1622
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1581
 #, kde-format
 msgid "Clear Points"
 msgstr "Puhasta punktid"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageAddEditRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1689
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1648
 #, kde-format
 msgid "Add/Ed&it Anchor Points"
 msgstr "Ank&urpunktide lisamine/muutmine"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageDeformRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1705
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1664
 #, fuzzy, kde-format
 #| msgid "Vector Selection"
 msgid "Defor&m Selection"
 msgstr "Vektorivalik"
 
 #. i18n: ectx: property (text), widget (QLabel, adjustGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1736
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1695
 #, kde-format
 msgid "Adjust Granularity :"
 msgstr "Teralisuse kohandamine:"
 
 #. i18n: ectx: property (text), widget (QLabel, previewGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1745
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1704
 #, fuzzy, kde-format
 #| msgid "Preview"
 msgctxt "The Granularity value for Cage Transformation Preview"
@@ -74426,7 +74455,7 @@ msgid "Preview"
 msgstr "Eelvaatlus"
 
 #. i18n: ectx: property (text), widget (QLabel, realGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1762
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1721
 #, fuzzy, kde-format
 #| msgid "Real"
 msgctxt "The Granularity value for Cage Transformation Result"
@@ -74434,7 +74463,7 @@ msgid "Real"
 msgstr "Tõeline"
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShape)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1952
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1911
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Reorder shapes"
@@ -74444,9 +74473,9 @@ msgstr "Korralda kujundid ümber"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScaleOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchOriginal)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2117
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2182
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2247
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2076
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2141
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2206
 #, fuzzy, kde-format
 #| msgid "Original"
 msgid "To original"
@@ -74455,23 +74484,23 @@ msgstr "Originaal"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationPreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScalePreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchPreserve)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2136
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2201
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2266
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2095
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2160
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2225
 #, fuzzy, kde-format
 #| msgid "Pressure"
 msgid "Preserve"
 msgstr "Surve"
 
 #. i18n: ectx: property (text), widget (QLabel, lblLiquifyShapeStretch)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2229
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2188
 #, fuzzy, kde-format
 #| msgid "Stretched"
 msgid "Stretch:"
 msgstr "Venitatud"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAmount)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2306
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2265
 #, fuzzy, kde-format
 #| msgid "Amount:"
 msgctxt "Amount of transformation"
@@ -74479,27 +74508,27 @@ msgid "Amount:"
 msgstr "Kogus:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2323
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2282
 #, kde-format
 msgid "Build Up"
 msgstr "Täienev"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2395
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2354
 #, fuzzy, kde-format
 #| msgid "Brush size"
 msgid "Mesh size"
 msgstr "Pintsli suurus"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowControlPoints)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2424
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2383
 #, fuzzy, kde-format
 #| msgid "Show Changes"
 msgid "Show handles"
 msgstr "Muudatuste näitamine"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSymmetricalHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2431
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2390
 #, fuzzy, kde-format
 #| msgctxt "the gradient will be drawn as a symmetric cone"
 #| msgid "Conical Symmetric"
@@ -74507,7 +74536,7 @@ msgid "Lock handles symmetrically"
 msgstr "Sümmeetriline kooniline"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2438
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2397
 #, kde-format
 msgid "Scale handles proportionally"
 msgstr ""

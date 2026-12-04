@@ -427,26 +427,6 @@ void KisPaintingAssistantsDecoration::drawDecoration(QPainter& gc, const QRectF&
             gc.drawPath(path);
         }
 
-        if (d->temporaryConstraint) {
-            const QPointF markerDocPos =
-                d->hasTemporaryAdjustedBrushPosition ?
-                    d->temporaryAdjustedBrushPosition :
-                    d->temporaryConstraint->lineSecondPoint();
-
-            const QPointF brushPos = initialTransform.map(markerDocPos);
-            const qreal markerRadius = 9.0;
-
-            QPen markerOutlinePen(QColor(0, 0, 0, 190), 1.0);
-            markerOutlinePen.setCosmetic(true);
-            gc.setPen(markerOutlinePen);
-            gc.setBrush(Qt::NoBrush);
-            gc.drawEllipse(brushPos, markerRadius, markerRadius);
-
-            QPen markerPen(canvas->displayRendererInterface()->convertColorToDisplayColorSpace(KoColor(color, KoColorSpaceRegistry::instance()->rgb8())), 1.0);
-            markerPen.setCosmetic(true);
-            gc.setPen(markerPen);
-            gc.drawEllipse(brushPos, markerRadius - 2.0, markerRadius - 2.0);
-        }
         gc.restore();
     }
 

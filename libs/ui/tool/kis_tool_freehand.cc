@@ -127,14 +127,6 @@ KisSmoothingOptionsSP KisToolFreehand::smoothingOptions() const
 
 void KisToolFreehand::resetCursorStyle()
 {
-    if (temporaryStraightRulerActive()) {
-        const int TEMP_RULER_CURSOR_SIZE = 32;
-        useCursor(KisCursor::loadWithSize("cursor-cross-full.svg",
-                                          TEMP_RULER_CURSOR_SIZE,
-                                          TEMP_RULER_CURSOR_SIZE));
-        return;
-    }
-
     KisConfig cfg(true);
 
     bool useSeparateEraserCursor = cfg.separateEraserCursor() && isEraser();
@@ -624,10 +616,6 @@ KisOptimizedBrushOutline KisToolFreehand::getOutlinePath(const QPointF &document
                                              const KoPointerEvent *event,
                                              KisPaintOpSettings::OutlineMode outlineMode)
 {
-    if (temporaryStraightRulerActive()) {
-        return KisOptimizedBrushOutline();
-    }
-
     if (currentPaintOpPreset())
         return m_helper->paintOpOutline(convertToPixelCoord(documentPos),
                                         event,

@@ -18,6 +18,9 @@
 #include "kis_input_manager.h"
 #include "kis_tool_invocation_action.h"
 
+#include <kis_tool.h>
+#include <kis_tool_proxy.h>
+
 class KisTemporaryStraightRulerAction::Private
 {
 public:
@@ -83,6 +86,10 @@ void KisTemporaryStraightRulerAction::activate(int shortcut)
         constraint.setInteractionMode(Private::interactionMode(shortcut));
         decoration->setTemporaryConstraint(constraint);
     }
+
+    if (inputManager() && inputManager()->toolProxy()) {
+        inputManager()->toolProxy()->activateToolAction(KisTool::Primary);
+    }
 }
 
 void KisTemporaryStraightRulerAction::deactivate(int shortcut)
@@ -92,6 +99,10 @@ void KisTemporaryStraightRulerAction::deactivate(int shortcut)
     KisPaintingAssistantsDecorationSP decoration = d->decoration(inputManager());
     if (decoration) {
         decoration->setTemporaryConstraint(std::nullopt);
+    }
+
+    if (inputManager() && inputManager()->toolProxy()) {
+        inputManager()->toolProxy()->deactivateToolAction(KisTool::Primary);
     }
 }
 

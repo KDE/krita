@@ -92,8 +92,13 @@ public:
 
                 srcAlpha = mul(mskAlpha, opacity);
 
-                if (dstAlpha != zeroValue<channels_type>()) {
-                    channels_type t = KoColorSpaceMaths<channels_type>::clampAfterScale(
+                if (!isZeroValueFuzzy(dstAlpha)) {
+                    /**
+                     * Marker blendmode was originally supposed to work in integer
+                     * blendmodes, which naturally limit the value of `t` to 0...1
+                     * range.
+                     */
+                    channels_type t = clampToSDRTop<channels_type>(
                         KoColorSpaceMaths<channels_type>::divide(srcAlpha, dstAlpha));
                     for (qint32 i = 0; i < channels_nb; i++) {
                         if (i != alpha_pos && (allChannelFlags || channelFlags->testBit(i))) {

@@ -48,6 +48,7 @@ private Q_SLOTS:
     void testToneMappingPositive();
     void testToneMappingNegative();
 
+    void testMarkerU16F32Consistency();
 
     void dumpOpCategories();
 

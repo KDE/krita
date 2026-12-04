@@ -10,6 +10,7 @@
 
 #include <KoColor.h>
 #include <KoColorModelStandardIds.h>
+#include <color_test_util.h>
 
 struct KisColorPairSampler
 {
@@ -142,50 +143,12 @@ struct KisColorPairSampler
 
     private:
         static KoColor createColorU (qreal redF, qreal greenF, qreal blueF, qreal alphaF, const KoColorSpace *colorSpace) {
-            using namespace Arithmetic;
-
-            auto scaleChannel = [] (qreal value) -> quint16 {
-                return qFuzzyCompare(value, 0.5) ?
-                    KoColorSpaceMathsTraits<quint16>::halfValue :
-                    qRound(qBound(0.0, value, 1.0) * unitValue<quint16>());
-            };
-
-            /**
-             * Some composite ops reply on the halfValue to decide about the
-             * processing they do, so we should make sure that float and uint16
-             * modes use the same half-point in the test
-             */
-            const quint16 red = scaleChannel(redF);
-            const quint16 green = scaleChannel(greenF);
-            const quint16 blue = scaleChannel(blueF);
-            const quint16 alpha = qRound(qBound(0.0, alphaF, 1.0) * unitValue<quint16>());
-
-            KoColor c(colorSpace);
-            quint16 *ptr = reinterpret_cast<quint16*>(c.data());
-            ptr[0] = blue;
-            ptr[1] = green;
-            ptr[2] = red;
-            ptr[3] = alpha;
-            return c;
+            return TestUtil::createColorU16(redF, greenF, blueF, alphaF, colorSpace);
         };
 
         static inline KoColor createColor(qreal red, qreal green, qreal blue, qreal alpha, const KoColorSpace *colorSpace) {
-
-
             if (colorSpace->hasHighDynamicRange()) {
-                KoColor result(colorSpace);
-
-                QVector<float> colors;
-                colors.resize(4);
-                colors[0] = red;
-                colors[1] = green;
-                colors[2] = blue;
-                colors[3] = alpha;
-
-                colorSpace->fromNormalisedChannelsValue(result.data(), colors);
-
-                return result;
-
+                return TestUtil::createColorF32(red, green, blue, alpha, colorSpace);
             } else {
                 return createColorU(red, green, blue, alpha, colorSpace);
             }

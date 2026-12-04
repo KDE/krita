@@ -27,6 +27,7 @@
 #include "kis_debug.h"
 
 #include <krita_container_utils.h>
+#include <color_test_util.h>
 
 namespace KritaUtils
 {
@@ -505,6 +506,7 @@ std::vector<std::pair<QString, TestFlags>> generateCompositeOpIdSet()
     addSdrPreservingOp(COMPOSITE_OVER);
     addSdrPreservingOp(COMPOSITE_ALPHA_DARKEN);
     addSdrPreservingOp(COMPOSITE_ALPHA_DARKEN_CLAMP);
+    addSdrPreservingOp(COMPOSITE_MARKER);
     addSdrPreservingOp(COMPOSITE_DESTINATION_IN);
     addSdrPreservingOp(COMPOSITE_DESTINATION_ATOP);
     addSdrPreservingOp(COMPOSITE_ERASE);
@@ -1708,6 +1710,42 @@ void TestCompositeOpInversion::generateSampleSheetsLong()
     generateSheet("w2a", w2a, true);
     generateSheet("k2a", k2a, true);
 
+}
+
+void TestCompositeOpInversion::testMarkerU16F32Consistency()
+{
+    const KoColorSpace* csF32 = KoColorSpaceRegistry::instance()->colorSpace(RGBAColorModelID.id(), Float32BitsColorDepthID.id(), KoColorSpaceRegistry::instance()->p709G10Profile());
+    const KoCompositeOp *opF32 = createOp(csF32, COMPOSITE_MARKER, false);
+
+    const KoColorSpace* csU16 = KoColorSpaceRegistry::instance()->colorSpace(RGBAColorModelID.id(), Integer16BitsColorDepthID.id(), KoColorSpaceRegistry::instance()->p709G10Profile());
+    const KoCompositeOp *opU16 = createOp(csU16, COMPOSITE_MARKER, false);
+
+    const qreal opacity = 1.0;
+
+    /**
+     * A specific test case which fails becasue of the intermediate `t` parameter
+     * growing larger than 1.0
+     */
+
+    KoColor srcF32 = TestUtil::createColorF32(0.0185, 0.7529, 0.0864, 0.0852, csF32);
+    KoColor dstF32 = TestUtil::createColorF32(0.7529, 0.0998, 0.0185, 0.1372, csF32);
+    KoColor resultF32(dstF32);
+
+    KoColor srcU16 = TestUtil::createColorU16(0.0185, 0.7529, 0.0864, 0.0852, csU16);
+    KoColor dstU16 = TestUtil::createColorU16(0.7529, 0.0998, 0.0185, 0.1372, csU16);
+    KoColor resultU16(dstU16);
+
+    opF32->composite(resultF32.data(), 0, srcF32.data(), 0,
+                     0, 0,
+                     1, 1,
+                     opacity);
+
+    opU16->composite(resultU16.data(), 0, srcU16.data(), 0,
+                     0, 0,
+                     1, 1,
+                     opacity);
+
+    QVERIFY(TestUtil::compareColorInF32Space(resultF32, resultU16, 0.0001));
 }
 
 void TestCompositeOpInversion::testColor()

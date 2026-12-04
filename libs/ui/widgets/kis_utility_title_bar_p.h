@@ -19,7 +19,6 @@
 #include <QStylePainter>
 #include <QStyleOptionFrame>
 #include <QDockWidget>
-class KSqueezedTextLabel;
 
 class Q_DECL_HIDDEN KisUtilityTitleBar::Private
 {
@@ -36,7 +35,7 @@ public:
     QPushButton* closeButton {nullptr};
     QPushButton* floatButton {nullptr};
     QAbstractButton* lockButton {nullptr};
-    KSqueezedTextLabel* titleLabel {nullptr};
+    QLabel* titleLabel {nullptr};
     bool locked {false};
     QDockWidget::DockWidgetFeatures features;
 

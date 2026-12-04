@@ -481,6 +481,8 @@ private:
     void adjustLayoutForWelcomePage();
     void applyActionIconOverridesFromLocalXML();
 
+    void setDockerTitleBarVisible(QDockWidget *dock,bool Visible);
+
 private:
     class Private;
     Private * const d;

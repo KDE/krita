@@ -25,14 +25,14 @@ public:
 
     void updateIcons();
 
+    void setTitleVisible(bool visible);
+
 public Q_SLOTS:
     void setLocked(bool locked);
 
 protected:
     void paintEvent(QPaintEvent* event) override; ///< reimplemented from QWidget
     void resizeEvent(QResizeEvent* event) override; ///< reimplemented from QWidget
-    void hideEvent(QHideEvent *event) override;
-    void showEvent(QShowEvent *event) override;
     QSize sizeHint() const override;
 
 private:

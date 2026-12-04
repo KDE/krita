@@ -2082,9 +2082,7 @@ bool KisMainWindow::restoreWorkspaceState(const QByteArray &state)
             dock->setProperty("Locked", false); // Unlock invisible dockers
             dock->toggleViewAction()->setEnabled(true);
             dock->hide();
-            if (dock->titleBarWidget() && !dock->titleBarWidget()->inherits("KisUtilityTitleBar")) {
-                dock->titleBarWidget()->setVisible(showTitlebars);
-            }
+            setDockerTitleBarVisible(dock,showTitlebars);
         }
     }
 
@@ -2093,9 +2091,7 @@ bool KisMainWindow::restoreWorkspaceState(const QByteArray &state)
     if (!success) {
         KXmlGuiWindow::restoreState(oldState);
         Q_FOREACH (QDockWidget *dock, dockWidgets()) {
-            if (dock->titleBarWidget() && !dock->titleBarWidget()->inherits("KisUtilityTitleBar")) {
-                dock->titleBarWidget()->setVisible(showTitlebars || dock->isFloating());
-            }
+            setDockerTitleBarVisible(dock,showTitlebars || dock->isFloating());
         }
         return false;
     }
@@ -2186,9 +2182,7 @@ bool KisMainWindow::restoreWorkspace(KoResourceSP res)
 
     const bool showTitlebars = KisConfig(false).showDockerTitleBars();
     Q_FOREACH (QDockWidget *dock, dockWidgets()) {
-        if (dock->titleBarWidget() && !dock->titleBarWidget()->inherits("KisUtilityTitleBar")) {
-            dock->titleBarWidget()->setVisible(showTitlebars || dock->isFloating());
-        }
+        setDockerTitleBarVisible(dock,showTitlebars || dock->isFloating());
     }
 
     if (activeKisView()) {
@@ -2550,8 +2544,12 @@ QDockWidget* KisMainWindow::createDockWidget(KoDockFactoryBase* factory)
             titleBar->setFont(KisUiFont::dockFont());
         }
 
-        if (dockWidget->titleBarWidget() && !dockWidget->titleBarWidget()->inherits("KisUtilityTitleBar")) {
-            dockWidget->titleBarWidget()->setVisible(showTitlebars);
+        if (dockWidget->titleBarWidget()){
+            if (dockWidget->titleBarWidget()->inherits("KoDockWidgetTitleBar")) {
+                qobject_cast<KoDockWidgetTitleBar*>(dockWidget->titleBarWidget())->setTitleVisible(showTitlebars);
+            } else if (dockWidget->titleBarWidget()->inherits("KisUtilityTitleBar")){
+                qobject_cast<KisUtilityTitleBar*>(dockWidget->titleBarWidget())->setTitleVisible(showTitlebars);
+            }
         }
 
         dockWidget->setObjectName(factory->id());
@@ -3354,9 +3352,7 @@ void KisMainWindow::showManual()
 void KisMainWindow::showDockerTitleBars(bool show)
 {
     Q_FOREACH (QDockWidget *dock, dockWidgets()) {
-        if (dock->titleBarWidget() && !dock->titleBarWidget()->inherits("KisUtilityTitleBar")) {
-            dock->titleBarWidget()->setVisible(show || dock->isFloating());
-        }
+        setDockerTitleBarVisible(dock,show || dock->isFloating());
     }
 
     KisConfig cfg(true);
@@ -3467,6 +3463,17 @@ void KisMainWindow::synchronizeDynamicActions()
 {
     // Add all actions with a menu property to the main window
     KisActionManager::synchronizeDynamicActions(this->actionCollection()->actions(), this->menuBar()->actions());
+}
+
+void KisMainWindow::setDockerTitleBarVisible(QDockWidget *dock,bool Visible)
+{
+    if (dock->titleBarWidget()){
+        if (dock->titleBarWidget()->inherits("KoDockWidgetTitleBar")) {
+            qobject_cast<KoDockWidgetTitleBar*>(dock->titleBarWidget())->setTitleVisible(Visible);
+        } else if (dock->titleBarWidget()->inherits("KisUtilityTitleBar")){
+            qobject_cast<KisUtilityTitleBar*>(dock->titleBarWidget())->setTitleVisible(Visible);
+        }
+    }
 }
 
 #include <moc_KisMainWindow.cpp>

@@ -46,7 +46,8 @@ KisUtilityTitleBar::KisUtilityTitleBar(QLabel *title, QWidget *parent)
     d->mainLayout->addWidget(d->lockButton);
 
     // Set up title..
-    d->mainLayout->addWidget(title);
+    d->titleLabel = title;
+    d->mainLayout->addWidget(d->titleLabel);
 
     //QSpacerItem *spacerItem = new QSpacerItem(SPACING_UNIT * 2, 0);
     d->mainLayout->addSpacing(SPACING_UNIT * 2);
@@ -111,16 +112,7 @@ void KisUtilityTitleBar::setLocked(bool locked)
     d->lockButton->setChecked(locked);
     d->lockButton->blockSignals(false);
 
-    if (locked) {
-        d->features = q->features();
-        q->setFeatures(QDockWidget::NoDockWidgetFeatures);
-        QLayoutItem *spacingItem = d->mainLayout->itemAt(4);
-        d->mainLayout->removeItem(spacingItem);
-    }
-    else {
-        d->mainLayout->insertSpacing(4, SPACING_UNIT * 2 );
-        q->setFeatures(d->features);
-    }
+    hideSpacer(!locked,4,q);
 
     q->toggleViewAction()->setEnabled(!locked);
     d->closeButton->setEnabled(!locked);
@@ -132,6 +124,42 @@ void KisUtilityTitleBar::setLocked(bool locked)
 
     d->updateIcons();
     q->setProperty("Locked", locked);
+}
+
+void KisUtilityTitleBar::setTitleVisible(bool visible)
+{
+    QDockWidget *q = qobject_cast<QDockWidget*>(parentWidget());
+
+    d->lockButton->setVisible(visible);
+    d->titleLabel->setVisible(visible);
+
+    d->closeButton->setVisible(visible && !d->locked);
+    d->floatButton->setVisible(visible && !d->locked);
+
+
+    if (visible) {
+        hideSpacer(true,2,q);
+        hideSpacer(!d->locked,4,q);
+    } else {
+        hideSpacer(false,4,q);
+        hideSpacer(false,2,q);
+    }
+}
+
+void KisUtilityTitleBar::hideSpacer(bool visible,int index,QDockWidget *q)
+{
+    bool currentVisiblity = (d->mainLayout->itemAt(index)->spacerItem() != nullptr);
+    if (visible != currentVisiblity){
+        if (visible) {
+            d->mainLayout->insertSpacing(index, SPACING_UNIT * 2 );
+            q->setFeatures(d->features);
+        } else {
+            d->features = q->features();
+            q->setFeatures(QDockWidget::NoDockWidgetFeatures);
+            QLayoutItem *spacingItem = d->mainLayout->itemAt(index);
+            d->mainLayout->removeItem(spacingItem);
+        }
+    }
 }
 
 void KisUtilityTitleBar::Private::updateIcons()

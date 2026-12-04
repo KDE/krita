@@ -19,6 +19,7 @@
 class QLabel;
 class QHBoxLayout;
 class QPushButton;
+class QDockWidget;
 
 /** @brief A special utility titlebar with a title and controls,
  * as well as a central area for adding frequently used widgets.
@@ -43,6 +44,7 @@ public:
     QWidget* widgetArea();
     void setWidgetArea(QWidget* widgetArea);
 
+    void setTitleVisible(bool visible);
 
 public Q_SLOTS:
     void setLocked(bool locked);
@@ -53,6 +55,8 @@ protected:
 
     class Private;
     Private * const d;
+private:
+    void hideSpacer(bool visible,int index,QDockWidget *q);
 };
 
 #endif // KISUTILITYTITLEBAR_H

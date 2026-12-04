@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-30 21:20+0300\n"
+"PO-Revision-Date: 2026-12-03 21:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -43297,12 +43297,12 @@ msgstr "Canlandırma sesi menüsü"
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:216
 #, kde-format
 msgid "AutoKey Blank"
-msgstr "Boş Kendiliğinden Anahtar"
+msgstr "Boş Otomatik Anahtar"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:218
 #, kde-format
 msgid "AutoKey Duplicate"
-msgstr "Kendiliğinden Anahtar Yinelemesi"
+msgstr "Otomatik Anahtar Yinelemesi"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:627
 #, kde-format
@@ -50010,7 +50010,7 @@ msgstr "Numara"
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:58
 #, kde-format
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:60
 #, kde-format
@@ -50170,9 +50170,8 @@ msgid ""
 "bar and in toolbars as required. A string to use KDE's image loading system, "
 "or a custom QPixmap or QIcon, or None."
 msgstr ""
-"Simge bu eylem ile ilişkili. Gerektiğinde menü çubuğunda ve araç çubuğunda "
-"metin ile birlikte gösterilir. KDE’nin görsel yükleme sistemini veya özel "
-"QPixmap veya QIcon veya hiçbirini kullanmak için bir söz dizisi."
+"Simge bu eylem ile ilişkilidir. KDE’nin görsel yükleme sistemini veya özel "
+"QPixmap veya QIcon veya hiçbirini kullanmak için bir dizgedir."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, shortcut)
 #: plugins/extensions/pykrita/plugin/info.ui:41
@@ -63132,7 +63131,7 @@ msgid ""
 " Estimated: {estimated}"
 msgstr ""
 "Geçen süre: {passedString}\n"
-" Tahmini: {estimated}"
+" Tahminî: {estimated}"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:233
 #, python-brace-format
@@ -63683,7 +63682,7 @@ msgid ""
 msgstr ""
 "{pages}/{pagesTotal} sayfa tamamlandı. \n"
 "Geçen zaman: {passedString}:\n"
-" Tahmini: {estimated}"
+" Tahminî: {estimated}"
 
 #: plugins/python/comics_project_management_tools/comics_project_manager_docker.py:973
 msgid "Scraping success"
@@ -67529,7 +67528,7 @@ msgid ""
 "search is possible when prepended with \"U+\", (for example, U+0045 will "
 "search for 'E')"
 msgstr ""
-"Dizinin ilk harfiyle eşleşen karakterleri arar. “U+” eklendiğinde onaltılık "
+"Dizgenin ilk harfiyle eşleşen karakterleri arar. “U+” eklendiğinde onaltılık "
 "arama olanaklıdır (örneğin, U+0045, “E”yi arar)."
 
 #: plugins/tools/svgtexttool/glyphpalette/GlyphPaletteAlts.qml:85

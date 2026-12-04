@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-14 17:11+0400\n"
+"PO-Revision-Date: 2026-12-03 14:38+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -32932,7 +32932,7 @@ msgstr "تجاهل سجل موضع اللوحة (حل بديل للخطوط ال
 #: libs/ui/forms/wdgtabletsettings.ui:208
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "أخفِ مؤشر القلم (حل بديل لأجهزة Wacom وXP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221
@@ -62710,10 +62710,8 @@ msgid "Export not Possible"
 msgstr "لا يمكن التصدير"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "لا إطارات للتصدير."
+msgstr "لا صفحات للتصدير."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."

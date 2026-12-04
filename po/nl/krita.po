@@ -62,15 +62,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-12-02 12:44+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"PO-Revision-Date: 2026-12-03 17:39+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
@@ -43972,16 +43972,14 @@ msgid "Animation Timeline"
 msgstr "Tijdlijn van animatie"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Onion skins-menu"
+msgstr "Onion skins-vastzetter tonen"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Auto"
+msgstr "AutoKey"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43994,10 +43992,9 @@ msgid "AutoKey Duplicate"
 msgstr "Duplicaat van autokey"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Audiomenu"
+msgstr "Menu AutoKey"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -44030,10 +44027,9 @@ msgid "Animation audio menu"
 msgstr "Animatie van audiomenu"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "Menu met animatie-instellingen"
+msgstr "menu tijdsduur en timing"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -69533,19 +69529,19 @@ msgstr "Krita - tekst bewerken"
 msgid "SVG Text Tool"
 msgstr "SVG-teksthulpmiddel"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:67
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:64
 #, kde-format
 msgctxt "@label:group"
 msgid "Create New Texts with..."
 msgstr "Nieuwe teksten aanmaken met..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:73
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:70
 #, kde-format
 msgctxt "@option:check"
 msgid "Current Text Properties"
 msgstr "Huidige teksteigenschappen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:82
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:79
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69554,19 +69550,19 @@ msgstr ""
 "Gebruikt de huidige teksteigenschappen in het vastzet-paneel voor  "
 "teksteigenschappen bij de creatie van nieuwe teksten."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:92
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:89
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Style Preset"
 msgstr "Voorinstelling van stijl selecteren"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:117
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:114
 #, kde-format
 msgctxt "@label:button"
 msgid "Open Text Properties"
 msgstr "Teksteigenschappen openen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:129
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69575,73 +69571,73 @@ msgstr ""
 "Opent vastzet-paneel voor  teksteigenschappen om  de eigenschappen zoals "
 "lettertype en grootte te bewerken."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:139
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:136
 #, kde-format
 msgctxt "@label:group"
 msgid "Options"
 msgstr "Opties"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:145
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:142
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Visual Cursor"
 msgstr "Huidige visuele cursor"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:152
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use the visual order for bidirectional text."
 msgstr "Gebruik de visuele volgorde voor bidirectionele tekst"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:161
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:158
 #, kde-format
 msgctxt "@option:check"
 msgid "Paste Rich Text by Default"
 msgstr "Opgemaakte tekst plakken is standaard"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:168
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Always paste rich text when using paste action."
 msgstr "Altijd opgemaakte tekst plakken bij het plakken."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:181
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:178
 #, kde-format
 msgctxt "@label:button"
 msgid "Type Setting Mode"
 msgstr "Letterzet modus:"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:191
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:188
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable type setting mode."
 msgstr "Letterzet modus inschakelen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:202
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:199
 #, kde-format
 msgctxt "@label:group"
 msgid "Dialogs"
 msgstr "Dialogen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:207
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:204
 #, kde-format
 msgctxt "@label:button"
 msgid "Edit SVG Source"
 msgstr "SVG-bron bewerken"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:215
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit the currently selected text as SVG XML."
 msgstr "De huidige geselecteerde tekst als SVG-XML bewerken."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:221
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:218
 #, kde-format
 msgctxt "@label:button"
 msgid "Glyph Palette"
 msgstr "Glyph-palet"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:229
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:226
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69651,19 +69647,19 @@ msgstr ""
 "Opent het Glyph-palet, dat toegang geeft tot alternatieve OpenType of "
 "Unicode-variaties van glyphs, maar ook als een karakter-map."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:240
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:237
 #, kde-format
 msgctxt "@label:group"
 msgid "Convert Type..."
 msgstr "Type converteren..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:267
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:249
 #, kde-format
 msgctxt "@label:button"
 msgid "Preformatted"
 msgstr "Vooraf ingedeeld"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69674,13 +69670,13 @@ msgstr ""
 "regels blijven behouden. Een regelafbreking wordt ingevoegd zodat de regels "
 "uit doorlopen naar de volgende regel of positionering gescheiden blijven."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:284
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
 #, kde-format
 msgctxt "@label:button"
 msgid "Inline Wrapped"
 msgstr "Inline doorlopen naar volgende regel"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:292
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:290
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69690,13 +69686,13 @@ msgstr ""
 "Tekst loopt door naar de volgende regel binnen een vaste lengte, spaties en "
 "nieuwe regels blijven behouden. Nieuw regels worden niet verwijderd."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:299
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:297
 #, kde-format
 msgctxt "@label:button"
 msgid "Pre-positioned"
 msgstr "Vooraf gepositioneerd"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:307
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:313
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69707,19 +69703,19 @@ msgstr ""
 "Spaties en nieuwe regels worden ingevouwen. Dit is voor achterwaartse "
 "compatibiliteit met SVG 1.1."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:319
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
 #, kde-format
 msgctxt "@label:group"
 msgid "Debug"
 msgstr "Debuggen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:331
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Char Bounding Boxes"
 msgstr "Begrenzingsvakken van tekens tonen"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:335
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:341
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Line Boxes"
@@ -71119,12 +71115,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Gebruik ook het draaipunt (pivot point) bij het schalen via de grepen op het "
+"canvas. Houd de Alt-toets ingedrukt om de huidige keuze te overschrijven."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Muisacties schalen rond het draaipunt"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113

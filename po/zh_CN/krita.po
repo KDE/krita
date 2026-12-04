@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:59+0000\n"
+"POT-Creation-Date: 2026-12-04 00:58+0000\n"
 "PO-Revision-Date: 2024-04-22 16:03\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -68233,111 +68233,111 @@ msgstr "Krita - 文本编辑器"
 msgid "SVG Text Tool"
 msgstr "SVG 文本工具"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:67
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:64
 #, kde-format
 msgctxt "@label:group"
 msgid "Create New Texts with..."
 msgstr "创建新文本时使用的属性..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:73
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:70
 #, kde-format
 msgctxt "@option:check"
 msgid "Current Text Properties"
 msgstr "新文本使用当前文本属性创建"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:82
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:79
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Use the current properties in the text properties docker to create new texts."
 msgstr "使用文本属性面板中的当前属性来创建新文本。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:92
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:89
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Style Preset"
 msgstr "新文本使用预设属性创建"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:117
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:114
 #, kde-format
 msgctxt "@label:button"
 msgid "Open Text Properties"
 msgstr "文本属性面板"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:129
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Open the Text Properties Docker to edit properties like font size and style."
 msgstr "打开或关闭用于编辑字体、大小和其他样式的文本属性面板。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:139
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:136
 #, kde-format
 msgctxt "@label:group"
 msgid "Options"
 msgstr "其他选项"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:145
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:142
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Visual Cursor"
 msgstr "按视觉顺序移动双向文本中的光标"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:152
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use the visual order for bidirectional text."
 msgstr "在双向文本中按视觉顺序移动光标。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:161
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:158
 #, kde-format
 msgctxt "@option:check"
 msgid "Paste Rich Text by Default"
 msgstr "默认粘贴富文本"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:168
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Always paste rich text when using paste action."
 msgstr "粘贴时总是粘贴富文本。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:181
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:178
 #, kde-format
 msgctxt "@label:button"
 msgid "Type Setting Mode"
 msgstr "画布排版模式"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:191
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:188
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable type setting mode."
 msgstr "启用画布排版模式。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:202
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:199
 #, kde-format
 msgctxt "@label:group"
 msgid "Dialogs"
 msgstr "对话框"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:207
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:204
 #, kde-format
 msgctxt "@label:button"
 msgid "Edit SVG Source"
 msgstr "编辑 SVG 源代码"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:215
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit the currently selected text as SVG XML."
 msgstr "将当前选中的文本作为 SVG XML 进行编辑。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:221
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:218
 #, kde-format
 msgctxt "@label:button"
 msgid "Glyph Palette"
 msgstr "字形表"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:229
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:226
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68347,19 +68347,19 @@ msgstr ""
 "打开字形表，您可以在其中访问字形的 OpenType 或 Unicode 替代变体以及字符映射"
 "表。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:240
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:237
 #, kde-format
 msgctxt "@label:group"
 msgid "Convert Type..."
 msgstr "转换文本类型..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:267
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:249
 #, kde-format
 msgctxt "@label:button"
 msgid "Preformatted"
 msgstr "回车换行"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68369,13 +68369,13 @@ msgstr ""
 "文本不会自动换行，保留空格和新行。通过插入换行符来实现自动换行或人工换行的行"
 "的换行。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:284
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
 #, kde-format
 msgctxt "@label:button"
 msgid "Inline Wrapped"
 msgstr "自动换行"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:292
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:290
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68383,13 +68383,13 @@ msgid ""
 "lines are not removed."
 msgstr "文本按照固定行宽自动换行，保留空格和新行。新行不会被移除。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:299
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:297
 #, kde-format
 msgctxt "@label:button"
 msgid "Pre-positioned"
 msgstr "绝对定位换行"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:307
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:313
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68399,19 +68399,19 @@ msgstr ""
 "使用 SVG 1.1 规范的字符转换功能来对每一行文本进行定位。空格和换行符会被折叠。"
 "此类型专门用于向后兼容 SVG 1.1 规范。"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:319
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
 #, kde-format
 msgctxt "@label:group"
 msgid "Debug"
 msgstr "调试"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:331
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Char Bounding Boxes"
 msgstr "显示字符边界框"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:335
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:341
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Line Boxes"

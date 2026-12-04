@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-12-02 19:07+0300\n"
+"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"PO-Revision-Date: 2026-12-03 21:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -43736,32 +43736,29 @@ msgid "Animation Timeline"
 msgstr "Canlandırma Zaman Akışı"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Soğan zarları menüsü"
+msgstr "Soğan Zarları Panelini Göster"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Kendiliğinden"
+msgstr "Otomatik Anahtar"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
 msgid "AutoKey Blank"
-msgstr "Boş Kendiliğinden Anahtar"
+msgstr "Boş Otomatik Anahtar"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:159
 #, kde-format
 msgid "AutoKey Duplicate"
-msgstr "Kendiliğinden Anahtar Yinelemesi"
+msgstr "Otomatik Anahtar Yinelemesi"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Ses menüsü"
+msgstr "Otomatik Anahtar Menüsü"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43794,10 +43791,9 @@ msgid "Animation audio menu"
 msgstr "Canlandırma sesi menüsü"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "Canlandırma ayarları menüsü"
+msgstr "Süre ve Zamanlama Menüsü"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -50603,7 +50599,7 @@ msgstr "Numara"
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:58
 #, kde-format
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:60
 #, kde-format
@@ -50763,9 +50759,8 @@ msgid ""
 "bar and in toolbars as required. A string to use KDE's image loading system, "
 "or a custom QPixmap or QIcon, or None."
 msgstr ""
-"Simge bu eylem ile ilişkili. Gerektiğinde menü çubuğunda ve araç çubuğunda "
-"metin ile birlikte gösterilir. KDE’nin görsel yükleme sistemini veya özel "
-"QPixmap veya QIcon veya hiçbirini kullanmak için bir söz dizisi."
+"Simge bu eylem ile ilişkilidir. KDE’nin görsel yükleme sistemini veya özel "
+"QPixmap veya QIcon veya hiçbirini kullanmak için bir dizgedir."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, shortcut)
 #: plugins/extensions/pykrita/plugin/info.ui:41
@@ -64017,7 +64012,7 @@ msgid ""
 " Estimated: {estimated}"
 msgstr ""
 "Geçen süre: {passedString}\n"
-" Tahmini: {estimated}"
+" Tahminî: {estimated}"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:233
 #, python-brace-format
@@ -64568,7 +64563,7 @@ msgid ""
 msgstr ""
 "{pages}/{pagesTotal} sayfa tamamlandı. \n"
 "Geçen zaman: {passedString}:\n"
-" Tahmini: {estimated}"
+" Tahminî: {estimated}"
 
 #: plugins/python/comics_project_management_tools/comics_project_manager_docker.py:973
 msgid "Scraping success"
@@ -68530,7 +68525,7 @@ msgid ""
 "search is possible when prepended with \"U+\", (for example, U+0045 will "
 "search for 'E')"
 msgstr ""
-"Dizinin ilk harfiyle eşleşen karakterleri arar. “U+” eklendiğinde onaltılık "
+"Dizgenin ilk harfiyle eşleşen karakterleri arar. “U+” eklendiğinde onaltılık "
 "arama olanaklıdır (örneğin, U+0045, “E”yi arar)."
 
 #: plugins/tools/svgtexttool/glyphpalette/GlyphPaletteAlts.qml:85
@@ -69151,19 +69146,19 @@ msgstr "Krita — Metni Düzenle"
 msgid "SVG Text Tool"
 msgstr "SVG Metin Aracı"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:67
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:64
 #, kde-format
 msgctxt "@label:group"
 msgid "Create New Texts with..."
 msgstr "Şununla yeni metinler oluştur…"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:73
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:70
 #, kde-format
 msgctxt "@option:check"
 msgid "Current Text Properties"
 msgstr "Geçerli metin özellikleri"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:82
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:79
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69172,19 +69167,19 @@ msgstr ""
 "Yeni metinler oluşturmak için Metin Özellikleri panelindeki geçerli "
 "özellikleri kullanın."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:92
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:89
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Style Preset"
 msgstr "Stil önayarı seç"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:117
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:114
 #, kde-format
 msgctxt "@label:button"
 msgid "Open Text Properties"
 msgstr "Metin Özelliklerini Aç"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:129
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69193,74 +69188,74 @@ msgstr ""
 "Yazı tipi puntosu ve stili gibi özellikleri düzenlemek için Metin "
 "Özellikleri panelini açın."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:139
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:136
 #, kde-format
 msgctxt "@label:group"
 msgid "Options"
 msgstr "Seçenekler"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:145
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:142
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Visual Cursor"
 msgstr "Görsel imleç kullan"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:152
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use the visual order for bidirectional text."
 msgstr "Çift yönlü metin için görsel sırayı kullanın."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:161
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:158
 #, kde-format
 msgctxt "@option:check"
 msgid "Paste Rich Text by Default"
 msgstr "Varsayılan olarak zengin metin yapıştır"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:168
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Always paste rich text when using paste action."
 msgstr ""
 "Yapıştırma eylemini kullanırken her zaman zengin metin olarak yapıştırın."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:181
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:178
 #, kde-format
 msgctxt "@label:button"
 msgid "Type Setting Mode"
 msgstr "Dizgi Kipi"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:191
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:188
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable type setting mode."
 msgstr "Dizgi kipini etkinleştirin."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:202
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:199
 #, kde-format
 msgctxt "@label:group"
 msgid "Dialogs"
 msgstr "İletişim Kutuları"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:207
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:204
 #, kde-format
 msgctxt "@label:button"
 msgid "Edit SVG Source"
 msgstr "SVG Kaynağını Düzenle"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:215
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:212
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit the currently selected text as SVG XML."
 msgstr "Şu anda seçili metni SVG XML olarak düzenleyin."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:221
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:218
 #, kde-format
 msgctxt "@label:button"
 msgid "Glyph Palette"
 msgstr "Glif Paleti"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:229
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:226
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69270,19 +69265,19 @@ msgstr ""
 "Gliflerin alternatif OpenType veya Unicode varyasyonlarına ve karakter "
 "eşlemesine erişim sağlayan glif paletini açın."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:240
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:237
 #, kde-format
 msgctxt "@label:group"
 msgid "Convert Type..."
 msgstr "Türü Dönüştür…"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:267
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:249
 #, kde-format
 msgctxt "@label:button"
 msgid "Preformatted"
 msgstr "Önceden Biçimlendirilmiş"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69292,13 +69287,13 @@ msgstr ""
 "Metin kaydırılmaz ve boşlukları ve yeni satırları korur. Bir satır sonu "
 "girilir; böylece satırlar, kaydırmadan veya konumlandırmadan eksik kalırlar."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:284
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
 #, kde-format
 msgctxt "@label:button"
 msgid "Inline Wrapped"
 msgstr "Satır İçi Kaydırılmış"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:292
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:290
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69308,13 +69303,13 @@ msgstr ""
 "Metin sabit bir uzunluğun içinde kaydırılır; boşluklar ve yeni satırlar "
 "korunur. Yeni satırlar kaldırılmaz."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:299
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:297
 #, kde-format
 msgctxt "@label:button"
 msgid "Pre-positioned"
 msgstr "Önceden Konumlandırılmış"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:307
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:313
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69324,19 +69319,19 @@ msgstr ""
 "Metin, her bir satırı konumlandırmak için SVG 1.1 karakter dönüşümlerini "
 "kullanır. Bu, SVG 1.1 ile geriye dönük uyumluluğu korumak içindir."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:319
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
 #, kde-format
 msgctxt "@label:group"
 msgid "Debug"
 msgstr "Hata Ayıkla"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:331
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Char Bounding Boxes"
 msgstr "Karakter kenar kutularını göster"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:335
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:341
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Line Boxes"
@@ -70728,12 +70723,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Tuval üzerindeki tutaçları kullanarak ölçeklendirirken de pivot noktasını "
+"kullanın. Geçerli seçimi geçersiz kılmak için Seçenek düğmesine basın."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Fare eylemleri, pivot noktası etrafında ölçeklenir"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113

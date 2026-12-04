@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:59+0000\n"
+"POT-Creation-Date: 2026-12-04 00:58+0000\n"
 "PO-Revision-Date: 2010-06-29 09:54+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -69091,116 +69091,116 @@ msgstr "អត្ថបទ"
 msgid "SVG Text Tool"
 msgstr "អត្ថបទ"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:67
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:64
 #, fuzzy, kde-format
 msgctxt "@label:group"
 msgid "Create New Texts with..."
 msgstr "បង្កើត​សកម្មភាព​ថ្មី"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:73
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:70
 #, fuzzy, kde-format
 #| msgid "Current preset"
 msgctxt "@option:check"
 msgid "Current Text Properties"
 msgstr "ការកំណត់​ជា​មុន​បច្ចុប្បន្ន"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:82
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:79
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Use the current properties in the text properties docker to create new texts."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:92
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:89
 #, fuzzy, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Style Preset"
 msgstr "រចនាប័ទ្ម​"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:117
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:114
 #, fuzzy, kde-format
 msgctxt "@label:button"
 msgid "Open Text Properties"
 msgstr "លក្ខណៈ​សម្បត្តិ..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:129
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Open the Text Properties Docker to edit properties like font size and style."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:139
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:136
 #, fuzzy, kde-format
 #| msgid "Options"
 msgctxt "@label:group"
 msgid "Options"
 msgstr "ជម្រើស​​"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:145
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:142
 #, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Use Visual Cursor"
 msgstr "បិទភ្ជាប់​នៅ​ទីតាំង​ទស្សន៍​ទ្រនិច"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:152
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:149
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Use the visual order for bidirectional text."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:161
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:158
 #, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Paste Rich Text by Default"
 msgstr "កំណត់​ទៅលំនាំដើម​ឡើង​វិញ"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:168
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:165
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Always paste rich text when using paste action."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:181
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:178
 #, fuzzy, kde-format
 msgctxt "@label:button"
 msgid "Type Setting Mode"
 msgstr "របៀបវាស់ ៖​"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:191
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:188
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable type setting mode."
 msgstr "ការ​កំណត់​បន្ទះ"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:202
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:199
 #, fuzzy, kde-format
 #| msgid "Dialog"
 msgctxt "@label:group"
 msgid "Dialogs"
 msgstr "ប្រអប់"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:207
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:204
 #, fuzzy, kde-format
 #| msgid "Source"
 msgctxt "@label:button"
 msgid "Edit SVG Source"
 msgstr "ប្រភព"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:215
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:212
 #, fuzzy, kde-format
 #| msgid "Duplicate the currently selected layer or mask"
 msgctxt "@info:tooltip"
 msgid "Edit the currently selected text as SVG XML."
 msgstr "ស្ទួន​ស្រទាប់ ឬ​របាំង​ដែល​បាន​ជ្រើស​បច្ចុប្បន្ន"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:221
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:218
 #, fuzzy, kde-format
 msgctxt "@label:button"
 msgid "Glyph Palette"
 msgstr "ជ្រើស​តំបន់​ធ្វើ​ការ​"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:229
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:226
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69208,21 +69208,21 @@ msgid ""
 "Unicode Variations of glyphs, as well as a Character Map."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:240
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:237
 #, fuzzy, kde-format
 #| msgid "&Convert Image Type..."
 msgctxt "@label:group"
 msgid "Convert Type..."
 msgstr "បម្លែង​ប្រភេទ​រូបភាព​..."
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:267
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:249
 #, fuzzy, kde-format
 #| msgid "Performance"
 msgctxt "@label:button"
 msgid "Preformatted"
 msgstr "ដំណើរ​ការ"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69230,14 +69230,14 @@ msgid ""
 "inserted so the lines from wrapping or positioning remain separated."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:284
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:274
 #, fuzzy, kde-format
 #| msgid "Sine"
 msgctxt "@label:button"
 msgid "Inline Wrapped"
 msgstr "ស៊ីនុស"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:292
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:290
 #, fuzzy, kde-format
 #| msgid ""
 #| "The current image is too big to create a pattern. The pattern will be "
@@ -69248,13 +69248,13 @@ msgid ""
 "lines are not removed."
 msgstr "រូបភាព​បច្ចុប្បន្ន​ធំពេក​ដើម្បី​បង្កើត​លំនាំដើម ។ លំនាំ​ដើម​នឹង​ត្រូវ​បាន​ធ្វើ​មាន​ដ្ឋាន​ខាង​ក្រោម ។"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:299
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:297
 #, fuzzy, kde-format
 msgctxt "@label:button"
 msgid "Pre-positioned"
 msgstr "របៀប​តែង"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:307
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:313
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69262,19 +69262,19 @@ msgid ""
 "lines are collapsed. This is for backward compatibility with SVG 1.1."
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:319
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
 #, kde-format
 msgctxt "@label:group"
 msgid "Debug"
 msgstr ""
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:325
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:331
 #, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Show Char Bounding Boxes"
 msgstr "របៀប​លាយ​"
 
-#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:335
+#: plugins/tools/svgtexttool/SvgTextToolOptions.qml:341
 #, fuzzy, kde-format
 msgctxt "@option:check"
 msgid "Show Line Boxes"

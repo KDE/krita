@@ -4,8 +4,6 @@
 #include <QHBoxLayout>
 #include <QAction>
 
-#include "kis_debug.h"
-
 struct KisCollapsibleButtonGroup::Private {
 
     Private() {
@@ -36,9 +34,7 @@ KisCollapsibleButtonGroup::KisCollapsibleButtonGroup(QWidget *parent)
     m_d->collapsedButton.reset(new QToolButton(this));
     m_d->layout->addWidget(m_d->collapsedButton.data());
 
-    connect(m_d->collapsedButton.data(), &QToolButton::triggered, this, [this](QAction* triggered) {
-        m_d->collapsedButton->setDefaultAction(triggered);
-    });
+    m_d->collapsedButton->setPopupMode(QToolButton::InstantPopup);
 }	
 
 void KisCollapsibleButtonGroup::setAutoRaise(bool autoRaise)
@@ -111,7 +107,7 @@ QToolButton* KisCollapsibleButtonGroup::addAction(QAction *action)
     button->setIconSize(iconSize());
 
     m_d->allButtons.append(button);
-    m_d->layout->insertWidget(1, button);
+    m_d->layout->addWidget(button);
 
     action->setIconVisibleInMenu(true);
     if (action->text().isEmpty()) {
@@ -120,8 +116,11 @@ QToolButton* KisCollapsibleButtonGroup::addAction(QAction *action)
         action->setText(action->toolTip());
     }
 
+    if (m_d->collapsedButton->icon().isNull()) {
+        m_d->collapsedButton->setIcon(action->icon());
+    }
+
     m_d->collapsedButton->addAction(action);
-    m_d->collapsedButton->setDefaultAction(action);
 
     button->setAutoRaise(autoRaise());
     button->setVisible(!m_d->collapsed);

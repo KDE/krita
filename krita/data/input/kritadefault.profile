@@ -15,7 +15,7 @@
 
 [General]
 name=Krita Default
-version=7
+version=8
 
 [Pan Canvas]
 0={0;4;[];0;0;6}

@@ -206,16 +206,25 @@ void KisInputProfileManager::loadProfiles()
             continue;
         }
 
+ 
         // Only entries of exactly the right version can be considered
         entry.version = config.group("General").readEntry("version", 0);
         entry.name = config.group("General").readEntry("name");
+
+        // Migrations can create backups that it turn can be used by migrations to migrate them!
+        // If a config is already migrated we skip it
+        if (config.group("General").hasKey("migrated")) {
+            continue;
+        }
 
         // NOTE: Migrating profiles doesn't just mean porting them to new version. Migrating a profile
         // may override the existing newer profile file.
         if (entry.version < PROFILE_VERSION) {
             // we only utilize the first entry, because it is the most local one and the one which has to be
-            // migrated.
-            profileEntriesToMigrate[entry.name] = entry;
+            // migrated. Older profiles from other data dirs (e.g. a system-wide install) must not replace it.
+            if (!profileEntriesToMigrate.contains(entry.name)) {
+                profileEntriesToMigrate[entry.name] = entry;
+            }
 
         } else if (entry.version == PROFILE_VERSION) {
             if (!profileEntries.contains(entry.name)) {
@@ -345,10 +354,19 @@ KisInputProfile* KisInputProfileManager::loadProfileWithMigration(const ProfileE
     } else if (profileEntry.version == 6) {
         KisInputProfileMigratorFrom6 migratorFromV6(this);
         parsedShortcuts = migratorFromV6.migrate(profileEntry);
+    } else if (profileEntry.version == 7) {
+        KisInputProfileMigratorFrom7 migratorFromV7(this);
+        parsedShortcuts = migratorFromV7.migrate(profileEntry);
     } else {
         warnKrita << "Unable to migrate input profile: unknown version:" << profileEntry.version << "("
                   << profileEntry.fullpath << ")";
         return nullptr;
+    }
+
+    // v5 and v6 profiles have only been brought up to v7 above, so apply the 7 -> 8 step too.
+    if (profileEntry.version < 7) {
+        KisInputProfileMigratorFrom7 migratorFromV7(this);
+        parsedShortcuts = migratorFromV7.migrateShortcuts(parsedShortcuts);
     }
 
     dbgKrita << "Migrating a profile " << profileEntry.name << "(" << profileEntry.fullpath << ")" << "from version" << profileEntry.version;

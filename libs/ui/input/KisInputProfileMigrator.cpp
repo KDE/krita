@@ -7,6 +7,7 @@
 #include "KisInputProfileMigrator.h"
 
 #include <QDebug>
+#include <QSet>
 
 #include <KisMpl.h>
 
@@ -16,11 +17,15 @@
 
 #include <kis_assert.h>
 
+#include "input/kis_temporary_straight_ruler_action.h"
+#include "input/kis_tool_invocation_action.h"
 #include "kis_abstract_input_action.h"
 #include "kis_input_profile_manager.h"
 #include "kis_shortcut_configuration.h"
 #include "kis_pan_action.h"
 #include "kis_zoom_and_rotate_action.h"
+
+#include <algorithm>
 
 KisInputProfileMigrator::~KisInputProfileMigrator()
 {
@@ -184,6 +189,78 @@ QList<KisShortcutConfiguration> KisInputProfileMigratorFrom6::migrate(const Prof
         newNativeGestureShortcut.setNativeGesture(KisShortcutConfiguration::TouchpadScroll);
         newNativeGestureShortcut.setMode(KisPanAction::PanModeShortcut);
         shortcuts.append(newNativeGestureShortcut);
+    }
+
+    return shortcuts;
+}
+
+KisInputProfileMigratorFrom7::KisInputProfileMigratorFrom7(KisInputProfileManager *manager)
+    : m_manager(manager)
+{
+}
+
+KisInputProfileMigratorFrom7::~KisInputProfileMigratorFrom7()
+{
+}
+
+QList<KisShortcutConfiguration> KisInputProfileMigratorFrom7::migrate(const ProfileEntry &profile)
+{
+    return migrateShortcuts(getShortcutsFromProfile(profile.fullpath, m_manager));
+}
+
+QList<KisShortcutConfiguration> KisInputProfileMigratorFrom7::migrateShortcuts(QList<KisShortcutConfiguration> shortcuts)
+{
+    auto actions = m_manager->actions();
+    auto actionIt = std::find_if(actions.begin(), actions.end(), kismpl::mem_equal_to(&KisAbstractInputAction::id, "Temporary Straight Ruler"));
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(actionIt != actions.end(), shortcuts);
+
+    KisAbstractInputAction *rulerAction = *actionIt;
+    bool removedLineTool = false;
+
+    for (auto it = shortcuts.begin(); it != shortcuts.end();) {
+        if (it->action()->id() == "Tool Invocation" &&
+            it->mode() == KisToolInvocationAction::LineToolShortcut &&
+            it->type() == KisShortcutConfiguration::MouseButtonType &&
+            it->keys() == QList<Qt::Key>{Qt::Key_V} &&
+            it->buttons() == Qt::LeftButton) {
+
+            it = shortcuts.erase(it);
+            removedLineTool = true;
+        } else {
+            ++it;
+        }
+    }
+
+    if (!removedLineTool) {
+        return shortcuts;
+    }
+
+    KisShortcutConfiguration rulerShortcut;
+    rulerShortcut.setAction(rulerAction);
+    rulerShortcut.setMode(KisTemporaryStraightRulerAction::NormalShortcut);
+    rulerShortcut.setType(KisShortcutConfiguration::MouseButtonType);
+    rulerShortcut.setKeys({Qt::Key_V});
+    rulerShortcut.setButtons(Qt::LeftButton);
+    shortcuts.append(rulerShortcut);
+
+    const QSet<Qt::Key> shiftV = {Qt::Key_Shift, Qt::Key_V};
+
+    const bool shiftVTaken = std::any_of(shortcuts.begin(), shortcuts.end(),
+        [&](const KisShortcutConfiguration &s) {
+            const QList<Qt::Key> keys = s.keys();
+            return s.type() == KisShortcutConfiguration::MouseButtonType &&
+                   s.buttons() == Qt::LeftButton &&
+                   QSet<Qt::Key>(keys.begin(), keys.end()) == shiftV;
+        });
+
+    if (!shiftVTaken) {
+        KisShortcutConfiguration angleRulerShortcut;
+        angleRulerShortcut.setAction(rulerAction);
+        angleRulerShortcut.setMode(KisTemporaryStraightRulerAction::SnapToAngleShortcut);
+        angleRulerShortcut.setType(KisShortcutConfiguration::MouseButtonType);
+        angleRulerShortcut.setKeys({Qt::Key_Shift, Qt::Key_V});
+        angleRulerShortcut.setButtons(Qt::LeftButton);
+        shortcuts.append(angleRulerShortcut);
     }
 
     return shortcuts;

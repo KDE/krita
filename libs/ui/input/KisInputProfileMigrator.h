@@ -77,4 +77,21 @@ private:
     KisInputProfileManager *m_manager;
 };
 
+/**
+ * Migrates Krita profile from version 7 to version 8:
+ * moves the default V + click from "Line Tool" to "Temporary Straight Ruler".
+ */
+class KisInputProfileMigratorFrom7 : public KisInputProfileMigrator
+{
+public:
+    KisInputProfileMigratorFrom7(KisInputProfileManager *manager);
+    ~KisInputProfileMigratorFrom7() override;
+
+    QList<KisShortcutConfiguration> migrate(const ProfileEntry &profile) override;
+    QList<KisShortcutConfiguration> migrateShortcuts(QList<KisShortcutConfiguration> shortcuts);
+
+private:
+    KisInputProfileManager *m_manager;
+};
+
 #endif // __KISINPUTPROFILEMIGRATOR_H_

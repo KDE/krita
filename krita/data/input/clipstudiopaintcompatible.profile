@@ -15,7 +15,7 @@
 
 [General]
 name=Clip Studio Paint Compatible
-version=7
+version=8
 
 [Pan Canvas]
 0={0;2;[20];1;0;0}

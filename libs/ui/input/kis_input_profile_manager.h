@@ -12,7 +12,7 @@
 
 #include "kritaui_export.h"
 
-#define PROFILE_VERSION 7
+#define PROFILE_VERSION 8
 
 class KisAbstractInputAction;
 class KisInputProfile;

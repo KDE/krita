@@ -241,10 +241,10 @@ KisAnimTimelineDockerTitlebar::KisAnimTimelineDockerTitlebar(QWidget* parent) :
             layout->addWidget(btnAudioMenu);
         }
 
-        {   // Timing menu..
+        {   // Duration and timing menu..
             btnTimingMenu = new QToolButton(this);
             btnTimingMenu->setIcon(KisIconUtils::loadIcon("time-menu"));
-            btnTimingMenu->setToolTip(i18n("duration and timing menu"));
+            btnTimingMenu->setToolTip(i18n("Duration and timing menu"));
             btnTimingMenu->setIconSize(QSize(22, 22));
             btnTimingMenu->setAutoRaise(true);
 

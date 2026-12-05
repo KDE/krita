@@ -54,7 +54,7 @@ public:
 
     QToolButton *btnOnionSkinsMenu;
     QToolButton *btnAudioMenu;
-    QToolButton *btnSettingsMenu;
+    QToolButton *btnTimingMenu;
 
     KisIntParseSpinBox *sbStartFrame;
     KisIntParseSpinBox *sbEndFrame;

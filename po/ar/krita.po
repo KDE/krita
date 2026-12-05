@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 00:58+0000\n"
-"PO-Revision-Date: 2026-12-03 14:38+0400\n"
+"PO-Revision-Date: 2026-12-04 16:12+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -43512,16 +43512,14 @@ msgid "Animation Timeline"
 msgstr "الخط الزمني للحركة"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "قائمة قشور البصل"
+msgstr "أظهر رسّام قشور البصل"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "آليّ"
+msgstr "مفتاح آلي"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43534,10 +43532,9 @@ msgid "AutoKey Duplicate"
 msgstr "إطار رئيس آلي مكرر"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "قائمة الصوت"
+msgstr "قائمة المفتاح الآلي"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43570,10 +43567,9 @@ msgid "Animation audio menu"
 msgstr "قائمة صوت الحركة"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "قائمة إعدادات الحركة"
+msgstr "قائمة المدة والتوقيت"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -70277,12 +70273,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"استخدم نقطة المحور عند التحجيم باستخدام المقابض على اللوحة أيضًا. اضغط مفتاح "
+"Alt لتجاوز الخيار الحالي."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "إجراءات الفأرة تحجّم حول نقطة المحور"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113

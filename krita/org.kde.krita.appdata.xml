@@ -134,7 +134,7 @@
     <p xml:lang="tr">Krita, tam özellikli bir sayısal sanat stüdyosudur.</p>
     <p xml:lang="ug">Krita تولۇق ئىقتىدارلىق رەقەملىك سەنئەت خىزمەتخانىسى يۇمشاق دېتالى.</p>
     <p xml:lang="uk">Krita — повноцінний комплекс для створення цифрових художніх творів.</p>
-    <p xml:lang="uz">Krita — töliq imkoniyatlarga ega raqamli sanʼat studiyasidir.</p>
+    <p xml:lang="uz">Krita — töliq imkoniyatli raqamli sanʼat studiyasi.</p>
     <p xml:lang="zh-CN">Krita 是一款功能齐全的数字绘画工作室软件。</p>
     <p xml:lang="zh-TW">Krita 是全功能的數位藝術工作室。</p>
     <p>It is perfect for sketching and painting, and presents an end–to–end solution for creating digital painting files from scratch by masters.</p>
@@ -175,7 +175,7 @@
     <p xml:lang="tok">sitelen la ona li wawa. ona li pana e wile ale pi sitelen ilo tawa sina.</p>
     <p xml:lang="tr">Eskiz ve boyama için mükemmeldir ve ustaların sıfırdan sayısal boyama dosyaları oluşturmaları için uçtan uca bir çözüm sunar.</p>
     <p xml:lang="uk">Цей комплекс чудово пасує для створення ескізів та художніх зображень і є самодостатнім набором для створення файлів цифрових полотен «з нуля» для справжніх художників.</p>
-    <p xml:lang="uz">U eskiz va rasm çiziş uçun ajoyib vosita bölib, ustalar tomonidan noldan raqamli rassomlik fayllarini yaratiş uçun töliq yeçimni taqdim etadi.</p>
+    <p xml:lang="uz">U qoralama çiziş va rasm çiziş uçun juda mos bölib, ustalar tomonidan noldan raqamli rassomlik fayllarini yaratiş uçun töliq yeçimni taqdim etadi.</p>
     <p xml:lang="zh-CN">Krita 既适合起草，也适合上色细化。您可以轻松使用 Krita 从头到尾完成一副精美的画作。</p>
     <p xml:lang="zh-TW">它是素描和繪畫的完美選擇，並提供了一個從零開始建立數位繪畫檔的端到端解決方案。</p>
     <p>
@@ -218,7 +218,7 @@
     <p xml:lang="sv">Krita är ett utmärkt val för att skapa concept art, serier, strukturer för återgivning och bakgrundsmålningar. Krita stöder många färgrymder som RGB och CMYK med 8- och 16-bitars heltal, samt 16- och 32-bitars flyttal.</p>
     <p xml:lang="tr">Krita, konsept sanat, çizgi roman, işleme için dokular ve mat resimler oluşturmak için harika bir seçimdir. Krita, 8 ve 16 bit tam sayı kanallarında ve 16 ve 32 bit kayan nokta kanallarında RGB ve CMYK gibi birçok renk uzayını destekler.</p>
     <p xml:lang="uk">Krita — чудовий інструмент для створення концептуального живопису, коміксів, текстур для моделей та декорацій. У Krita передбачено підтримку багатьох просторів кольорів, зокрема RGB та CMYK з 8-бітовими та 16-бітовими цілими значеннями, а також 16-бітовими та 32-бітовими значеннями з рухомою крапкою для каналів кольорів.</p>
-    <p xml:lang="uz">Krita konsept-art, komikslar, renderlaş uçun teksturalar va fon rasmlari (matte painting) yaratiş uçun ajoyib tanlovdir. Krita 8 va 16 bitli butun sonli kanallarda hamda 16 va 32 bitli suzuvçi nuqtali kanallarda RGB va CMYK kabi köplab rang fazolarini qöllab-quvvatlaydi.</p>
+    <p xml:lang="uz">Krita konsept-art, komikslar, renderlaş uçun teksturalar va met-peynting yaratiş uçun ajoyib tanlovdir. Krita 8 va 16 bitli butun sonli kanallarda RGB va CMYK kabi köplab rang fazolarini, şuningdek 16 va 32 bitli suzuvçi nuqtali kanallarni qöllab-quvvatlaydi.</p>
     <p xml:lang="zh-CN">Krita 是绘制概念美术、漫画、纹理和贴图接景的理想工具。它支持多种色彩空间，如 8 位、16 位整数以及 16 位、32 位浮点通道的 RGB 和 CMYK 颜色模型。</p>
     <p xml:lang="zh-TW">Krita 是創造概念藝術、漫畫、彩現紋理和場景繪畫的絕佳選擇。Krita 在 8 位元和 16 位元整數色版，以及 16 位元和 32 位元浮點色板中支援 RGB 和 CMYK 等多種色彩空間。</p>
     <p>Have fun painting with the advanced brush engines, amazing filters and many handy features that make Krita enormously productive.</p>
@@ -259,7 +259,7 @@
     <p xml:lang="sv">Ha det så kul vid målning med de avancerade penselfunktionerna, fantastiska filtren och många praktiska funktioner som gör Krita så enormt produktiv.</p>
     <p xml:lang="tr">Krita’yı inanılmaz derecede üretken kılan gelişmiş fırça işletkeleri, mükemmel süzgeçler ve işinizi kolaylaştıran birçok özellik ile boyama yapmanın keyfine varın.</p>
     <p xml:lang="uk">Отримуйте задоволення від малювання за допомогою пензлів з найширшими можливостями, чудових фільтрів та багатьох зручних можливостей, які роблять Krita надзвичайно продуктивним засобом малювання.</p>
-    <p xml:lang="uz">Ilğor möyqalam dvigatellari, ajoyib filtrlar va Krita’ni nihoyatda samarali qiladigan köplab qulay imkoniyatlar bilan rasm çizişdan zavqlaning.</p>
+    <p xml:lang="uz">Krita ni nihoyatda samarali qiladigan ilgör möyqalam mexanizmlari, ajoyib filtrlar va köplab qulay funksiyalar bilan rasm çizişdan zavqlaning.</p>
     <p xml:lang="zh-CN">Krita 具有功能强大的笔刷引擎、种类繁多的滤镜以及便于操作的交互设计。您可以在 Krita 中高效自如地发挥创意。</p>
     <p xml:lang="zh-TW">使用先進的筆刷引擎、驚人的濾鏡和許多方便的功能來開心地繪畫，讓 Krita 擁有巨大的生產力。</p>
   </description>
@@ -307,7 +307,7 @@
       <caption xml:lang="sv">Krita är en fullfjädrad digital konststudio</caption>
       <caption xml:lang="tr">Krita, tam özellikli bir sayısal sanat stüdyosudur</caption>
       <caption xml:lang="uk">Krita — повноцінний комплекс для цифрового малювання</caption>
-      <caption xml:lang="uz">Krita — töliq imkoniyatlarga ega raqamli rassomlik studiyasi</caption>
+      <caption xml:lang="uz">Krita — töliq imkoniyatli raqamli rassomlik studiyasi</caption>
       <caption xml:lang="zh-CN">Krita 是一款功能齐全的数字绘画软件。</caption>
       <caption xml:lang="zh-TW">Krita 是全功能的數位繪圖工作室</caption>
       <image>https://cdn.kde.org/screenshots/krita/splash.png</image>
@@ -349,7 +349,7 @@
       <caption xml:lang="sv">Startfönstret ger nu också senaste nytt om Krita</caption>
       <caption xml:lang="tr">Başlangıç penceresi, artık size Krita ile ilgili en yeni haberleri de veriyor</caption>
       <caption xml:lang="uk">У початковому вікні програми ви можете бачити найсвіжіші новини щодо Krita</caption>
-      <caption xml:lang="uz">Boşlanğiç oyna endi sizga Krita haqidagi eng sönggi yangiliklarni ham taqdim etadi</caption>
+      <caption xml:lang="uz">Boşlaniş oynasi endi sizga Krita haqidagi eng sönggi yangiliklarni ham taqdim etadi</caption>
       <caption xml:lang="zh-CN">Krita 的启动画面会展示最近文档和最新官方新闻。</caption>
       <caption xml:lang="zh-TW">開始視窗也提供給您關於 Krita 的最新消息</caption>
       <image>https://cdn.kde.org/screenshots/krita/welcomepage.png</image>
@@ -391,7 +391,7 @@
       <caption xml:lang="sv">Det finns mer än tio enormt kraftfulla penselgränssnitt</caption>
       <caption xml:lang="tr">Ondan fazla aşırı yetenekli fırça işletkesi vardır</caption>
       <caption xml:lang="uk">У програмі передбачено понад десяток надзвичайно потужних рушіїв пензлів</caption>
-      <caption xml:lang="uz">Öndan ortiq nihoyatda kuçli möyqalam dvigatellari mavjud</caption>
+      <caption xml:lang="uz">Öndan ortiq nihoyatda kuçli möyqalam mexanizmlari mavjud</caption>
       <caption xml:lang="zh-CN">Krita 内建超过十种功能强大的笔刷引擎。</caption>
       <caption xml:lang="zh-TW">有超過十款功能非常強大的筆刷引擎</caption>
       <image>https://cdn.kde.org/screenshots/krita/brush_editor.png</image>
@@ -433,7 +433,7 @@
       <caption xml:lang="tok">sitelen li ken tawa! kepeken ilo Kita la sina ken sitelen e sitelen wan mute li ken pali e sitelen tawa kepeken ni</caption>
       <caption xml:lang="tr">Canlandırma yapmayı seviyor musunuz? Krita, klasik elle çizilen canlandırmalar için gereken her türlü aracı size sunuyor</caption>
       <caption xml:lang="uk">Працюєте із анімацією? У Krita ви знайдете усе, що потрібно для створення традиційної, намальованої вручну анімації</caption>
-      <caption xml:lang="uz">Animatsiyaga qiziqasizmi? Krita anʼanaviy, qölda çiziladigan animatsiya uçun zarur bölgan barça vositalarni taqdim etadi</caption>
+      <caption xml:lang="uz">Animatsiyaga qiziqasizmi? Krita anʼanaviy, qölda çizilgan animatsiya uçun zarur bölgan barça narsani taqdim etadi</caption>
       <caption xml:lang="zh-CN">Krita 还提供了手绘动画制作所需的全套工具和面板。</caption>
       <caption xml:lang="zh-TW">想做動畫？Krita 提供您在傳統、手繪動畫所需的任何東西</caption>
       <image>https://cdn.kde.org/screenshots/krita/animation.png</image>
@@ -476,7 +476,7 @@
       <caption xml:lang="tok">sina sona ala sitelen kepeken ilo nanpa la, mi jo e lipu sona suli</caption>
       <caption xml:lang="tr">Sayısal boyamaya yeniyseniz ayrıntılı ve güncel bir kılavuz vardır</caption>
       <caption xml:lang="uk">Якщо ви не маєте достатнього досвіду у цифровому малюванні, скористайтеся нашим докладним і актуальним підручником</caption>
-      <caption xml:lang="uz">Agar raqamli rassomlikda yangi bölsangiz, batafsil va dolzarb qöllanma mavjud</caption>
+      <caption xml:lang="uz">Agar raqamli rassomlikda yangi bölsangiz, keng qamrovli va zamonaviy qöllanma mavjud</caption>
       <caption xml:lang="zh-CN">如果您是数字绘画的初学者，我们还准备了内容详尽，及时更新的使用手册。</caption>
       <caption xml:lang="zh-TW">如果您是數位繪圖的新手，我們提供廣範而且不斷更新的說明手冊</caption>
       <image>https://cdn.kde.org/screenshots/krita/manual.png</image>
@@ -554,7 +554,7 @@
       <caption xml:lang="sv">Och det finns även en integrering med G'Mic, som lägger till ytterligare hundratals filter.</caption>
       <caption xml:lang="tr">Ek olarak, yüzlerce daha süzgeci sunan G’Mic tümleştirmesi de vardır</caption>
       <caption xml:lang="uk">І, крім того, маємо інтеграцію із G'Mic, що додає ще сотні фільтрів</caption>
-      <caption xml:lang="uz">Şuningdek, G'Mic bilan integratsiya ham mavjud bölib, u yana yuzlab qöşimça filtrlarni qöşadi</caption>
+      <caption xml:lang="uz">Bundan taşqari, G'Mic bilan integratsiya ham mavjud bölib, u yana yuzlab filtrlarni qöşadi</caption>
       <caption xml:lang="zh-CN">它还整合了 G'Mic，可以使用它的数百款滤镜</caption>
       <caption xml:lang="zh-TW">而且也整合了 G'Mic，額外提供了過百款濾鏡</caption>
       <image>https://cdn.kde.org/screenshots/krita/gmic.png</image>
@@ -660,7 +660,7 @@
         <p xml:lang="sv">En mindre felrättningsutgåva för kanalen Krita Stable</p>
         <p xml:lang="tr">Krita Kararlı kanalı için küçük bir hata düzeltme yayımı</p>
         <p xml:lang="uk">Проміжний випуск із виправленнями вад для каналу Krita Stable</p>
-        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">Krita 稳定分支的小缺陷修复版本</p>
       </description>
       <artifacts>
@@ -710,7 +710,7 @@
         <p xml:lang="sv">En mindre felrättningsutgåva för kanalen Krita Stable</p>
         <p xml:lang="tr">Krita Kararlı kanalı için küçük bir hata düzeltme yayımı</p>
         <p xml:lang="uk">Проміжний випуск із виправленнями вад для каналу Krita Stable</p>
-        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">Krita 稳定分支的小缺陷修复版本</p>
       </description>
       <artifacts>
@@ -760,7 +760,7 @@
         <p xml:lang="sv">En mindre felrättningsutgåva för kanalen Krita Stable</p>
         <p xml:lang="tr">Krita Kararlı kanalı için küçük bir hata düzeltme yayımı</p>
         <p xml:lang="uk">Проміжний випуск із виправленнями вад для каналу Krita Stable</p>
-        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">Krita 稳定分支的小缺陷修复版本</p>
       </description>
       <artifacts>
@@ -810,7 +810,7 @@
         <p xml:lang="sv">En mindre felrättningsutgåva för kanalen Krita Stable</p>
         <p xml:lang="tr">Krita Kararlı kanalı için küçük bir hata düzeltme yayımı</p>
         <p xml:lang="uk">Проміжний випуск із виправленнями вад для каналу Krita Stable</p>
-        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">Krita 稳定分支的小缺陷修复版本</p>
       </description>
       <artifacts>
@@ -860,7 +860,7 @@
         <p xml:lang="sv">En mindre felrättningsutgåva för kanalen Krita Stable</p>
         <p xml:lang="tr">Krita Kararlı kanalı için küçük bir hata düzeltme yayımı</p>
         <p xml:lang="uk">Проміжний випуск із виправленнями вад для каналу Krita Stable</p>
-        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Krita barqaror (Stable) kanali uçun kiçik xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">Krita 稳定分支的小缺陷修复版本</p>
       </description>
       <artifacts>
@@ -911,7 +911,7 @@
         <p xml:lang="sv">Den här versionen åtgärdar huvudsakligen ett problem med långsamhet för Windows-användare som använder automatiseringsverktyg som Microsoft Windows Powertoys Fancy Zones eller Google Drive.</p>
         <p xml:lang="tr">Bu yayım, özellikle Microsoft Windows Powertoys’un Fancy Zones veya Google Drive eklentisi gibi otomasyon araçlarını kullanan Windows kullanıcıları için yaşanan yavaşlama sorununu gidermeyi amaçlamaktadır.</p>
         <p xml:lang="uk">У цьому випуску, в основному, виправлено проблему уповільнення для користувачів Windows, які використовують інструменти автоматизації, зокрема Fancy Zones з Microsoft Windows Powertoys або додаток Диск Google.</p>
-        <p xml:lang="uz">Uşbu reliz asosan Microsoft Windows PowerToys’ning FancyZones yoki Google Drive plagini kabi avtomatlaştiriş vositalaridan foydalanadigan Windows foydalanuvçilarida kuzatilgan sekinlaşiş muammosini tuzatadi</p>
+        <p xml:lang="uz">Uşbu reliz asosan Microsoft Windows Powertoys' Fancy Zones yoki Google Drive plagini kabi avtomatlaştiriş vositalaridan foydalanadigan Windows foydalanuvçilari uçun sekinlaşiş muammosini tuzatadi</p>
         <p xml:lang="zh-CN">这一版软件主要修复了 Windows 用户在使用某些自动化工具，如 Powertoys 的 Fancy Zones 或 Google Drive 插件时的拖慢问题。</p>
       </description>
       <artifacts>
@@ -962,7 +962,7 @@
         <p xml:lang="sv">En ny större utgåva med det nya textverktyget på duken, funktioner för att stänga luckor, markeringsverktygsfältet och det nya knivverktyget</p>
         <p xml:lang="tr">Yeni tuval üzeri metin aracı, boşluk doldurma aracı, seçim araç çubuğu ve yeni bıçak aracını içeren büyük bir yayım!</p>
         <p xml:lang="uk">У новому основному випуску програми реалізовано новий інструмент для роботи з текстом на полотні, можливості усування прогалин, панель інструментів позначення та новий інструмент «Ніж»</p>
-        <p xml:lang="uz">Xolstda matn yozişning yangi vositasi, boşliqlarni yopiş imkoniyatlari, tanlaş asboblar paneli va yangi piçoq vositasini öz içiga olgan yirik yangi reliz</p>
+        <p xml:lang="uz">Tuvalda yangi matn vositasi, boğliqsiz joylarni yopiş funksiyalari, tanlaş asboblar paneli va yangi piçoq vositasiga ega yangi yirik reliz</p>
         <p xml:lang="zh-CN">这是一个大版本更新，带来了完全重写的所见即所得文本工具、选区和填充自动闭合间隙、画布浮动选区操作工具条和漫画格子框编辑工具。</p>
       </description>
       <artifacts>
@@ -1013,7 +1013,7 @@
         <p xml:lang="sv">En felrättningsutgåva med ett antal rättningar av krascher och tillfälliga lösningar för att förbättra användningen med Xiaomi Pad</p>
         <p xml:lang="tr">Xiaomi Pad ile kullanımını iyileştirmek için bir dizi çökme düzeltmesi ve geçici çözüm içeren hata düzeltme sürümü.</p>
         <p xml:lang="uk">Це випуск із виправленнями вад, зокрема аварійних завершень роботи, а також удосконаленнями для користування з Xiaomi Pad</p>
-        <p xml:lang="uz">Bir qator nosozliklar (crash) tuzatilgan va Xiaomi Pad bilan işlaşni yaxşilaş uçun yeçimlar qöşilgan xatolarni tuzatiş relizi</p>
+        <p xml:lang="uz">Xiaomi Pad bilan işlaşni yaxşilaş uçun bir qator işdan çiqişlarni tuzatişlar va vaqtinçalik yeçimlarni öz içiga olgan xatoliklarni tuzatiş relizi</p>
         <p xml:lang="zh-CN">这是一个程序缺陷修复版本，重点修复了一系列崩溃问题，并改善了小米平板的压感笔兼容性。</p>
       </description>
       <artifacts>
@@ -1115,7 +1115,7 @@
         <p xml:lang="sv">Bara lite senare än vi hade planerat är nästa funktionsutgåva av Krita här! Med en hel rad nya typer av fyllager, inklusive den riktigt mångsidiga SeExpr-baserade skriptbara typen av fyllager, spännande nya alternativ för Kritas penslar som toningsavbildningsläget för penslar, ljusstyrka och toningslägen för penselstrukturer, stöd för dynamisk användning av färger i toningar, webm-export för animeringar, nya skriptfunktioner, och naturligtvis hundratals felrättningar som gör den här versionen av Krita bättre än någonsin. Särskilt spännande är alla korrigeringar vi har gjort för Krita på ChromeOS och Android.</p>
         <p xml:lang="tr">Planladığımızdan biraz daha geç olsa da, Krita’nın bir sonraki özellik sürümü karşınızda! Gerçekten çok yönlü SeExpr tabanlı betikle çalıştırılabilen dolgu katmanı türü de dahil olmak üzere bir dizi yeni dolgu katmanı türü, fırçalar için gradyan harita kipi, fırça dokuları için parlaklık ve gradyan kipleri, gradyanlarda devingen renk kullanımı desteği, canlandırmalar için WEBM dışa aktarma, yeni betik özellikleri ve elbette, Krita’nın bu sürümünü her zamankinden daha iyi hale getiren yüzlerce hata düzeltmesiyle karşınızdayız. Özellikle ChromeOS ve Android’deki Krita için yaptığımız tüm düzeltmeler çok heyecan verici!</p>
         <p xml:lang="uk">Трохи пізніше, ніж ми планували, але це наступний повноцінний випуск Krita! З цілою низкою нових типів шарів залиття, включаючи справді універсальний скриптовий тип шару заливки на основі SeExpr, захопливі нові можливості пензлів Krita, такі як режим карти градієнта для пензлів, режими освітленості та градієнта для текстур пензлів, підтримка динамічного використання кольорів у градієнтах, експорт анімації до webm, нові функції скриптів — і, звичайно ж, сотні виправлень помилок, які роблять цю версію Krita кращою, ніж будь-коли. Особливо захопливими є всі виправлення, які ми зробили для Krita на ChromeOS та Android!</p>
-        <p xml:lang="uz">Rejalaştirganimizdan biroz keçroq bölsa-da, Krita’ning navbatdagi yangi imkoniyatlar relizi tayyor! Unda köplab yangi töldiriş qatlami turlari, jumladan nihoyatda köp qirrali SeExpr asosidagi skriptlanuvçi töldiriş qatlami, Krita möyqalamlari uçun gradiyent xaritasi rejimi, möyqalam teksturalari uçun yorqinlik va gradiyent rejimlari, gradiyentlarda ranglardan dinamik foydalanişni qöllab-quvvatlaş, animatsiyalarni WebM formatida eksport qiliş, yangi skriptlaş imkoniyatlari — va albatta, Krita’ning uşbu versiyasini har qaçongidan ham yaxşiroq qiladigan yuzlab xato tuzatişlari mavjud. Ayniqsa, ChromeOS va Android’dagi Krita uçun qilingan barça tuzatişlar quvonarlidir!</p>
+        <p xml:lang="uz">Rejalaştirganimizdan biroz keçroq bölgan bölsa-da, bu Krita ning navbatdagi yangi funksiyali relizi! Juda köp yangi töldiriş qatlami turlari, jumladan SeExpr ga asoslangan köp qirrali skriptlanadigan töldiriş qatlami turi, Krita möyqalamlari uçun ajoyib yangi imkoniyatlar (masalan, möyqalamlar uçun gradiyent xaritasi rejimi, möyqalam teksturalari uçun yoruğlik va gradiyent rejimlari), gradiyentlarda ranglardan dinamik foydalanişni qöllab-quvvatlaş, animatsiyalar uçun webm eksporti, yangi skriptlaş imkoniyatlari va albatta, Krita ning uşbu versiyasini har qaçongidan ham yaxşiroq qiladigan yuzlab xatolik tuzatişlari bilan! Ayniqsa ChromeOS va Android dagi Krita uçun qilgan barça tuzatişlarimiz juda quvonarlidir!</p>
         <p xml:lang="zh-CN">这是 Krita 的下一个大版本。新增了多种填充图层类型，包括功能强大的基于 SeExpr 的可脚本编程的填充图层类型，为 Krita 的笔刷提供了有趣的新选项，例如笔刷的渐变贴图模式、笔刷纹理的亮度和渐变模式、在渐变中动态使用颜色的支持、动画的 WebM 导出、新的 Python API 脚本编程功能——当然，还有数百个程序缺陷修复，包括安卓和 ChromeOS 版的各种修复，让这个版本的 Krita 比旧版更好用。</p>
       </description>
     </release>
@@ -1142,7 +1142,7 @@
         <p xml:lang="sv">Tre månader efter lanseringen av Krita 4.2.9 har vi en stor ny funktionsutgåva till er: Krita 4.3.0. Vi har ägnat det senaste året åt att inte bara rätta fel, trots att vi rättat över tusen problem, utan har också varit upptagna med att lägga till häftiga nya saker att experimentera med.</p>
         <p xml:lang="tr">Krita 4.2.9’un yayınlanmasından üç ay sonra, size büyük bir yeni özellik sürümü sunuyoruz: Krita 4.3.0! Geçtiğimiz yılı sadece hataları düzeltmekle (binlerce sorunu giderdik) değil, aynı zamanda oynayabileceğiniz harika yeni özellikler eklemekle de geçirdik.</p>
         <p xml:lang="uk">Через три місяці після випуску Krita 4.2.9 ми підготували для вас новий основний випуск: Krita 4.3.0! Минулий рік ми не лише виправляли помилки, хоча й виправили понад тисячу проблем, але й додавали нові цікаві речі для експериментів.</p>
-        <p xml:lang="uz">Krita 4.2.9 çiqqanidan üç oy ötib, sizga yirik yangi imkoniyatlar relizini taqdim etamiz: Krita 4.3.0! Ötgan yil davomida mingdan ortiq muammoni tuzatiş bilan birga, foydalaniş uçun qiziqarli yangi imkoniyatlar qöşiş bilan ham band böldik.</p>
+        <p xml:lang="uz">Krita 4.2.9 çiqqanidan uç oy ötgaç, siz uçun yangi yirik relizni taqdim etamiz: Krita 4.3.0! Ötgan yil davomida mingdan ortiq muammolarni tuzatibgina qolmay, sinab köriş uçun ajoyib yangi imkoniyatlarni qöşiş bilan ham band böldik.</p>
         <p xml:lang="zh-CN">在 Krita 4.2.9 发布三个月后，新的 Krita 大版本：Krita 4.3.0 发布了。过去一年里，我们不仅修复了上千个程序缺陷，还准备了新功能供您体验。</p>
         <p>There’s a whole new set of brush presets that evoke watercolor painting. There’s a color mode in the gradient map filter and a brand new palletize filter and a high pass filter. The scripting API has been extended. It’s now possible to adjust the opacity and lightness on colored brush tips separately. You can now create animated brush tips that select brush along multiple dimensions. We’ve made it possible to put the canvas area in a window of its own, so on a multi monitor setup, you can have all the controls on one monitor, and your images on the other. The color selector has had a big update. There’s a new snapshot docker that stores states of your image, and you can switch between those. There’s a brand new magnetic selection tool. Gradients can now be painting as spirals.</p>
         <p xml:lang="ar">تتوفر مجموعة كاملة جديدة من الإعدادات المسبقة للفُرش تحاكي الرسم بالألوان المائية. أُضيف وضع لوني في مرشح خريطة التدرج، ومرشح جديد كليًّا لتبسيط الألوان (palletize)، ومرشح تمرير عالٍ (high pass). وُسّعت واجهة برمجة التطبيقات (API) الخاصة بالبرمجة النصية. أصبح من الممكن الآن ضبط التعتيم والإضاءة على رؤوس الفُرش الملونة بشكل منفصل. يمكنك الآن إنشاء رؤوس فُرش متحركة تختار الفرشاة عبر أبعاد متعددة. أتحنا وضع منطقة لوحة الرسم في نافذة خاصة بها، بحيث يمكنك في إعدادات الشاشات المتعددة وضع جميع أدوات التحكم على شاشة واحدة، وصورك على الشاشة الأخرى. حُدّث منتقي الألوان تحديثًا كبيرًا. توجد لوحة (Docker) جديدة للقطات تخزن حالات صورتك، ويمكنك التنقل بينها. تتوفر أداة تحديد مغناطيسية جديدة كليًّا. ويمكن الآن رسم التدرجات كأشكال لولبية.</p>
@@ -1165,7 +1165,7 @@
         <p xml:lang="sv">Det finns en helt ny uppsättning penselförinställningar som påminner om akvarellmålning. Det finns ett färgläge i toningsavbildningsfiltret, ett helt nytt palettfilter och ett högpassfilter. Skriptprogrammeringsgränssnittet har utökats. Det är nu möjligt att justera ogenomskinlighet och ljusstyrka på färgade penselspetsar separat. Man kan nu skapa animerade penselspetsar som väljer pensel längs flera dimensioner. Vi har gjort det möjligt att placera duken i ett eget fönster, så i en installation med flera bildskärmar kan man ha alla kontroller på en skärm och bilderna på den andra. Färgväljaren har fått en stor uppdatering. Det finns en ny panel för ögonblicksbilder som lagrar bildens tillstånd, och det går att byta mellan dem. Det finns ett helt nytt magnetiskt markeringsverktyg. Toningar kan nu målas som spiraler.</p>
         <p xml:lang="tr">Suluboya resmini çağrıştıran yepyeni bir fırça önayarları kümesi var. Gradyan eşlem süzgecinde bir renk kipi, yepyeni bir paletleme ve yüksek geçiş süzgeci bulunuyor. Betik API’si genişletildi. Artık renkli fırça uçlarının matlığını ve parlaklığını ayrı ayrı ayarlamak olanaklı. Artık birden fazla boyutta fırça seçen hareketli fırça uçları oluşturabilirsiniz. Tuval alanını kendi penceresine yerleştirmeyi olanaklı kıldık, böylece çoklu monitör kurulumunda tüm kontrolleri bir monitörde, görsellerinizi ise diğerinde tutabilirsiniz. Renk seçicisi büyük bir güncelleme aldı. Görselinizin durumlarını saklayan yeni bir anlık görüntü penceresi var ve bunlar arasında geçiş yapabilirsiniz. Yepyeni bir manyetik seçim aracı var. Gradyanlar artık spiral şeklinde boyanabiliyor.</p>
         <p xml:lang="uk">Існує цілий новий набір наборів пензлів, що нагадують акварельний живопис. У фільтрі карти градієнта тепер є режим кольорів, а також абсолютно новий фільтр палітрування та фільтр високих частот. Розширено програмного інтерфейсу скриптів. Тепер можна окремо налаштовувати непрозорість та яскравість кольорових кінчиків пензлів. Тепер ви можете створювати анімовані кінчики пензлів, які вибирають пензель за кількома вимірами. Ми зробили можливим розміщення області полотна в окремому вікні, тому в багатомоніторній конфігурації ви можете мати всі елементи керування на одному моніторі, а ваші зображення – на іншому. Селектор кольорів зазнав значного оновлення. З'явилася нова панель знімків, яка зберігає стани вашого зображення, і ви можете перемикатися між ними. З'явився абсолютно новий інструмент магнітного позначення. Градієнти тепер можна малювати у вигляді спіралей.</p>
-        <p xml:lang="uz">Akvarel rassomligini eslatuvçi butunlay yangi möyqalam şablonlari töplami qöşildi. Gradiyent xaritasi filtrida rang rejimi hamda mutlaqo yangi palitralaş filtri va yuqori çastota filtri paydo böldi. Skriptlaş API kengaytirildi. Endi rangli möyqalam uçlarida şaffoflik va yorqinlikni alohida sozlaş mumkin. Şuningdek, bir neçta ölçam böyiça möyqalam tanlaydigan animatsiyali möyqalam uçlarini yaratişingiz mumkin. Xolst maydonini alohida oynaga çiqariş imkoniyati qöşildi — köp monitorli tizimlarda barça boşqaruv elementlarini bir monitorda, tasvirlaringizni esa ikkinçisida saqlaşingiz mumkin. Rang tanlagiç katta yangilanişga ega böldi. Tasviringiz holatlarini saqlaydigan va ular orasida ötiş imkonini beradigan yangi oniy surat doki qöşildi. Mutlaqo yangi magnitli tanlaş vositasi mavjud. Endi gradiyentlarni spiral şaklida ham çiziş mumkin.</p>
+        <p xml:lang="uz">Akvarel rassomligini eslatuvçi mutlaqo yangi möyqalam andozalari töplami mavjud. Gradiyent xaritasi filtrida rang rejimi hamda mutlaqo yangi palitralaş filtri va yuqori çastotali filtr qöşildi. Skriptlaş API kengaytirildi. Endi rangli möyqalam uçlarida şaffofsizlik va yoruğlikni alohida sozlaş mumkin. Endi bir neçta ölçam böyiça möyqalam tanlaydigan animatsiyali möyqalam uçlarini yaratişingiz mumkin. Tuval maydonini öz alohida oynasiga joylaştiriş imkonini yaratdik, şuning uçun köp monitorli tizimda barça boşqaruv elementlarini bir monitorda, tasvirlaringizni esa ikkinçisida saqlaşingiz mumkin. Rang tanlagič katta yangilanişga ega böldi. Tasviringiz holatlarini saqlaydigan va ular orasida almaşiş imkonini beradigan yangi suratlar (snapshot) paneli mavjud. Mutlaqo yangi magnitli tanlaş vositasi bor. Endi gradiyentlarni spiral şaklida ham çiziş mumkin.</p>
         <p xml:lang="zh-CN">新增了一整套水彩画的笔刷预设。渐变映射滤镜中新增了一种彩色模式，还新增了“色板化”滤镜和“高通”滤镜。脚本 API 得到了扩展。新增支持分别调整彩色笔尖的不透明度和亮度。新增支持创建动画笔尖，从而在多个维度上选择笔刷。新增实现了将画布区域置于单独的窗口中，这样在多显示器设置下，您可以将所有控件放在一个显示器上，而将图像放在另一个显示器上。拾色器进行了重大更新。新增了一个“快照”面板，用于存储图像图层的显示状态，您可以在这些状态之间切换。新增了一个全新的磁性选择工具。新增将渐变绘制为螺旋形。</p>
       </description>
       <url>https://krita.org/en/posts/2020/krita-4-3-0-released/</url>

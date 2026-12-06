@@ -82,7 +82,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2026-12-03 07:54+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -34520,7 +34520,7 @@ msgstr ""
 "инструмента, например размер кисти."
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, kde-format
 msgid "Normal"
 msgstr "Нормальный"
@@ -34973,12 +34973,12 @@ msgstr "Журналирование событий планшета включ�
 msgid "Tablet Event Logging Disabled"
 msgstr "Журналирование событий планшета отключено"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, kde-format
 msgid "Temporary Straight Ruler"
 msgstr "Временная прямая линейка"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
@@ -34987,7 +34987,7 @@ msgstr ""
 "<i>Временная прямая линейка</i> создаёт временную линейку для рисования с "
 "ограничениями."
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, kde-format
 msgid "Snapped Angle"
 msgstr "Угол прилипания"
@@ -39174,7 +39174,7 @@ msgstr "Нет параметров"
 msgid "Local selection is locked."
 msgstr "Локальное выделение заблокировано."
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -39183,7 +39183,7 @@ msgstr ""
 "Инструмент «Кисть» не может рисовать на этом слое. Выберите обычный слой или "
 "маску."
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169

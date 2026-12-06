@@ -35,7 +35,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2026-11-08 21:56+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -34489,7 +34489,7 @@ msgstr ""
 "るブラシのサイズなどを変更します。"
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, fuzzy, kde-format
 #| msgid "Normal"
 msgid "Normal"
@@ -34949,20 +34949,20 @@ msgstr "タブレットのイベントログ出力有効化"
 msgid "Tablet Event Logging Disabled"
 msgstr "タブレットイベントログ出力無効化"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, fuzzy, kde-format
 #| msgid "Temporary Resources"
 msgid "Temporary Straight Ruler"
 msgstr "一時リソース"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
 "constrained painting."
 msgstr ""
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, fuzzy, kde-format
 #| msgid "End angle:"
 msgid "Snapped Angle"
@@ -39054,7 +39054,7 @@ msgstr "オプションなし"
 msgid "Local selection is locked."
 msgstr "ローカル選択はロックされています。"
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -39063,7 +39063,7 @@ msgstr ""
 "ブラシツールはこのレイヤーには描画できません。ペイントレイヤーかマスクを選択"
 "してください。"
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169

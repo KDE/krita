@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2022-03-29 20:36+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -34255,7 +34255,7 @@ msgid ""
 msgstr ""
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, fuzzy, kde-format
 #| msgid "Normal"
 msgid "Normal"
@@ -34739,20 +34739,20 @@ msgstr ""
 msgid "Tablet Event Logging Disabled"
 msgstr ""
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, fuzzy, kde-format
 #| msgid "Temporary Resources"
 msgid "Temporary Straight Ruler"
 msgstr "अस्थाई संसाधन"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
 "constrained painting."
 msgstr ""
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, fuzzy, kde-format
 msgid "Snapped Angle"
 msgstr "कोण X कतरें:"
@@ -38821,7 +38821,7 @@ msgstr "विकल्प नहीं है"
 msgid "Local selection is locked."
 msgstr "स्थानीय चयन तालाबंद है।"
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -38829,7 +38829,7 @@ msgid ""
 msgstr ""
 "ब्रश उपकरण इस परत पर पेंट नहीं कर सकता है। कृपया एक चित्रकारी परत या मास्क का चयन करें।"
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169

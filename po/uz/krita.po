@@ -43,7 +43,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -23446,15 +23446,13 @@ msgstr "Yengil kuydiriş"
 #, kde-format
 msgctxt "Blending mode - Burn (SAI)"
 msgid "Burn (SAI)"
-msgstr ""
+msgstr "Qoraytiş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Shade (IFS Illusions)"
-#| msgid "Shade (IFS Illusions)"
+#, kde-format
 msgctxt "Blending mode - Shade (SAI)"
 msgid "Shade (SAI)"
-msgstr "Soya (IFS Illusions)"
+msgstr "Soyalaş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:72
 #, kde-format
@@ -23607,12 +23605,10 @@ msgid "Luminosity/Shine (SAI)"
 msgstr "Yorqinlik/Porlaş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Dodge"
+#, kde-format
 msgctxt "Blending mode - Dodge (SAI)"
 msgid "Dodge (SAI)"
-msgstr "Yoritiş (Dodge)"
+msgstr "Yoritiş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:99
 #, kde-format
@@ -23657,12 +23653,10 @@ msgid "Difference"
 msgstr "Farq"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Difference"
-#| msgid "Difference"
+#, kde-format
 msgctxt "Blending mode - Difference (SAI)"
 msgid "Difference (SAI)"
-msgstr "Farq"
+msgstr "Farq (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:108
 #, kde-format
@@ -23737,12 +23731,10 @@ msgid "Alpha Darken"
 msgstr "Alfani qoraytiriş"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:122
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Alpha Darken"
-#| msgid "Alpha Darken"
+#, kde-format
 msgctxt "Blending mode - Alpha Darken Clamp"
 msgid "Alpha Darken Clamp"
-msgstr "Alfani qoraytiriş"
+msgstr "Alfa qoraytiş (Clamp)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:123
 #, kde-format
@@ -23775,12 +23767,10 @@ msgid "Hard Mix Softer (Photoshop)"
 msgstr "Qattiq aralaştiriş yumşoqroq (Photoshop)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Hard Mix"
-#| msgid "Hard Mix"
+#, kde-format
 msgctxt "Blending mode - Hard Mix (SAI)"
 msgid "Hard Mix (SAI)"
-msgstr "Qattiq aralaştiriş"
+msgstr "Qattiq aralaşma (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:129
 #, kde-format
@@ -23876,15 +23866,13 @@ msgstr "Yarim soya D"
 #, kde-format
 msgctxt "Blending mode - Burn/Dodge (SAI)"
 msgid "Burn/Dodge (SAI)"
-msgstr ""
+msgstr "Qoraytiş/Yoritiş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:145
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Luminosity/Shine (SAI)"
-#| msgid "Luminosity/Shine (SAI)"
+#, kde-format
 msgctxt "Blending mode - Shade/Shine (SAI)"
 msgid "Shade/Shine (SAI)"
-msgstr "Yorqinlik/Porlaş (SAI)"
+msgstr "Soyalaş/Yorqinlaş (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:147
 #, kde-format
@@ -25377,7 +25365,7 @@ msgstr "Haqiqiy FFmpeg ikkilik fayli berilmagan..."
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:636
 #, kde-format
 msgid "ProRes 4444 Video"
-msgstr ""
+msgstr "ProRes 4444 video"
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:696
 #, kde-format
@@ -25842,11 +25830,13 @@ msgid ""
 "opaque background layers before rendering. Playback requires a player that "
 "supports video transparency."
 msgstr ""
+"WebM yoki Matroska videosida animatsiyaning alfa-kanalini saqlab qoliş. "
+"Renderlaşdan oldin şaffof bölmagan fon qatlamlarini yaşiring. Ijro etiş uçun "
+"video şaffofligini qöllab-quvvatlaydigan pleyer talab qilinadi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, vp9PreserveTransparency)
 #: libs/ui/animation/video_export_options_dialog.ui:272
-#, fuzzy, kde-format
-#| msgid "Preserve Transparency"
+#, kde-format
 msgid "Preserve transparency"
 msgstr "Şaffoflikni saqlaş"
 
@@ -25955,6 +25945,8 @@ msgid ""
 "ProRes 4444 preserves transparency in MOV video. Hide opaque background "
 "layers before rendering."
 msgstr ""
+"ProRes 4444 MOV videosida şaffoflikni saqlaydi. Renderlaşdan oldin şaffof "
+"bölmagan fon qatlamlarini yaşiring."
 
 #. i18n: ectx: property (title), widget (QGroupBox, chkCustomLine)
 #: libs/ui/animation/video_export_options_dialog.ui:480
@@ -26360,11 +26352,10 @@ msgid "VP9"
 msgstr "VP9"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "Grayscale (without transparency)"
+#, kde-format
 msgctxt "ProRes codec name"
 msgid "ProRes 4444 (with transparency)"
-msgstr "Kulrang tuslar (şaffofliksiz)"
+msgstr "ProRes 4444 (şaffoflik bilan)"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:313
 #, kde-format
@@ -28800,10 +28791,9 @@ msgid "Support Krita"
 msgstr "Krita ni qöllab-quvvatlaş"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#, fuzzy, kde-format
-#| msgid "Do not show the splash screen"
+#, kde-format
 msgid "Become a supporter to change the splash screen."
-msgstr "Kiriş ekranini körsatmaslik"
+msgstr "Kiriş ekranini özgartiriş uçun homiyga aylaning."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:34
 #, kde-format
@@ -28811,46 +28801,47 @@ msgid ""
 "Changing the splash screen is only available for supporters through the Play "
 "Store."
 msgstr ""
+"Kiriş ekranini özgartiriş faqat Play Store orqali homiylar uçun mavjud."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:37
 #, kde-format
 msgid ""
 "Purchase Krita to change the splash screen and receive automatic updates."
 msgstr ""
+"Kiriş ekranini özgartiriş va avtomatik yangilanişlarni oliş uçun Krita ni "
+"xarid qiling."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:40
 #, kde-format
 msgid "Get Krita on Steam"
-msgstr ""
+msgstr "Krita ni Steam dan oliş"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:42
 #, kde-format
 msgid "Get Krita on the Epic Games Store"
-msgstr ""
+msgstr "Krita ni Epic Games Store dan oliş"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:43
 #, kde-format
 msgid "Get Krita on the Microsoft Store"
-msgstr ""
+msgstr "Krita ni Microsoft Store dan oliş"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:46
 #, kde-format
 msgid "Get Krita on the App Store"
-msgstr ""
+msgstr "Krita ni App Store dan oliş"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, KisSplashSourceDialog)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:14
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Change parameter"
+#, kde-format
 msgid "Change Splash Screen"
-msgstr "Parametrni özgartiriş"
+msgstr "Kiriş ekranini özgartiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, m_explanationLabel)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:23
 #, kde-format
 msgid "Explanation goes here."
-msgstr ""
+msgstr "Izoh şu yerda böladi."
 
 #: libs/ui/flake/kis_shape_controller.cpp:237
 #, kde-format
@@ -29084,19 +29075,19 @@ msgstr ""
 #: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
 #, kde-format
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Yangilanişlarni avtomatik tekşiriş"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, checkNowButton)
 #: libs/ui/forms/KisWelcomePage.ui:1631
 #, kde-format
 msgid "Retrieve news and updates from krita.org now."
-msgstr ""
+msgstr "Hozir krita.org saytidan yangiliklar va yangilanişlarni oliş."
 
 #. i18n: ectx: property (text), widget (QPushButton, checkNowButton)
 #: libs/ui/forms/KisWelcomePage.ui:1634
 #, kde-format
 msgid "Check Now"
-msgstr ""
+msgstr "Hozir tekşiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, labelSupportText)
 #: libs/ui/forms/KisWelcomePage.ui:1756
@@ -31422,16 +31413,15 @@ msgstr "Kinetik aylantiriş yoqilgan bölsa, dok aylantiriş panellarini yaşiri
 
 #. i18n: ectx: property (text), widget (QPushButton, m_btnChangeSplash)
 #: libs/ui/forms/wdggeneralsettings.ui:1856
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "Change…"
-msgstr "Kanal"
+msgstr "Özgartiriş…"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lblSplashTitle)
 #: libs/ui/forms/wdggeneralsettings.ui:1878
 #, kde-format
 msgid "Splash screen:"
-msgstr ""
+msgstr "Kiriş ekrani:"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgGeometryOptions)
 #: libs/ui/forms/wdggeometryoptions.ui:18
@@ -33612,6 +33602,7 @@ msgstr ""
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
 msgstr ""
+"Stilus kursorini yaşiriş (Wacom va XP-PEN qurilmalari uçun vaqtinçalik yeçim)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:228
@@ -34086,7 +34077,7 @@ msgstr ""
 "masalan möyğalam vositasi uçun möyğalam ölçamini özgartiradi."
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, kde-format
 msgid "Normal"
 msgstr "Oddiy (Normal)"
@@ -34538,12 +34529,12 @@ msgstr "Planşet hodisalarini jurnallaş yoqildi"
 msgid "Tablet Event Logging Disabled"
 msgstr "Planşet hodisalarini jurnallaş öçirildi"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, kde-format
 msgid "Temporary Straight Ruler"
 msgstr "Vaqtinçali töğri çizğiç"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
@@ -34552,7 +34543,7 @@ msgstr ""
 "<i>Vaqtinçali töğri çizğiç</i> amali çeklangan çiziş uçun vaqtinçali çizğiç "
 "yaratadi."
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, kde-format
 msgid "Snapped Angle"
 msgstr "Boğlangan burçak"
@@ -35748,22 +35739,16 @@ msgid "Select Opaque"
 msgstr "Şaffofsizni tanlaş"
 
 #: libs/ui/kis_splash_screen.cpp:48
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "This is appended to the color profile which is the default for the given "
-#| "colorspace and bit-depth"
-#| msgid "(Default)"
+#, kde-format
 msgctxt "Splash image default"
 msgid "%1 (default)"
-msgstr "(Standart)"
+msgstr "%1 (standart)"
 
 #: libs/ui/kis_splash_screen.cpp:53
-#, fuzzy, kde-format
-#| msgctxt "in-app purchases, a bundle that the user can't acquire"
-#| msgid "Not available."
+#, kde-format
 msgctxt "Splash image unavailable"
 msgid "%1 (not available)"
-msgstr "Mavjud emas."
+msgstr "%1 (mavjud emas)"
 
 #: libs/ui/kis_splash_screen.cpp:62
 #, kde-format
@@ -35775,23 +35760,19 @@ msgstr "Asar muallifi: %1"
 #, kde-format
 msgctxt "Splash screen option showing Kiki"
 msgid "Mascot"
-msgstr ""
+msgstr "Maskot"
 
 #: libs/ui/kis_splash_screen.cpp:197
-#, fuzzy, kde-format
-#| msgctxt "Normal splash artist name"
-#| msgid "Tyson Tan"
+#, kde-format
 msgctxt "Splash artist name"
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
 #: libs/ui/kis_splash_screen.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Plain Text"
+#, kde-format
 msgctxt "Splash screen option without Kiki"
 msgid "Plain"
-msgstr "Oddiy matn"
+msgstr "Oddiy"
 
 #: libs/ui/kis_statusbar.cc:231
 #, kde-format
@@ -38618,7 +38599,7 @@ msgstr "Parametrlar yöq"
 msgid "Local selection is locked."
 msgstr "Mahalliy tanlov qulflangan."
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -38627,7 +38608,7 @@ msgstr ""
 "Möyğalam vositasi uşbu qatlamga çiza olmaydi. Iltimos, rasm qatlami yoki "
 "niqobni tanlang."
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169
@@ -38686,10 +38667,9 @@ msgid "Brush Size: %1 px"
 msgstr "Möyğalam ölçami: %1 px"
 
 #: libs/ui/tool/kis_tool_utils.cpp:434
-#, fuzzy, kde-format
-#| msgid "Layer can be painted in Wash Mode only."
+#, kde-format
 msgid "Layer can't be painted in Build Up mode."
-msgstr "Qatlamga faqat yuviş rejimida çiziş mumkin."
+msgstr "Qatlamni «Töplaniş» rejimida böyab bölmaydi."
 
 #: libs/ui/tool/kis_tool_utils.cpp:436
 #, kde-format
@@ -38759,11 +38739,9 @@ msgid "Toolbox"
 msgstr "Toolbox"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:190
-#, fuzzy, kde-format
-#| msgctxt "Set the gradient chooser to show custom size items"
-#| msgid "Custom size items"
+#, kde-format
 msgid "Customize Disabled Tools"
-msgstr "Ixtiyoriy ölçamdagi elementlar"
+msgstr "Öçirilgan vositalarni moslaş"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:194
 #, kde-format
@@ -38828,23 +38806,19 @@ msgid "&Vertical"
 msgstr "&Vertikal"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:344
-#, fuzzy, kde-format
-#| msgid "Custom color"
+#, kde-format
 msgid "Customize Toolbox"
-msgstr "Ixtiyoriy rang"
+msgstr "Vositalar panelini moslaş"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:345
-#, fuzzy, kde-format
-#| msgid "Enabled: false"
+#, kde-format
 msgid "Enabled tools"
-msgstr "Yoqilgan: yolğon"
+msgstr "Yoqilgan vositalar"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:346
-#, fuzzy, kde-format
-#| msgctxt "touch painting"
-#| msgid "Disabled"
+#, kde-format
 msgid "Disabled tools"
-msgstr "Öçirilgan"
+msgstr "Öçirilgan vositalar"
 
 #: libs/ui/utils/KisAppimageUpdater.cpp:171
 #, kde-format
@@ -43848,16 +43822,14 @@ msgid "Animation Timeline"
 msgstr "Animatsiya vaqt çiziği"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Piyoz pösti menyusi"
+msgstr "Piyoz pösti (Onion skins) panelini körsatiş"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Avto"
+msgstr "AvtoKalit"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43870,10 +43842,9 @@ msgid "AutoKey Duplicate"
 msgstr "Avto-tayanç ikkilantiriş"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Audio menyusi"
+msgstr "avto kalit menyusi"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43906,10 +43877,9 @@ msgid "Animation audio menu"
 msgstr "Animatsiya audio menyusi"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "Animatsiya sozlamalari menyusi"
+msgstr "davomiylik va vaqt menyusi"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -45291,11 +45261,10 @@ msgid "Pin navigation controls"
 msgstr "Navigatsiya boşqaruv elementlarini qadaş"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "RGB kulrang tuslar darajalari"
+msgstr "Kulrang tuslarda oldindan köriş"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57
@@ -48893,7 +48862,7 @@ msgstr "Sevimli tanlovçi maketlari:"
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:131
 #, kde-format
 msgid "Select..."
-msgstr "&Tanlaş"
+msgstr "&Tanlaş..."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:143
@@ -49951,7 +49920,7 @@ msgstr "Avto-breketing"
 #, kde-format
 msgctxt "EXIF: exposure"
 msgid "Exposure pro&gram:"
-msgstr "Ekspozitsiya dasturi:"
+msgstr "Ekspozitsiya &dasturi:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, editExposureProgram)
 #: plugins/extensions/metadataeditor/editors/exif.ui:126
@@ -61631,6 +61600,9 @@ msgid ""
 "blend mode that prevents it, such as Marker or Greater. Not available with "
 "masked brushes."
 msgstr ""
+"Ştrixlarni töğridan-töğri qöllaydi va Marker yoki Greater kabi bunga "
+"tösqinlik qiladigan aralaştiriş rejimidan foydalanmasangiz, qatlamda "
+"şaffofsizlikni töplab boradi. Niqobli möyqalamlar bilan mavjud emas."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
@@ -61646,12 +61618,14 @@ msgstr "Yuviş (Wash)"
 msgid ""
 "Maintains uniform opacity within each stroke, even when it overlaps itself."
 msgstr ""
+"Har bir ştrix içida, hatto u öz-özini qoplaganida ham bir xil şaffofsizlikni "
+"saqlaydi."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:82
 #, kde-format
 msgid "Clamp"
-msgstr ""
+msgstr "Çeklaş"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:89
@@ -61660,6 +61634,9 @@ msgid ""
 "Prevents opacity from building up at all during a stroke, keeping edges soft "
 "and not compounding textures. Also known as \"Soft\" in other software."
 msgstr ""
+"Ştrix davomida şaffofsizlikning umuman töplanişiga yöl qöymaydi, çetlarni "
+"yumşoq saqlaydi va teksturalarni qöşmaydi. Boşqa dasturlarda «Yumşoq» (Soft) "
+"nomi bilan ham tanilgan."
 
 #. i18n: ectx: property (text), widget (QPushButton, customButton)
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:81
@@ -62339,12 +62316,10 @@ msgid "Vertically"
 msgstr "Vertikal"
 
 #: plugins/paintops/libpaintop/KisPaintingModeOptionWidget.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only wash mode is possible when using a masked brush."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Build up mode is not available when using a masked brush."
-msgstr "Niqoblangan möyğalamdan foydalanganda faqat yuviş (waş) rejimi mumkin."
+msgstr "Niqobli möyqalamdan foydalanganda «Töplaniş» rejimi mavjud emas."
 
 #: plugins/paintops/libpaintop/KisPredefinedBrushModel.cpp:27
 #, kde-format
@@ -64102,10 +64077,8 @@ msgid "Export not Possible"
 msgstr "Eksport qilişning iloji yöq"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Eksport qiliş uçun kadrlar yöq."
+msgstr "Eksport qiliş uçun sahifalar yöq."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."
@@ -67952,11 +67925,9 @@ msgstr ""
 "%1"
 
 #: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
-#, fuzzy
-#| msgid "Load Reference Images"
 msgctxt "(qtundo-format)"
 msgid "Crop Reference Image"
-msgstr "Namuna tasvirlarini yuklaş"
+msgstr "Namuna tasvirni qirqiş"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
@@ -70893,12 +70864,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Tuvalda tutqiçlar yordamida miqyoslaşda ham tayanç nuqtadan foydalaniş. "
+"Joriy tanlovni vaqtinça bekor qiliş uçun Alt tugmasini bosing."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Siçqonça amallari tayanç nuqta atrofida miqyoslaydi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
@@ -71432,54 +71405,3 @@ msgstr ""
 "Töliq diapazon va quyi diapazon örtasida almaştiriş.\n"
 "Töliq diapazon: [%1, %2]\n"
 "Quyi diapazon: [%3, %4]"
-
-#~ msgid ""
-#~ "You can <a href=\"ignored\" style=\"color: COLOR_PLACEHOLDER; text-"
-#~ "decoration: underline;\">enable news</a> from krita.org in various "
-#~ "languages with the menu above"
-#~ msgstr ""
-#~ "Yuqoridagi menyu orqali turli tillarda krita.org dan <a href=\"ignored\" "
-#~ "style=\"color: COLOR_PLACEHOLDER; text-decoration: underline;"
-#~ "\">yangiliklarni yoqişingiz</a> mumkin"
-
-#~ msgid "&Docker Box"
-#~ msgstr "&Dok qutisi"
-
-#~ msgid "Enable news and check for new releases"
-#~ msgstr "Yangiliklarni yoqiş va yangi versiyalarni tekşiriş"
-
-#~ msgid ""
-#~ "<html>\n"
-#~ "<p><b>Note:</b> this is the same thing as the \"incremental\" option in "
-#~ "the Krita 1.6 freehand tool options.</p></html>"
-#~ msgstr ""
-#~ "<html>\n"
-#~ "<p><b>Eslatma:</b> bu Krita 1.6 erkin çiziş vositasi parametrlaridagi "
-#~ "\"inkremental\" parametri bilan bir xil narsa.</p></html>"
-
-#~ msgid ""
-#~ "<html>\n"
-#~ "<p><b>Painting mode</b>: Krita offers a choice between two painting "
-#~ "modes: <i>buildup</i> and <i>wash</i>. The first choice builds up color "
-#~ "while painting in one stroke, the second choices gives you an even color "
-#~ "in one stroke even if you go over the same place again and again.</p></"
-#~ "html>"
-#~ msgstr ""
-#~ "<html>\n"
-#~ "<p><b>Böyaş rejimi</b>: Krita ikkita böyaş rejimi örtasida tanlovni "
-#~ "taklif qiladi: <i>qatlama (buildup)</i> va <i>yuviş (waş)</i>. Birinçi "
-#~ "tanlov bitta ştrixda böyaş paytida rangni yiğib boradi, ikkinçi tanlov "
-#~ "esa bir xil joydan qayta-qayta ötsangiz ham bitta ştrixda tekis rang "
-#~ "beradi.</p></html>"
-
-#~ msgid "&Move current layer"
-#~ msgstr "Joriy qatlamni &köçiriş"
-
-#~ msgid "Mo&ve layer with content"
-#~ msgstr "Tarkibli qatlamni kö&çiriş"
-
-#~ msgid "Move &the whole group"
-#~ msgstr "&Butun guruhni köçiriş"
-
-#~ msgid "Transform around pivot point (Alt)"
-#~ msgstr "Tayanç nuqta atrofida transformatsiya qiliş (Alt)"

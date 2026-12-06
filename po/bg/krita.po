@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2026-11-29 11:54+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -34096,7 +34096,7 @@ msgstr ""
 "настройка“ на инструмент, например размера на четката за инструмента „Четка“."
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, kde-format
 msgid "Normal"
 msgstr "Нормален"
@@ -34549,12 +34549,12 @@ msgstr "Включено регистриране на събития от та�
 msgid "Tablet Event Logging Disabled"
 msgstr "Регистрирането на събития от таблета е изключено"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, kde-format
 msgid "Temporary Straight Ruler"
 msgstr "Временно прав линеал"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
@@ -34563,7 +34563,7 @@ msgstr ""
 "Действието <i>Временна права линийка</i> създава временно линийка за "
 "ограничаване на рисуването."
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, kde-format
 msgid "Snapped Angle"
 msgstr "Прилепнал ъгъл"
@@ -38633,7 +38633,7 @@ msgstr "Няма опции"
 msgid "Local selection is locked."
 msgstr "Локалното селектиране е заключено."
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -38642,7 +38642,7 @@ msgstr ""
 "Инструментът за четки не може да рисува върху този слой.  Моля, изберете "
 "слой за рисуване или маска."
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169

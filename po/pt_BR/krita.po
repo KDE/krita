@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 00:58+0000\n"
+"POT-Creation-Date: 2026-12-06 01:03+0000\n"
 "PO-Revision-Date: 2026-12-03 09:23-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -34087,7 +34087,7 @@ msgstr ""
 "pincel para a ferramenta de pincel."
 
 #: libs/ui/input/kis_change_primary_setting_action.cpp:28
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:65
 #, kde-format
 msgid "Normal"
 msgstr "Normal"
@@ -34542,12 +34542,12 @@ msgstr "Registro de eventos da mesa digitalizadora ativado"
 msgid "Tablet Event Logging Disabled"
 msgstr "Registro de eventos da mesa digitalizadora desativado"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:58
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:61
 #, kde-format
 msgid "Temporary Straight Ruler"
 msgstr "Régua reta temporária"
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:59
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:62
 #, kde-format
 msgid ""
 "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
@@ -34556,7 +34556,7 @@ msgstr ""
 "A ação <i>Régua reta temporária</i> cria uma régua temporária para pintura "
 "com restrição de movimento."
 
-#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:63
+#: libs/ui/input/kis_temporary_straight_ruler_action.cpp:66
 #, kde-format
 msgid "Snapped Angle"
 msgstr "Ângulo de corte"
@@ -38628,7 +38628,7 @@ msgstr "Sem opções"
 msgid "Local selection is locked."
 msgstr "A seleção local está bloqueada."
 
-#: libs/ui/tool/kis_tool_freehand.cc:335
+#: libs/ui/tool/kis_tool_freehand.cc:327
 #, kde-format
 msgid ""
 "The brush tool cannot paint on this layer.  Please select a paint layer or "
@@ -38637,7 +38637,7 @@ msgstr ""
 "A ferramenta de pincel não consegue pintar nesta camada. Selecione uma "
 "camada ou máscara de pintura."
 
-#: libs/ui/tool/kis_tool_freehand.cc:340
+#: libs/ui/tool/kis_tool_freehand.cc:332
 #: libs/ui/tool/kis_tool_polyline_base.cpp:122
 #: libs/ui/tool/kis_tool_rectangle_base.cpp:164
 #: libs/ui/tool/KisToolOutlineBase.cpp:169

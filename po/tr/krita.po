@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-12-03 21:00+0300\n"
+"PO-Revision-Date: 2026-12-05 22:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -551,7 +551,7 @@ msgstr "02b KumaşMendil"
 #, kde-format
 msgctxt "./krita/data/patterns/03_default-paper.png"
 msgid "03 default-paper"
-msgstr "03 öntanımlı kağıt"
+msgstr "03 varsayılan kağıt"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -745,7 +745,7 @@ msgstr "a) Yuvarlak Silgi"
 #, kde-format
 msgctxt "./krita/data/paintoppresets/b)_Basic-5_Size_default.kpp"
 msgid "b) Basic-5 Size default"
-msgstr "b) Temel-5 Boyut-öntanımlı"
+msgstr "b) Temel-5 Boyut-varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #. i18n: 'a)', 'b)' etc. in resource names are used to keep resources in a specific order when Krita sorts them alphabetically. The order will be kept only using the original/untranslated names
@@ -873,7 +873,7 @@ msgstr "Büyük Vektör"
 #, kde-format
 msgctxt "./krita/data/workspaces/Default.kws"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -1824,7 +1824,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_3_Default_Resources.bundle:paintoppresets/"
 "Basic_tip_default.kpp"
 msgid "Basic tip default"
-msgstr "Temel uç öntanımlı"
+msgstr "Temel uç varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -2847,7 +2847,7 @@ msgstr "Büyük Vektör"
 msgctxt ""
 "./krita/data/bundles/Krita_3_Default_Resources.bundle:workspaces/Default.kws"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -2901,7 +2901,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_3_Default_Resources.bundle:patterns/03_default-"
 "paper.png"
 msgid "03 default-paper"
-msgstr "03 öntanımlı kağıt"
+msgstr "03 varsayılan kağıt"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -3914,7 +3914,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_4_Default_Resources.bundle:paintoppresets/"
 "b)_Basic-5_Size_default.kpp"
 msgid "b) Basic-5 Size default"
-msgstr "b) Temel 4 Boyut-öntanımlı"
+msgstr "b) Temel 4 Boyut-varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #. i18n: 'a)', 'b)' etc. in resource names are used to keep resources in a specific order when Krita sorts them alphabetically. The order will be kept only using the original/untranslated names
@@ -4868,7 +4868,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_4_Default_Resources.bundle:paintoppresets/"
 "z)_Stamp_Stylised_Tree.kpp"
 msgid "z) Stamp Stylised Tree"
-msgstr "z) Biçemlendirilmiş Ağaç Damgası"
+msgstr "z) Stillendirilmiş Ağaç Damgası"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #. i18n: 'a)', 'b)' etc. in resource names are used to keep resources in a specific order when Krita sorts them alphabetically. The order will be kept only using the original/untranslated names
@@ -4917,7 +4917,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_4_Default_Resources.bundle:patterns/03_default-"
 "paper.png"
 msgid "03 default-paper"
-msgstr "03 öntanımlı kağıt"
+msgstr "03 varsayılan kağıt"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -6637,7 +6637,7 @@ msgstr "Konsept-kurabiye"
 msgctxt ""
 "./krita/data/bundles/Krita_3_Default_Resources.bundle:palettes/default.gpl"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #: krita/data/bundles/Krita_3_Default_Resources.bundle:palettes/gradient.gpl:2
@@ -6971,7 +6971,7 @@ msgctxt ""
 "./krita/data/bundles/Krita_4_Default_Resources.bundle:brushes/"
 "vegetal_stylised.gih"
 msgid "deevad_vegetal-stylised_colormask_01"
-msgstr "değerlendirilmemiş_biçemli bitki_renk-maskesi_01"
+msgstr "değerlendirilmemiş_stilli bitki_renk-maskesi_01"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #: krita/data/bundles/Krita_4_Default_Resources.bundle:brushes/water_still.gih:1
@@ -7127,7 +7127,7 @@ msgstr "Konsept-kurabiye"
 #, kde-format
 msgctxt "./krita/data/palettes/default.gpl"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #: krita/data/palettes/gradient.gpl:2
@@ -7313,10 +7313,12 @@ msgstr "Dikey Ortala"
 
 #. i18n: context: iconText @ Action (object_group), Actions (Interaction Tool), ActionCollection (Tools)
 #: krita/data/actions/InteractionTool.action:66
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Layer name for translation of template"
+#| msgid "Group"
 msgctxt "action"
 msgid "Group"
-msgstr "Grupla"
+msgstr "Grup"
 
 #. i18n: context: toolTip @ Action (object_group), Actions (Interaction Tool), ActionCollection (Tools)
 #. i18n: context: text @ Action (object_group), Actions (Interaction Tool), ActionCollection (Tools)
@@ -11468,7 +11470,7 @@ msgstr "Oynatma Erimini Güncelle"
 #, kde-format
 msgctxt "action"
 msgid "Interpolate Constant"
-msgstr "Aradeğerleme Sabiti"
+msgstr "Sabit Aradeğerleme"
 
 #. i18n: context: toolTip @ Action (interpolation_constant), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2529
@@ -11482,7 +11484,7 @@ msgstr "Sabit değer tut; aradeğerleme yok"
 #, kde-format
 msgctxt "action"
 msgid "Interpolate Linear"
-msgstr "Doğrusal Olarak Aradeğerle"
+msgstr "Doğrusal Aradeğerleme"
 
 #. i18n: context: toolTip @ Action (interpolation_linear), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2541
@@ -12939,7 +12941,7 @@ msgstr "Katmanları ofsetle"
 #, kde-format
 msgctxt "action"
 msgid "Clones &Array..."
-msgstr "Klonlar &Dizilişi…"
+msgstr "Klonlar &Dizisi…"
 
 #. i18n: context: toolTip @ Action (clones_array), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (clones_array), Actions (Layers), ActionCollection (Krita)
@@ -12949,7 +12951,7 @@ msgstr "Klonlar &Dizilişi…"
 #, kde-format
 msgctxt "action"
 msgid "Clones Array"
-msgstr "Klonlar Dizilişi"
+msgstr "Klonlar Dizisi"
 
 #. i18n: context: text @ Action (EditLayerMetaData), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3550
@@ -13079,7 +13081,7 @@ msgstr "Görseli düzleştir"
 #, kde-format
 msgctxt "action"
 msgid "La&yer Style..."
-msgstr "Katman &Biçemi…"
+msgstr "Katman &Stili…"
 
 #. i18n: context: toolTip @ Action (layer_style), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (layer_style), Actions (Layers), ActionCollection (Krita)
@@ -13089,7 +13091,7 @@ msgstr "Katman &Biçemi…"
 #, kde-format
 msgctxt "action"
 msgid "Layer Style"
-msgstr "Katman Biçemi"
+msgstr "Katman Stili"
 
 #. i18n: context: text @ Action (LayerGroupSwitcher/previous), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: toolTip @ Action (LayerGroupSwitcher/previous), Actions (Layers), ActionCollection (Krita)
@@ -13190,10 +13192,12 @@ msgstr "Bu&radan Kopyala…"
 
 #. i18n: context: toolTip @ Action (set-copy-from), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3728
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "Set the source for the selected clone layers"
 msgctxt "action"
 msgid "Set the source for the selected clone layer(s)."
-msgstr "Seçili klon katman(lar) için kaynağı ayarla"
+msgstr "Seçili klon katman için kaynağı ayarla"
 
 #. i18n: context: iconText @ Action (set-copy-from), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3729
@@ -13965,14 +13969,14 @@ msgstr "Birleştirilmiş kopyala"
 #, kde-format
 msgctxt "action"
 msgid "Copy Layer Style"
-msgstr "Katman Biçemini Kopyala"
+msgstr "Katman Stilini Kopyala"
 
 #. i18n: context: toolTip @ Action (copy_layer_style), Actions (Edit), ActionCollection (Menu)
 #: krita/kritamenu.action:351
 #, kde-format
 msgctxt "action"
 msgid "Copy Layer Style from the Current Node"
-msgstr "Geçerli Düğümden Katman Biçemini Kopyala"
+msgstr "Geçerli Düğümden Katman Stilini Kopyala"
 
 #. i18n: context: text @ Action (edit_paste), Actions (Edit), ActionCollection (Menu)
 #: krita/kritamenu.action:361
@@ -14053,7 +14057,7 @@ msgstr "Yeni görselin içine yapıştır"
 #, kde-format
 msgctxt "action"
 msgid "Paste Shape Style"
-msgstr "Şekil Biçemini Yapıştır"
+msgstr "Şekil Stilini Yapıştır"
 
 #. i18n: context: text @ Action (paste_as_reference), Actions (Edit), ActionCollection (Menu)
 #: krita/kritamenu.action:421
@@ -14080,14 +14084,14 @@ msgstr "Başvurulan Görsel Olarak Yapıştır"
 #, kde-format
 msgctxt "action"
 msgid "Paste Layer Style"
-msgstr "Katman Biçemi Yapıştır"
+msgstr "Katman Stili Yapıştır"
 
 #. i18n: context: toolTip @ Action (paste_layer_style), Actions (Edit), ActionCollection (Menu)
 #: krita/kritamenu.action:435
 #, kde-format
 msgctxt "action"
 msgid "Paste Layer Style into the Current Node"
-msgstr "Katman Biçemini Geçerli Düğüme Yapıştır"
+msgstr "Katman Stilini Geçerli Düğüme Yapıştır"
 
 #. i18n: context: text @ Action (clear), Actions (Edit), ActionCollection (Menu)
 #: krita/kritamenu.action:446
@@ -14408,7 +14412,7 @@ msgstr "Anında Ö&n İzleme Kipi"
 #, kde-format
 msgctxt "action"
 msgid "Instant Preview Mode"
-msgstr "Anında Önizleme Kipi"
+msgstr "Anında Ön İzleme Kipi"
 
 #. i18n: context: text @ Action (softProof), Actions (View), ActionCollection (Menu)
 #: krita/kritamenu.action:712
@@ -14659,7 +14663,7 @@ msgstr "Görüntüyü Sıfırla"
 msgctxt "action"
 msgid "Reset zoom, rotation, and mirroring to their default states."
 msgstr ""
-"Yakınlaştırma, döndürme ve yansıtma değerlerini öntanımlı değerlerine "
+"Yakınlaştırma, döndürme ve yansıtma değerlerini varsayılan değerlerine "
 "sıfırlayın."
 
 #. i18n: context: text @ Action (view_print_size), Actions (View), ActionCollection (Menu)
@@ -14989,7 +14993,7 @@ msgstr "Boyama Yardımcısını Göster"
 #, kde-format
 msgctxt "action"
 msgid "Show &Assistant Previews"
-msgstr "Y&ardımcı Önizlemelerini Göster"
+msgstr "Y&ardımcı Ön İzlemelerini Göster"
 
 #. i18n: context: toolTip @ Action (view_toggle_assistant_previews), Actions (View), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (view_toggle_assistant_previews), Actions (View), ActionCollection (Menu)
@@ -14999,7 +15003,7 @@ msgstr "Y&ardımcı Önizlemelerini Göster"
 #, kde-format
 msgctxt "action"
 msgid "Show Assistant Previews"
-msgstr "Yardımcı Önizlemelerini Göster"
+msgstr "Yardımcı Ön İzlemelerini Göster"
 
 #. i18n: context: text @ Action (view_toggle_reference_images), Actions (View), ActionCollection (Menu)
 #: krita/kritamenu.action:1132
@@ -16040,7 +16044,7 @@ msgstr "Temalar"
 #, kde-format
 msgctxt "action"
 msgid "&Styles"
-msgstr "&Biçemler"
+msgstr "&Stiller"
 
 #. i18n: context: toolTip @ Action (style_menu), Actions (Settings), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (style_menu), Actions (Settings), ActionCollection (Menu)
@@ -16050,7 +16054,7 @@ msgstr "&Biçemler"
 #, kde-format
 msgctxt "action"
 msgid "Styles"
-msgstr "Biçemler"
+msgstr "Stiller"
 
 #. i18n: context: text @ Action (settings_active_author), Actions (Settings), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (settings_active_author), Actions (Settings), ActionCollection (Menu)
@@ -16077,7 +16081,7 @@ msgstr "Tüm Ayarları Sıfırla"
 #, kde-format
 msgctxt "action"
 msgid "Reset All Settings to Default"
-msgstr "Tüm Ayarları Öntanımlılara Sıfırla"
+msgstr "Tüm Ayarları Varsayılanlara Sıfırla"
 
 #. i18n: context: iconText @ Action (reset_configurations), Actions (Settings), ActionCollection (Menu)
 #: krita/kritamenu.action:1900
@@ -16949,7 +16953,7 @@ msgstr "Yüksekliğe Sığdır"
 #, kde-format
 msgctxt "info:placeholder"
 msgid "Style Sample"
-msgstr "Biçem örneklemi"
+msgstr "Stil örneklemi"
 
 #: libs/flake/svg/SvgParser.cpp:1761
 #, kde-format
@@ -19260,7 +19264,7 @@ msgstr "Harf Aralıklandırma"
 #, kde-format
 msgctxt "@tooltip"
 msgid "This controls kerning on the font."
-msgstr "Bu, yazıtipindeki aralıklandırmayı denetler."
+msgstr "Bu, yazı tipindeki aralıklandırmayı denetler."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:107
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:111
@@ -19329,7 +19333,7 @@ msgid ""
 "Replaces glyphs in a variable font with ones suited for the current "
 "variation."
 msgstr ""
-"Değişken bir yazıtipindeki glifleri geçerli varyasyona uygun olanlarla "
+"Değişken bir yazı tipindeki glifleri geçerli varyasyona uygun olanlarla "
 "değiştirir."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:127
@@ -19358,7 +19362,7 @@ msgstr "Dikey Harf Aralıklandırma"
 #, kde-format
 msgctxt "@tooltip"
 msgid "This controls vertical kerning on the font."
-msgstr "Bu, yazıtipindeki dikey harf aralıklandırmasını denetler."
+msgstr "Bu, yazı tipindeki dikey harf aralıklandırmasını denetler."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:137
 #, kde-format
@@ -19431,7 +19435,7 @@ msgid ""
 "with numerators before the slash and denominators after the slash."
 msgstr ""
 "Eğik çizgi ile ayrılmış rakamları uygun bir çapraz kesir biçimi ile "
-"değiştirir. Bir yazıtipi pay ve payda özelliklerine sahipse ve sayılar bir "
+"değiştirir. Bir yazı tipi pay ve payda özelliklerine sahipse ve sayılar bir "
 "“kesir eğik çizgisi” (U+2044) ile ayrılmışsa bu, rakamları eğik çizgiden "
 "önce paylarla ve eğik çizgiden sonra paydalarla değiştirir."
 
@@ -19553,7 +19557,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title"
 msgid "Math script style alternates"
-msgstr "Matematik Yazısı Biçem Alternatifleri"
+msgstr "Matematik Yazısı Stil Alternatifleri"
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:190
 #, kde-format
@@ -19654,8 +19658,8 @@ msgid ""
 "Replaces uppercase letters with petite capital forms, which are closer to "
 "the x-height of a font than small capital forms."
 msgstr ""
-"BÜYÜK harfleri, yazıtipinin X yüksekliğine küçük BÜYÜK harflerden daha yakın "
-"olan küçük BÜYÜK harflerle değiştirir."
+"BÜYÜK harfleri, yazı tipinin X yüksekliğine küçük BÜYÜK harflerden daha "
+"yakın olan küçük BÜYÜK harflerle değiştirir."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:223
 #, kde-format
@@ -19682,8 +19686,8 @@ msgid ""
 "Replaces lowercase letters with petite capital forms, which are closer to "
 "the x-height of a font than small capital forms."
 msgstr ""
-"Küçük harfleri, yazıtipinin X yüksekliğine küçük BÜYÜK harflerden daha yakın "
-"olan minik BÜYÜK harflerle değiştirir."
+"Küçük harfleri, yazı tipinin X yüksekliğine küçük BÜYÜK harflerden daha "
+"yakın olan minik BÜYÜK harflerle değiştirir."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:231
 #, kde-format
@@ -20128,7 +20132,7 @@ msgstr "Yatık"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Replaces Latin glyphs in a CJK font with their italic forms."
-msgstr "Bir ÇJK yazıtipindeki Latin gliflerini yatık biçimleriyle değiştirir."
+msgstr "Bir ÇJK yazı tipindeki Latin gliflerini yatık biçimleriyle değiştirir."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:367
 #, kde-format
@@ -21063,7 +21067,7 @@ msgstr "Fırça işletkeleri"
 #: libs/image/brushengine/kis_paintop_registry.cc:126
 #, kde-format
 msgid "default"
-msgstr "öntanımlı"
+msgstr "varsayılan"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgRectangleConstraints)
 #: libs/image/brushengine/kis_standard_uniform_properties_factory.cpp:34
@@ -21325,7 +21329,7 @@ msgstr "Taşı"
 #: libs/image/commands_new/kis_set_layer_style_command.cpp:15
 msgctxt "(qtundo-format)"
 msgid "Change Layer Style"
-msgstr "Katman Biçemini Değiştir"
+msgstr "Katman Stilini Değiştir"
 
 #: libs/image/commands_new/kis_switch_current_time_command.cpp:17
 msgctxt "(qtundo-format)"
@@ -21442,7 +21446,7 @@ msgstr "<%1> (gömülü)"
 #: libs/ui/kis_bookmarked_configurations_model.cc:54
 #, kde-format
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: libs/image/kis_base_mask_generator.h:23
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:53
@@ -21758,7 +21762,7 @@ msgstr "Görünür"
 #: libs/image/kis_layer_properties_icons.cpp:25
 #, kde-format
 msgid "Layer Style"
-msgstr "Katman Biçemi"
+msgstr "Katman Stili"
 
 #: libs/image/kis_layer_properties_icons.cpp:26
 #, kde-format
@@ -21992,7 +21996,7 @@ msgstr "Kareleri Birbiriyle Değiştir"
 #: libs/image/kis_sync_lod_cache_stroke_strategy.cpp:22
 msgctxt "(qtundo-format)"
 msgid "Instant Preview"
-msgstr "Anında Önizleme"
+msgstr "Anında Ön İzleme"
 
 #: libs/image/kis_update_scheduler.cpp:126
 #, kde-format
@@ -22197,22 +22201,22 @@ msgstr "açık"
 #: libs/image/layerstyles/kis_ls_stroke_filter.cpp:67
 #, kde-format
 msgid "Stroke (style)"
-msgstr "Vuruş (biçem)"
+msgstr "Vuruş (stil)"
 
 #: libs/image/layerstyles/kis_ls_drop_shadow_filter.cpp:36
 #, kde-format
 msgid "Drop Shadow (style)"
-msgstr "Gölge (biçem)"
+msgstr "Gölge (stil)"
 
 #: libs/image/layerstyles/kis_ls_overlay_filter.cpp:38
 #, kde-format
 msgid "Overlay (style)"
-msgstr "Kaplama (biçem)"
+msgstr "Kaplama (stil)"
 
 #: libs/image/layerstyles/kis_ls_satin_filter.cpp:34
 #, kde-format
 msgid "Satin (style)"
-msgstr "Saten (biçem)"
+msgstr "Saten (stil)"
 
 #: libs/image/lazybrush/kis_colorize_mask.cpp:945
 msgctxt "(qtundo-format)"
@@ -22437,7 +22441,7 @@ msgctxt "image conversion warning"
 msgid ""
 "The image contains <b>layer styles</b>. The layer styles will not be saved."
 msgstr ""
-"Görsel, <b>katman biçemleri</b> içeriyor. Katman biçemleri kaydedilmeyecek."
+"Görsel, <b>katman stilleri</b> içeriyor. Katman stilleri kaydedilmeyecek."
 
 #: libs/impex/ShapeLayerTypeCheck.h:118
 #, kde-format
@@ -22545,7 +22549,7 @@ msgstr "OpenRaster Görseli"
 #, kde-format
 msgctxt "description of a file type"
 msgid "Photoshop Layer Style Library"
-msgstr "Photoshop Katman Biçemi Kitaplığı"
+msgstr "Photoshop Katman Stili Kitaplığı"
 
 #: libs/koplugin/KisMimeDatabase.cpp:234
 #, kde-format
@@ -22813,12 +22817,12 @@ msgstr "Alfa"
 #: libs/pigment/colorspaces/KoAlphaColorSpace.h:35
 #, kde-format
 msgid "Alpha (8-bit integer)"
-msgstr "Alfa (8 bit tamsayı)"
+msgstr "Alfa (8 bit tam sayı)"
 
 #: libs/pigment/colorspaces/KoAlphaColorSpace.h:36
 #, kde-format
 msgid "Alpha (16-bit integer)"
-msgstr "Alfa (16 bit tamsayı)"
+msgstr "Alfa (16 bit tam sayı)"
 
 #: libs/pigment/colorspaces/KoAlphaColorSpace.h:37
 #, kde-format
@@ -22848,7 +22852,7 @@ msgstr "Alfa renk uzayında tanımlanmamış işlem"
 #: libs/pigment/colorspaces/KoLabColorSpace.h:66
 #, kde-format
 msgid "L*a*b* (16-bit integer/channel, unmanaged)"
-msgstr "L*a*b* (16 bit tamsayı/kanal, yönetilmeyen)"
+msgstr "L*a*b* (16 bit tam sayı/kanal, yönetilmeyen)"
 
 #: libs/pigment/colorspaces/KoLabColorSpace.cpp:32
 #: plugins/color/lcms2engine/colorspaces/lab_f32/LabF32ColorSpace.cpp:27
@@ -22886,13 +22890,13 @@ msgstr "b*"
 #: libs/pigment/colorspaces/KoRgbU16ColorSpace.h:55
 #, kde-format
 msgid "RGB (16-bit integer/channel, unmanaged)"
-msgstr "RGB (16 bit tamsayı/kanal, yönetilmeyen)"
+msgstr "RGB (16 bit tam sayı/kanal, yönetilmeyen)"
 
 #: libs/pigment/colorspaces/KoRgbU8ColorSpace.cpp:28
 #: libs/pigment/colorspaces/KoRgbU8ColorSpace.h:55
 #, kde-format
 msgid "RGB (8-bit integer/channel, unmanaged)"
-msgstr "RGB (8 bit tamsayı/kanal, yönetilmeyen)"
+msgstr "RGB (8 bit tam sayı/kanal, yönetilmeyen)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #: libs/pigment/colorspaces/KoRgbU8ColorSpace.cpp:33
@@ -23040,12 +23044,12 @@ msgstr "YCbCr/Alfa"
 #: libs/pigment/KoColorModelStandardIds.cpp:21
 #, kde-format
 msgid "8-bit integer/channel"
-msgstr "8 bit tamsayı/kanal"
+msgstr "8 bit tam sayı/kanal"
 
 #: libs/pigment/KoColorModelStandardIds.cpp:22
 #, kde-format
 msgid "16-bit integer/channel"
-msgstr "16 bit tamsayı/kanal"
+msgstr "16 bit tam sayı/kanal"
 
 #: libs/pigment/KoColorModelStandardIds.cpp:23
 #, kde-format
@@ -24131,7 +24135,7 @@ msgstr "%1 depolaması veri tabanından kaldırılamadı"
 #: libs/resources/KisResourceLocator.cpp:1036
 #, kde-format
 msgid "Could not synchronize updated font registry with the database"
-msgstr "Güncellenmiş yazıtipi kayıt defteri, veri tabanıyla eşzamanlanamadı"
+msgstr "Güncellenmiş yazı tipi kayıt defteri, veri tabanıyla eşzamanlanamadı"
 
 #: libs/resources/KisResourceLocator.cpp:1044
 #, kde-format
@@ -24349,7 +24353,7 @@ msgstr "Adobe Fırça Kitaplığı"
 #: libs/resources/KisResourceStorage.h:125
 #, kde-format
 msgid "Adobe Style Library"
-msgstr "Adobe Biçem Kitaplığı"
+msgstr "Adobe Stil Kitaplığı"
 
 #: libs/resources/KisResourceStorage.h:129
 #, kde-format
@@ -24439,19 +24443,19 @@ msgstr "Görev Kümeleri"
 #, kde-format
 msgctxt "resource type"
 msgid "Layer Styles"
-msgstr "Katman Biçemleri"
+msgstr "Katman Stilleri"
 
 #: libs/resources/KisResourceTypes.cpp:57
 #, kde-format
 msgctxt "resource type"
 msgid "Font Families"
-msgstr "Yazıtipi Aileleri"
+msgstr "Yazı Tipi Aileleri"
 
 #: libs/resources/KisResourceTypes.cpp:58
 #, kde-format
 msgctxt "resource type"
 msgid "Style Presets"
-msgstr "Biçem Önayarları"
+msgstr "Stil Önayarları"
 
 #: libs/resources/KisStorageModel.cpp:512
 #: libs/widgets/KoConfigAuthorPage.cpp:89
@@ -24996,7 +25000,7 @@ msgstr "Yapıştırılmış"
 #: libs/ui/actions/KisPasteActionFactories.cpp:452
 msgctxt "(qtundo-format)"
 msgid "Paste Style"
-msgstr "Biçem Yapıştır"
+msgstr "Stil Yapıştır"
 
 #: libs/ui/actions/KisTransformToolActivationCommand.cpp:16
 msgctxt "(qtundo-format)"
@@ -25006,19 +25010,17 @@ msgstr "Dönüşüm Aracını Etkinleştir"
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:84
 #, kde-format
 msgid "Android: %1"
-msgstr ""
+msgstr "Android: %1"
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:210
-#, fuzzy, kde-format
-#| msgid "%1 (owned)"
+#, kde-format
 msgid "%1 (hardware)"
-msgstr "%1 (sahipsiniz)"
+msgstr "%1 (donanım)"
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:212
-#, fuzzy, kde-format
-#| msgid "%1 (owned)"
+#, kde-format
 msgid "%1 (software)"
-msgstr "%1 (sahipsiniz)"
+msgstr "%1 (yazılım)"
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:353
 #, kde-format
@@ -25037,10 +25039,9 @@ msgstr ""
 "deneyin."
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:364
-#, fuzzy, kde-format
-#| msgid "All supported formats"
+#, kde-format
 msgid "Unsupported format"
-msgstr "Desteklenen tüm biçimler"
+msgstr "Desteklenmeyen Biçim"
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:1261
 #, kde-format
@@ -25471,11 +25472,9 @@ msgid "Loading video data... %1 frames examined."
 msgstr "Video verisi yükleniyor… %1 kare incelendi."
 
 #: libs/ui/animation/KisLibavEncoderContext.h:102
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Intersect (%1)"
+#, kde-format
 msgid "Internal error (%1)"
-msgstr "Kesiştir (%1)"
+msgstr "İçsel hata (%1)"
 
 #: libs/ui/animation/KisLibavMediaEncoderRunnable.cpp:76
 #, kde-format
@@ -25488,11 +25487,9 @@ msgid "This format has no preferences."
 msgstr "Bu biçim bir tercih içermiyor"
 
 #: libs/ui/animation/KisMediaEncoderWrapper.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "Shows up instead of the name when there's no profile"
-#| msgid "No Profile Found"
+#, kde-format
 msgid "No frame files found"
-msgstr "Hiç Profil Bulunamadı"
+msgstr "Bulunan kare dosyası yok"
 
 #: libs/ui/animation/KisMediaEncoderWrapper.cpp:208
 #, kde-format
@@ -25502,7 +25499,7 @@ msgstr "Canlandırma sunuluyor…"
 #: libs/ui/animation/KisMediaEncoderWrapper.cpp:285
 #, kde-format
 msgid "No encoder for the selected format found"
-msgstr ""
+msgstr "Seçili biçim için bulunan kodlayıcı yok"
 
 #: libs/ui/animation/KisVideoSaver.cpp:110
 #, kde-format
@@ -25598,9 +25595,10 @@ msgstr "HDR Kipi"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnHdrMetadata)
 #: libs/ui/animation/video_export_options_dialog.ui:197
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "HDR Metadata"
 msgid "HDR Metadata..."
-msgstr "HDR Üst Verisi…"
+msgstr "HDR Üst Verisi"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libs/ui/animation/video_export_options_dialog.ui:249
@@ -25984,7 +25982,7 @@ msgstr "karışık"
 #, kde-format
 msgctxt "webp preset option name"
 msgid "default"
-msgstr "öntanımlı"
+msgstr "varsayılan"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:86
 #, kde-format
@@ -26252,9 +26250,10 @@ msgstr "Beyaz nokta:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:250
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Min Luminance: %1"
 msgid "Min Luminance:"
-msgstr "En düşük renk aydınlığı:"
+msgstr "En düşük renk aydınlığı: %1"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, dblMinLuminance)
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, dblMaxLuminance)
@@ -26273,9 +26272,10 @@ msgstr " cd/m²"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:270
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Max Luminance: %1"
 msgid "Max Luminance:"
-msgstr "En yüksek renk aydınlığı:"
+msgstr "En yüksek renk aydınlığı: %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:293
@@ -26769,12 +26769,12 @@ msgstr ""
 #: libs/ui/canvas/kis_canvas_controller.cpp:407
 #, kde-format
 msgid "Instant Preview Mode: %1"
-msgstr "Anında önizleme kipi: %1"
+msgstr "Anında ön izleme kipi: %1"
 
 #: libs/ui/canvas/kis_canvas_controller.cpp:414
 #, kde-format
 msgid "Instant Preview is only supported with OpenGL activated"
-msgstr "Anında Önizleme yalnızca OpenGL etkinleştirildiğinde desteklenir"
+msgstr "Anında Ön İzleme yalnızca OpenGL etkinleştirildiğinde desteklenir"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFilterMode)
 #: libs/ui/canvas/kis_canvas_controller.cpp:420
@@ -26790,7 +26790,7 @@ msgid ""
 " in Trilinear or High Quality filtering modes.\n"
 "Current mode is %1"
 msgstr ""
-"Anında Önizleme, Üçlü Doğrusal\n"
+"Anında Ön İzleme, Üçlü Doğrusal\n"
 " veya Yüksek Kalite süzme kiplerinde desteklenir.\n"
 "Geçerli kip %1"
 
@@ -26801,7 +26801,7 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
-"Anında Önizleme kipi etkinleştirilemedi!\n"
+"Anında Ön İzleme kipi etkinleştirilemedi!\n"
 "\n"
 "%1"
 
@@ -27295,13 +27295,13 @@ msgstr "Katman Özelliklerini Değiştir"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:107
 #, kde-format
 msgid "Layer Styles"
-msgstr "Katman Biçemleri"
+msgstr "Katman Stilleri"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:318
 #, kde-format
 msgctxt "@title:window"
 msgid "Enter new style name"
-msgstr "Yeni biçem adını gir"
+msgstr "Yeni stil adını gir"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:319 libs/ui/KisMainWindow.cpp:2845
 #, kde-format
@@ -27313,7 +27313,7 @@ msgstr "Ad:"
 #, kde-format
 msgctxt "Default name for a new style"
 msgid "New Style"
-msgstr "Yeni Biçem"
+msgstr "Yeni Stil"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:380
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:444
@@ -27324,7 +27324,7 @@ msgstr "ASL dosyasını seç"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:402
 #, kde-format
 msgid "Could not load layer style library %1."
-msgstr "Katman biçem kitaplığı %1 yüklenemedi."
+msgstr "Katman stil kitaplığı %1 yüklenemedi."
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:416
 #: plugins/extensions/resourcemanager/dlg_bundle_manager.cpp:256
@@ -27339,7 +27339,7 @@ msgid ""
 "There is already a layer style library with this name installed. Do you want "
 "to overwrite it?"
 msgstr ""
-"Bu adda başka bir katman biçemi kitaplığı hâlihazırda var. Üzerine yazmak "
+"Bu adda başka bir katman stili kitaplığı hâlihazırda var. Üzerine yazmak "
 "istiyor musunuz?"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1000
@@ -27446,7 +27446,7 @@ msgstr "Çember ana hattı"
 #: libs/ui/dialogs/kis_dlg_preferences.cc:259
 #, kde-format
 msgid "Preview Outline"
-msgstr "Ana hattı önizle"
+msgstr "Ana hattı ön izle"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:260
 #, kde-format
@@ -27509,7 +27509,7 @@ msgstr "Desteklenen tüm dosyalar"
 #: libs/ui/dialogs/kis_dlg_preferences.cc:499
 #, kde-format
 msgid "Open default window"
-msgstr "Öntanımlı pencereyi aç"
+msgstr "Varsayılan pencereyi aç"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:500
 #, kde-format
@@ -28036,7 +28036,7 @@ msgstr "Çizer"
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Defaults"
-msgstr "Öntanımlıları Geri Yükle"
+msgstr "Varsayılanları Geri Yükle"
 
 #: libs/ui/dialogs/kis_dlg_stroke_selection_properties.cpp:51
 #, kde-format
@@ -29237,7 +29237,7 @@ msgstr "Renk Ayarları"
 #: libs/ui/forms/wdgcolorsettings.ui:46
 #, kde-format
 msgid "Use Default color model for new images"
-msgstr "Yeni görseller için öntanımlı renk modelini kullan"
+msgstr "Yeni görseller için varsayılan renk modelini kullan"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteFrom)
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
@@ -29389,7 +29389,13 @@ msgstr "Renk Uzayı Tarayıcısı"
 
 #. i18n: ectx: property (text), widget (QLabel, lbl_descriptionwidget)
 #: libs/ui/forms/wdgcolorspaceselectoradvanced.ui:27
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
+#| "\"><span style=\" font-weight:600; text-decoration: underline; \">Color "
+#| "Spaces</span></a>  determine how colors are encoded in your files. "
+#| "Different color spaces have different properties and are used for "
+#| "different purposes.</p></body></html>"
 msgid ""
 "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
 "\"><span style=\" font-weight:600; text-decoration: underline; color:#006e28;"
@@ -29398,8 +29404,8 @@ msgid ""
 "purposes.</p></body></html>"
 msgstr ""
 "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
-"\"><span style=\" font-weight:600; text-decoration: underline; color:#006e28;"
-"\">Renk Uzayları</span></a>, renklerin dosyalarınızda nasıl şifreleneceğini "
+"\"><span style=\" font-weight:600; text-decoration: underline; \">Renk "
+"Uzayları</span></a>, renklerin dosyalarınızda nasıl şifreleneceğini "
 "tanımlar. Farklı renk uzayları farklı özelliklere sahiptir ve farklı amaçlar "
 "için kullanılır.</p></body></html>"
 
@@ -30208,7 +30214,7 @@ msgstr "Her "
 #: libs/ui/forms/wdggeneralsettings.ui:96
 #, kde-format
 msgid "Unnamed autosave files are hidden by default"
-msgstr "Adsız kendiliğinden kayıt dosyaları öntanımlı olarak gizlidir"
+msgstr "Adsız kendiliğinden kayıt dosyaları varsayılan olarak gizlidir"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_backupFileCheckBox)
 #: libs/ui/forms/wdggeneralsettings.ui:109
@@ -30308,7 +30314,7 @@ msgstr "Canlandırmaları içe aktarırken kareleri kırp"
 #: libs/ui/forms/wdggeneralsettings.ui:230
 #, kde-format
 msgid "Default Export Filetype: "
-msgstr "Öntanımlı dışa aktarma dosya türü:"
+msgstr "Varsayılan dışa aktarma dosya türü:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, Pasting)
 #: libs/ui/forms/wdggeneralsettings.ui:244
@@ -30449,7 +30455,7 @@ msgstr "Alt pencereleri taşırken içeriği gösterme"
 #: libs/ui/forms/wdggeneralsettings.ui:501
 #, kde-format
 msgid "Use custom interface font"
-msgstr "Özel arayüz yazıtipi kullan"
+msgstr "Özel arayüz yazı tipi kullan"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -30956,7 +30962,7 @@ msgstr ""
 "Krita 5.0 sürümünde bu hata giderildi; ancak eski sürümlerde oluşturulan "
 "dosyalar farklı görünebilir. \n"
 "\n"
-"Eski dosyaları yüklerken, Krita yazıtipi puntosunu geçerli ekranın DPI’sine "
+"Eski dosyaları yüklerken, Krita yazı tipi puntosunu geçerli ekranın DPI’sine "
 "göre ayarlamaya çalışacak.\n"
 "Dosya başka bir ekranda oluşturulmuşsa değeri elle ayarlamayı deneyin.\n"
 "\n"
@@ -31561,7 +31567,7 @@ msgstr "Görsel Boyutu"
 #: libs/ui/forms/wdgnewimage.ui:60
 #, kde-format
 msgid "P&redefined:"
-msgstr "Ön&tanımlı:"
+msgstr "&Varsayılan:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblWidth)
 #: libs/ui/forms/wdgnewimage.ui:70
@@ -32265,9 +32271,9 @@ msgid ""
 "at 25 fps. The limit of 2500 px is usually a good choice.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Canlandırma kareleri, sabit diskte takas dosyasıyla "
-"aynı klasörde saklanır. Önbellek sıkıştırılmış şekilde saklanır. Az miktarda "
-"fazladan RAM gerekir.</p><p>Sabit sürücünün veri aktarım hızı düşük "
-"olduğundan, videonuzu 25 fps hızında oynatmak için önbelleklenmiş kare "
+"aynı klasörde saklanır. Ön bellek, sıkıştırılmış şekilde saklanır. Az "
+"miktarda fazladan RAM gerekir.</p><p>Sabit sürücünün veri aktarım hızı düşük "
+"olduğundan, videonuzu 25 fps hızında oynatmak için ön belleğe alınmış kare "
 "boyutunu sınırlamak isteyebilirsiniz. 2500 pks sınırı genellikle iyi bir "
 "seçimdir.</p></body></html>"
 
@@ -32292,7 +32298,7 @@ msgid ""
 "using on-disk storage backend.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Görsel belirtilen sınırdan büyükse karenin küçültülmüş "
-"sürümünü sun. Disk üzerinde önbellek depolama arka ucunu kullanırken bu "
+"sürümünü sun. Disk üzerinde ön bellek depolama arka ucunu kullanırken bu "
 "seçeneği etkinleştirdiğinizden emin olun..</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCachedFramesSizeLimit)
@@ -32355,26 +32361,26 @@ msgstr ""
 #: libs/ui/forms/wdgperformancesettings.ui:532
 #, kde-format
 msgid "Enable background cache generation"
-msgstr "Arka plan önbellek üretimini etkinleştir"
+msgstr "Arka plan ön bellek üretimini etkinleştir"
 
 #. i18n: ectx: attribute (title), widget (QWidget, InstantPreview)
 #: libs/ui/forms/wdgperformancesettings.ui:556
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:168
 #, kde-format
 msgid "Instant Preview"
-msgstr "Anında Önizleme"
+msgstr "Anında Ön İzleme"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTransformToolUseInStackPreview)
 #: libs/ui/forms/wdgperformancesettings.ui:565
 #, kde-format
 msgid "Use in-stack preview in Transform Tool"
-msgstr "Dönüşüm Aracı’nda yığın içi önizlemeyi kullan"
+msgstr "Dönüşüm Aracı’nda yığın içi ön izlemeyi kullan"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
 #: libs/ui/forms/wdgperformancesettings.ui:572
 #, kde-format
 msgid "Force Instant Preview"
-msgstr "Anında Önizlemeyi Zorla"
+msgstr "Anında Ön İzlemeyi Zorla"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkFiltersForceLodMode)
 #: libs/ui/forms/wdgperformancesettings.ui:578
@@ -32384,8 +32390,8 @@ msgid ""
 "even if instant preview is disabled in the &quot;View&quot; menu</p></body></"
 "html>"
 msgstr ""
-"<html><head/><body><p>Süzgeç iletişim kutusu, anında önizleme “Görünüm” "
-"menüsünden devre dışı bırakılmış olsa bile her zaman anında önizlemeyi "
+"<html><head/><body><p>Süzgeç iletişim kutusu, anında ön izleme “Görünüm” "
+"menüsünden devre dışı bırakılmış olsa bile her zaman anında ön izlemeyi "
 "kullanır.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkFiltersForceLodMode)
@@ -32402,8 +32408,8 @@ msgid ""
 "preview, even if instant preview is disabled in the &quot;View&quot; menu</"
 "p></body></html>"
 msgstr ""
-"<html><head/><body><p>Dönüşüm aracı, anında önizleme “Görünüm” menüsünden "
-"devre dışı bırakılmış olsa bile her zaman anında önizlemeyi kullanır.</p></"
+"<html><head/><body><p>Dönüşüm aracı, anında ön izleme “Görünüm” menüsünden "
+"devre dışı bırakılmış olsa bile her zaman anında ön izlemeyi kullanır.</p></"
 "body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkTransformToolForceLodMode)
@@ -32420,8 +32426,8 @@ msgid ""
 "even if instant preview is disabled in the &quot;View&quot; menu</p></body></"
 "html>"
 msgstr ""
-"<html><head/><body><p>Taşıma aracı önizlemesi, anında iletişim “Görünüm” "
-"menüsünden devre dışı bırakılmış olsa bile her zaman anında önizlemeyi "
+"<html><head/><body><p>Taşıma aracı ön izlemesi, anında iletişim “Görünüm” "
+"menüsünden devre dışı bırakılmış olsa bile her zaman anında ön izlemeyi "
 "kullanır.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMoveToolForceLodMode)
@@ -33445,7 +33451,7 @@ msgstr "Bu eylem için olan son kısayol siliniyor!"
 #: libs/ui/input/config/kis_input_configuration_page_item.cpp:113
 #, kde-format
 msgid "It is not allowed to erase some default shortcuts. Modify it instead."
-msgstr "Kimi öntanımlı kısayolları silemezsiniz fakat değiştirebilirsiniz."
+msgstr "Kimi varsayılan kısayolları silemezsiniz fakat değiştirebilirsiniz."
 
 #. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
 #: libs/ui/input/config/kis_input_configuration_page_item.ui:39
@@ -35177,91 +35183,127 @@ msgstr ""
 "span></b></p>"
 
 #: libs/ui/kis_splash_screen.cpp:210
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<html><head/><body><p><b><span style=\" color:%1;\">Recent Files</span></"
+#| "b></p>"
 msgid "<p><span style=\" color:%1;\"><b>Using Krita</b></span></p>"
-msgstr "<p><span style=\" color:%1;\"><b>Krita’yı Kullanmak</b></span></p>"
+msgstr ""
+"<html><head/><body><p><b><span style=\" color:%1;\">Son Kullanılan Dosyalar</"
+"span></b></p>"
 
 #: libs/ui/kis_splash_screen.cpp:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-"
+#| "decoration: underline;\">Support Krita's Development!</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-decoration: "
 "underline; color:%1;\">Support Krita's Development!</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-decoration: "
-"underline; color:%1;\">Krita’nın Geliştirilmesini Destekle</span></a></p>"
+"underline; \">Krita’nın Geliştirilmesini Destekle</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:218
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: "
+#| "underline;\">Krita Website</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: underline; "
 "color:%1;\">Krita Website</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: underline; "
-"color:%1;\">Krita Web Sitesi</span></a></p>"
+"\">Krita Web Sitesi</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:222
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
+#| "\"><span style=\" text-decoration: underline;\">Getting Started</span></"
+#| "a></p>"
 msgid ""
 "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
 "\"><span style=\" text-decoration: underline; color:%1;\">Getting Started</"
 "span></a></p>"
 msgstr ""
 "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
-"\"><span style=\" text-decoration: underline; color:%1;\">Başlarken</span></"
-"a></p>"
+"\"><span style=\" text-decoration: underline; \">Başlarken</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:223
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
+#| "underline;\">Manual</span></a></p>"
 msgid ""
 "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
 "underline; color:%1;\">Manual</span></a></p>"
 msgstr ""
 "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
-"underline; color:%1;\">El Kitabı</span></a></p>"
+"underline; \">Kılavuz</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:225
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<html><head/><body><p><b><span style=\" color:%1;\">Recent Files</span></"
+#| "b></p>"
 msgid "<p><span style=\" color:%1;\"><b>Coding Krita</b></span></p>"
-msgstr "<p><span style=\" color:%1;\"><b>Krita’yı Kodlamak</b></span></p>"
+msgstr ""
+"<html><head/><body><p><b><span style=\" color:%1;\">Son Kullanılan Dosyalar</"
+"span></b></p>"
 
 #: libs/ui/kis_splash_screen.cpp:226
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
+#| "underline;\">User Community</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
 "underline; color:%1;\">User Community</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
-"underline; color:%1;\">Kullanıcı Topluluğu</span></a></p>"
+"underline; \">Kullanıcı Topluluğu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:227
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
+#| "decoration: underline;;\">Source Code</span></a></p>"
 msgid ""
 "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
 "decoration: underline; color:%1;\">Source Code</span></a></p>"
 msgstr ""
 "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
-"decoration: underline; color:%1;\">Kaynak Kodu</span></a></p>"
+"decoration: underline; \">Kaynak Kodu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:228
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style="
+#| "\" text-decoration: underline;\">Scripting API</span></a></p>"
 msgid ""
 "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style=\" "
 "text-decoration: underline; color:%1;\">Scripting API</span></a></p>"
 msgstr ""
 "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style=\" "
-"text-decoration: underline; color:%1;\">Betik Yazımı API’si</span></a></p>"
+"text-decoration: underline; \">Betik Yazımı API’si</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:229
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span "
+#| "style=\" text-decoration: underline;;\">Scripting School</span></a></p>"
 msgid ""
 "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span style="
 "\" text-decoration: underline; color:%1;\">Scripting School</span></a></p>"
 msgstr ""
 "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span style="
-"\" text-decoration: underline; color:%1;\">Betik Yazımı Okulu</span></a></p>"
+"\" text-decoration: underline;  \">Betik Yazımı Okulu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:273
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Splash artist name"
+#| msgid "Tyson Tan"
 msgctxt "Normal splash artist name"
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
@@ -35290,7 +35332,7 @@ msgstr ""
 "Görsel boyutu:\t %1\n"
 "  — katman:\t %2\n"
 "  — gösterim:\t %3\n"
-"  — anında önizleme:\t %4\n"
+"  — anında ön izleme:\t %4\n"
 
 #: libs/ui/kis_statusbar.cc:291
 #, kde-format
@@ -35446,17 +35488,17 @@ msgstr "SeExpr Betikleri"
 #, kde-format
 msgctxt "Resource type name"
 msgid "Layer styles"
-msgstr "Katman biçemleri"
+msgstr "Katman stilleri"
 
 #: libs/ui/KisApplication.cpp:471
 #, kde-format
 msgid "Font Families"
-msgstr "Yazıtipi Aileleri"
+msgstr "Yazı Tipi Aileleri"
 
 #: libs/ui/KisApplication.cpp:472
 #, kde-format
 msgid "Style Presets"
-msgstr "Biçem Önayarları"
+msgstr "Stil Önayarları"
 
 #: libs/ui/KisApplication.cpp:484
 #, kde-format
@@ -35674,8 +35716,8 @@ msgstr ""
 "    * GRAY\n"
 "    * YCbCrA\n"
 "Kanal derinliği olası argümanları:\n"
-"    * U8 (8 bit tamsayı)\n"
-"    * U16 (16 bit tamsayı)\n"
+"    * U8 (8 bit tam sayı)\n"
+"    * U16 (16 bit tam sayı)\n"
 "    * F16 (16 bit kayan noktalı)\n"
 "    * F32 (32 bit kayan noktalı)\n"
 
@@ -35820,7 +35862,7 @@ msgstr ""
 #: libs/ui/KisDocument.cpp:901
 #, kde-format
 msgid "Could not start saving %1. Image is busy"
-msgstr "%1 kaydedilmeye başlanamadı. Görsel meşgul."
+msgstr "%1 kaydedilmeye başlanamadı. Görsel meşgûl."
 
 #: libs/ui/KisDocument.cpp:906
 #, kde-format
@@ -35871,7 +35913,7 @@ msgstr "Kendiliğinden kaydediliyor…"
 #: libs/ui/KisDocument.cpp:1551
 #, kde-format
 msgid "Autosaving postponed: document is busy..."
-msgstr "Kendiliğinden kaydetme ertelendi: Belge meşgul…"
+msgstr "Kendiliğinden kaydetme ertelendi: Belge meşgûl…"
 
 #: libs/ui/KisDocument.cpp:1694
 #, kde-format
@@ -36098,7 +36140,7 @@ msgstr "Bilinmeyen hata."
 #: libs/ui/KisImportExportErrorCode.cpp:189
 #, kde-format
 msgid "Image is busy."
-msgstr "Görsel meşgul."
+msgstr "Görsel meşgûl."
 
 #: libs/ui/KisImportExportFilter.cpp:166
 #, kde-format
@@ -36271,7 +36313,7 @@ msgid ""
 "Trying to perform an Advanced Export with the image containing a <b>layer "
 "style</b>. The image will be <b>flattened</b> before resizing."
 msgstr ""
-"Bir <b>katman biçemi</b> içeren bir görselde gelişmiş dışa aktarma yapılmaya "
+"Bir <b>katman stili</b> içeren bir görselde gelişmiş dışa aktarma yapılmaya "
 "çalışılıyor. Yeniden boyutlandırma öncesi görsel <b>düzleştirilecektir</b>."
 
 #: libs/ui/KisImportExportManager.cpp:612
@@ -36353,7 +36395,7 @@ msgstr "Katman Küçük Görsellerini Güncelle"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Styles"
-msgstr "Biçemler"
+msgstr "Stiller"
 
 #: libs/ui/KisMainWindow.cpp:197
 #, kde-format
@@ -36766,7 +36808,7 @@ msgstr "&Seç…"
 #: libs/ui/KisTemplateCreateDia.cpp:150
 #, kde-format
 msgid "Use the new template as default"
-msgstr "Yeni şablonu öntanımlı olarak kullan"
+msgstr "Yeni şablonu varsayılan olarak kullan"
 
 #: libs/ui/KisTemplateCreateDia.cpp:153
 #, kde-format
@@ -37858,7 +37900,7 @@ msgstr "Efektleri etkinleştir"
 #: plugins/tools/svgtexttool/WdgSvgTextEditor.ui:39
 #, kde-format
 msgid "Styles"
-msgstr "Biçemler"
+msgstr "Stiller"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #. i18n: ectx: property (text), item, widget (QListWidget, lstStyleSelector)
@@ -38041,8 +38083,8 @@ msgid ""
 "work properly."
 msgstr ""
 "Intel grafik sürücüleri OpenGL ile ilgili sorunlara sahip olma "
-"eğilimindedir, dolayısıyla ANGLE öntanımlı olarak kullanılır. OpenGL’ye elle "
-"geçebilirsiniz, ancak düzgün çalışacağı garanti edilmez."
+"eğilimindedir, dolayısıyla ANGLE varsayılan olarak kullanılır. OpenGL’ye "
+"elle geçebilirsiniz, ancak düzgün çalışacağı garanti edilmez."
 
 #: libs/ui/opengl/kis_opengl.cpp:1174
 #, kde-format
@@ -38177,9 +38219,10 @@ msgid "Brush Size: %1 px"
 msgstr "Fırça boyutu: %1 pks"
 
 #: libs/ui/tool/kis_tool_utils.cpp:433
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Layer can't be painted in Build Up mode."
 msgid "Layer can be painted in Wash Mode only."
-msgstr "Katman yalnızca Yıkama kipinde boyanabilir."
+msgstr "Katman, “Doluluk Artır” kipinde boyanamaz."
 
 #: libs/ui/tool/kis_tool_utils.cpp:435
 #, kde-format
@@ -38231,7 +38274,7 @@ msgstr "Süz: “%1”"
 #, kde-format
 msgctxt "@item:inmenu Icon size"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: libs/ui/toolbox/KoToolBox.cpp:356
 #, kde-format
@@ -38682,7 +38725,7 @@ msgctxt ""
 "This is appended to the color profile which is the default for the given "
 "colorspace and bit-depth"
 msgid "(Default)"
-msgstr "(Öntanımlı)"
+msgstr "(Varsayılan)"
 
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:155
 #, kde-format
@@ -38934,7 +38977,7 @@ msgid ""
 "to the power of the number of channels. Recommended to use for images "
 "intended for the web, or otherwise simple images."
 msgstr ""
-"<b>8 bit tamsayı</b>: Kanal başına öntanımlı renk miktarı. Her kanalın 256 "
+"<b>8 bit tam sayı</b>: Kanal başına varsayılan renk miktarı. Her kanalın 256 "
 "değeri olup toplamda 256 * kanal miktarı vardır. Web için tasarlanmış "
 "görseller veya başka basit görsellere yöneliktir."
 
@@ -38951,7 +38994,7 @@ msgid ""
 "slows down. Take care to disable conversion optimization when converting "
 "from 16 bit/channel to 8 bit/channel."
 msgstr ""
-"<b>16 bit tamsayı</b>: Ayrıca “derin renk” olarak da bilinir. 16 bit, "
+"<b>16 bit tam sayı</b>: Ayrıca “derin renk” olarak da bilinir. 16 bit, "
 "doğrusal bir TRC, geniş renk alanı veya daha hassas renk uyumu gerektiren "
 "durumlarda düzenleme yapmak için idealdir. Bu, aynı özelliklerin herhangi "
 "bir 8 bit görselden RAM ve sabit sürücüde iki kat daha fazla alan alır ve "
@@ -39327,8 +39370,8 @@ msgid ""
 msgstr ""
 "<p>“-g10.icc” ile biten profiller doğrusal gama (gama = 1.0, “linear light” "
 "vb.) profilleridir ve yalnızca yüksek bit derinliklerinde (16 bit kayan "
-"nokta, 16 bit tamsayı, 32 bit kayan nokta, 32 bit tamsayı). Birçok düzenleme "
-"işlemi doğrusal gamma renk uzaylarında daha iyi sonuçlar verir.</p>"
+"nokta, 16 bit tam sayı, 32 bit kayan nokta, 32 bit tam sayı). Birçok "
+"düzenleme işlemi doğrusal gamma renk uzaylarında daha iyi sonuçlar verir.</p>"
 
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:652
 #, kde-format
@@ -39503,11 +39546,11 @@ msgid ""
 "Press \"Ok\" to create a 8-bit integer linear RGB color space or \"Cancel\" "
 "to return to the settings dialog."
 msgstr ""
-"Doğrusal gama RGB renk uzaylarının 8 bitlik tamsayı kiplerinde kullanılması "
-"beklenmemektedir. Doğrusal profiller için 16 bitlik tamsayı veya herhangi "
+"Doğrusal gama RGB renk uzaylarının 8 bitlik tam sayı kiplerinde kullanılması "
+"beklenmemektedir. Doğrusal profiller için 16 bitlik tam sayı veya herhangi "
 "bir kayan noktalı renk alanı kullanmanız önerilir.\n"
 "\n"
-"8 bit tamsayılı doğrusal RGB renk alanı oluşturmak için ‘Sürdür’ düğmesine "
+"8 bit tam sayılı doğrusal RGB renk alanı oluşturmak için ‘Sürdür’ düğmesine "
 "veya ‘Ayarlar’ iletişim kutusuna dönmek için ‘İptal’ düğmesine basın."
 
 #: libs/ui/widgets/kis_custom_image_widget.cc:434
@@ -39572,7 +39615,7 @@ msgstr "Eşik:"
 #, kde-format
 msgctxt "@label:slider"
 msgid "Instant preview threshold:"
-msgstr "Anında önizleme eşiği:"
+msgstr "Anında ön izleme eşiği:"
 
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:59
 #, kde-format
@@ -39585,7 +39628,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "<p>Instant Preview Mode is disabled by the following options:<ul>%1</ul></p>"
 msgstr ""
-"<p>Anında Önizleme kipi, aşağıdaki seçenekler tarafından devre dışı "
+"<p>Anında Ön İzleme kipi, aşağıdaki seçenekler tarafından devre dışı "
 "bırakıldı:<ul>%1</ul></p>"
 
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:142
@@ -39596,7 +39639,7 @@ msgid ""
 "right-click here to change the threshold<ul><li>Brush size %1</"
 "li><li>Threshold: %2</li></ul></p>"
 msgstr ""
-"<p>Anında Önizleme Kipi, anında önizleme eşiği tarafından devre dışı "
+"<p>Anında Ön İzleme kipi, anında ön izleme eşiği tarafından devre dışı "
 "bırakıldı. Eşiği değiştirmek için lütfen buraya sağ tıklayın<ul><li>Fırça "
 "boyutu: %1</li><li>Eşik: %2</li></ul></p>"
 
@@ -39607,7 +39650,7 @@ msgid ""
 "<p>Instant Preview may look different from the final result. In case of "
 "troubles try disabling the following options:<ul>%1</ul></p>"
 msgstr ""
-"<p>Anında Önizleme, son sonuçtan farklı görünebilir. Sorun oluşması "
+"<p>Anında Ön İzleme, son sonuçtan farklı görünebilir. Sorun oluşması "
 "durumunda aşağıdaki seçenekleri devre dışı bırakın:<ul>%1</ul></p>"
 
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:164
@@ -39619,7 +39662,7 @@ msgstr "<p>“Anında Ön İzleme” kipi kullanılabilir</p>"
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:168
 #, kde-format
 msgid "(Instant Preview)*"
-msgstr "(Anında Önizleme)*"
+msgstr "(Anında Ön İzleme)*"
 
 #: libs/ui/widgets/kis_meta_data_merge_strategy_chooser_widget.cc:62
 #, kde-format
@@ -39682,7 +39725,7 @@ msgstr "Ayrıntılar"
 #: plugins/generators/seexpr/kis_wdg_seexpr.cpp:47
 #, kde-format
 msgid "The settings for this preset have changed from their default."
-msgstr "Bu önayarın ayarları öntanımlılardan değiştirildi."
+msgstr "Bu önayarın ayarları varsayılanlardan değiştirildi."
 
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:104
 #, kde-format
@@ -39718,7 +39761,7 @@ msgstr "%1 İşletkesi"
 #: libs/ui/widgets/kis_preset_live_preview_view.cpp:175
 #, kde-format
 msgid "No Preview for this engine"
-msgstr "Bu işletke için önizleme yok"
+msgstr "Bu işletke için ön izleme yok"
 
 #: libs/ui/widgets/kis_selection_options.cc:188
 #: plugins/tools/basictools/kis_tool_fill.cc:591
@@ -40457,13 +40500,13 @@ msgstr "Gerçek seçimin çizgi genişliğini ayarla"
 #: libs/ui/widgets/KoStrokeConfigWidget.ui:81
 #, kde-format
 msgid "Line Style:"
-msgstr "Çizgi biçemi:"
+msgstr "Çizgi stili:"
 
 #: libs/ui/widgets/KoStrokeConfigWidget.cpp:252
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Line style"
-msgstr "Çizgi biçemi"
+msgstr "Çizgi stili"
 
 #: libs/ui/widgets/KoStrokeConfigWidget.cpp:263
 #, kde-format
@@ -40544,7 +40587,7 @@ msgstr "Yüklemek için bir dizin seçin…"
 #, kde-format
 msgctxt "Name for default swatch group"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: libs/widgets/kis_palette_view.cpp:147
 #, kde-format
@@ -41139,12 +41182,12 @@ msgstr "canlandırmanın yüzdesi (%)"
 #: libs/widgetutils/kis_font_family_combo_box.cpp:232
 #, kde-format
 msgid "Font Family"
-msgstr "Yazıtipi ailesi"
+msgstr "Yazı tipi ailesi"
 
 #: libs/widgetutils/kis_font_family_combo_box.cpp:233
 #, kde-format
 msgid "Font Style"
-msgstr "Yazıtipi biçemi"
+msgstr "Yazı tipi stili"
 
 #: libs/widgetutils/kis_multipliers_double_slider_spinbox.cpp:51
 #, kde-format
@@ -41477,7 +41520,7 @@ msgid ""
 "Do you really want to reset all toolbars of this application to their "
 "default? The changes will be applied immediately."
 msgstr ""
-"Bu uygulamanın tüm araç çubuklarını öntanımlı ayarlarına döndürmek "
+"Bu uygulamanın tüm araç çubuklarını varsayılan ayarlarına döndürmek "
 "istediğinizden emin misiniz? Değişiklikler hemen uygulanacaktır."
 
 #: libs/widgetutils/xmlgui/kedittoolbar.cpp:677
@@ -41580,7 +41623,7 @@ msgstr "Simgeleri Süz…"
 #: libs/widgetutils/xmlgui/KisShortcutEditWidget.cpp:50
 #, kde-format
 msgid "Default:"
-msgstr "Öntanımlı:"
+msgstr "Varsayılan:"
 
 #: libs/widgetutils/xmlgui/KisShortcutEditWidget.cpp:51
 #: libs/widgetutils/xmlgui/KisShortcutEditWidget.cpp:54
@@ -42730,7 +42773,7 @@ msgid ""
 "Luma(Y') is weighted by its coefficients which are configurable. Default "
 "values are set to 'rec 709'."
 msgstr ""
-"Luma (Y’), ayarlanabilir katsayıları ile ağırlıklandırılır. Öntanımlı "
+"Luma (Y’), ayarlanabilir katsayıları ile ağırlıklandırılır. Varsayılan "
 "değerler “rec 709” olarak ayarlanmıştır."
 
 #: plugins/dockers/advancedcolorselector/kis_common_colors.cpp:36
@@ -42820,7 +42863,7 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Bu, doğrusal hale getirilmiş HSY Parlaklık Gücü ile "
 "birlikte gama değerini ayarlar. 1 seçiciyi tamamen doğrusal yapar, 2,2 de "
-"pratik bir öntanımlı değerdir.</p></body></html>"
+"pratik bir varsayılan değerdir.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, useCustomColorForBackground)
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:211
@@ -43728,7 +43771,7 @@ msgstr "Doygunluğu Tersine Çevir"
 #: plugins/dockers/artisticcolorselector/forms/wdgWheelPreferencesPopup.ui:157
 #, kde-format
 msgid "Reset to default"
-msgstr "Öntanımlılara sıfırla"
+msgstr "Varsayılanlara sıfırla"
 
 #: plugins/dockers/brushhud/brushhud_dock.cpp:20
 #, kde-format
@@ -43860,7 +43903,7 @@ msgstr "Sayısal Renk Karıştırıcı"
 #: plugins/dockers/digitalmixer/digitalmixer_dock.cc:141
 #, kde-format
 msgid "Return to default settings"
-msgstr "Öntanımlı ayarlara dön"
+msgstr "Varsayılan ayarlara dön"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, bnMaskNew)
 #: plugins/dockers/gamutmask/forms/wdgGamutMaskChooser.ui:52
@@ -44036,7 +44079,7 @@ msgstr "Hücre boyutu:"
 #: plugins/dockers/griddocker/grid_config_widget.ui:168
 #, kde-format
 msgid "Vertical Style:"
-msgstr "Dikey biçem:"
+msgstr "Dikey stil:"
 
 #. i18n: ectx: property (text), widget (QLabel, cellSpacingLabel)
 #: plugins/dockers/griddocker/grid_config_widget.ui:184
@@ -44054,7 +44097,7 @@ msgstr "Sağ kenarlık:"
 #: plugins/dockers/griddocker/grid_config_widget.ui:210
 #, kde-format
 msgid "Main Style:"
-msgstr "Ana biçem:"
+msgstr "Ana stil:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSubdivision)
 #: plugins/dockers/griddocker/grid_config_widget.ui:233
@@ -44066,7 +44109,7 @@ msgstr "Alt bölüm:"
 #: plugins/dockers/griddocker/grid_config_widget.ui:273
 #, kde-format
 msgid "Subdivision Style:"
-msgstr "Alt bölüm biçemi:"
+msgstr "Alt bölüm stili:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblXSpacing)
 #: plugins/dockers/griddocker/grid_config_widget.ui:568
@@ -44171,7 +44214,7 @@ msgstr "Ağaç Girintilemesi"
 #, kde-format
 msgctxt "@item:inmenu Layers Docker settings, combobox"
 msgid "Blending Info Style"
-msgstr "Harmanlama Bilgi Biçemi"
+msgstr "Harmanlama Bilgi Stili"
 
 #: plugins/dockers/layerdocker/LayerBox.cpp:378
 #, kde-format
@@ -44390,9 +44433,10 @@ msgid "Scripting"
 msgstr "Betikleme"
 
 #: plugins/dockers/logdocker/LogDockerDock.cpp:180
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Input Matching"
 msgid "Input handling"
-msgstr "Girdi Kullanımı"
+msgstr "Girdi Eşleştirme"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab2)
 #: plugins/dockers/logdocker/LogDockerDock.cpp:184
@@ -44798,12 +44842,10 @@ msgid "Abort encoding the timelapse video?"
 msgstr "Yavaş çekim videonun kodlanması iptal edilsin mi?"
 
 #: plugins/dockers/recorder/recorder_export.cpp:328
-#, fuzzy, kde-format
-#| msgctxt "Status for the export of the video record"
-#| msgid "Starting FFmpeg..."
+#, kde-format
 msgctxt "Status for the export of the video record"
 msgid "Starting exporter..."
-msgstr "FFmpeg başlatılıyor…"
+msgstr "Dışa aktarıcı başlatılıyor…"
 
 #: plugins/dockers/recorder/recorder_export.cpp:447
 #, kde-format
@@ -44869,10 +44911,9 @@ msgid "The timelapse video is being encoded..."
 msgstr "Yavaş çekim video kodlanıyor…"
 
 #: plugins/dockers/recorder/recorder_export.cpp:869
-#, fuzzy, kde-format
-#| msgid "Export failed. FFmpeg message:"
+#, kde-format
 msgid "Export failed. Error message:"
-msgstr "Dışa aktarma başarısız. FFmpeg iletisi:"
+msgstr "Dışa aktarma başarısız. Hata iletisi:"
 
 #: plugins/dockers/recorder/recorder_export.cpp:892
 #, kde-format
@@ -45015,14 +45056,14 @@ msgid ""
 "Prepend a preview to the exported video.\n"
 "The preview will show the last frame of the video for the specified duration"
 msgstr ""
-"Dışa aktarılan videonun başına bir önizleme ekleyin.\n"
-"Önizleme, videonun son karesini belirtilen bir süre için gösterir"
+"Dışa aktarılan videonun başına bir ön izleme ekleyin.\n"
+"Ön izleme, videonun son karesini belirtilen bir süre için gösterir."
 
 #. i18n: ectx: property (text), widget (QCheckBox, resultPreviewCheckBox)
 #: plugins/dockers/recorder/recorder_export.ui:650
 #, kde-format
 msgid "Enable preview for:"
-msgstr "Şunun için önizlemeyi etkinleştir:"
+msgstr "Şunun için ön izlemeyi etkinleştir:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblWarnSizeText)
 #: plugins/dockers/recorder/recorder_export.ui:677
@@ -45032,6 +45073,9 @@ msgid ""
 "not widely supported. The export may fail and some devices will not be able "
 "to play it."
 msgstr ""
+"<strong>Uyarı:</strong> 1920 pikselden daha büyük çözünürlüğe sahip videolar "
+"yaygın olarak desteklenmemektedir. Dışa aktarma işlemi başarısız olabilir ve "
+"bazı aygıtlar bu videoları oynatamayabilir."
 
 #. i18n: ectx: property (text), widget (QLabel, lblWarnFpsText)
 #: plugins/dockers/recorder/recorder_export.ui:711
@@ -45040,6 +45084,9 @@ msgid ""
 "<strong>Warning:</strong> video with FPS beyond 30 is not widely supported. "
 "The export may fail and some devices will not be able to play it."
 msgstr ""
+"<strong>Uyarı:</strong> FPS’si 30’un üzerinde olan videolar yaygın olarak "
+"desteklenmez. Dışa aktarma başarısız olabilir ve bazı aygıtlar bunu "
+"oynatamayabilir."
 
 #. i18n: ectx: property (text), widget (QLabel, labelTitleVideoDuration)
 #: plugins/dockers/recorder/recorder_export.ui:757
@@ -45459,7 +45506,7 @@ msgstr "Kayıt Yap"
 #: plugins/dockers/recorder/recorderdocker_dock.cpp:294
 #, kde-format
 msgid "Image too large to be recorded"
-msgstr ""
+msgstr "Görsel, kaydı yapılmak için pek büyük"
 
 #: plugins/dockers/recorder/recorderdocker_dock.cpp:341
 #, kde-format
@@ -46030,7 +46077,7 @@ msgstr "Görev kümesini sil"
 #, kde-format
 msgctxt "@label:inlistbox"
 msgid "Font Size (em)"
-msgstr "Yazıtipi puntosu (em)"
+msgstr "Yazı tipi puntosu (em)"
 
 #: plugins/dockers/textproperties/CssQmlUnitConverter.cpp:270
 #, kde-format
@@ -46084,7 +46131,7 @@ msgstr "Yüzde (%)"
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Style Preset"
-msgstr "Biçem Önayarını Düzenle"
+msgstr "Stil Önayarını Düzenle"
 
 #: plugins/dockers/textproperties/FontAxesModel.cpp:117
 #, kde-format
@@ -46345,7 +46392,7 @@ msgstr "Başlık:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Style Name:"
-msgstr "Biçem adı:"
+msgstr "Stil adı:"
 
 #: plugins/dockers/textproperties/qml/CssStylePresetEdit.qml:89
 #, kde-format
@@ -46357,13 +46404,13 @@ msgstr "Açıklama:"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Style Description."
-msgstr "Biçem açıklaması"
+msgstr "Stil açıklaması"
 
 #: plugins/dockers/textproperties/qml/CssStylePresetEdit.qml:114
 #, kde-format
 msgctxt "label:listbox"
 msgid "Style Type:"
-msgstr "Biçem türü:"
+msgstr "Stil türü:"
 
 #: plugins/dockers/textproperties/qml/CssStylePresetEdit.qml:122
 #, kde-format
@@ -46381,7 +46428,7 @@ msgstr "Paragraf"
 #, kde-format
 msgctxt "@option:check"
 msgid "Style is Pixel Relative"
-msgstr "Biçem, piksele göreceli"
+msgstr "Stil, piksele göreceli"
 
 #: plugins/dockers/textproperties/qml/CssStylePresetEdit.qml:136
 #, kde-format
@@ -46392,9 +46439,9 @@ msgid ""
 "ensure the style will maintain the same pixel size across different "
 "documents."
 msgstr ""
-"Öntanımlı olarak biçemler nokta türünden saklanır; bu, piksel türünden "
+"Varsayılan olarak stiller nokta türünden saklanır; bu, piksel türünden "
 "boyutların belge yazdırma çözünürlüğüne bağlı olarak farklı olacağı anlamına "
-"gelir. Biçemin farklı belgelerde aynı piksel boyutunu korumasını sağlamak "
+"gelir. Stilin farklı belgelerde aynı piksel boyutunu korumasını sağlamak "
 "için bu seçeneği açın."
 
 #: plugins/dockers/textproperties/qml/CssStylePresetEdit.qml:143
@@ -46533,7 +46580,7 @@ msgid ""
 msgstr ""
 "Baskın taban çizgisi, farklı boyutlardaki metin bölümlerinin nasıl "
 "hizalanacağını belirtir; aynı zamanda hizalama taban çizgisi için de "
-"öntanımlı değerdir."
+"varsayılan değerdir."
 
 #: plugins/dockers/textproperties/qml/DominantBaseline.qml:18
 #, kde-format
@@ -46567,7 +46614,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Font Family"
-msgstr "Yazıtipi ailesi"
+msgstr "Yazı tipi ailesi"
 
 #: plugins/dockers/textproperties/qml/FontFamily.qml:19
 #, kde-format
@@ -46577,9 +46624,9 @@ msgid ""
 "current text. The first font family is the primary font used, while each "
 "font family after that is used for fallback."
 msgstr ""
-"Yazıtipi ailesi, geçerli metin için kullanılacak yazıtiplerinin bir "
-"listesini seçmenize olanak tanır. İlk yazıtipi ailesi birincil yazıtipi "
-"olarak kullanılırken, sonraki her yazıtipi ailesi yedek olarak kullanılır."
+"Yazı tipi ailesi, geçerli metin için kullanılacak yazı tiplerinin bir "
+"listesini seçmenize olanak tanır. İlk yazı tipi ailesi birincil yazı tipi "
+"olarak kullanılırken, sonraki her yazı tipi ailesi yedek olarak kullanılır."
 
 #: plugins/dockers/textproperties/qml/FontFamily.qml:21
 #, kde-format
@@ -46617,8 +46664,8 @@ msgid ""
 "Turn font kerning on or off. Font kerning enables per-glyph spacing "
 "adjustments as determined by the font."
 msgstr ""
-"Yazıtipi aralıklandırmasını açın veya kapatın. Yazıtipi aralıklandırması, "
-"yazıtipine göre her karakter için ayrı ayrı aralık ayarlamalarına olanak "
+"Yazı tipi aralıklandırmasını açın veya kapatın. Yazı tipi aralıklandırması, "
+"yazı tipine göre her karakter için ayrı ayrı aralık ayarlamalarına olanak "
 "tanır."
 
 #: plugins/dockers/textproperties/qml/FontKerning.qml:22
@@ -46639,7 +46686,7 @@ msgstr "Punto"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Font size allows setting the size of the characters."
-msgstr "Yazıtipi puntosu, karakterlerin büyüklüğünü ayarlamaya olanak tanır."
+msgstr "Yazı tipi puntosu, karakterlerin büyüklüğünü ayarlamaya olanak tanır."
 
 #: plugins/dockers/textproperties/qml/FontSize.qml:21
 #, kde-format
@@ -46653,7 +46700,7 @@ msgstr "size, small, big, medium"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font Size Adjust"
-msgstr "Yazıtipi puntosu ayarlama"
+msgstr "Yazı tipi puntosu ayarlama"
 
 #: plugins/dockers/textproperties/qml/FontSizeAdjust.qml:17
 #, kde-format
@@ -46661,7 +46708,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Font size adjust allows setting a ratio that the x-height must be matched by."
 msgstr ""
-"Yazıtipi puntosu ayarı, çatının eşleştirilmesi gereken bir oran ayarlamaya "
+"Yazı tipi puntosu ayarı, çatının eşleştirilmesi gereken bir oran ayarlamaya "
 "olanak tanır."
 
 #: plugins/dockers/textproperties/qml/FontSizeAdjust.qml:19
@@ -46683,14 +46730,14 @@ msgstr "Hesapla"
 msgctxt "@info:tooltip"
 msgid "Calculate the x-height to font size ratio for the first font family."
 msgstr ""
-"İlk yazıtipi ailesi için çatı yüksekliğinin yazıtipi puntosuna oranını "
+"İlk yazı tipi ailesi için çatı yüksekliğinin yazı tipi puntosuna oranını "
 "hesaplayın."
 
 #: plugins/dockers/textproperties/qml/FontStyle.qml:13
 #, kde-format
 msgctxt "@label"
 msgid "Font Style"
-msgstr "Yazıtipi biçemi"
+msgstr "Yazı tipi stili"
 
 #: plugins/dockers/textproperties/qml/FontStyle.qml:18
 #, kde-format
@@ -46699,7 +46746,7 @@ msgid ""
 "Font style allows setting the sub style of the given font family, such as "
 "italics and bold"
 msgstr ""
-"Yazıtipi biçemi, verilen yazıtipi ailesinin alt biçemini ayarlamaya olanak "
+"Yazı tipi stili, verilen yazı tipi ailesinin alt stilini ayarlamaya olanak "
 "tanır; örneğin, kalın ve yatık."
 
 #: plugins/dockers/textproperties/qml/FontStyle.qml:20
@@ -46803,7 +46850,7 @@ msgstr "Optik büyüklük"
 #: plugins/dockers/textproperties/qml/FontStyle.qml:479
 #, kde-format
 msgid "No extra variable axes in this font"
-msgstr "Bu yazıtipinde ek değişken eksen yok"
+msgstr "Bu yazı tipinde ek değişken eksen yok"
 
 #: plugins/dockers/textproperties/qml/HangingPunctuation.qml:12
 #, kde-format
@@ -47295,7 +47342,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Style:"
-msgstr "Biçem:"
+msgstr "Stil:"
 
 #: plugins/dockers/textproperties/qml/OTNumeric.qml:116
 #, kde-format
@@ -47669,19 +47716,19 @@ msgstr "Önayar"
 #, kde-format
 msgctxt "@label:button"
 msgid "Add Style Preset"
-msgstr "Biçem Önayarı Ekle"
+msgstr "Stil Önayarı Ekle"
 
 #: plugins/dockers/textproperties/qml/TextProperties.qml:147
 #, kde-format
 msgctxt "@label:button"
 msgid "Edit Style Preset"
-msgstr "Biçem Önayarını Düzenle"
+msgstr "Stil Önayarını Düzenle"
 
 #: plugins/dockers/textproperties/qml/TextProperties.qml:166
 #, kde-format
 msgctxt "@label:button"
 msgid "Clone Style Preset"
-msgstr "Biçem Önayarını Klonla"
+msgstr "Stil Önayarını Klonla"
 
 #: plugins/dockers/textproperties/qml/TextPropertyBaseList.qml:308
 #, kde-format
@@ -47711,7 +47758,7 @@ msgstr "Yapılandır"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Default Visibility:"
-msgstr "Öntanımlı görünürlük:"
+msgstr "Varsayılan görünürlük:"
 
 #: plugins/dockers/textproperties/qml/TextPropertyConfigDialog.qml:46
 #: plugins/dockers/textproperties/qml/TextPropertyConfigDialog.qml:107
@@ -47738,7 +47785,7 @@ msgstr "Her zaman göster"
 #, kde-format
 msgctxt "@label:inlistbox"
 msgid "Follow Default"
-msgstr "Öntanımlıyı izle"
+msgstr "Varsayılanı izle"
 
 #: plugins/dockers/textproperties/qml/TextPropertyConfigDialog.qml:110
 #, kde-format
@@ -47758,7 +47805,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Text rendering controls the hinting and rendering style for the property"
 msgstr ""
-"Metin sunması, özellik için olan piksel hizalamasını ve sunma biçemini "
+"Metin sunması, özellik için olan piksel hizalamasını ve sunma stilini "
 "denetler."
 
 #: plugins/dockers/textproperties/qml/TextRendering.qml:18
@@ -47815,8 +47862,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "No hinting and avoids loading bitmap strikes unless the font has no paths."
 msgstr ""
-"Piksel hizalaması kullanmaz ve eğer yazıtipinde yol olmadığı sürece biteşlem "
-"vuruşlarını yüklemekten kaçınır."
+"Piksel hizalaması kullanmaz ve eğer yazı tipinde yol olmadığı sürece "
+"biteşlem vuruşlarını yüklemekten kaçınır."
 
 #: plugins/dockers/textproperties/qml/TextTransform.qml:12
 #, kde-format
@@ -48099,7 +48146,7 @@ msgstr "Dikey, soldan sağa"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "New Style Preset"
-msgstr "Yeni biçem önayarı"
+msgstr "Yeni stil önayarı"
 
 #: plugins/dockers/textproperties/TextPropertiesDock.cpp:36
 #, kde-format
@@ -48389,7 +48436,7 @@ msgstr "Ren&k yamaları"
 #: plugins/tools/basictools/wdgcolorsampler.ui:265
 #, kde-format
 msgid "Preview:"
-msgstr "Önizleme:"
+msgstr "Ön izleme:"
 
 #. i18n: context: text @ Actions (Krita), ActionCollection (Krita)
 #: plugins/dockers/widegamutcolorselector/WGColorSelector.action:4
@@ -48646,17 +48693,17 @@ msgstr "&Katman"
 #: plugins/extensions/clonesarray/dlg_clonesarray.cpp:31
 #, kde-format
 msgid "Create Clones Array"
-msgstr "Klonlar Dizilişi Oluştur"
+msgstr "Klonlar Dizisi Oluştur"
 
 #: plugins/extensions/clonesarray/dlg_clonesarray.cpp:219
 #, kde-format
 msgid "+ Array of %1"
-msgstr "+ %1 dizilişi"
+msgstr "+ %1 dizisi"
 
 #: plugins/extensions/clonesarray/dlg_clonesarray.cpp:226
 #, kde-format
 msgid "- Array of %1"
-msgstr "− %1 dizilişi"
+msgstr "− %1 dizisi"
 
 #: plugins/extensions/clonesarray/dlg_clonesarray.cpp:239
 #, kde-format
@@ -50020,22 +50067,22 @@ msgstr "Değişken (%1)"
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:64
 #, kde-format
 msgid "Ordered array"
-msgstr "Sıralı diziliş"
+msgstr "Sıralı dizi"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:66
 #, kde-format
 msgid "Unordered array"
-msgstr "Sırasız diziliş"
+msgstr "Sırasız dizi"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:68
 #, kde-format
 msgid "Alternative array"
-msgstr "Alternatif diziliş"
+msgstr "Alternatif dizi"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:70
 #, kde-format
 msgid "Language array"
-msgstr "Dil dizilişi"
+msgstr "Dil dizisi"
 
 #: plugins/extensions/metadataeditor/kis_meta_data_model.cpp:74
 #, kde-format
@@ -50429,7 +50476,12 @@ msgstr "Hata: Python işletkesi ilklendirilemedi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/extensions/pykrita/plugin/manager.ui:75
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<html><head/><body><p>If you want to learn how to write Krita scripts, "
+#| "check out the <a href=\"https://scripting.krita.org/lessons/introduction"
+#| "\"><span style=\" text-decoration: underline;\">Krita Scripting School</"
+#| "span></a>!</p></body></html>"
 msgid ""
 "<html><head/><body><p>If you want to learn how to write Krita scripts, check "
 "out the <a href=\"https://scripting.krita.org/lessons/introduction\"><span "
@@ -50438,8 +50490,8 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Krita için betik yazımını öğrenmek istiyorsanız <a "
 "href=\"https://scripting.krita.org/lessons/introduction\"><span style=\" "
-"text-decoration: underline; color:#2980b9;\">Krita Betik Yazımı Okulu</"
-"span></a>’na bir göz atın!</p></body></html>"
+"text-decoration: underline; \">Krita Betik Yazımı Okulu</span></a>’na bir "
+"göz atın!</p></body></html>"
 
 #: plugins/extensions/pykrita/plugin/pyqtpluginsettings.cpp:59
 #, kde-format
@@ -50512,10 +50564,12 @@ msgid "Internal engine failure"
 msgstr "İç işletke hatası"
 
 #: plugins/extensions/pykrita/plugin/PythonPluginManager.cpp:360
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Module not loaded:<br/><code>%1</code>"
 msgctxt "@info:tooltip"
 msgid "Module not loaded:<br/>%1"
-msgstr "Modül yüklenmedi:<nl/>%1"
+msgstr "Modül yüklü değil:<br/><code>%1</code>"
 
 #: plugins/extensions/pykrita/plugin/PythonPluginsModel.cpp:51
 #, kde-format
@@ -51320,7 +51374,7 @@ msgstr "Kaydetme Konumunu Seç"
 #: plugins/extensions/resourcemanager/wdgtagselection.cpp:271
 #, kde-format
 msgid "Layer styles"
-msgstr "Katman biçemleri"
+msgstr "Katman stilleri"
 
 #: plugins/extensions/resourcemanager/wdgtagselection.cpp:274
 #, kde-format
@@ -54735,7 +54789,7 @@ msgstr "Renkten maske oluştur"
 #: plugins/paintops/libpaintop/forms/wdgcustombrush.ui:130
 #, kde-format
 msgid "Brush Style"
-msgstr "Fırça Biçemi"
+msgstr "Fırça Stili"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #. i18n: ectx: property (text), widget (QLabel, styleLbl)
@@ -54743,7 +54797,7 @@ msgstr "Fırça Biçemi"
 #: plugins/paintops/libpaintop/forms/wdgcustombrush.ui:150
 #, kde-format
 msgid "Style:"
-msgstr "Biçem:"
+msgstr "Stil:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, brushStyle)
 #: plugins/impex/brush/wdg_export_gih.ui:106
@@ -54763,7 +54817,7 @@ msgstr "Canlandırılmış"
 #: plugins/impex/brush/wdg_export_gih.ui:124
 #, kde-format
 msgid "Animated style options"
-msgstr "Canlandırılmış biçem seçenekleri"
+msgstr "Canlandırılmış stil seçenekleri"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #. i18n: ectx: property (text), widget (QLabel, selectionModeLbl)
@@ -54991,7 +55045,7 @@ msgid ""
 "The image will be converted plainly to 12bit integer, and values that are "
 "out of bounds are clipped, the icc profile will be embedded."
 msgstr ""
-"Görsel, düz olarak 12 bit tamsayıya dönüştürülecek ve sınırların ötesindeki "
+"Görsel, düz olarak 12 bit tam sayıya dönüştürülecek ve sınırların ötesindeki "
 "değerler kırpılacak; icc profili gömülecek."
 
 #. i18n: ectx: property (title), widget (QGroupBox, lossySettings)
@@ -55491,7 +55545,8 @@ msgstr "Canlandırma 240 FPS’ten daha fazla bir kare hızı beyan eder."
 #, kde-format
 msgctxt "JPEG-XL encoder options"
 msgid "Flatten the image and save as single layer image (default)"
-msgstr "Görseli düzleştir ve tek katmanlı bir görsel olarak kaydet (öntanımlı)"
+msgstr ""
+"Görseli düzleştir ve tek katmanlı bir görsel olarak kaydet (varsayılan)"
 
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:24
 #, kde-format
@@ -55525,7 +55580,7 @@ msgstr ""
 #, kde-format
 msgctxt "JPEG-XL encoder options"
 msgid "Default (only for low quality)"
-msgstr "Öntanımlı (yalnızca düşük kalite için)"
+msgstr "Varsayılan (yalnızca düşük kalite için)"
 
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:31
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:37
@@ -55578,7 +55633,7 @@ msgstr "8 × 8 aşağı örnekleme"
 #, kde-format
 msgctxt "JPEG-XL encoder options"
 msgid "Default (encoder chooses)"
-msgstr "Öntanımlı (kodlayıcı seçer)"
+msgstr "Varsayılan (kodlayıcı seçer)"
 
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:45
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:51
@@ -55803,7 +55858,7 @@ msgid ""
 "compression.</p><p><br/></p><p><br/></p></body></html>"
 msgstr ""
 "<html><head/><body><p><span style=\" font-size:18pt; text-decoration: "
-"underline;\">Gelişmiş</span></p><p>“Öntanımlı (kodlayıcı seçer)” seçeneği "
+"underline;\">Gelişmiş</span></p><p>“Varsayılan (kodlayıcı seçer)” seçeneği "
 "yaygın olarak kullanılır. Bu, kalite/hız ödününüze bağlı olarak kodlayıcının "
 "en iyi ayarları kendiliğinden seçeceği anlamına gelir. Çoğu kullanıcı için "
 "bu seçenek önerilir.</p><p><span style=\" font-size:14pt; text-decoration: "
@@ -55886,7 +55941,7 @@ msgid ""
 "Default: 90 (visually lossless)."
 msgstr ""
 "JPEG-XL dışa aktarmasının kayıplı kalitesini seç.\n"
-"Öntanımlı: 90 (görsel olarak kayıpsız)."
+"Varsayılan: 90 (görsel olarak kayıpsız)."
 
 #. i18n: ectx: property (text), widget (QLabel, lblLowQual)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:140
@@ -55904,9 +55959,9 @@ msgid ""
 "(e.g. for non-photographic images).\n"
 "Default: disabled."
 msgstr ""
-"Kayıplı sıkıştırma için öntanımlı VarDCT yerine modüler kodlama kullan\n"
+"Kayıplı sıkıştırma için varsayılan VarDCT yerine modüler kodlama kullan\n"
 "(örn. fotoğrafsal olmayan görseller için).\n"
-"Öntanımlı: Devre dışı."
+"Varsayılan: Devre dışı."
 
 #. i18n: ectx: property (text), widget (QCheckBox, forceModular)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:154
@@ -55966,7 +56021,7 @@ msgstr ""
 "Geçerli değerler, daha hızlıdan daha yavaş hıza doğru: 1:yıldırım 2:gök "
 "gürültüsü 3:şahin 4:çita 5:yabantavşanı 6:vombat 7:sincap 8:yavru kedi 9:"
 "kaplumbağa.\n"
-"Öntanımlı: sincap (7)."
+"Varsayılan: sincap (7)."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:220
@@ -55998,7 +56053,7 @@ msgstr ""
 "Sağlanan seçenekler için kod çözme hızı katmanını ayarlar.\n"
 "Minimum 0 (en yavaş kod çözme, en iyi kalite/yoğunluk) ve maksimum 4 (bir "
 "miktar kalite/yoğunluk pahasına kod çözme en hızlı).\n"
-"Öntanımlı 0’dır."
+"Varsayılan 0’dır."
 
 #. i18n: ectx: property (title), widget (QGroupBox, colorProfileGrp)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:286
@@ -56156,7 +56211,7 @@ msgstr ""
 "kadar yüksek olursa görsel o kadar taneli olur.\n"
 "Örnek olarak, 100 değeri düşük gürültü verirken, 3200 değeri çok fazla "
 "gürültü ekler.\n"
-"Öntanımlı değer 0’dır."
+"Varsayılan değer 0’dır."
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblDots)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:494
@@ -56239,7 +56294,7 @@ msgstr "Güçlü"
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:565
 #, kde-format
 msgid "<html><head/><body><p>Default (encoder chooses)</p></body></html>"
-msgstr "<html><head/><body><p>Öntanımlı (kodlayıcı seçer)</p></body></html>"
+msgstr "<html><head/><body><p>Varsayılan (kodlayıcı seçer)</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblNone1)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:568
@@ -56255,7 +56310,7 @@ msgid ""
 "Edge preserving filter level, -1 to 3. Use -1 for the default (encoder "
 "chooses), 0 to 3 to set a strength."
 msgstr ""
-"Kenar koruyucu süzgeç düzeyi, −1 ile 3 arası. Öntanımlı olarak −1’i "
+"Kenar koruyucu süzgeç düzeyi, −1 ile 3 arası. Varsayılan olarak −1’i "
 "(kodlayıcı seçer), bir güç ayarlamak için 0 ila 3’ü kullanın."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, gaborish)
@@ -56397,7 +56452,7 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>İnce ayrıntılar için gelişmiş renk matematiğini "
 "kullanarak ilerlemeli yüklemeyi etkinleştirir. Görseller, gittikçe daha "
-"keskin bir duruma gelen kaba önizlemeler olarak yüklenir. Daha çok zaman "
+"keskin bir duruma gelen kaba ön izlemeler olarak yüklenir. Daha çok zaman "
 "alır; ancak daha iyi sonuçlar verir.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblProgressiveAC)
@@ -56444,9 +56499,9 @@ msgid ""
 "loading. Adds a few bytes to file size but improves the initial low-"
 "resolution preview quality.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>İlerlemeli yükleme için daha iyi bir kaba önizleme "
+"<html><head/><body><p>İlerlemeli yükleme için daha iyi bir kaba ön izleme "
 "oluşturur. Dosya boyutuna ek birkaç bayt ekler; ancak başlangıçtaki ilk "
-"düşük kaliteli önizlemeyi iyileştirir.</p></body></html>"
+"düşük kaliteli ön izlemeyi iyileştirir.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblProgressiveDC)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:724
@@ -56521,7 +56576,7 @@ msgid ""
 "Used for modular encoding."
 msgstr ""
 "Renk miktarı erimin bu yüzdesinden küçükse Global kanal paletini kullanın.\n"
-"Belirgin bir yüzde ayarlamak için 0–100, kodlayıcı öntanımlısını kullanmak "
+"Belirgin bir yüzde ayarlamak için 0–100, kodlayıcı varsayılanını kullanmak "
 "için −1 kullanın.\n"
 "Modüler kodlama için kullanılır."
 
@@ -56554,7 +56609,7 @@ msgid ""
 msgstr ""
 "Renk miktarı bu erim yüzdesinden küçükse Yerel (grup başına) kanal paletini "
 "kullanın.\n"
-"Belirgin bir yüzde ayarlamak için 0–100, kodlayıcı öntanımlısını kullanmak "
+"Belirgin bir yüzde ayarlamak için 0–100, kodlayıcı varsayılanını kullanmak "
 "için −1 kullanın.\n"
 "Modüler kodlama için kullanılır."
 
@@ -56585,7 +56640,7 @@ msgid ""
 "Used for modular encoding."
 msgstr ""
 "Renk miktarı bu miktardan küçük veya ona eşitse renk paletini veya kodlayıcı "
-"öntanımlısını kullanmak için −1’i kullanın.\n"
+"varsayılanını kullanmak için −1’i kullanın.\n"
 "Modüler kodlama için kullanılır."
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblLossyPalette)
@@ -56693,7 +56748,7 @@ msgid ""
 "Higher values use more encoder memory."
 msgstr ""
 "MA ağaçlarını yüzde olarak öğrenmek için kullanılan piksel oranı.\n"
-"−1 = öntanımlı, 0 = MA yok ve hızlı kod çözme, 50 = öntanımlı değer, 100 = "
+"−1 = varsayılan, 0 = MA yok ve hızlı kod çözme, 50 = varsayılan değer, 100 = "
 "tümü.\n"
 "Daha yüksek değerler daha fazla kodlayıcı belleği kullanır."
 
@@ -57128,7 +57183,7 @@ msgstr "Ek açıklamalar kaydedilemedi."
 #, kde-format
 msgctxt "Saving .kra file error message"
 msgid "Could not save layer styles."
-msgstr "Katman biçemleri kaydedilemedi."
+msgstr "Katman stilleri kaydedilemedi."
 
 #: plugins/impex/libkra/kis_kra_saver.cpp:664
 #, kde-format
@@ -57615,7 +57670,7 @@ msgid ""
 "AHD quality method.</p>"
 msgstr ""
 "<title>RGB’yi dört renk olarak ekle</title><p>Tüm yeşil piksellerin aynı "
-"olduğunu varsaymak öntanımlıdır. Çift satır yeşil pikselleri bile "
+"olduğunu varsaymak varsayılandır. Çift satır yeşil pikselleri bile "
 "ultraviyole ışınlara tek satırdan daha hassassa bu fark çıktıda kafes deseni "
 "oluşmasına yol açar; bu seçeneği kullanmak bu problemi en az ayrıntı "
 "kaybıyla çözer.</p><p> Sürdürmek için bu seçenek görseli biraz "
@@ -57771,7 +57826,7 @@ msgstr ""
 "adıdır. RAW görsellerin mozaiğinin giderilmesi için aşağıdaki yöntemler "
 "kullanılabilir:</p><p><ul><li><emphasis strong='true'>İki yönlü</emphasis>: "
 "Yüksek hızlı; ancak düşük kaliteli iki yönlü aradeğerleme kullanın "
-"(öntanımlı — yavaş bilgisayarlar için). Bu yöntemde, kırmızı olmayan bir "
+"(varsayılan — yavaş bilgisayarlar için). Bu yöntemde, kırmızı olmayan bir "
 "pikselin kırmızı değeri, komşu kırmızı piksellerin ortalaması olarak "
 "hesaplanır ve benzer şekilde mavi ve yeşil için de yapılır.</"
 "li><li><emphasis strong='true'>VNG</emphasis>: Değişken Gradyan Sayısı "
@@ -57865,7 +57920,7 @@ msgstr "Yöntem:"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default D65"
-msgstr "Öntanımlı D65"
+msgstr "Varsayılan D65"
 
 #: plugins/impex/raw/3rdparty/libkdcraw/src/dcrawsettingswidget.cpp:463
 #, kde-format
@@ -57899,10 +57954,10 @@ msgid ""
 "emphasis>: Set a custom temperature and green level values.</li></ul></p>"
 msgstr ""
 "<title>Beyaz Dengesi</title><p>Çiğ beyaz dengesini yapılandır:</"
-"p><p><ul><li><emphasis strong='true'>öntanımlı D65</emphasis>: Standart gün "
+"p><p><ul><li><emphasis strong='true'>varsayılan D65</emphasis>: Standart gün "
 "ışığı D65 beyaz dengesini kullanın.</li><li><emphasis strong='true'>Kamera</"
 "emphasis>: Kamera tarafından belirlenen beyaz dengesini kullanın. "
-"Kullanılabilir değilse öntanımlı beyaz dengesine geri döner.</"
+"Kullanılabilir değilse varsayılan beyaz dengesine geri döner.</"
 "li><li><emphasis strong='true'>Kendiliğinden</emphasis>: Tüm görselin "
 "ortalamasını alarak otomatik beyaz dengesini hesaplar.</li><li><emphasis "
 "strong='true'>Elle</emphasis>: Özel sıcaklık ve yeşil dengesi değerlerini "
@@ -58097,7 +58152,7 @@ msgid ""
 "The default value is 1.0 (works in 8-bit mode only).</p>"
 msgstr ""
 "<title>Parlaklık</title><p>Çıktı görselinin parlaklık düzeyini belirleyin. "
-"Öntanımlı değer 1,0 (yalnızca 8 bit kipinde çalışır).</p>"
+"Varsayılan değer 1,0 (yalnızca 8 bit kipinde çalışır).</p>"
 
 #: plugins/impex/raw/3rdparty/libkdcraw/src/dcrawsettingswidget.cpp:565
 #, kde-format
@@ -58238,7 +58293,7 @@ msgid ""
 "green and blue-yellow axis by the given factors (automatic by default).</p>"
 msgstr ""
 "<title>Kromatik Görüntü Bozulması düzeltmesini etkinleştir</title><p>Verilen "
-"etmenlere göre (öntanımlı: kendiliğinden) ham kırmızı–yeşil ve mavi–sarı "
+"etmenlere göre (varsayılan: kendiliğinden) ham kırmızı–yeşil ve mavi–sarı "
 "eksenleri genişletin.</p>"
 
 #: plugins/impex/raw/3rdparty/libkdcraw/src/dcrawsettingswidget.cpp:671
@@ -58489,7 +58544,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset to default value"
-msgstr "Ögeleri öntanımlı değere döndür"
+msgstr "Ögeleri varsayılan değere döndür"
 
 #: plugins/impex/raw/3rdparty/libkdcraw/src/rwidgetutils.cpp:362
 #, kde-format
@@ -58730,7 +58785,7 @@ msgstr "Küçük"
 #, kde-format
 msgctxt "WebP presets"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: plugins/impex/webp/kis_wdg_options_webp.cpp:36
 #, kde-format
@@ -58999,7 +59054,7 @@ msgid ""
 "lossless). Default is 1."
 msgstr ""
 "Alfa düzlemini kodlamak için algoritma (0 = Yok, 1 = WebP kayıpsız ile "
-"sıkıştırılmış). Öntanımlı 0’dır."
+"sıkıştırılmış). Varsayılan 0’dır."
 
 #. i18n: ectx: property (text), widget (QLabel, lblAlphaCompression)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:422
@@ -59028,7 +59083,7 @@ msgstr "Hızlı"
 #: plugins/impex/webp/kis_wdg_options_webp.ui:490
 #, kde-format
 msgid "0 = smallest size, 100 = lossless. Default is 100."
-msgstr "0 = en küçük boyut, 100 = kayıpsız. Öntanımlı 100’dür."
+msgstr "0 = en küçük boyut, 100 = kayıpsız. Varsayılan 100’dür."
 
 #. i18n: ectx: property (text), widget (QLabel, lblAlphaQuality)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:483
@@ -59085,7 +59140,7 @@ msgid ""
 "progressive decoding."
 msgstr ""
 "log2(jeton bölüntülerin sayısı) 0 ile 3 arası. Daha kolay aşamalı kod çözümü "
-"için öntanımlı değer 0’dır."
+"için varsayılan değer 0’dır."
 
 #. i18n: ectx: property (text), widget (QLabel, lblPartitions)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:574
@@ -59180,7 +59235,7 @@ msgstr "Bellek Kullanımını Azalt"
 #, kde-format
 msgid "Near lossless encoding: 0 = max loss, 100 = off. Default is 100."
 msgstr ""
-"Kayıpsıza yakın kodlama: 0 = en çok kayıp, 100 = kapalı. Öntanımlı 100’dür."
+"Kayıpsıza yakın kodlama: 0 = en çok kayıp, 100 = kapalı. Varsayılan 100’dür."
 
 #. i18n: ectx: property (text), widget (QLabel, lblNearLossless)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:701
@@ -59199,7 +59254,7 @@ msgid ""
 "The default is disabled."
 msgstr ""
 "Etkinleştirilmişse tam RGB değerini saydam alanlar altında koru. Aksi "
-"takdirde bu görünmez RGB bilgisini daha iyi sıkıştırmak için at. Öntanımlı "
+"takdirde bu görünmez RGB bilgisini daha iyi sıkıştırmak için at. Varsayılan "
 "olarak devre dışıdır."
 
 #. i18n: ectx: property (text), widget (QLabel, lblExact)
@@ -59229,7 +59284,7 @@ msgstr "Keskin YUV Kullan"
 #: plugins/impex/webp/kis_wdg_options_webp.ui:774
 #, kde-format
 msgid "Minimum permissible quality factor. Default is 0."
-msgstr "En düşük izin verilebilir kalite çarpanı. Öntanımlı 0’dır."
+msgstr "En düşük izin verilebilir kalite çarpanı. Varsayılan 0’dır."
 
 #. i18n: ectx: property (text), widget (QLabel, lblQMin)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:767
@@ -59243,7 +59298,7 @@ msgstr "En Düşük Kalite"
 #: plugins/impex/webp/kis_wdg_options_webp.ui:797
 #, kde-format
 msgid "Maximum permissible quality factor. Default is 100."
-msgstr "En yüksek izin verilebilir kalite çarpanı. Öntanımlı 100’dür."
+msgstr "En yüksek izin verilebilir kalite çarpanı. Varsayılan 100’dür."
 
 #. i18n: ectx: property (text), widget (QLabel, lblQMax)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:790
@@ -59818,7 +59873,7 @@ msgstr "Sert kenar"
 #: plugins/paintops/experiment/wdgexperimentoptions.ui:138
 #, kde-format
 msgid "Fill Style"
-msgstr "Doldurma Biçemi"
+msgstr "Doldurma Stili"
 
 #. i18n: ectx: property (text), widget (QRadioButton, patternButton)
 #: plugins/paintops/experiment/wdgexperimentoptions.ui:166
@@ -59919,7 +59974,7 @@ msgstr "Kıl"
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Bristle Brush (the lines will be thinner than on preview)"
-msgstr "Kıl Fırça (çizgiler önizlemedekinden ince olacak)"
+msgstr "Kıl Fırça (çizgiler ön izlemedekinden ince olacak)"
 
 #: plugins/paintops/hairy/KisHairyBristleOptionWidget.cpp:56
 #, kde-format
@@ -60176,7 +60231,7 @@ msgstr "Kalınlık"
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Hatching Brush (heavy aliasing in preview mode)"
-msgstr "Tarama Fırçası (önizleme kipinde yoğun örtüşme)"
+msgstr "Tarama Fırçası (ön izleme kipinde yoğun örtüşme)"
 
 #: plugins/paintops/hatching/KisHatchingOptionsWidget.cpp:65
 #, kde-format
@@ -60215,7 +60270,7 @@ msgstr "Y orijini:"
 #: plugins/paintops/hatching/wdghatchingoptions.ui:262
 #, kde-format
 msgid "Crosshatching style"
-msgstr "Çapraz tarama biçemi"
+msgstr "Çapraz tarama stili"
 
 #. i18n: ectx: property (text), widget (QRadioButton, noCrosshatchingRadioButton)
 #: plugins/paintops/hatching/wdghatchingoptions.ui:286
@@ -60251,7 +60306,7 @@ msgstr "&Moiré deseni"
 #: plugins/paintops/hatching/wdghatchingoptions.ui:384
 #, kde-format
 msgid "Separation Style"
-msgstr "Ayrılma Biçemi"
+msgstr "Ayrılma Stili"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/paintops/hatching/wdghatchingoptions.ui:396
@@ -60417,7 +60472,7 @@ msgid ""
 msgstr ""
 "İşaretlenmişse ızgara fırça her parçacık arka planını arka plan rengi ile "
 "doldurur. Parçacıkların arka planı ızgara genişlik ve yüksekliğinin "
-"dikdörtgenidir ve öntanımlı olarak saydamdır."
+"dikdörtgenidir ve varsayılan olarak saydamdır."
 
 #. i18n: ectx: property (text), widget (QCheckBox, fillBackgroundCHBox)
 #: plugins/paintops/libpaintop/forms/wdgcoloroptions.ui:154
@@ -60509,7 +60564,7 @@ msgstr ""
 "<html><head/><body>\n"
 "<p>Eğri hesaplama kipi, 2 veya daha fazla eğrinin birlikte çalışma şeklini "
 "değiştirir<br/></p>\n"
-"<p> çarp (öntanımlı): eğrilerdeki tüm değerleri çarpar</p><p>(0,8 basınç) * "
+"<p> çarp (varsayılan): eğrilerdeki tüm değerleri çarpar</p><p>(0,8 basınç) * "
 "(0,5 hız) = 0,4 <br/></p>\n"
 "<p> toplama: eğrilerdeki tüm değerleri toplar</p><p>(0,6 basınç) + (0,3 hız) "
 "= 0.9<br/></p>\n"
@@ -60937,9 +60992,10 @@ msgstr ""
 "Eğer seçim yapılmamışsa tüm görsel kullanılır."
 
 #: plugins/paintops/libpaintop/kis_predefined_brush_chooser.cpp:233
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Creates a brush tip from the current image, selection, or clipboard."
 msgid "Creates a brush tip from the image in the clipboard."
-msgstr "Panodaki görselden bir fırça ucu oluşturun."
+msgstr "Geçerli görsel, seçim veya panodan yeni bir fırça ucu oluşturun."
 
 #: plugins/paintops/libpaintop/kis_predefined_brush_chooser.cpp:238
 #, kde-format
@@ -60979,7 +61035,7 @@ msgid ""
 " Brightness: 0%\n"
 " Contrast: 0%"
 msgstr ""
-"Tüm ayarlamaları öntanımlı değerlere sıfırlar:\n"
+"Tüm ayarlamaları varsayılan değerlere sıfırlar:\n"
 "  Tarafsız Nokta: 127\n"
 "  Parlaklık: %​0\n"
 "  Karşıtlık: %​0"
@@ -61313,10 +61369,12 @@ msgid "Vertically"
 msgstr "Dikey"
 
 #: plugins/paintops/libpaintop/KisPaintingModeOptionWidget.cpp:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Build up mode is not available when using a masked brush."
 msgctxt "@info:tooltip"
 msgid "Only wash mode is possible when using a masked brush."
-msgstr "Maskeli fırça kullanılırken yalnızca yıkama kipi kullanılabilir."
+msgstr "“Doluluk Artır” kipi, yalnızca maskeli bir fırça ile kullanılabilir."
 
 #: plugins/paintops/libpaintop/KisPredefinedBrushModel.cpp:27
 #, kde-format
@@ -61576,7 +61634,7 @@ msgstr "Açıklık Gücü"
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Texture->Pattern (low quality preview)"
-msgstr "Doku → Desen (düşük kaliteli önizleme)"
+msgstr "Doku → Desen (düşük kaliteli ön izleme)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBoxRepeat)
 #: plugins/paintops/libpaintop/sensors/SensorDistanceConfiguration.ui:39
@@ -61612,7 +61670,7 @@ msgstr "En yüksek X: "
 msgctxt "PaintOp instant preview limitation"
 msgid "Random Sensor Active in %1 option, consider disabling Instant Preview"
 msgstr ""
-"%1 seçeneğinde Rastgele Algılayıcı Etkin; “Anında Önizleme”yi devre dışı "
+"%1 seçeneğinde Rastgele Algılayıcı Etkin; “Anında Ön İzleme”yi devre dışı "
 "bırakmayı düşünün"
 
 #: plugins/paintops/mypaint/MyPaintCurveOptionWidget.cpp:44
@@ -61734,7 +61792,7 @@ msgstr "Rastgele Radyan"
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
-msgstr "Rastgele Radyan; “Anında Önizleme”yi devre dışı bırakmayı düşünün"
+msgstr "Rastgele Radyan; “Anında Ön İzleme”yi devre dışı bırakmayı düşünün"
 
 #: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
 #, kde-format
@@ -61840,7 +61898,7 @@ msgstr "Rastgele Ofset"
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
-msgstr "Rastgele Ofset; “Anında Önizleme”yi devre dışı bırakmayı düşünün"
+msgstr "Rastgele Ofset; “Anında Ön İzleme”yi devre dışı bırakmayı düşünün"
 
 #: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
 #, kde-format
@@ -62931,7 +62989,7 @@ msgid ""
 "whether it has been rated. Of course, the UUID can be changed into something "
 "else by manually changing the JSON, but this is advanced usage."
 msgstr ""
-"Öntanımlı olarak bu, oluşturulan evrensel eşsiz bir tanımlayıcı ile "
+"Varsayılan olarak bu, oluşturulan evrensel eşsiz bir tanımlayıcı ile "
 "doldurulacaktır. Kimlik tek başına yalnızca çizgi roman kitaplık yönetim "
 "programlarının bu özel çizgi romanın kendi veri tabanında olup olmadığını ve "
 "derecelendirilip derecelendirilmediğini anlayabilmesi içindir. Elbette, UUID "
@@ -63026,7 +63084,7 @@ msgstr "Çizer Bilgisi"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:393
 msgid "Style Sheet"
-msgstr "Biçem Dosyası"
+msgstr "Stil Dosyası"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:395
 msgid "ACBF"
@@ -63763,7 +63821,7 @@ msgstr "Çeviri klasörü:"
 
 #: plugins/python/comics_project_management_tools/comics_project_settings_dialog.py:133
 msgid "Default template:"
-msgstr "Öntanımlı şablon:"
+msgstr "Varsayılan şablon:"
 
 #: plugins/python/comics_project_management_tools/comics_project_settings_dialog.py:134
 msgid "Extra keys folder:"
@@ -63793,7 +63851,7 @@ msgstr "Temel Çizgi Roman Proje Ayarları"
 
 #: plugins/python/comics_project_management_tools/comics_project_setup_wizard.py:81
 msgid "A Project name. This can be different from the eventual title"
-msgstr "Proje adı. Bu nihai başlıktan farklı olabilir"
+msgstr "Proje adı. Bu nihâî başlıktan farklı olabilir"
 
 #: plugins/python/comics_project_management_tools/comics_project_setup_wizard.py:83
 msgid "Generate"
@@ -64425,7 +64483,7 @@ msgid ""
 "name of the script. </p></body></html>"
 msgstr ""
 "<html><head/><body><p>Araçlar-&gt;Betikler menüsünde görünmesini istediğiniz "
-"şey. Bunu boş bırakırsanız betiğin adına göre öntanımlı bir giriş "
+"şey. Bunu boş bırakırsanız betiğin adına göre varsayılan bir giriş "
 "oluşturulur.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -64936,7 +64994,7 @@ msgstr "Farklı Kaydet"
 
 #: plugins/python/scripter/ui_scripter/actions/settingsaction/settingsdialog.py:22
 msgid "Syntax highlighter:"
-msgstr "Sözdizim vurgulayıcısı:"
+msgstr "Söz dizimi vurgulayıcısı:"
 
 #: plugins/python/scripter/ui_scripter/actions/settingsaction/settingsdialog.py:23
 msgid "Fonts:"
@@ -65045,10 +65103,12 @@ msgstr "Fırça Önayarı 9’u Etkinleştir"
 
 #. i18n: context: text @ Action (activate_preset_0), Actions (Scripts), ActionCollection (Scripts)
 #: plugins/python/tenbrushes/tenbrushes.action:138
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "Activate Brush Preset 1"
 msgctxt "action"
 msgid "Activate Brush Preset 10"
-msgstr "Fırça Önayarı 10’u Etkinleştir"
+msgstr "Fırça Önayarı 1’i Etkinleştir"
 
 #: plugins/python/tenbrushes/tenbrushes.py:34
 msgid "Ten Brushes"
@@ -65176,10 +65236,12 @@ msgstr "Betik 9’u Yürüt"
 
 #. i18n: context: text @ Action (execute_script_10), Actions (Scripts), ActionCollection (Scripts)
 #: plugins/python/tenscripts/tenscripts.action:115
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "Execute Script 1"
 msgctxt "action"
 msgid "Execute Script 10"
-msgstr "Betiği Çalıştır 10"
+msgstr "Betik 1’i Yürüt"
 
 #: plugins/python/tenscripts/tenscripts.py:27
 msgid "Ten Scripts"
@@ -65872,7 +65934,7 @@ msgstr ""
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:580
 #, kde-format
 msgid "Reset the options to their default values"
-msgstr "Seçenekleri öntanımlı değerlerine sıfırla"
+msgstr "Seçenekleri varsayılan değerlerine sıfırla"
 
 #: plugins/tools/basictools/kis_tool_fill.cc:684
 #, kde-format
@@ -65958,7 +66020,9 @@ msgid "Show Guideline"
 msgstr "Kılavuz çizgisi göster"
 
 #: plugins/tools/basictools/kis_tool_line.cc:465
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "video importer: video file statistics"
+#| msgid "Height: %1 px"
 msgid "Length: %1 px"
 msgstr "Uzunluk: %1 pks"
 
@@ -66261,7 +66325,7 @@ msgstr "Rengi güncelle"
 msgid "Style for the on-canvas popup to comparing sampled colors"
 msgstr ""
 "Örneklenen renkleri karşılaştırmak için kullanılan tuval üzeri açılır "
-"pencerenin biçemi"
+"pencerenin stili"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpSelectionMethod)
 #: plugins/tools/basictools/wdgmovetool.ui:42
@@ -66674,7 +66738,7 @@ msgid ""
 "state, only the shape is resized, keeping the stroke width and style "
 "unaltered.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>“Biçemleri ölçekle” <span style=\" font-weight:600;"
+"<html><head/><body><p>“Stilleri ölçekle” <span style=\" font-weight:600;"
 "\">etkinleştirildiğinde</span>, şeklin fırça darbesi şeklin kendisiyle "
 "birlikte ölçeklenir.</p><p><span style=\" font-weight:600;\">Devre dışı</"
 "span> durumda, fırça darbesinin genişliğini ve biçimini değiştirmeden şekil "
@@ -66684,7 +66748,7 @@ msgstr ""
 #: plugins/tools/defaulttool/defaulttool/DefaultToolGeometryWidget.ui:205
 #, kde-format
 msgid "Scale Styles"
-msgstr "Biçemleri ölçekle"
+msgstr "Stilleri ölçekle"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkGlobalCoordinates)
 #: plugins/tools/defaulttool/defaulttool/DefaultToolGeometryWidget.ui:218
@@ -67586,7 +67650,7 @@ msgstr "Metin Üstü"
 #, kde-format
 msgctxt "Type setting mode line name"
 msgid "Font Size"
-msgstr "Yazıtipi Puntosu"
+msgstr "Yazı Tipi Puntosu"
 
 #: plugins/tools/svgtexttool/SvgTextCursor.cpp:478
 #, kde-format
@@ -67795,7 +67859,7 @@ msgstr "Merkeze Hizala"
 #, kde-format
 msgctxt "action"
 msgid "Decrease Font Size"
-msgstr "Yazıtipi Puntosunu Küçült"
+msgstr "Yazı Tipi Puntosunu Küçült"
 
 #. i18n: context: iconText @ Action (svg_increase_font_size), Actions (Text Tool), ActionCollection (SVG Tools)
 #. i18n: context: toolTip @ Action (svg_increase_font_size), Actions (Text Tool), ActionCollection (SVG Tools)
@@ -67809,7 +67873,7 @@ msgstr "Yazıtipi Puntosunu Küçült"
 #, kde-format
 msgctxt "action"
 msgid "Increase Font Size"
-msgstr "Yazıtipi Puntosunu Büyüt"
+msgstr "Yazı Tipi Puntosunu Büyüt"
 
 #. i18n: context: iconText @ Action (svg_format_subscript), Actions (Text Tool), ActionCollection (SVG Tools)
 #. i18n: context: toolTip @ Action (svg_format_subscript), Actions (Text Tool), ActionCollection (SVG Tools)
@@ -68179,7 +68243,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Select Style Preset"
-msgstr "Biçem önayarı seç"
+msgstr "Stil önayarı seç"
 
 #: plugins/tools/svgtexttool/SvgTextToolOptions.qml:117
 #, kde-format
@@ -68193,7 +68257,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "Open the Text Properties Docker to edit properties like font size and style."
 msgstr ""
-"Yazıtipi puntosu ve biçemi gibi özellikleri düzenlemek için Metin "
+"Yazı tipi puntosu ve stili gibi özellikleri düzenlemek için Metin "
 "Özellikleri panelini açın."
 
 #: plugins/tools/svgtexttool/SvgTextToolOptions.qml:139
@@ -68218,7 +68282,7 @@ msgstr "Çift yönlü metin için görsel sırayı kullanın."
 #, kde-format
 msgctxt "@option:check"
 msgid "Paste Rich Text by Default"
-msgstr "Öntanımlı olarak zengin metin yapıştır"
+msgstr "Varsayılan olarak zengin metin yapıştır"
 
 #: plugins/tools/svgtexttool/SvgTextToolOptions.qml:168
 #, kde-format
@@ -69347,7 +69411,7 @@ msgstr "Bir katmanı veya seçimi dönüştür"
 #: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:88
 #, kde-format
 msgid "Default (Affine)"
-msgstr "Öntanımlı (Afin)"
+msgstr "Varsayılan (Afin)"
 
 #: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:89
 #, kde-format
@@ -69547,7 +69611,7 @@ msgstr "Kesin"
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:81
 #, kde-format
 msgid "Accurate with Instant Preview"
-msgstr "Anında Önizleme ile Kesin"
+msgstr "Anında Ön İzleme ile Kesin"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, freeTransformButton)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:136
@@ -70163,7 +70227,7 @@ msgid ""
 "Font Family \"%1\" is missing on this machine. This style preset may not "
 "work correctly."
 msgstr ""
-"Bu makinede “%1” yazıtipi ailesi yok. Bu biçem önayarı düzgün çalışmayabilir."
+"Bu makinede “%1” yazı tipi ailesi yok. Bu stil önayarı düzgün çalışmayabilir."
 
 #: qmlmodules/components/qml/ResourceView.qml:149
 #, kde-format
@@ -70225,6 +70289,981 @@ msgstr ""
 "Tam erim: [%1, %2]\n"
 "Alt erim: [%3, %4]"
 
+#~ msgctxt "action"
+#~ msgid "Ungroup shapes"
+#~ msgstr "Şekillerin Gruplamasını Kaldır"
+
+#~ msgctxt "action"
+#~ msgid "Remove the selected shape group"
+#~ msgstr "Seçili şekil grubunu kaldır"
+
+#~ msgctxt "action"
+#~ msgid "Group shapes"
+#~ msgstr "Şekilleri Grupla"
+
+#~ msgctxt "action"
+#~ msgid "Create a shape group containing selected shapes"
+#~ msgstr "Seçili şekilleri içeren bir şekil grubu oluştur"
+
+#~ msgctxt "action"
+#~ msgid "Group layers"
+#~ msgstr "Katmanları Grupla"
+
+#~ msgctxt "action"
+#~ msgid "Ungroup layers"
+#~ msgstr "Katmanların Gruplamasını Kaldır"
+
+#~ msgid "Krita is the full-featured digital art studio"
+#~ msgstr "Krita, tam özellikli bir sayısal sanat stüdyosudur"
+
+#~ msgid "Zoom Tool"
+#~ msgstr "Yakınlaştırma Aracı"
+
+#~ msgid "Zoom in"
+#~ msgstr "Yakınlaştır"
+
+#~ msgid "Zoom out"
+#~ msgstr "Uzaklaştır"
+
+#~ msgid "Zoom to fit:"
+#~ msgstr "Sığacak şekilde yakınlaştır:"
+
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Set HDR Metadata"
+#~ msgstr "HDR Üst Verisini Ayarla"
+
+#~ msgctxt "Image reference white value"
+#~ msgid "%1 cd/m²"
+#~ msgstr "%1 cd/m²"
+
+#~ msgctxt "CLLI calculation type"
+#~ msgid "XYZ Luminance"
+#~ msgstr "XYZ Aydınlığı"
+
+#~ msgctxt "CLLI calculation type"
+#~ msgid "Rec 2020 Per Component"
+#~ msgstr "Bileşen Başına Rec 2020"
+
+#~ msgctxt "CLLI calculation type"
+#~ msgid "RGB Per Component"
+#~ msgstr "Bileşen Başına RGB"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Calculate the brightness in nits against XYZ luminance."
+#~ msgstr "XYZ aydınlığına karşı, parlaklığı nit türünden hesaplayın."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Calculate the brightness in nits by testing the components in linear rec "
+#~ "2020."
+#~ msgstr ""
+#~ "Bileşenleri doğrusal Rec 2020 ile sınayarak, parlaklığı nit türünden "
+#~ "hesaplayın."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Calculate the brightness in nits by testing the components in linear RGB, "
+#~ "if possible, falls back to using XYZ luminance."
+#~ msgstr ""
+#~ "Bileşenleri doğrusal RGB ile sınayarak, parlaklığı nit türünden "
+#~ "hesaplayın; olanaklıysa yedek olarak XYZ aydınlığını kullanır."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Reset color volume to the values defined by Rec. 2100 PQ"
+#~ msgstr ""
+#~ "Renk hacmini, Rec. 2100 PQ tarafından tanımlanmış değerlere sıfırlar."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Reset color volume to the values defined by DCI-P3 D65"
+#~ msgstr "Renk hacmini, DCI-P3 D65 tarafından tanımlanmış değerlere sıfırlar."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Use custom values for color volume"
+#~ msgstr "Renk hacmi için özel değerler kullanın."
+
+#~ msgctxt "image conversion warning"
+#~ msgid ""
+#~ "This image has <b>HDR metadata</b>. HDR metadata cannot be saved to this "
+#~ "format."
+#~ msgstr ""
+#~ "Bu görselde <b>HDR üst verisi var</b> var. HDR üst verisi, bu biçime "
+#~ "kaydedilemez."
+
+#~ msgctxt "Blending mode - Burn (SAI)"
+#~ msgid "Burn (SAI)"
+#~ msgstr "Yak (SAI)"
+
+#~ msgctxt "Blending mode - Shade (SAI)"
+#~ msgid "Shade (SAI)"
+#~ msgstr "Gölge (SAI)"
+
+#~ msgctxt "Blending mode - Dodge (SAI)"
+#~ msgid "Dodge (SAI)"
+#~ msgstr "Soldur (SAI)"
+
+#~ msgctxt "Blending mode - Difference (SAI)"
+#~ msgid "Difference (SAI)"
+#~ msgstr "Fark (SAI)"
+
+#~ msgctxt "Blending mode - Alpha Darken Clamp"
+#~ msgid "Alpha Darken Clamp"
+#~ msgstr "Alfa Karart Kıskaç"
+
+#~ msgctxt "Blending mode - Hard Mix (SAI)"
+#~ msgid "Hard Mix (SAI)"
+#~ msgstr "Sert Karışım (SAI)"
+
+#~ msgctxt "Blending mode - Burn/Dodge (SAI)"
+#~ msgid "Burn/Dodge (SAI)"
+#~ msgstr "Yak/Soldur (SAI)"
+
+#~ msgctxt "Blending mode - Shade/Shine (SAI)"
+#~ msgid "Shade/Shine (SAI)"
+#~ msgstr "Gölge/Parla (SAI)"
+
+#~ msgid "ProRes 4444 Video"
+#~ msgstr "ProRes 4444 Video"
+
+#~ msgid "Warning:"
+#~ msgid_plural "Warnings:"
+#~ msgstr[0] "Uyarı:"
+#~ msgstr[1] "Uyarılar:"
+
+#~ msgid ""
+#~ "Preserve the animation's alpha channel in WebM or Matroska video. Hide "
+#~ "opaque background layers before rendering. Playback requires a player "
+#~ "that supports video transparency."
+#~ msgstr ""
+#~ "Canlandırmanın alfa kanalını WebM veya Matroska videosunda koruyun. "
+#~ "Görüntü almadan önce mat arka plan katmanlarını gizleyin. Oynatma, video "
+#~ "saydamlığını destekleyen bir oynatıcı gerektirir."
+
+#~ msgid "Preserve transparency"
+#~ msgstr "Saydamlığı koru"
+
+#~ msgid ""
+#~ "ProRes 4444 preserves transparency in MOV video. Hide opaque background "
+#~ "layers before rendering."
+#~ msgstr ""
+#~ "ProRes 4444, MOV videodaki saydamlığı korur. Görüntü almadan önce mat "
+#~ "arka plan katmanlarını gizleyin."
+
+#~ msgctxt "ProRes codec name"
+#~ msgid "ProRes 4444 (with transparency)"
+#~ msgstr "ProRes 4444 (saydamlık ile)"
+
+#~ msgid "<p><b>Using Krita</b></p>"
+#~ msgstr "<p><b>Krita’yı Kullanmak</b></p>"
+
+#~ msgid "<p><b>Coding Krita</b></p>"
+#~ msgstr "<p><b>Krita’yı Kodlamak</b></p>"
+
+#~ msgid "Top"
+#~ msgstr "Üst"
+
+#~ msgid "Top Left"
+#~ msgstr "Sol üst"
+
+#~ msgid "Top Right"
+#~ msgstr "Sağ üst"
+
+#~ msgid "Diagram:"
+#~ msgstr "Diyagram:"
+
+#~ msgctxt "@info:radiobutton"
+#~ msgid "Preferred Space"
+#~ msgstr "Tercih edilen uzay"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "This is the space preferred by the operating system."
+#~ msgstr "Bu, işletim sistemi tarafından yeğlenen renk uzayıdır."
+
+#~ msgctxt "@info:radiobutton"
+#~ msgid "Current Display"
+#~ msgstr "Geçerli görüntü"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "This is the space representing the currently active display."
+#~ msgstr "Bu, geçerli etkin görüntüyü temsil eden uzaydır."
+
+#~ msgid "Become a supporter to change the splash screen."
+#~ msgstr "Açılış ekranını değiştirmek için bir destekçi olun."
+
+#~ msgid ""
+#~ "Changing the splash screen is only available for supporters through the "
+#~ "Play Store."
+#~ msgstr ""
+#~ "Açılış ekranını değiştirmek, yalnızca Play Store aracılığıyla destekçi "
+#~ "olan kullanıcılarımız içindir."
+
+#~ msgid ""
+#~ "Purchase Krita to change the splash screen and receive automatic updates."
+#~ msgstr ""
+#~ "Otomatik güncellemeler almak ve açılış ekranını değiştirebilmek için "
+#~ "Krita’yı satın alın."
+
+#~ msgid "Get Krita on Steam"
+#~ msgstr "Krita’yı Steam’dan Al"
+
+#~ msgid "Get Krita on the Epic Games Store"
+#~ msgstr "Krita’yı Epic Games Store’dan Al"
+
+#~ msgid "Get Krita on the Microsoft Store"
+#~ msgstr "Krita’yı Microsoft Store’dan Al"
+
+#~ msgid "Get Krita on the App Store"
+#~ msgstr "Krita’yı App Store’dan Al"
+
+#~ msgid "Change Splash Screen"
+#~ msgstr "Açılış Ekranını Değiştir"
+
+#~ msgid "Explanation goes here."
+#~ msgstr "Açıklama buraya gelir."
+
+#~ msgid "Mark as Read"
+#~ msgstr "Tümünü Okundu Olarak İmle"
+
+#~ msgid "Mark all as read"
+#~ msgstr "Tümünü Okundu Olarak İmle"
+
+#~ msgid "Automatically check for updates"
+#~ msgstr "Güncellemeleri otomatik olarak denetle"
+
+#~ msgid "Retrieve news and updates from krita.org now."
+#~ msgstr "Krita.org’dan haberleri ve güncellemeleri al"
+
+#~ msgid "Check Now"
+#~ msgstr "Şimdi Denetle"
+
+#~ msgid "Icons in menu:"
+#~ msgstr "Menülerdeki simgeler:"
+
+#~ msgid "Enable Zoom Preview (Pixel-Perfect Color Sampler)"
+#~ msgstr ""
+#~ "Yakınlaştırma Ön İzlemesini Etkinleştir (Tam Piksel Renk Örnekleyicisi)"
+
+#~ msgid "Zoom Preview Scale:"
+#~ msgstr "Yakınlaştırma ön izlemesi ölçeği:"
+
+#~ msgid "Color Sampler Position:"
+#~ msgstr "Renk örnekleyicisi konumu:"
+
+#~ msgid "Change…"
+#~ msgstr "Değiştir…"
+
+#~ msgid "Splash screen:"
+#~ msgstr "Açılış ekranı:"
+
+#~ msgid "HDR Reference White"
+#~ msgstr "HDR Başvuru Beyazı"
+
+#~ msgid "Content Light Level Information"
+#~ msgstr "İçerik Işık Düzeyi Bilgisi"
+
+#~ msgid "Max Content Light Level:"
+#~ msgstr "En çok içerik ışık düzeyi:"
+
+#~ msgid ""
+#~ "<html><head/><body><p>Max Frame Average Light Level:</p></body></html>"
+#~ msgstr ""
+#~ "<html><head/><body><p>En büyük kare ortalama ışık düzeyi:</p></body></"
+#~ "html>"
+
+#~ msgid "Calculate"
+#~ msgstr "Hesapla"
+
+#~ msgid "Color Volume Information"
+#~ msgstr "Renk Hacmi Bilgisi"
+
+#~ msgid "Maximum Luminance:"
+#~ msgstr "En yüksek aydınlık:"
+
+#~ msgid "Minimum Luminance:"
+#~ msgstr "En düşük aydınlık:"
+
+#~ msgid "Fix sRGB Triangle Selector Rotation"
+#~ msgstr "sRGB Üçgen Seçicisi Döndürmesini Düzelt"
+
+#~ msgid "Rotation Angle:"
+#~ msgstr "Döndürme açısı:"
+
+#~ msgid ""
+#~ "Treate F13 key as middle mouse button (workaround for OnePlus styluses)"
+#~ msgstr ""
+#~ "F13 düğmesine orta fare düğmesiymiş gibi davran (OnePlus kalemler için "
+#~ "geçici çözüm)"
+
+#~ msgid "Sample Foreground Color from Current Group"
+#~ msgstr "Ön Plan Rengini Geçerli Gruptan Örnekle"
+
+#~ msgid "Sample Background Color from Current Group"
+#~ msgstr "Arka Plan Rengini Geçerli Gruptan Örnekle"
+
+#~ msgid "Touchpad Scroll Gesture"
+#~ msgstr "Dokunmatik Yüzey Sarma Hareketi"
+
+#~ msgctxt "Shortcut type"
+#~ msgid "Touch Gesture"
+#~ msgstr "Dokunma Hareketi"
+
+#~ msgctxt "Shortcut type"
+#~ msgid "Touchpad Gesture"
+#~ msgstr "Dokunmatik Yüzey Hareketi"
+
+#~ msgid "Temporary Straight Ruler"
+#~ msgstr "Geçici Düz Cetvel"
+
+#~ msgid ""
+#~ "The <i>Temporary Straight Ruler</i> action creates a transient ruler for "
+#~ "constrained painting."
+#~ msgstr ""
+#~ "<i>Geçici Düz Cetvel</i> eylemi, kısıtlanmış boyama için geçici bir "
+#~ "cetvel oluşturur."
+
+#~ msgid "Snapped Angle"
+#~ msgstr "Tutturulmuş Açı"
+
+#~ msgid "Pan, Zoom, Rotate Mode"
+#~ msgstr "Kaydırma, Yakınlaştırma, Döndürme Kipi"
+
+#~ msgid "Pan, Zoom, Discrete Rotate Mode"
+#~ msgstr "Kaydırma, Yakınlaştırma, Kesikli Döndürme Kipi"
+
+#~ msgid "Pan, Discrete Zoom, Rotate Mode"
+#~ msgstr "Kaydırma, Kesikli Yakınlaştırma, Döndürme Kipi"
+
+#~ msgid "Pan, Discrete Zoom, Discrete Rotate Mode"
+#~ msgstr "Kaydırma, Kesikli Yakınlaştırma, Kesikli Döndürme Kipi"
+
+#~ msgid "Zoom, Rotate Mode"
+#~ msgstr "Yakınlaştırma, Döndürme Kipi"
+
+#~ msgid "Zoom, Discrete Rotate Mode"
+#~ msgstr "Yakınlaştırma, Kesikli Döndürme Kipi"
+
+#~ msgid "Discrete Zoom, Rotate Mode"
+#~ msgstr "Kesikli Yakınlaştırma, Döndürme Kipi"
+
+#~ msgid "Discrete Zoom, Discrete Rotate Mode"
+#~ msgstr "Kesikli Yakınlaştırma, Kesikli Döndürme Kipi"
+
+#~ msgid "&Choose foreground colour"
+#~ msgstr "Ön Plan &Rengi Seç"
+
+#~ msgid "&Choose background colour"
+#~ msgstr "&Arka Plan Rengi Seç"
+
+#~ msgid "&Swap Foreground and Background Colors"
+#~ msgstr "Ö&n/Arka Plan Renklerini Yer Değiştir"
+
+#~ msgid "&reset Foreground and Background Colors"
+#~ msgstr "Ön/Arka &Plan Renklerini Sıfırla"
+
+#~ msgctxt "Splash image default"
+#~ msgid "%1 (default)"
+#~ msgstr "%1 (Varsayılan)"
+
+#~ msgctxt "Splash image unavailable"
+#~ msgid "%1 (not available)"
+#~ msgstr "%1 (Kullanılabilir değil)"
+
+#~ msgctxt "Splash screen option showing Kiki"
+#~ msgid "Mascot"
+#~ msgstr "Maskot"
+
+#~ msgctxt "Splash screen option without Kiki"
+#~ msgid "Plain"
+#~ msgstr "Düz"
+
+#~ msgid "Customize Disabled Tools"
+#~ msgstr "Devre Dışı Araçları Özelleştir"
+
+#~ msgid "Compact"
+#~ msgstr "Sıkışık"
+
+#~ msgctxt "Toolbox orientation"
+#~ msgid "Orientation"
+#~ msgstr "Yönelim"
+
+#~ msgctxt "@item:inmenu Toolbox orientation"
+#~ msgid "&Automatic"
+#~ msgstr "&Kendiliğinden"
+
+#~ msgctxt "@item:inmenu Toolbox orientation"
+#~ msgid "&Horizontal"
+#~ msgstr "&Yatay"
+
+#~ msgctxt "@item:inmenu Toolbox orientation"
+#~ msgid "&Vertical"
+#~ msgstr "&Dikey"
+
+#~ msgid "Customize Toolbox"
+#~ msgstr "Araç Kutusunu Özelleştir"
+
+#~ msgid "Enabled tools"
+#~ msgstr "Etkinleştirilmiş araçlar"
+
+#~ msgid "Disabled tools"
+#~ msgstr "Devre dışı araçlar"
+
+#~ msgid "Strokes"
+#~ msgstr "Vuruşlar"
+
+#~ msgid "Strokes and Thumbnails"
+#~ msgstr "Vuruşlar ve Küçük Görseller"
+
+#~ msgid "Thumbnails and Strokes"
+#~ msgstr "Küçük Görseller ve Vuruşlar"
+
+#~ msgctxt "The move-selected-content checkbox in selection tool options"
+#~ msgid "Move Selected Content"
+#~ msgstr "Seçili içeriği taşı"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Move Selected Content"
+#~ msgstr "Seçili içeriği taşı"
+
+#~ msgid "Select regions found from the active group"
+#~ msgstr "Etkin grupta bulunan bölgeleri seç"
+
+#~ msgid "Loading..."
+#~ msgstr "Yükleniyor…"
+
+#~ msgid "("
+#~ msgstr "("
+
+#~ msgid ")"
+#~ msgstr ")"
+
+#~ msgid "Brush Priority:"
+#~ msgstr "Fırça önceliği:"
+
+#~ msgid ""
+#~ "When a brush is over perspective helpers, and needs to decide on the one "
+#~ "to follow (eg for the \"Perspective\" brush sensor), this will be used. "
+#~ "Priority is like counting, lower number comes first."
+#~ msgstr ""
+#~ "Bir fırça perspektif yardımcılarının üzerinde olduğunda ve takip edilecek "
+#~ "fırçaya karar verilmesi gerektiğinde (örneğin “Perspektif” fırça "
+#~ "algılayıcısı için), bu kullanılacaktır. Öncelik saymaya benzer, küçük "
+#~ "sayı önce gelir."
+
+#~ msgid "Show Onion skins docker"
+#~ msgstr "Soğan Zarları Panelini Göster"
+
+#~ msgid "AutoKey"
+#~ msgstr "Otomatik Anahtar"
+
+#~ msgid "auto key menu"
+#~ msgstr "Otomatik Anahtar Menüsü"
+
+#~ msgid "duration and timing menu"
+#~ msgstr "Süre ve Zamanlama Menüsü"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Toggle logarithmic histogram."
+#~ msgstr "Logaritmik histogramı aç/kapat"
+
+#~ msgid "Input Filtering"
+#~ msgstr "Girdi Süzme"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Bakes the current settings into the current projection, and opens it as a "
+#~ "new image. Will use \"%1\" ICC profile as display space."
+#~ msgstr ""
+#~ "Geçerli ayarları geçerli projeksiyona uyarlar ve onu yeni bir görsel "
+#~ "olarak açar. “%1” ICC profilini görüntüleme uzayı olarak kullanır."
+
+#~ msgctxt "@title:window"
+#~ msgid "Convert to image colorspace?"
+#~ msgstr "Görsel Renk Uzayına Dönüştür?"
+
+#~ msgctxt "Question in a dialog/messagebox"
+#~ msgid ""
+#~ "The resulting image will be assigned the profile \"%1\".Convert it from "
+#~ "there to the current image colorspace?"
+#~ msgstr ""
+#~ "Ortaya çıkan görsele “%1” profili atanacak. Buradan geçerli görsel renk "
+#~ "uzayına dönüştürülsün mü?"
+
+#~ msgctxt "Message for ocio baking progress bar."
+#~ msgid "Baking configuration into image..."
+#~ msgstr "Yapılandırma görsele uyarlanıyor…"
+
+#~ msgid "Bake..."
+#~ msgstr "Uyarla…"
+
+#~ msgctxt "Show the overview docker preview in shades of gray"
+#~ msgid "Grayscale preview"
+#~ msgstr "Gri tonlu ön izleme"
+
+#~ msgctxt "The suffix after number of frames"
+#~ msgid "frame"
+#~ msgid_plural "frames"
+#~ msgstr[0] " kare"
+#~ msgstr[1] " kare"
+
+#~ msgid "Stopping recording"
+#~ msgstr "Kayıt durduruluyor"
+
+#~ msgid ""
+#~ "<html><head/><body><p>Record only the visible area of the canvas.</p></"
+#~ "body></html>"
+#~ msgstr ""
+#~ "<html><head/><body><p>Tuvalin yalnızca görünür alanını kaydeder.</p></"
+#~ "body></html>"
+
+#~ msgid "Record focused area"
+#~ msgstr "Odaklı alanı kayıt yap"
+
+#~ msgid "Page Setup"
+#~ msgstr "Sayfa Düzeni"
+
+#~ msgid "Arrange By:"
+#~ msgstr "Şuna göre düzenle:"
+
+#~ msgid "Rows x Columns:"
+#~ msgstr "Satırlar × sütunlar:"
+
+#~ msgid "Template File:"
+#~ msgstr "Şablon dosyası:"
+
+#~ msgctxt "@label:inlistbox, east-asian proportional width"
+#~ msgid "Proportional"
+#~ msgstr "Orantılı"
+
+#~ msgctxt "@label:inlistbox, proportional width numbers"
+#~ msgid "Proportional"
+#~ msgstr "Orantılı"
+
+#~ msgctxt "@title:tab plugin manual"
+#~ msgid "Manual"
+#~ msgstr "Kılavuz"
+
+#~ msgctxt "@title:tab plugin status"
+#~ msgid "Status"
+#~ msgstr "Durum"
+
+#~ msgctxt "%1 plugin file path"
+#~ msgid "Location: %1"
+#~ msgstr "Konum: %1"
+
+#~ msgid "Enabled: false"
+#~ msgstr "Etkin: Yanlış"
+
+#~ msgid "Enabled: true"
+#~ msgstr "Etkin: Doğru"
+
+#~ msgctxt "%1 plugin status text"
+#~ msgid "Status: %1"
+#~ msgstr "Durum: %1"
+
+#~ msgctxt "%1 plugin error message"
+#~ msgid "Error: %1"
+#~ msgstr "Hata: %1"
+
+#~ msgctxt "@item:intable plugin status"
+#~ msgid "Broken"
+#~ msgstr "Hasarlı"
+
+#~ msgctxt "@item:intable plugin status"
+#~ msgid "Unstable"
+#~ msgstr "Kararsız"
+
+#~ msgctxt "@item:intable plugin status"
+#~ msgid "Loaded"
+#~ msgstr "Yüklü"
+
+#~ msgctxt "@item:intable plugin status"
+#~ msgid "Not loaded"
+#~ msgstr "Yüklü değil"
+
+#~ msgctxt "@title:column"
+#~ msgid "Status"
+#~ msgstr "Durum"
+
+#~ msgid "Tone/Gamut Map..."
+#~ msgstr "Ton/Gam Eşlemi…"
+
+#~ msgid "LAB"
+#~ msgstr "LAB"
+
+#~ msgid "XYZ (ICtCp)"
+#~ msgstr "XYZ (ICtCp)"
+
+#~ msgid "XYZ (OkLAB)"
+#~ msgstr "XYZ (OkLAB)"
+
+#~ msgid "Reinhard"
+#~ msgstr "Reinhard"
+
+#~ msgid "Piecewise Filmic"
+#~ msgstr "Piecewise Filmic"
+
+#~ msgid "Use Chroma-Lightness Cusp Map"
+#~ msgstr "Renk Açıklığı Doruk Eşlemi Kullan"
+
+#~ msgid "Minimum Delta E"
+#~ msgstr "En Düşük Delta E"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Use a chroma-lightness cusp map for a faster, if more inaccurate gamut "
+#~ "mapping. Only works for RGB and CMYK profiles, will fall back on Minimum "
+#~ "Delta E."
+#~ msgstr ""
+#~ "Daha hatalı olsa da daha hızlı bir gam eşlemesi için renk açıklığı doruk "
+#~ "eşlemi kullanın. Yalnızca RGB ve CMYK profilleri için çalışır ve En Düşük "
+#~ "Delta E’ye geri döner."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Will use the Minimum Delta E method, where colors are brought into gamut "
+#~ "until they minimally different from the transformed color. Slow but "
+#~ "accurate."
+#~ msgstr ""
+#~ "Renklerin, dönüştürülen renkten en düşük düzeyde farklılaşana kadar gam "
+#~ "haline getirildiği En Düşük Delta E yöntemini kullanacaktır. Yavaştır; "
+#~ "ancak doğrudur."
+
+#~ msgid "Current Maximum White: %1"
+#~ msgstr "Şu anki en yüksek beyaz: %1"
+
+#~ msgid "Tone/Gamut Map"
+#~ msgstr "Ton/Gam Maskesi"
+
+#~ msgid "Model:"
+#~ msgstr "Model:"
+
+#~ msgid "Tone Map"
+#~ msgstr "Ton Eşlemi"
+
+#~ msgid "Max White:"
+#~ msgstr "En yüksek beyaz:"
+
+#~ msgid "Toe Strength:"
+#~ msgstr "Başlangıç eğimi gücü:"
+
+#~ msgid ""
+#~ "The sharpness of the toe fall-off. 0.0 makes it linear, while 1.0 "
+#~ "produces a sharp angle."
+#~ msgstr ""
+#~ "Başlangıç kısmındaki düşüşün keskinliği. 0,0 değeri doğrusal bir geçiş "
+#~ "sağlarken, 1,0 değeri keskin bir açı oluşturur."
+
+#~ msgid "Toe Length:"
+#~ msgstr "Başlangıç eğimi uzunluğu:"
+
+#~ msgid ""
+#~ "How much of the dynamic range is in the toe. 0.0 means none, while 1.0 is "
+#~ "half the curve."
+#~ msgstr ""
+#~ "Devingen erimin ne kadarının başlangıç kısmında olacağı. 0,0 hiçbiri "
+#~ "demek iken, 1,0 ise eğrinin yarısıdır."
+
+#~ msgid "Shoulder Strength:"
+#~ msgstr "Omuz gücü:"
+
+#~ msgid "Curvature of the shoulder. 1.0 is linear."
+#~ msgstr "Omuz kısmının eğimi. 1,0 değeri doğrusaldır."
+
+#~ msgid "Shoulder Length:"
+#~ msgstr "Omuz uzunluğu:"
+
+#~ msgid "Determines the maximum white in stops."
+#~ msgstr "Duraklarla en yüksek beyaz gücünü belirler."
+
+#~ msgid " stops"
+#~ msgstr " durak"
+
+#~ msgid "Shoulder Angle:"
+#~ msgstr "Omuz açısı:"
+
+#~ msgid ""
+#~ "Angle of the shoulder, determines the smoothness of the shift to full "
+#~ "white."
+#~ msgstr "Omzun açısı; tam beyaza kaymanın pürüzsüzlüğünü belirler."
+
+#~ msgid "Gamut Map"
+#~ msgstr "Gam Eşlemi"
+
+#~ msgid "Target Gamut:"
+#~ msgstr "Hedef gam:"
+
+#~ msgctxt "The gradient will not be dithered"
+#~ msgid "None"
+#~ msgstr "Yok"
+
+#~ msgctxt "The gradient will be dithered with Blue Noise"
+#~ msgid "Blue Noise"
+#~ msgstr "Mavi Gürültü"
+
+#~ msgctxt "The gradient will be dithered with Bayer Matrix 2x2"
+#~ msgid "Bayer Matrix 2x2"
+#~ msgstr "Bayer Matrisi 2 × 2"
+
+#~ msgctxt "The gradient will be dithered with Bayer Matrix 4x4"
+#~ msgid "Bayer Matrix 4x4"
+#~ msgstr "Bayer Matrisi 4 × 4"
+
+#~ msgctxt "The gradient will be dithered with Bayer Matrix 8x8"
+#~ msgid "Bayer Matrix 8x8"
+#~ msgstr "Bayer Matrisi 8 × 8"
+
+#~ msgid "Dither:"
+#~ msgstr "Titreme:"
+
+#~ msgid "Dither steps:"
+#~ msgstr "Titreme adımları:"
+
+#~ msgctxt "@label %1 number of animation frames"
+#~ msgid "Frames: %1"
+#~ msgstr "Kareler: %1"
+
+#~ msgctxt "@tooltip"
+#~ msgid ""
+#~ "The image will be converted plainly to 16bit integer, and values that are "
+#~ "out of bounds are clipped, the icc profile will be embedded."
+#~ msgstr ""
+#~ "Görsel, düz olarak 16 bit tam sayıya dönüştürülecek ve sınırların "
+#~ "ötesindeki değerler kırpılıp ICC profili gömülecektir."
+
+#~ msgid "Save Color Space Information"
+#~ msgstr "Renk Uzayı Bilgisini Kaydet"
+
+#~ msgid "Save CICP if possible"
+#~ msgstr "Olanaklıysa CICP’yi kaydet"
+
+#~ msgid "Convert Floating Point:"
+#~ msgstr "Kayan noktalı değeri dönüştür:"
+
+#~ msgid "Save Chroma, Gamma and sRGB chunks in addition to ICC or CICP data"
+#~ msgstr ""
+#~ "ICC veya CICP verisine ek olarak Renk, Gama ve sRGB parçalarını kaydet"
+
+#~ msgid "Save Extra Color Chunks"
+#~ msgstr "Ekstra renk parçalarını kaydet"
+
+#~ msgid ""
+#~ "Applies strokes directly, building up opacity on the layer unless you use "
+#~ "a blend mode that prevents it, such as Marker or Greater. Not available "
+#~ "with masked brushes."
+#~ msgstr ""
+#~ "İşaretçi veya Daha Büyük gibi bunu engelleyen bir harmanlama kipi "
+#~ "kullanmadığınız sürece, katmanda matlık oluşturarak vuruşları doğrudan "
+#~ "uygular. Maskeli fırçalarla kullanılamaz."
+
+#~ msgid ""
+#~ "Maintains uniform opacity within each stroke, even when it overlaps "
+#~ "itself."
+#~ msgstr "Kendisiyle örtüştüğünde bile her vuruşta eşit matlığı korur."
+
+#~ msgid "Clamp"
+#~ msgstr "Kıskaç"
+
+#~ msgid ""
+#~ "Prevents opacity from building up at all during a stroke, keeping edges "
+#~ "soft and not compounding textures. Also known as \"Soft\" in other "
+#~ "software."
+#~ msgstr ""
+#~ "Çizim sırasında matlığın oluşmasını tamamen engeller, kenarları yumuşak "
+#~ "tutar ve dokuların birbirine karışmasını önler. Diğer yazılımlarda "
+#~ "“Yumuşak” olarak da bilinir."
+
+#~ msgctxt "@action:button create new brushtip"
+#~ msgid "Create New"
+#~ msgstr "Yeni Oluştur"
+
+#~ msgctxt "@label:listbox image source"
+#~ msgid "Source:"
+#~ msgstr "Kaynak:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Image"
+#~ msgstr "Görsel"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Clipboard"
+#~ msgstr "Pano"
+
+#~ msgctxt "@action:button reload image"
+#~ msgid "Reload"
+#~ msgstr "Yeniden Yükle"
+
+#~ msgctxt "@info empty image"
+#~ msgid "Empty"
+#~ msgstr "Boş"
+
+#~ msgctxt "@action:button"
+#~ msgid "Overwrite"
+#~ msgstr "Üzerine Yaz"
+
+#~ msgctxt "@action:button"
+#~ msgid "Save"
+#~ msgstr "Kaydet"
+
+#~ msgid "Create New Brushtip"
+#~ msgstr "Yeni Fırça Ucu Oluştur"
+
+#~ msgid "Align the brush preview outline to the pixel grid"
+#~ msgstr "Fırça ön izlemesi dış hattını piksel ızgarasına hizala"
+
+#~ msgid "Add Preset"
+#~ msgstr "Önayar Ekle"
+
+#~ msgid "Delete Preset"
+#~ msgstr "Ön Ayarı Sil"
+
+#~ msgid "Enter brush size (px):"
+#~ msgstr "Fırça boyutu gir (pks):"
+
+#~ msgid "Enter opacity (%):"
+#~ msgstr "Matlık gir (%):"
+
+#~ msgid "Enter flow (%):"
+#~ msgstr "Akış gir (%):"
+
+#~ msgid "Are you sure you want to delete this preset?"
+#~ msgstr "Bu önayarı silmek istediğinizden emin misiniz?"
+
+#~ msgctxt "action"
+#~ msgid "Activate Brush Preset 0"
+#~ msgstr "Fırça Önayarı 0’ı Etkinleştir"
+
+#~ msgctxt "action"
+#~ msgid "Execute Script 0"
+#~ msgstr "Betik 0’ı Yürüt"
+
+#~ msgid "Polygon Tool"
+#~ msgstr "Çokgen Aracı"
+
+#~ msgid "Polyline Tool"
+#~ msgstr "Süren Çizgi Aracı"
+
+#~ msgid "Bezier Curve Tool"
+#~ msgstr "Bézier Eğrisi Aracı"
+
+#~ msgid "Transform Tool"
+#~ msgstr "Dönüşüm Aracı"
+
+#~ msgid "Colorize Mask Tool"
+#~ msgstr "Renklendirme Maskesi Aracı"
+
+#~ msgid "Measurement Tool"
+#~ msgstr "Ölçme Aracı"
+
+#~ msgctxt "@action:button"
+#~ msgid "..."
+#~ msgstr "…"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Select the script"
+#~ msgstr "Betiği seç"
+
+#~ msgctxt "@item:inlistbox Workflow Buttons settings button position"
+#~ msgid "Inline"
+#~ msgstr "Satır içi"
+
+#~ msgctxt "Ellipse tool placement mode"
+#~ msgid "Bounding Box"
+#~ msgstr "Çevreleyen Kutu"
+
+#~ msgctxt "Ellipse tool placement mode"
+#~ msgid "3-Point"
+#~ msgstr "3 Nokta"
+
+#~ msgid "Place the ellipse inside a bounding box"
+#~ msgstr "Elipsi bir çevreleyen kutunun içine yerleştirin."
+
+#~ msgid "Place the ellipse by setting the major axis and width"
+#~ msgstr "Majör ekseni ve genişliği ayarlayarak elipsi yerleştirin."
+
+#~ msgctxt "Ellipse tool placement mode option label"
+#~ msgid "Placement:"
+#~ msgstr "Yerleştirme:"
+
+#~ msgid "Click to place the other end of the ellipse axis."
+#~ msgstr "Elips ekseninin diğer ucunu yerleştirmek için tıklayın."
+
+#~ msgid "Click to set the ellipse width."
+#~ msgstr "Elips genişliğini ayarlamak için tıklayın:"
+
+#~ msgid ""
+#~ "Drag handles to adjust the ellipse. Press Enter to apply or Esc to cancel."
+#~ msgstr ""
+#~ "Elipsi ayarlamak için tutaçları sürükleyin. Uygulamak için Giriş, iptal "
+#~ "etmek için Vazgeç düğmesini kullanın."
+
+#~ msgctxt "%1=length in pixels %2=angle in degrees"
+#~ msgid ""
+#~ "Length: %1 px\n"
+#~ "Angle: %2°"
+#~ msgstr ""
+#~ "Uzunluk: %1 pks\n"
+#~ "Açı: %2°"
+
+#~ msgid "Sample Current Group"
+#~ msgstr "Geçerli Grubu Örnekle"
+
+#~ msgctxt "(qtundo-format)"
+#~ msgid "Crop Reference Image"
+#~ msgstr "Başvurulan Görseli Kırp"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid ""
+#~ "Restore Shape: reduce local liquify stretching and bunching while keeping "
+#~ "the affected area centered"
+#~ msgstr ""
+#~ "Şekli geri yükle: Etkilenen alanı ortalanmış tutarken yerel sıvılaştırma "
+#~ "genleşmesini ve bölükleşmesini azalt"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Rotate the affected area back toward its original orientation"
+#~ msgstr "Etkilenen alanı özgün yönelimine geri döndür"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Keep the current rotation of the affected area"
+#~ msgstr "Etkilenen alanın şu anki döndürülmesini koru"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Scale the affected area back toward its original size"
+#~ msgstr "Etkilenen alanı özgün boyutuna geri ölçekle"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Keep the current overall scale of the affected area"
+#~ msgstr "Etkilenen alanın şu anki genel ölçeğini koru"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Remove simple stretch or squash from the affected area"
+#~ msgstr "Etkilenen alanın temel gerim ve tıkımını kaldır"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Keep simple stretch or squash while removing shear-like distortion"
+#~ msgstr "Kaymaya benzer bozulmayı kaldırırken temel gerimi ve tıkımı koru"
+
+#~ msgid ""
+#~ "Use pivot point when scaling using handles on the canvas as well. Press "
+#~ "Alt key to override the current choice."
+#~ msgstr ""
+#~ "Tuval üzerindeki tutaçları kullanarak ölçeklendirirken de pivot noktasını "
+#~ "kullanın. Geçerli seçimi geçersiz kılmak için Seçenek düğmesine basın."
+
+#~ msgid "Mouse actions scale around the pivot point"
+#~ msgstr "Fare eylemleri, pivot noktası etrafında ölçeklenir"
+
+#~ msgid "Restore Shape"
+#~ msgstr "Şekli Geri Yükle"
+
+#~ msgid "To original"
+#~ msgstr "Özgüne"
+
+#~ msgid "Preserve"
+#~ msgstr "Koru"
+
+#~ msgid "Stretch:"
+#~ msgstr "Ger:"
+
 #~ msgid "&Docker Box"
 #~ msgstr "&Panel Kutusu"
 
@@ -70253,6 +71292,27 @@ msgstr ""
 #~ "Aşağıdaki hareketler Note 10, Tab S6 ve Tab S9 aygıtlarında "
 #~ "desteklenirler."
 
+#~ msgctxt "action"
+#~ msgid "Ungroup shape(s)"
+#~ msgstr "Şekillerin Gruplamasını Kaldır"
+
+#~ msgctxt "action"
+#~ msgid "\"Ungroups shape(s) in the context of Vector Interaction Tool\""
+#~ msgstr ""
+#~ "Vektör Etkileşim Aracı bağlamında şekillerin gruplandırmasını kaldır"
+
+#~ msgctxt "action"
+#~ msgid "Group shape(s)"
+#~ msgstr "Şekilleri Grupla"
+
+#~ msgctxt "Groups shape(s) in the context of Vector Interaction Tool"
+#~ msgid "Group"
+#~ msgstr "Grupla"
+
+#~ msgctxt "Group shape(s) in the context of Vector Interaction Tool"
+#~ msgid "Group"
+#~ msgstr "Grupla"
+
 #~ msgid "Use system monitor profile"
 #~ msgstr "Sistem monitör profilini kullan"
 
@@ -70263,150 +71323,14 @@ msgstr ""
 #~ "XCF dosyası çok yeni; GIMP 2.9 veya daha yeni sürümleri ile yazılan XCF "
 #~ "dosyalarını Krita destekleyemez."
 
+#~ msgid "Encoder:"
+#~ msgstr "Kodlayıcı:"
+
 #~ msgid "Selection Actions Bar"
 #~ msgstr "Seçim eylemleri çubuğu"
 
 #~ msgid "Get your Krita Supporter Badge here!"
 #~ msgstr "Krita destekleyicisi rozetinizi buradan alın!"
-
-#~ msgid "Krita is the full-featured digital art studio"
-#~ msgstr "Krita, tam özellikli bir sayısal sanat stüdyosudur"
-
-#~ msgid "Diagram:"
-#~ msgstr "Diyagram:"
-
-#~ msgctxt "@info:radiobutton"
-#~ msgid "Preferred Space"
-#~ msgstr "Tercih edilen uzay"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "This is the space preferred by the operating system."
-#~ msgstr "Bu, işletim sistemi tarafından yeğlenen renk uzayıdır."
-
-#~ msgctxt "@info:radiobutton"
-#~ msgid "Current Display"
-#~ msgstr "Geçerli görüntü"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "This is the space representing the currently active display."
-#~ msgstr "Bu, geçerli etkin görüntüyü temsil eden uzaydır."
-
-#~ msgid "Fix sRGB Triangle Selector Rotation"
-#~ msgstr "sRGB Üçgen Seçicisi Döndürmesini Düzelt"
-
-#~ msgid "Rotation Angle:"
-#~ msgstr "Döndürme açısı:"
-
-#~ msgid ""
-#~ "Treate F13 key as middle mouse button (workaround for OnePlus styluses)"
-#~ msgstr ""
-#~ "F13 düğmesine orta fare düğmesiymiş gibi davran (OnePlus kalemler için "
-#~ "geçici çözüm)"
-
-#~ msgid "Compact"
-#~ msgstr "Sıkışık"
-
-#~ msgctxt "Toolbox orientation"
-#~ msgid "Orientation"
-#~ msgstr "Yönelim"
-
-#~ msgctxt "@item:inmenu Toolbox orientation"
-#~ msgid "&Automatic"
-#~ msgstr "&Kendiliğinden"
-
-#~ msgctxt "@item:inmenu Toolbox orientation"
-#~ msgid "&Horizontal"
-#~ msgstr "&Yatay"
-
-#~ msgctxt "@item:inmenu Toolbox orientation"
-#~ msgid "&Vertical"
-#~ msgstr "&Dikey"
-
-#~ msgctxt "The move-selected-content checkbox in selection tool options"
-#~ msgid "Move Selected Content"
-#~ msgstr "Seçili içeriği taşı"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Move Selected Content"
-#~ msgstr "Seçili içeriği taşı"
-
-#~| msgid "Show logarithmic histogram"
-#~ msgctxt "@info:tooltip"
-#~ msgid "Toggle logarithmic histogram."
-#~ msgstr "Logaritmik histogramı aç/kapat"
-
-#~ msgid "Page Setup"
-#~ msgstr "Sayfa Düzeni"
-
-#~ msgid "Arrange By:"
-#~ msgstr "Şuna göre düzenle:"
-
-#~ msgid "Rows x Columns:"
-#~ msgstr "Satırlar × sütunlar:"
-
-#~ msgid "Template File:"
-#~ msgstr "Şablon dosyası:"
-
-#~ msgctxt "@label:inlistbox, east-asian proportional width"
-#~ msgid "Proportional"
-#~ msgstr "Orantılı"
-
-#~ msgctxt "@label:inlistbox, proportional width numbers"
-#~ msgid "Proportional"
-#~ msgstr "Orantılı"
-
-#~ msgid "Align the brush preview outline to the pixel grid"
-#~ msgstr "Fırça önizlemesi dış hattını piksel ızgarasına hizala"
-
-#~| msgctxt "action"
-#~| msgid "Polygon Tool"
-#~ msgid "Polygon Tool"
-#~ msgstr "Çokgen Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Polyline Tool"
-#~ msgid "Polyline Tool"
-#~ msgstr "Süren Çizgi Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Bezier Curve Tool"
-#~ msgid "Bezier Curve Tool"
-#~ msgstr "Bézier Eğrisi Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Transform Tool"
-#~ msgid "Transform Tool"
-#~ msgstr "Dönüşüm Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Colorize Mask Tool"
-#~ msgid "Colorize Mask Tool"
-#~ msgstr "Renklendirme Maskesi Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Measurement Tool"
-#~ msgid "Measurement Tool"
-#~ msgstr "Ölçme Aracı"
-
-#~| msgctxt "action"
-#~| msgid "Zoom Tool"
-#~ msgid "Zoom Tool"
-#~ msgstr "Yakınlaştırma Aracı"
-
-#~| msgid "..."
-#~ msgctxt "@action:button"
-#~ msgid "..."
-#~ msgstr "…"
-
-#~| msgid "Select the script"
-#~ msgctxt "@info:tooltip"
-#~ msgid "Select the script"
-#~ msgstr "Betiği seç"
-
-#~| msgid "Inline"
-#~ msgctxt "@item:inlistbox Workflow Buttons settings button position"
-#~ msgid "Inline"
-#~ msgstr "Satır içi"
 
 #~ msgid "Remove from tag"
 #~ msgstr "Künyeden çıkar"

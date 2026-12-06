@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-12-01 08:23+0100\n"
+"PO-Revision-Date: 2026-12-05 12:39+0100\n"
 "Last-Translator: Benedek Péter <benedekppeter@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -11538,7 +11538,7 @@ msgstr "Sima interpolációs érintők."
 #, kde-format
 msgctxt "action"
 msgid "Zoom to Fit Range"
-msgstr "Nagyítás a tartományra"
+msgstr "Nagyítás tartományra"
 
 #. i18n: context: toolTip @ Action (zoom_to_fit_range), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2589
@@ -11552,7 +11552,7 @@ msgstr "Nézet nagyítása a csatornatartományra."
 #, kde-format
 msgctxt "action"
 msgid "Zoom to Fit Curve"
-msgstr "Nagyítás a görbére"
+msgstr "Nagyítás görbére"
 
 #. i18n: context: toolTip @ Action (zoom_to_fit_curve), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2601
@@ -16852,7 +16852,7 @@ msgstr "Alakzatok vágómaszkjának törlése"
 #: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1636
 msgctxt "(qtundo-format)"
 msgid "Ungroup shapes"
-msgstr "Alakzatok csoportbontása"
+msgstr "Alakzatcsoport bontása"
 
 #: libs/flake/commands/KoSubpathJoinCommand.cpp:45
 msgctxt "(qtundo-format)"
@@ -34160,7 +34160,7 @@ msgstr "Kicsinyítés"
 #: libs/ui/input/kis_zoom_action.cpp:78
 #, kde-format
 msgid "Zoom In To Cursor"
-msgstr "Nagyítás a kurzorhoz"
+msgstr "Nagyítás kurzorhoz"
 
 #: libs/ui/input/kis_zoom_action.cpp:79
 #, kde-format

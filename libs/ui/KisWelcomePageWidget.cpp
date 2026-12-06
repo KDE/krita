@@ -1018,7 +1018,12 @@ void KisWelcomePageWidget::recentFilesResized()
 
     int currentSize = recentDocumentsListView->size().width()-scrollSize-2;
     int iconAmount = floor(currentSize/iconLength);
-    int length = floor(currentSize / iconAmount)-spacing;
+    int length;
+    if (iconAmount > 0) {
+        length = qMax(1, int(floor(currentSize / iconAmount) - spacing));
+    } else {
+        length = 1;
+    }
 
     recentDocumentsListView->setIconSize(QSize(length,length));
 }

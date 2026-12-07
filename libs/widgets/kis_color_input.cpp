@@ -347,20 +347,15 @@ KisHexColorInput::KisHexColorInput(QWidget* parent, KoColor* color, KoColorDispl
         m_layout->addWidget(m_colorPreview);
     }
 
-    connect(m_input, SIGNAL(textChanged(const QString&)), SLOT(setValue()));
-    connect(m_input, SIGNAL(textEdited(const QString &)), SLOT(textChanged(const QString &)));
+    connect(m_input, SIGNAL(textEdited(const QString&)), SLOT(setValue()));
 
     m_layout->addWidget(m_input);
 }
 
-void KisHexColorInput::textChanged(const QString &text)
-{
-    this->m_hexInput->setText(text.trimmed());
-}
-
 void KisHexColorInput::setValue()
 {
-    QString valueString = m_hexInput->text();
+    QString valueString = m_hexInput->text().trimmed();
+    m_hexInput->setText(valueString);
     valueString.remove(QChar('#'));
 
     QList<KoChannelInfo*> channels = m_color->colorSpace()->channels();

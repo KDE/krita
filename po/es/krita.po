@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:03+0000\n"
-"PO-Revision-Date: 2026-12-02 12:19+0100\n"
+"PO-Revision-Date: 2026-12-06 10:05+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -43930,16 +43930,14 @@ msgid "Animation Timeline"
 msgstr "Línea de tiempo de la animación"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Menú de pieles de cebolla"
+msgstr "Mostrar panel de pieles de cebolla"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Automático"
+msgstr "Clave automático"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43952,10 +43950,9 @@ msgid "AutoKey Duplicate"
 msgstr "Duplicar clave automático"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Menú de sonido"
+msgstr "menú de clave automático"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43988,10 +43985,9 @@ msgid "Animation audio menu"
 msgstr "Menú de sonido de la animación"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "Menú de preferencias de animación"
+msgstr "menú de duración y temporización"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -71117,12 +71113,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Usar punto de giro cuando escalar usa tiradores en el lienzo. Mantenga "
+"pulsada la tecla Alt para anular la selección actual."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Las acciones del ratón escalan alrededor del punto de giro"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
@@ -71657,6 +71655,3 @@ msgstr ""
 "Cambiar entre intervalo completo y subintervalo.\n"
 "Intervalo completo: [%1, %2]\n"
 "Subintervalo: [%3, %4]"
-
-#~ msgid "Transform around pivot point (Alt)"
-#~ msgstr "Transformar alrededor del punto de giro (Alt)"

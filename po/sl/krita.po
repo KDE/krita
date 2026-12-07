@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: Krita trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:03+0000\n"
-"PO-Revision-Date: 2026-11-12 10:38+0100\n"
+"PO-Revision-Date: 2026-12-05 21:18+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -23389,15 +23389,13 @@ msgstr "Enostavno zapeci"
 #, kde-format
 msgctxt "Blending mode - Burn (SAI)"
 msgid "Burn (SAI)"
-msgstr ""
+msgstr "Zapeci (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:70
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Shade (IFS Illusions)"
-#| msgid "Shade (IFS Illusions)"
+#, kde-format
 msgctxt "Blending mode - Shade (SAI)"
 msgid "Shade (SAI)"
-msgstr "Senca (IFS Illusions)"
+msgstr "Senca (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:72
 #, kde-format
@@ -23550,12 +23548,10 @@ msgid "Luminosity/Shine (SAI)"
 msgstr "Svetilnost/bleščanje (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Dodge"
+#, kde-format
 msgctxt "Blending mode - Dodge (SAI)"
 msgid "Dodge (SAI)"
-msgstr "Posvetli"
+msgstr "Posvetli (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:99
 #, kde-format
@@ -23600,12 +23596,10 @@ msgid "Difference"
 msgstr "Razlika"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Difference"
-#| msgid "Difference"
+#, kde-format
 msgctxt "Blending mode - Difference (SAI)"
 msgid "Difference (SAI)"
-msgstr "Razlika"
+msgstr "Razlika (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:108
 #, kde-format
@@ -23718,12 +23712,10 @@ msgid "Hard Mix Softer (Photoshop)"
 msgstr "Mehkejša ostra mešanica (Photoshop)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Hard Mix"
-#| msgid "Hard Mix"
+#, kde-format
 msgctxt "Blending mode - Hard Mix (SAI)"
 msgid "Hard Mix (SAI)"
-msgstr "Ostra mešanica"
+msgstr "Ostra mešanica (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:129
 #, kde-format
@@ -23816,10 +23808,10 @@ msgid "Penumbra D"
 msgstr "Penumbra D"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:144
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "Blending mode - Burn/Dodge (SAI)"
 msgid "Burn/Dodge (SAI)"
-msgstr ""
+msgstr "Zapeci / posvetli (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:145
 #, fuzzy, kde-format
@@ -25315,7 +25307,7 @@ msgstr "Veljavna izvršljiva datoteka FFmpeg ni podana …"
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:636
 #, kde-format
 msgid "ProRes 4444 Video"
-msgstr ""
+msgstr "Videposnetek ProRes 4444"
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:696
 #, kde-format
@@ -25782,11 +25774,13 @@ msgid ""
 "opaque background layers before rendering. Playback requires a player that "
 "supports video transparency."
 msgstr ""
+"Ohranite alfa kanal animacije v videoposnetku v zapisu WebM ali Matroska. "
+"Pred izrisovanjem skrijte prekrivne plasti ozadja. Za predvajanje je "
+"potreben predvajalnik, ki podpira prosojnost videoposnetkov."
 
 #. i18n: ectx: property (text), widget (QCheckBox, vp9PreserveTransparency)
 #: libs/ui/animation/video_export_options_dialog.ui:272
-#, fuzzy, kde-format
-#| msgid "Preserve Transparency"
+#, kde-format
 msgid "Preserve transparency"
 msgstr "Ohrani prosojnost"
 
@@ -25894,6 +25888,8 @@ msgid ""
 "ProRes 4444 preserves transparency in MOV video. Hide opaque background "
 "layers before rendering."
 msgstr ""
+"ProRes 4444 ohranja prosojnost v videoposnetkih v zapisu MOV. Pred "
+"izrisovanjem skrijte prekrivne plasti ozadja."
 
 #. i18n: ectx: property (title), widget (QGroupBox, chkCustomLine)
 #: libs/ui/animation/video_export_options_dialog.ui:480
@@ -26299,11 +26295,10 @@ msgid "VP9"
 msgstr "VP9"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "Grayscale (without transparency)"
+#, kde-format
 msgctxt "ProRes codec name"
 msgid "ProRes 4444 (with transparency)"
-msgstr "Sivinsko (brez prosojnosti)"
+msgstr "ProRes 4444 (s prosojnostjo)"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:313
 #, kde-format
@@ -28738,9 +28733,8 @@ msgstr "Podpri Krito"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
 #, fuzzy, kde-format
-#| msgid "Do not show the splash screen"
 msgid "Become a supporter to change the splash screen."
-msgstr "Ne pokaži zagonskega okna"
+msgstr "Podprite nas in spremenite pojavni zaslon."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:34
 #, kde-format
@@ -28748,46 +28742,48 @@ msgid ""
 "Changing the splash screen is only available for supporters through the Play "
 "Store."
 msgstr ""
+"Spreminjanje uvodnega zaslona je na voljo le podpornikom prek trgovine Play "
+"Store."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:37
 #, kde-format
 msgid ""
 "Purchase Krita to change the splash screen and receive automatic updates."
 msgstr ""
+"Kupite program Krita, da boste lahko spremenili uvodni zaslon in prejemali "
+"samodejne posodobitve."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:40
-#, kde-format
+#, fuzzy, kde-format
 msgid "Get Krita on Steam"
-msgstr ""
+msgstr "Pridobi Krito iz trgovine Steam"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:42
-#, kde-format
+#, fuzzy, kde-format
 msgid "Get Krita on the Epic Games Store"
-msgstr ""
+msgstr "Pridobi Krito iz trgovine Epic Games Store"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:43
-#, kde-format
+#, fuzzy, kde-format
 msgid "Get Krita on the Microsoft Store"
-msgstr ""
+msgstr "Pridobi Krito iz trgovine Microsoft Store"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:46
-#, kde-format
+#, fuzzy, kde-format
 msgid "Get Krita on the App Store"
-msgstr ""
+msgstr "Pridobi Krito iz trgovine App Store"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, KisSplashSourceDialog)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:14
 #, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Change parameter"
 msgid "Change Splash Screen"
-msgstr "Spremeni parameter"
+msgstr "Spremeni pojavni zaslon"
 
 #. i18n: ectx: property (text), widget (QLabel, m_explanationLabel)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:23
 #, kde-format
 msgid "Explanation goes here."
-msgstr ""
+msgstr "Sem sodi razlaga."
 
 #: libs/ui/flake/kis_shape_controller.cpp:237
 #, kde-format
@@ -29021,19 +29017,19 @@ msgstr ""
 #: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
 #, kde-format
 msgid "Automatically check for updates"
-msgstr ""
+msgstr "Samodejno preveri obstoj posodobitev"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, checkNowButton)
 #: libs/ui/forms/KisWelcomePage.ui:1631
 #, kde-format
 msgid "Retrieve news and updates from krita.org now."
-msgstr ""
+msgstr "Pridobite novice in posodobitve s krita.org zdaj."
 
 #. i18n: ectx: property (text), widget (QPushButton, checkNowButton)
 #: libs/ui/forms/KisWelcomePage.ui:1634
 #, kde-format
 msgid "Check Now"
-msgstr ""
+msgstr "Preveri zdaj"
 
 #. i18n: ectx: property (text), widget (QLabel, labelSupportText)
 #: libs/ui/forms/KisWelcomePage.ui:1756
@@ -31363,16 +31359,15 @@ msgstr "Skrij drsnike zloženih oken, če je omogočeno kinetično drsenje"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_btnChangeSplash)
 #: libs/ui/forms/wdggeneralsettings.ui:1856
-#, fuzzy, kde-format
-#| msgid "Channel"
+#, kde-format
 msgid "Change…"
-msgstr "Kanal"
+msgstr "Spremeni …"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lblSplashTitle)
 #: libs/ui/forms/wdggeneralsettings.ui:1878
-#, kde-format
+#, fuzzy, kde-format
 msgid "Splash screen:"
-msgstr ""
+msgstr "Začetni/Pojavni zaslon:"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgGeometryOptions)
 #: libs/ui/forms/wdggeometryoptions.ui:18
@@ -33545,9 +33540,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkHideTouchAndStylusCursorsWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:215
-#, kde-format
+#, fuzzy, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "Skrij kazalec peresa (rešitev težav na napravah Wacom in XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:228
@@ -35684,22 +35679,16 @@ msgid "Select Opaque"
 msgstr "Izberi prekrivno"
 
 #: libs/ui/kis_splash_screen.cpp:48
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "This is appended to the color profile which is the default for the given "
-#| "colorspace and bit-depth"
-#| msgid "(Default)"
+#, kde-format
 msgctxt "Splash image default"
 msgid "%1 (default)"
-msgstr "(privzeto)"
+msgstr "%1 (privzeto)"
 
 #: libs/ui/kis_splash_screen.cpp:53
-#, fuzzy, kde-format
-#| msgctxt "in-app purchases, a bundle that the user can't acquire"
-#| msgid "Not available."
+#, kde-format
 msgctxt "Splash image unavailable"
 msgid "%1 (not available)"
-msgstr "Ni na voljo."
+msgstr "%1 (ni na voljo)"
 
 #: libs/ui/kis_splash_screen.cpp:62
 #, kde-format
@@ -35711,23 +35700,19 @@ msgstr "Avtor slike: %1"
 #, kde-format
 msgctxt "Splash screen option showing Kiki"
 msgid "Mascot"
-msgstr ""
+msgstr "Maskota"
 
 #: libs/ui/kis_splash_screen.cpp:197
-#, fuzzy, kde-format
-#| msgctxt "Normal splash artist name"
-#| msgid "Tyson Tan"
+#, kde-format
 msgctxt "Splash artist name"
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
 #: libs/ui/kis_splash_screen.cpp:203
 #, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Plain Text"
 msgctxt "Splash screen option without Kiki"
 msgid "Plain"
-msgstr "Navadno besedilo"
+msgstr "Navadno/Običajno/Pusto"
 
 #: libs/ui/kis_statusbar.cc:231
 #, kde-format
@@ -38704,11 +38689,9 @@ msgid "Toolbox"
 msgstr "Orodjarna"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:190
-#, fuzzy, kde-format
-#| msgctxt "Set the gradient chooser to show custom size items"
-#| msgid "Custom size items"
+#, kde-format
 msgid "Customize Disabled Tools"
-msgstr "Predmeti velikosti po meri"
+msgstr "Prilagodi onemogočena orodja"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:194
 #, kde-format
@@ -38773,23 +38756,19 @@ msgid "&Vertical"
 msgstr "&Navpično"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:344
-#, fuzzy, kde-format
-#| msgid "Custom color"
+#, kde-format
 msgid "Customize Toolbox"
-msgstr "Barva po meri"
+msgstr "Prilagodi orodjarno"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:345
-#, fuzzy, kde-format
-#| msgid "Enabled: false"
+#, kde-format
 msgid "Enabled tools"
-msgstr "Omogočeno: false (ni res)"
+msgstr "Omogočena orodja"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:346
-#, fuzzy, kde-format
-#| msgctxt "touch painting"
-#| msgid "Disabled"
+#, kde-format
 msgid "Disabled tools"
-msgstr "Onemogočeno"
+msgstr "Onemogočena orodja"
 
 #: libs/ui/utils/KisAppimageUpdater.cpp:171
 #, kde-format
@@ -40135,17 +40114,14 @@ msgstr "Sličice"
 
 #: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
-#, fuzzy, kde-format
-#| msgctxt "Draws a line around an area"
-#| msgid "Stroke"
+#, kde-format
 msgid "Strokes"
-msgstr "Poteza"
+msgstr "Poteze"
 
 #: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
-#, fuzzy, kde-format
-#| msgid "Large Thumbnail"
+#, kde-format
 msgid "Strokes and Thumbnails"
-msgstr "Velika ogledna sličica"
+msgstr "Poteze in ogledne sličice"
 
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:103
 #: plugins/generators/seexpr/kis_wdg_seexpr.cpp:47
@@ -40174,10 +40150,9 @@ msgid "Rename the brush preset"
 msgstr "Preimenuj prednastavitev čopiča"
 
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:173
-#, fuzzy, kde-format
-#| msgid "Thumbnail Size"
+#, kde-format
 msgid "Thumbnails and Strokes"
-msgstr "Velikost sličice za predogled"
+msgstr "Ogledne sličice in poteze"
 
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:218
 #, kde-format
@@ -40591,10 +40566,9 @@ msgid "Amount:"
 msgstr "Količina:"
 
 #: libs/ui/widgets/KisBrushStrokePreviewCache.cpp:325
-#, fuzzy, kde-format
-#| msgid "Loading Pages..."
+#, kde-format
 msgid "Loading..."
-msgstr "Nalaganje strani ..."
+msgstr "Nalaganje ..."
 
 #: libs/ui/widgets/KisDitherWidget.cpp:45
 #, kde-format
@@ -42773,6 +42747,9 @@ msgid ""
 "follow (eg for the \"Perspective\" brush sensor), this will be used. "
 "Priority is like counting, lower number comes first."
 msgstr ""
+"Ko se čopič nahaja nad pomožnimi elementi perspektive in se mora odločiti, "
+"kateremu naj sledi (npr. za tipalo čopiča »Perspektiva«), se uporabi ta "
+"nastavitev. Prednost deluje kot pri štetju: nižja številka ima prednost."
 
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1797
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1803
@@ -43795,15 +43772,13 @@ msgstr "Časovnica animacije"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
 #, fuzzy, kde-format
-#| msgid "Onion skins menu"
 msgid "Show Onion skins docker"
-msgstr "Meni Folije"
+msgstr "Pokaži sidrišče folij"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
 #, fuzzy, kde-format
-#| msgid "Auto"
 msgid "AutoKey"
-msgstr "Samodejno"
+msgstr "Samodejne ključne sličice"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43817,9 +43792,8 @@ msgstr "Podvoji prazno samodejno ključno sličico"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
 #, fuzzy, kde-format
-#| msgid "Audio menu"
 msgid "auto key menu"
-msgstr "Zvočni meni"
+msgstr "Meni samodejnih ključnih sličic"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43852,10 +43826,9 @@ msgid "Animation audio menu"
 msgstr "Meni zvoka animacije"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "duration and timing menu"
-msgstr "Meni nastavitev animacije"
+msgstr "Meni trajanja in časovne usklajenosti"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -45247,11 +45220,10 @@ msgid "Pin navigation controls"
 msgstr "Pripni kontrolnike za krmarjenje"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "Sivinske ravni RGB"
+msgstr "Sivinski predogled"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57
@@ -54380,13 +54352,16 @@ msgid "Minimum Delta E"
 msgstr "Najnižja delta E"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:165
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Use a chroma-lightness cusp map for a faster, if more inaccurate gamut "
 "mapping. Only works for RGB and CMYK profiles, will fall back on Minimum "
 "Delta E."
 msgstr ""
+"Uporabite zemljevid vrhov barvne sile in svetlosti za hitrejše, čeprav manj "
+"natančno preslikavanje barvnega prostora. Deluje le za profile RGB in CMYK, "
+"v nasprotnem primeru se bo uporabilo najmanjše Delta E."
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:168
 #, kde-format
@@ -54395,6 +54370,9 @@ msgid ""
 "Will use the Minimum Delta E method, where colors are brought into gamut "
 "until they minimally different from the transformed color. Slow but accurate."
 msgstr ""
+"Uporabili boste metodo Najmanjša delta E, pri kateri se barve prilagajajo "
+"barvnemu obsegu, dokler se ne razlikujejo le minimalno od preoblikovane "
+"barve. Postopek je počasen, a natančen."
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:289
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:306
@@ -61579,12 +61557,15 @@ msgstr "Stopnjevanje"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBuildup)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:52
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Applies strokes directly, building up opacity on the layer unless you use a "
 "blend mode that prevents it, such as Marker or Greater. Not available with "
 "masked brushes."
 msgstr ""
+"Črte se nanašajo neposredno, pri čemer se na plasti povečuje pokritost, "
+"razen če uporabite način mešanja, ki to preprečuje, na primer »Marker« ali "
+"»Greater«. Ta funkcija ni na voljo pri maskiranih čopičih."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
@@ -61599,21 +61580,24 @@ msgstr "Izpiraj"
 #, kde-format
 msgid ""
 "Maintains uniform opacity within each stroke, even when it overlaps itself."
-msgstr ""
+msgstr "Ohranja enakomerno prekrivnost v vsaki potezi, tudi ko se prekrivajo."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:82
 #, kde-format
 msgid "Clamp"
-msgstr ""
+msgstr "Spni"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:89
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Prevents opacity from building up at all during a stroke, keeping edges soft "
 "and not compounding textures. Also known as \"Soft\" in other software."
 msgstr ""
+"Preprečuje, da bi prekrivnost naraščala med samo potezo, tako da ostajajo "
+"robovi mehki in ne compoundajo tekstur. Znano tudi kot »Mehko« (ang. soft) v "
+"drugih programih."
 
 #. i18n: ectx: property (text), widget (QPushButton, customButton)
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:81
@@ -64054,10 +64038,8 @@ msgid "Export not Possible"
 msgstr "Izvoz ni možen"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Ni sličic za izvoz."
+msgstr "Ni strani za izvoz."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."
@@ -67884,11 +67866,9 @@ msgstr ""
 "%1"
 
 #: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
-#, fuzzy
-#| msgid "Load Reference Images"
 msgctxt "(qtundo-format)"
 msgid "Crop Reference Image"
-msgstr "Naloži referenčne slike"
+msgstr "Obreži referenčno sliko"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
@@ -70818,17 +70798,19 @@ msgstr "Navpično prilagajanje velikosti"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1002
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Uporabite vrtišče tudi pri spreminjanju velikosti z ročicami na platnu. "
+"Pritisnite izmenjalko, da preglasite trenutno izbiro."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
-#, kde-format
+#, fuzzy, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Dejanja miške spreminjajo velikost okoli točke vrtišča"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
@@ -71362,53 +71344,3 @@ msgstr ""
 "Preklopite med polnim obsegom in podobsegom.\n"
 "Celoten obseg: [%1, %2]\n"
 "Podobseg: [%3, %4]"
-
-#~ msgid "Transform around pivot point (Alt)"
-#~ msgstr "Preoblikuj okoli vrtilne točke (izmenjalka)"
-
-#~ msgid "&Move current layer"
-#~ msgstr "&Premakni trenutno plast"
-
-#~ msgid "Mo&ve layer with content"
-#~ msgstr "Prema&kni plast z vsebino"
-
-#~ msgid "Move &the whole group"
-#~ msgstr "Premakni &celo skupino"
-
-#~ msgid "&Docker Box"
-#~ msgstr "Polje &zloženega okna"
-
-#~ msgid ""
-#~ "<html>\n"
-#~ "<p><b>Note:</b> this is the same thing as the \"incremental\" option in "
-#~ "the Krita 1.6 freehand tool options.</p></html>"
-#~ msgstr ""
-#~ "<html>\n"
-#~ "<p><b>Opomba:</b> to je ista zadeva kot možnost »postopno« v možnostih "
-#~ "prostoročnega orodja v Kriti 1.6.</p></html>"
-
-#~ msgid ""
-#~ "<html>\n"
-#~ "<p><b>Painting mode</b>: Krita offers a choice between two painting "
-#~ "modes: <i>buildup</i> and <i>wash</i>. The first choice builds up color "
-#~ "while painting in one stroke, the second choices gives you an even color "
-#~ "in one stroke even if you go over the same place again and again.</p></"
-#~ "html>"
-#~ msgstr ""
-#~ "<html>\n"
-#~ "<p><b>Način slikanja</b>: Krita ponuja izbor med dvema načinoma slikanja: "
-#~ "<i>stopnjevanje</i> in <i>izpiranje</i>. Prva izbira gradi barvo med "
-#~ "slikanjem v eni potezi, druga izbira vam daje enakomerno barvo v eni "
-#~ "potezi, tudi če greste vedno znova čez isto mesto.</p></html>"
-
-#~ msgid ""
-#~ "You can <a href=\"ignored\" style=\"color: COLOR_PLACEHOLDER; text-"
-#~ "decoration: underline;\">enable news</a> from krita.org in various "
-#~ "languages with the menu above"
-#~ msgstr ""
-#~ "Z zgornjim menijem lahko <a href=\"ignored\" style=\"color: "
-#~ "COLOR_PLACEHOLDER; text-decoration: underline;\">omogočite novice</a> iz "
-#~ "krita.org v različnih jezikih"
-
-#~ msgid "Enable news and check for new releases"
-#~ msgstr "Omogoči novice in preveri obstoj novih izdaj"

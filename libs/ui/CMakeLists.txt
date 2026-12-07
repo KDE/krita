@@ -741,6 +741,8 @@ target_link_libraries(kritaui
         kritawidgets
         kritawidgetutils
         kritaresources
+    PRIVATE
+        kritaplugin
 )
 
 if (KRITA_USE_SURFACE_COLOR_MANAGEMENT_API)

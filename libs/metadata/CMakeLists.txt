@@ -21,7 +21,15 @@ set(kritametadata_LIB_SRCS
 kis_add_library(kritametadata SHARED ${kritametadata_LIB_SRCS})
 generate_export_header(kritametadata)
 
-target_link_libraries(kritametadata kritaversion kritaglobal kritaplugin kritawidgetutils)
+target_link_libraries(kritametadata
+    PUBLIC
+        kritaversion
+        kritaglobal
+        kritawidgetutils
+    PRIVATE
+        kritaplugin
+)
+
 
 set_target_properties(kritametadata PROPERTIES
     VERSION ${GENERIC_KRITA_LIB_VERSION} SOVERSION ${GENERIC_KRITA_LIB_SOVERSION}

@@ -11,12 +11,12 @@
 #include <QStringList>
 #include <QList>
 
-#include "kritaplugin_export.h"
+#include "kritaglobal_export.h"
 
 /**
  * @brief The KisMimeDatabase class maps file extensions to mimetypes and vice versa
  */
-class KRITAPLUGIN_EXPORT KisMimeDatabase
+class KRITAGLOBAL_EXPORT KisMimeDatabase
 {
 public:
 

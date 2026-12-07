@@ -37,6 +37,7 @@ set(kritaglobal_LIB_SRCS
     KisBezierUtils.cpp
     KisBezierPatch.cpp
     KisBezierMesh.cpp
+    KisMimeDatabase.cpp
     KisRectsGrid.cpp
     KisSynchronizedConnection.cpp
     KisFilteredRollingMean.cpp

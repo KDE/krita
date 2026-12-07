@@ -21,15 +21,21 @@ ki18n_wrap_ui(kritabuginfo_SOURCES wdg_buginfo.ui )
 
 kis_add_library(kritabuginfo MODULE ${kritabuginfo_SOURCES})
 
-target_link_libraries(kritabuginfo kritaui)
+target_link_libraries(kritabuginfo
+    PUBLIC
+        kritaui
+    PRIVATE
+        kritaplugin
+)
+
 if (ANDROID)
     if (QT_MAJOR_VERSION STREQUAL "5")
-        target_link_libraries(kritabuginfo Qt${QT_MAJOR_VERSION}::AndroidExtras)
+        target_link_libraries(kritabuginfo PRIVATE Qt${QT_MAJOR_VERSION}::AndroidExtras)
     endif()
 endif()
 
 if (KRITA_USE_SURFACE_COLOR_MANAGEMENT_API)
-    target_link_libraries(kritabuginfo kritasurfacecolormanagementapi)
+    target_link_libraries(kritabuginfo PRIVATE kritasurfacecolormanagementapi)
 endif()
 
 

@@ -2,7 +2,6 @@
 set(kritaplugin_LIB_SRCS
     KoPluginLoader.cpp
     KoJsonTrader.cpp
-    KisMimeDatabase.cpp
 )
 
 # help plugin trader find installed plugins when run from uninstalled tests
@@ -20,7 +19,6 @@ target_link_libraries(kritaplugin
         kritaglobal
         KF${KF_MAJOR}::ConfigCore
         KF${KF_MAJOR}::CoreAddons
-        KF${KF_MAJOR}::I18n
 )
 
 set_target_properties(kritaplugin PROPERTIES

@@ -12,8 +12,6 @@
 #include <QJsonObject>
 #include <QPluginLoader>
 
-#include "kis_debug.h"
-
 #include <kis_debug.h>
 
 #include <KConfig>

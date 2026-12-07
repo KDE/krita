@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: Krita trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 03:03+0000\n"
-"PO-Revision-Date: 2026-11-12 10:33+0100\n"
+"PO-Revision-Date: 2026-12-05 21:19+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -33085,9 +33085,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkHideTouchAndStylusCursorsWorkaround)
 #: libs/ui/forms/wdgtabletsettings.ui:208
-#, kde-format
+#, fuzzy, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "Skrij kazalec peresa (rešitev težav na napravah Wacom in XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221
@@ -63145,10 +63145,8 @@ msgid "Export not Possible"
 msgstr "Izvoz ni možen"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Ni sličic za izvoz."
+msgstr "Ni strani za izvoz."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."
@@ -70203,6 +70201,3 @@ msgstr ""
 "Preklopite med polnim obsegom in podobsegom.\n"
 "Celoten obseg: [%1, %2]\n"
 "Podobseg: [%3, %4]"
-
-#~ msgid "&Docker Box"
-#~ msgstr "Polje &zloženega okna"

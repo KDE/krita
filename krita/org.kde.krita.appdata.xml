@@ -647,6 +647,7 @@
         <p xml:lang="ca-valencia">Una versió menor d'esmena d'errors per al canal «Stable» de Krita</p>
         <p xml:lang="cs">Menší opravné vydáníi pro stabilní kanál Krity</p>
         <p xml:lang="es">Una versión de corrección de fallos menores para el canal estable de Krita.</p>
+        <p xml:lang="fi">Pieni viankorjausjulkaisu Kritan vakaaseen kanavaan</p>
         <p xml:lang="fr">Une version de correction de bogues mineurs pour le canal stable de Krita</p>
         <p xml:lang="he">מהדורת תיקון תקלות פשוטות לערוץ היציב של Krita</p>
         <p xml:lang="hu">Kisebb hibajavító kiadás a Krita stabil csatornájához</p>
@@ -697,6 +698,7 @@
         <p xml:lang="ca-valencia">Una versió menor d'esmena d'errors per al canal «Stable» de Krita</p>
         <p xml:lang="cs">Menší opravné vydáníi pro stabilní kanál Krity</p>
         <p xml:lang="es">Una versión de corrección de fallos menores para el canal estable de Krita.</p>
+        <p xml:lang="fi">Pieni viankorjausjulkaisu Kritan vakaaseen kanavaan</p>
         <p xml:lang="fr">Une version de correction de bogues mineurs pour le canal stable de Krita</p>
         <p xml:lang="he">מהדורת תיקון תקלות פשוטות לערוץ היציב של Krita</p>
         <p xml:lang="hu">Kisebb hibajavító kiadás a Krita stabil csatornájához</p>
@@ -747,6 +749,7 @@
         <p xml:lang="ca-valencia">Una versió menor d'esmena d'errors per al canal «Stable» de Krita</p>
         <p xml:lang="cs">Menší opravné vydáníi pro stabilní kanál Krity</p>
         <p xml:lang="es">Una versión de corrección de fallos menores para el canal estable de Krita.</p>
+        <p xml:lang="fi">Pieni viankorjausjulkaisu Kritan vakaaseen kanavaan</p>
         <p xml:lang="fr">Une version de correction de bogues mineurs pour le canal stable de Krita</p>
         <p xml:lang="he">מהדורת תיקון תקלות פשוטות לערוץ היציב של Krita</p>
         <p xml:lang="hu">Kisebb hibajavító kiadás a Krita stabil csatornájához</p>
@@ -797,6 +800,7 @@
         <p xml:lang="ca-valencia">Una versió menor d'esmena d'errors per al canal «Stable» de Krita</p>
         <p xml:lang="cs">Menší opravné vydáníi pro stabilní kanál Krity</p>
         <p xml:lang="es">Una versión de corrección de fallos menores para el canal estable de Krita.</p>
+        <p xml:lang="fi">Pieni viankorjausjulkaisu Kritan vakaaseen kanavaan</p>
         <p xml:lang="fr">Une version de correction de bogues mineurs pour le canal stable de Krita</p>
         <p xml:lang="he">מהדורת תיקון תקלות פשוטות לערוץ היציב של Krita</p>
         <p xml:lang="hu">Kisebb hibajavító kiadás a Krita stabil csatornájához</p>
@@ -847,6 +851,7 @@
         <p xml:lang="ca-valencia">Una versió menor d'esmena d'errors per al canal «Stable» de Krita</p>
         <p xml:lang="cs">Menší opravné vydáníi pro stabilní kanál Krity</p>
         <p xml:lang="es">Una versión de corrección de fallos menores para el canal estable de Krita.</p>
+        <p xml:lang="fi">Pieni viankorjausjulkaisu Kritan vakaaseen kanavaan</p>
         <p xml:lang="fr">Une version de correction de bogues mineurs pour le canal stable de Krita</p>
         <p xml:lang="he">מהדורת תיקון תקלות פשוטות לערוץ היציב של Krita</p>
         <p xml:lang="hu">Kisebb hibajavító kiadás a Krita stabil csatornájához</p>
@@ -897,6 +902,7 @@
         <p xml:lang="ca-valencia">Este llançament soluciona principalment un problema de desacceleració dels usuaris de Windows que utilitzen eines d'automatització com Fancy Zones de Powertoys de Microsoft Windows o el connector de Google Drive</p>
         <p xml:lang="cs">Toto vydání hlavně opravuje problém se zpomalením pro uživatele systému Windows, kteří používají automatizační nástroje, jako jsou Microsoft Windows Powertoys' Fancy Zones nebo zásuvný modul Google Drive</p>
         <p xml:lang="es">Esta versión corrige principalmente un problema de ralentización para los usuarios de Windows que usen herramientas de automatización, como las «Fancy Zones» de los Powertoys de Microsoft Windows o el complemento de Google Drive.</p>
+        <p xml:lang="fi">Tämä julkaisu korjaa pääosin Microsoft Windows Powertoysin Fancy Zonesin tai Googlen Drive-liitännäisen tapaisia työkaluja käyttävien Windows-käyttäjien hitausongelman</p>
         <p xml:lang="fr">Cette version corrige principalement un problème de ralentissement pour lors de l'utilisation sous Windows pour les personnes utilisant des outils d'automatisation tels que « Fancy Zones » des outils « Powertoys » de Microsoft Windows ou le module externe « Google Drive »</p>
         <p xml:lang="ga">Deisíonn an scaoileadh seo den chuid is mó fadhb moille d'úsáideoirí Windows a úsáideann uirlisí uathoibrithe cosúil le Fancy Zones de chuid Microsoft Windows Powertoys nó an breiseán Google Drive</p>
         <p xml:lang="he">המהדורה הזאת מתקנת בעיית איטיות שחוו משתמשי Windows שמשתמשים בכלי אוטומציה כגון Fancy Zones ב־Microsoft Windows Powertoys או בתוסף Google Drive</p>
@@ -948,6 +954,7 @@
         <p xml:lang="ca-valencia">Una versió important nova amb l'eina nova de text en el llenç, les característiques de tancament de separacions, la barra d'eines de selecció i l'eina «Ganivet» nova</p>
         <p xml:lang="cs">Nové větší vydání s novým nástrojem pro text přímo na plátně, funkcemi pro uzavření mezer, lištou nástrojů pro výběr a novým nožem</p>
         <p xml:lang="es">Una nueva versión mayor que incluye la nueva herramienta de texto sobre el lienzo, funciones para cerrar huecos, una barra de selección y la nueva herramienta de cuchillo.</p>
+        <p xml:lang="fi">Uusi iso julkaisu, joka esittelee uuden kankaalle tekstiä piirtävän työkalun, aukkojen sulkemisominaisuudet, valintatyökalurivin ja uuden veitsityökalun</p>
         <p xml:lang="fr">Une nouvelle version majeure comprenant le nouvel outil de texte sur le canevas, des fonctionnalités de comblement des écarts, la barre d'outils de sélection et le nouvel outil « Couteau »</p>
         <p xml:lang="ga">Scaoileadh mór nua ina bhfuil an uirlis téacs nua ar chanbhás, gnéithe dúnta bearnaí, barra uirlisí roghnúcháin agus an uirlis scian nua</p>
         <p xml:lang="he">מהדורה עיקרית חדשה שמציגה את כלי הטקסט החדש על משטח הציור, יכולות סגירת פערים, סרגל כלי בחירה וכלי הסכין חדש</p>
@@ -999,6 +1006,7 @@
         <p xml:lang="ca-valencia">Una versió d'esmena d'errors amb diverses esmenes de fallades i solucions per a millorar l'ús amb Xiaomi Pad</p>
         <p xml:lang="cs">Opravné vydání, která obsahuje řadu oprav pádů a řešení, aby se zlepšila použitelnost s tabletem Xiaomi Pad</p>
         <p xml:lang="es">Una versión de corrección de errores con una serie de correcciones de fallos y soluciones alternativas para mejorar el uso del Xiaomi Pad.</p>
+        <p xml:lang="fi">Viankorjausjulkaisu, joka korjaa kaatumisia ja helpottaa Xiaomin kosketuslevylaitteen käyttöä</p>
         <p xml:lang="fr">Une version corrective incluant la correction de plusieurs plantages et des solutions de contournement pour améliorer l'utilisation du pavé tactile de Xiaomi</p>
         <p xml:lang="ga">Scaoileadh ceartúcháin fabhtanna le roinnt ceartúcháin tuairteála agus réitigh sheachbhóthair chun úsáid leis an Xiaomi Pad a fheabhsú</p>
         <p xml:lang="he">מהדורת תיקון תקלות עם כמה תיקוני תקלות ומעקפים לשיפור השימושיות עם Xiaomi Pad</p>
@@ -1128,6 +1136,7 @@
         <p xml:lang="ca-valencia">Tres mesos després del llançament de Krita 4.2.9, tenim un llançament nou important: Krita 4.3.0! Hem passat l'any anterior no només corregint errors, tot i que hem solucionat més de mil problemes, però també hem sigut ocupats afegint coses noves i fresques per a gaudir-ne.</p>
         <p xml:lang="cs">Tři měsíce po vydání Krity 4.2.9 přicházíme s novou hlavní verzí plnou nových funkcí: Krita 4.3.0! V posledním roce jsme se nezabývali pouze opravou chyb, i když jsme jich opravili přes tisíc, ale také jsme přidali spoustu nových a zajímavých funkcí, se kterými si můžete hrát.</p>
         <p xml:lang="es">Tres meses después del lanzamiento de Krita 4.2.9, traemos una importante versión repleta de funcionalidades: Krita 4.3.0. El año pasado no solo hemos corregido errores: aunque hemos solucionado más de mil problemas, también nos hemos dedicado a añadir nuevas funciones interesantes con las que experimentar.</p>
+        <p xml:lang="fi">Kolme kuukautta Krita 4.2.9:n julkaisun jälkeen meillä on uusi iso ominaisuusjulkaisu: Krita 4.3.0! Kuluneen vuoden emme ole vain korjanneet vikoja, vaikka niitä onkin korjattu yli tuhat, vaan myös kiireellä lisäilleet uusia juttuja kokeiltavaksi.</p>
         <p xml:lang="fr">Trois mois après la sortie de Krita 4.2.9, nous vous présentons une nouvelle version majeure  : Krita 4.3.0 ! Nous avons passé l'année dernière non seulement à corriger des bogues, même si nous en avons résolu plus de mille, mais nous avons également ajouté de nouvelles fonctionnalités intéressantes à découvrir.</p>
         <p xml:lang="ga">Trí mhí tar éis eisiúint Krita 4.2.9, tá eisiúint gné nua shuntasach againn daoibh: Krita 4.3.0! Ní hamháin gur shocraíomar breis is míle saincheist le bliain anuas, ach bhíomar gnóthach ag cur rudaí nua fionnuara leis le himirt leo freisin.</p>
         <p xml:lang="he">שלושה חודשים אחרי היציאה לאור של 4.2.9, יש לנו מהדורת יכולות עיקרית בשבילכם: Krita 4.3.0! השקענו את השנה החולפת לא רק בתיקון תקלות, למרות שתיקנו למעלה מאלף תקלות, אבל גם עסקנו בהוספת דברים חדשים ומרתקים לשחק איתם.</p>

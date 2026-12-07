@@ -118,7 +118,8 @@ void KisToolInvocationAction::activate(int shortcut)
         inputManager()->canvas()->resourceManager()->setUsingOtherColor(true);
     }
 
-    d->activatedToolProxy->activateToolAction(KisTool::Primary);
+    if(!d->activatedToolProxy.isNull())
+        d->activatedToolProxy->activateToolAction(KisTool::Primary);
 }
 
 void KisToolInvocationAction::deactivate(int shortcut)

@@ -1006,6 +1006,7 @@ void KisToolTransform::startStroke(ToolTransformArgs::TransformMode mode, bool f
                         koIcon("object-locked"), 4000, KisFloatingMessage::High);
             }
 
+            initGuiAfterTransformMode();
             return;
         }
 
@@ -1028,6 +1029,8 @@ void KisToolTransform::startStroke(ToolTransformArgs::TransformMode mode, bool f
                               "Layer type cannot use the transform tool. Use transform mask instead."),
                         koIcon("object-locked"), 4000, KisFloatingMessage::High);
             }
+
+            initGuiAfterTransformMode();
             return;
         }
 
@@ -1046,6 +1049,8 @@ void KisToolTransform::startStroke(ToolTransformArgs::TransformMode mode, bool f
                     i18nc("floating message in transformation tool",
                           "Layer has children with transform masks. Please disable them before doing transformation."),
                     koIcon("object-locked"), 8000, KisFloatingMessage::High);
+
+            initGuiAfterTransformMode();
             return;
         }
 

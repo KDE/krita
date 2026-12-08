@@ -211,7 +211,7 @@ const KoColorSpace *kisTypeToColorSpace(QString colorModelID, ImageType imageTyp
      */
     const QString profileName =
         colorModelID == RGBAColorModelID.id() ?
-        KisConfig(false).readEntry("ExrDefaultColorProfile", defaultProfileForColorSpace) :
+        KisConfig(true).readEntry("ExrDefaultColorProfile", defaultProfileForColorSpace) :
         defaultProfileForColorSpace;
 
     return KoColorSpaceRegistry::instance()->colorSpace(colorModelID, colorDepthID, profileName);

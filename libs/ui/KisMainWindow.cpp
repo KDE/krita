@@ -2074,7 +2074,7 @@ void KisMainWindow::saveWindowState(bool restoreNormalState)
 bool KisMainWindow::restoreWorkspaceState(const QByteArray &state)
 {
     QByteArray oldState = saveState();
-    const bool showTitlebars = KisConfig(false).showDockerTitleBars();
+    const bool showTitlebars = KisConfig(true).showDockerTitleBars();
 
     // needed because otherwise the layout isn't correctly restored in some situations
     Q_FOREACH (QDockWidget *dock, dockWidgets()) {
@@ -2180,7 +2180,7 @@ bool KisMainWindow::restoreWorkspace(KoResourceSP res)
 
     bool success = restoreWorkspaceState(workspace->dockerState());
 
-    const bool showTitlebars = KisConfig(false).showDockerTitleBars();
+    const bool showTitlebars = KisConfig(true).showDockerTitleBars();
     Q_FOREACH (QDockWidget *dock, dockWidgets()) {
         setDockerTitleBarVisible(dock,showTitlebars || dock->isFloating());
     }
@@ -2519,7 +2519,7 @@ void KisMainWindow::viewFullscreen(bool fullScreen)
 QDockWidget* KisMainWindow::createDockWidget(KoDockFactoryBase* factory)
 {
     QDockWidget* dockWidget = 0;
-    const bool showTitlebars = KisConfig(false).showDockerTitleBars();
+    const bool showTitlebars = KisConfig(true).showDockerTitleBars();
 
     if (!d->dockWidgetsMap.contains(factory->id())) {
         KisScopedPerformanceLogger perfLog(QStringLiteral("KisMainWindow::createDockWidget(%1)").arg(factory->id()));
@@ -3193,7 +3193,6 @@ void KisMainWindow::createActions()
     d->toggleDockers = actionManager->createAction("view_toggledockers");
 
 
-    KisConfig(true).showDockers(true);
     d->toggleDockers->setChecked(true);
     connect(d->toggleDockers, SIGNAL(toggled(bool)), SLOT(toggleDockersVisibility(bool)));
 
@@ -3208,7 +3207,7 @@ void KisMainWindow::createActions()
     setCanvasDetached(false);
 
     d->toggleDockerTitleBars = actionManager->createAction("view_toggledockertitlebars");
-    d->toggleDockerTitleBars->setChecked(KisConfig(false).showDockerTitleBars());
+    d->toggleDockerTitleBars->setChecked(KisConfig(true).showDockerTitleBars());
     connect(d->toggleDockerTitleBars, SIGNAL(toggled(bool)), SLOT(showDockerTitleBars(bool)));
 
     actionCollection()->addAction("settings_dockers_menu", d->dockWidgetMenu);
@@ -3355,7 +3354,7 @@ void KisMainWindow::showDockerTitleBars(bool show)
         setDockerTitleBarVisible(dock,show || dock->isFloating());
     }
 
-    KisConfig cfg(true);
+    KisConfig cfg(false);
     cfg.setShowDockerTitleBars(show);
 }
 

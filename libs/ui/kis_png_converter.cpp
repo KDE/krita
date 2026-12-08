@@ -1071,7 +1071,7 @@ KisImportExportErrorCode KisPNGConverter::buildFile(QIODevice* iodevice, const Q
 
         needColorTransform = true;
 
-        if (options.convertFloatToRec2020 && isFloatingPoint) {
+        if (options.convertFloatToRec2020 && isFloatingPoint && !options.forceSRGB) {
             if (options.floatingPointConversion == ConversionPolicy::ApplyPQ) {
                 dstProfile = KoColorSpaceRegistry::instance()->p2020PQProfile();
             } else {

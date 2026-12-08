@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 03:03+0000\n"
+"POT-Creation-Date: 2026-12-08 03:22+0000\n"
 "PO-Revision-Date: 2026-12-05 12:39+0100\n"
 "Last-Translator: Benedek Péter <benedekppeter@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -20996,6 +20996,228 @@ msgstr "Hiba: helytelen típus (%2) a(z) %1 értékhez. Elvárt: %3"
 msgid "Don't ask this again"
 msgstr "Ne kérdezze újra"
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "Gimp ecset"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "Gimp Image Hose ecset"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr "Adobe ecsetkönyvtár"
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "Krita ecsetkészlet"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, kde-format
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "MyPaint ecset"
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "Krita rajzsegéd"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "R32 magasságtérkép"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "R16 magasságtérkép"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "R8 magasságtérkép"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr "Spriter SCML"
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, kde-format
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "Starview Metafile"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "OpenRaster kép"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "Photoshop rétegstílustár"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "Színpaletta"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "Krita színpaletta"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "OpenColorIO konfiguráció"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "GIMP átmenetek"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "GIMP minták"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "Krita erőforráscsomag"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "Krita munkaterület"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "Krita ablakelrendezés"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "Krita munkamenet"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "Krita feladatsor"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "Krita referenciakép-gyűjtemény"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "Krita gamut maszk"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "Krita gyorsbillentyű-séma"
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "Camera Raw fájlok"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "OpenEXR (kiterjesztett)"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "Photoshop kép (nagy)"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, kde-format
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "HEIC/HEIF kép"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, kde-format
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "AVIF kép"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, kde-format
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "SeExpr szkriptcsomag"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr "Krita Archival képformátum"
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, kde-format
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "Animált PNG kép"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, kde-format
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "JPEG-XL kép"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "CSV dokumentum"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, kde-format
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "Radiance RGBE kép"
+
 #: libs/global/KoUnit.cpp:36
 #, kde-format
 msgid "Millimeters (mm)"
@@ -22457,228 +22679,6 @@ msgid ""
 msgstr ""
 "A kép nincs <b>nemlineáris gamma sRGB</b> jelöléssel ellátva. A kép át lesz "
 "alakítva sRGB színtérbe."
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "Gimp ecset"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "Gimp Image Hose ecset"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr "Adobe ecsetkönyvtár"
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "Krita ecsetkészlet"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, kde-format
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "MyPaint ecset"
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "Krita rajzsegéd"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "R32 magasságtérkép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "R16 magasságtérkép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "R8 magasságtérkép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr "Spriter SCML"
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, kde-format
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "Starview Metafile"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "OpenRaster kép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "Photoshop rétegstílustár"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "Színpaletta"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "Krita színpaletta"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "OpenColorIO konfiguráció"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "GIMP átmenetek"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "GIMP minták"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "Krita erőforráscsomag"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "Krita munkaterület"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "Krita ablakelrendezés"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "Krita munkamenet"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "Krita feladatsor"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "Krita referenciakép-gyűjtemény"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "Krita gamut maszk"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "Krita gyorsbillentyű-séma"
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "Camera Raw fájlok"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "OpenEXR (kiterjesztett)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "Photoshop kép (nagy)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, kde-format
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "HEIC/HEIF kép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, kde-format
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "AVIF kép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, kde-format
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "SeExpr szkriptcsomag"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr "Krita Archival képformátum"
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, kde-format
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "Animált PNG kép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, kde-format
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "JPEG-XL kép"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "CSV dokumentum"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, kde-format
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "Radiance RGBE kép"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2306
 #: libs/ui/KisMainWindow.cpp:2387

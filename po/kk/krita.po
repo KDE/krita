@@ -64,7 +64,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 03:03+0000\n"
+"POT-Creation-Date: 2026-12-08 03:22+0000\n"
 "PO-Revision-Date: 2013-10-24 03:51+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -21622,6 +21622,240 @@ msgstr ""
 msgid "Don't ask this again"
 msgstr "Кескінге қабат қосылмады."
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "Тор қылқаламы"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "Тор қылқаламы"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr "OpenColorIO баптау файлының жолы:"
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "Дайын қылқаламдар"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, fuzzy, kde-format
+#| msgid "MyPaint brush"
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "Менің қылқаламым"
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "Көмекші:"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "Биіктігі"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "Биіктігі"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "Биіктігі"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, fuzzy, kde-format
+#| msgid "Save to Palette"
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "Палитраға қосу"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "Кескіндер"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "OpenColorIO баптау файлының жолы:"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "Палитраға түсті қосу"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "Палитраға түсті қосу"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "OpenColorIO баптау файлының жолы:"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "Градиенттер"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "Өрнектер"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "Ресурс файлдарын тазалап босату"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "Жұмыс кеңістігі"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "Аясы"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, fuzzy, kde-format
+#| msgid "Krita Gemini"
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "Krita Gemini"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, fuzzy, kde-format
+#| msgid "Krita Sketch"
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "Krita Sketch"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, fuzzy, kde-format
+#| msgid "Reference Images"
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "Эталон кескіндері"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, fuzzy, kde-format
+#| msgid "Raise Mask"
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "Қалқаны жоғарлату"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "Түстің атауы:"
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "Қабаттың профилі:"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "OpenEXR экспорттау параметрлері"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "OpenColorIO баптау файлының жолы:"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, fuzzy, kde-format
+#| msgid "Glsl Image"
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "Glsl кескіні"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, fuzzy, kde-format
+#| msgid "Glsl Image"
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "Glsl кескіні"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, fuzzy, kde-format
+#| msgid "Subscript"
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "Жол астылық"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, fuzzy, kde-format
+#| msgid "Action Name"
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "Амал атауы"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "Кескін"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "Құжатты ашу"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, fuzzy, kde-format
+#| msgid "Separate Image"
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "Кескінді жіктеу"
+
 #: libs/global/KoUnit.cpp:36
 #, kde-format
 msgid "Millimeters (mm)"
@@ -23155,240 +23389,6 @@ msgid ""
 "The image is not tagged as <b>non-linear gamma sRGB</b>. The image will be "
 "converted to sRGB."
 msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "Тор қылқаламы"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "Тор қылқаламы"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr "OpenColorIO баптау файлының жолы:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "Дайын қылқаламдар"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, fuzzy, kde-format
-#| msgid "MyPaint brush"
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "Менің қылқаламым"
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "Көмекші:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "Биіктігі"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "Биіктігі"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "Биіктігі"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, fuzzy, kde-format
-#| msgid "Save to Palette"
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "Палитраға қосу"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "Кескіндер"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "OpenColorIO баптау файлының жолы:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "Палитраға түсті қосу"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "Палитраға түсті қосу"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "OpenColorIO баптау файлының жолы:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "Градиенттер"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "Өрнектер"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "Ресурс файлдарын тазалап босату"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "Жұмыс кеңістігі"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "Аясы"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, fuzzy, kde-format
-#| msgid "Krita Gemini"
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "Krita Gemini"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, fuzzy, kde-format
-#| msgid "Krita Sketch"
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "Krita Sketch"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, fuzzy, kde-format
-#| msgid "Reference Images"
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "Эталон кескіндері"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, fuzzy, kde-format
-#| msgid "Raise Mask"
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "Қалқаны жоғарлату"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "Түстің атауы:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "Қабаттың профилі:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "OpenEXR экспорттау параметрлері"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "OpenColorIO баптау файлының жолы:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, fuzzy, kde-format
-#| msgid "Glsl Image"
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "Glsl кескіні"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, fuzzy, kde-format
-#| msgid "Glsl Image"
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "Glsl кескіні"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, fuzzy, kde-format
-#| msgid "Subscript"
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "Жол астылық"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, fuzzy, kde-format
-#| msgid "Action Name"
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "Амал атауы"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, fuzzy, kde-format
-#| msgid "Image"
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "Кескін"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "Құжатты ашу"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, fuzzy, kde-format
-#| msgid "Separate Image"
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "Кескінді жіктеу"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2306
 #: libs/ui/KisMainWindow.cpp:2387

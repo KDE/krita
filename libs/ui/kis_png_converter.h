@@ -42,7 +42,7 @@ struct KisPNGOptions {
         , storeMetaData(false)
         , storeAuthor(false)
         , storeColorSpaceInfo(true)
-        , writeCicpIfPossible(false)
+        , writeOnlyCicpIfPossible(false)
         , floatingPointConversion(ConversionPolicy::KeepTheSame)
         , convertFloatToRec2020(false)
         , storeExtraColorChunks(false)
@@ -61,7 +61,7 @@ struct KisPNGOptions {
     bool storeMetaData;
     bool storeAuthor;
     bool storeColorSpaceInfo;
-    bool writeCicpIfPossible;
+    bool writeOnlyCicpIfPossible;
     ConversionPolicy floatingPointConversion;
     bool convertFloatToRec2020;
     bool storeExtraColorChunks;

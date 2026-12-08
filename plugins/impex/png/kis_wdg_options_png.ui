@@ -11,7 +11,7 @@
     <x>0</x>
     <y>0</y>
     <width>592</width>
-    <height>381</height>
+    <height>411</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -210,7 +210,7 @@ Enabling interlacing will cause the image to be displayed by the browser even wh
         <item>
          <widget class="QCheckBox" name="chkCICP">
           <property name="text">
-           <string>Save CICP if possible</string>
+           <string>Save only CICP if possible</string>
           </property>
          </widget>
         </item>

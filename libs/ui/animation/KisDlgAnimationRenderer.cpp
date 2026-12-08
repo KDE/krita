@@ -1071,7 +1071,7 @@ void KisDlgAnimationRenderer::slotDialogAccepted()
 void KisDlgAnimationRenderer::setPngHdr(KisPropertiesConfigurationSP cfg, bool enable)
 {
     cfg->setProperty("storeColorSpaceInfo", enable);
-    cfg->setProperty("writeCicpIfPossible", enable);
+    cfg->setProperty("writeOnlyCicpIfPossible", enable);
     if (enable) {
         cfg->setProperty("storeExtraColorChunks", false);
         cfg->setProperty("floatingPointConversionOption", "Rec2100PQ");
@@ -1081,7 +1081,7 @@ void KisDlgAnimationRenderer::setPngHdr(KisPropertiesConfigurationSP cfg, bool e
 bool KisDlgAnimationRenderer::getPngHdr(KisPropertiesConfigurationSP cfg, bool wantsRenderWithHdr)
 {
     return cfg->getPropertyLazy("storeColorSpaceInfo", wantsRenderWithHdr)
-        && cfg->getPropertyLazy("writeCicpIfPossible", wantsRenderWithHdr)
+        && cfg->getPropertyLazy("writeOnlyCicpIfPossible", wantsRenderWithHdr)
         && (cfg->getPropertyLazy("floatingPointConversionOption", wantsRenderWithHdr? "Rec2100PQ": "KeepSame") == "Rec2100PQ");
 }
 

@@ -110,13 +110,13 @@ struct perceptualDummyHelper {
 cmsInt32Number samplePQDummyClut(const cmsUInt16Number In[], cmsUInt16Number Out[], void *Cargo) {
     struct perceptualDummyHelper *helper = (struct perceptualDummyHelper *) Cargo;
     const float pqScale = helper->diffuseWhiteNits; /// Important: this normalizes the pq signal.
-    const float nominalPeak = 10000.0/(helper->diffuseWhiteNits * 3.7743);/// scaling the nits value by the HLG scaling factor.
+    const float nominalPeak = 10000.0/203.0;/// scaling the nits value by bt.2408 standard nits.
 
     float lin[3];
     for (int i = 0; i < helper->channels; i++) {
         const float val = float(In[i])/65535.0;
         if (helper->toXYZ) {
-            lin[i] = (removeSmpte2048Curve(val) / pqScale) * nominalPeak;
+            lin[i] = (removeSmpte2048Curve(val, pqScale) / pqScale) * nominalPeak;
         } else {
             lin[i] = removeHLGCurve(val);
         }
@@ -126,7 +126,7 @@ cmsInt32Number samplePQDummyClut(const cmsUInt16Number In[], cmsUInt16Number Out
         if (helper->toXYZ) {
             finalResult = qBound(0, qRound( applyHLGCurve(lin[i]) * 65535 ), 65535);
         } else {
-            finalResult = qBound(0, qRound( applySmpte2048Curve((lin[i] / nominalPeak) * pqScale) * 65535 ), 65535);
+            finalResult = qBound(0, qRound( applySmpte2048Curve((lin[i] / nominalPeak) * pqScale, pqScale) * 65535 ), 65535);
         }
         Out[i] = finalResult;
     }

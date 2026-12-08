@@ -53,7 +53,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:03+0000\n"
+"POT-Creation-Date: 2026-12-08 00:57+0000\n"
 "PO-Revision-Date: 2017-06-25 15:06+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -21447,6 +21447,235 @@ msgstr ""
 msgid "Don't ask this again"
 msgstr "Pažymėjimas"
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "Tinklelio teptukas"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "Tinklelio teptukas"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr "Štačiakampis žymėjimas"
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "Teptuko ruošiniai"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, fuzzy, kde-format
+#| msgid "MyPaint"
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "MyPaint"
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "Padėjėjas:"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "Aukštis"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "Aukštis"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "Aukštis"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "Dalintis spalvų profiliu"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "Paveikslėliai"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "Štačiakampis žymėjimas"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "Spalvų parinkiklis"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "Spalvų parinkiklis"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "Štačiakampis žymėjimas"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "Gradientai"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "Šablonai"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "Valyti resursų failus"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "Darbalaukis"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "Fonas"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "Padėjėjas:"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "Krita %1"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "Pasirinkimai"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, fuzzy, kde-format
+#| msgid "Rotate Canvas"
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "Sukti drobę"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "Importuoti dokumentą..."
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "Sluoksnio profilis:"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "OpenEXR eksporto nuostatos"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "Štačiakampis žymėjimas"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "Paveikslėlis"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "Paveikslėlis"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, fuzzy, kde-format
+#| msgid "Subscript"
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "Apatinis indeksas"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, fuzzy, kde-format
+#| msgid "Action program"
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "Veiksmo programa"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, fuzzy, kde-format
+#| msgid "Image"
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "Paveikslėlis"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "Perrašyti esamą dokumentą"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, fuzzy, kde-format
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "Keisti paveikslėlio dydį"
+
 #: libs/global/KoUnit.cpp:36
 #, kde-format
 msgid "Millimeters (mm)"
@@ -23074,235 +23303,6 @@ msgid ""
 "The image is not tagged as <b>non-linear gamma sRGB</b>. The image will be "
 "converted to sRGB."
 msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "Tinklelio teptukas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "Tinklelio teptukas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr "Štačiakampis žymėjimas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "Teptuko ruošiniai"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, fuzzy, kde-format
-#| msgid "MyPaint"
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "MyPaint"
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "Padėjėjas:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "Aukštis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "Aukštis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "Aukštis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "Dalintis spalvų profiliu"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "Paveikslėliai"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "Štačiakampis žymėjimas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "Spalvų parinkiklis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "Spalvų parinkiklis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "Štačiakampis žymėjimas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "Gradientai"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "Šablonai"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "Valyti resursų failus"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "Darbalaukis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "Fonas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "Padėjėjas:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "Krita %1"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "Pasirinkimai"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, fuzzy, kde-format
-#| msgid "Rotate Canvas"
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "Sukti drobę"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "Importuoti dokumentą..."
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "Sluoksnio profilis:"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "OpenEXR eksporto nuostatos"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "Štačiakampis žymėjimas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, fuzzy, kde-format
-#| msgid "Image"
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "Paveikslėlis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, fuzzy, kde-format
-#| msgid "Image"
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "Paveikslėlis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, fuzzy, kde-format
-#| msgid "Subscript"
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "Apatinis indeksas"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, fuzzy, kde-format
-#| msgid "Action program"
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "Veiksmo programa"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, fuzzy, kde-format
-#| msgid "Image"
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "Paveikslėlis"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "Perrašyti esamą dokumentą"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, fuzzy, kde-format
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "Keisti paveikslėlio dydį"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
 #: libs/ui/KisMainWindow.cpp:2388
@@ -41296,39 +41296,39 @@ msgstr "%1:"
 msgid "Color name:"
 msgstr "Spalvų erdvė:"
 
-#: libs/widgets/kis_color_input.cpp:429
+#: libs/widgets/kis_color_input.cpp:424
 #, fuzzy, kde-format
 #| msgid "H:"
 msgctxt "@label:slider Abbreviation for 'Hue'"
 msgid "H:"
 msgstr "H:"
 
-#: libs/widgets/kis_color_input.cpp:430
+#: libs/widgets/kis_color_input.cpp:425
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Saturation'"
 msgid "S:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:509
+#: libs/widgets/kis_color_input.cpp:504
 #, fuzzy, kde-format
 msgctxt "@label:slider Abbreviation for 'Lightness' of HSL color model"
 msgid "L:"
 msgstr "URL:"
 
-#: libs/widgets/kis_color_input.cpp:512
+#: libs/widgets/kis_color_input.cpp:507
 #, fuzzy, kde-format
 #| msgid "Y:"
 msgctxt "@label:slider Abbreviation for 'Luma' of HSY color model"
 msgid "Y:"
 msgstr "Y:"
 
-#: libs/widgets/kis_color_input.cpp:515
+#: libs/widgets/kis_color_input.cpp:510
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Intensity' of HSI color model"
 msgid "I:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:519
+#: libs/widgets/kis_color_input.cpp:514
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Value' of HSV color model"
 msgid "V:"

@@ -35,7 +35,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:03+0000\n"
+"POT-Creation-Date: 2026-12-08 00:57+0000\n"
 "PO-Revision-Date: 2026-11-08 21:56+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -21376,6 +21376,229 @@ msgstr "エラー: 値 %1 の型 (%2) が不正です。%3 である必要があ
 msgid "Don't ask this again"
 msgstr "midtones に調整できませんでした。"
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "GIMP ブラシ"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "GIMP イメージホースブラシ"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr "Adobe ブラシライブラリ"
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "Krita ブラシプリセット"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, kde-format
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "MyPaint ブラシ"
+
+# assistant は、いわゆる「ウィザード (対話型ユーザインタフェース)」ではなく、画像編集中に画面上に表示し、作画を補助するツールを指しています
+#: libs/global/KisMimeDatabase.cpp:194
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "Krita 補助線ファイル"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "R32 Heightmap"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "R16 Heightmap"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "R8 Heightmap"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr "Spriter SCML"
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, kde-format
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "Starview メタファイル"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "OpenRaster 画像"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "Photoshop レイヤースタイルライブラリ"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "GIMP カラーパレット"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "Krita カラーパレット"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "OpenColorIO 設定"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "GIMP グラデーション"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "GIMP パターン"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "Krita リソースバンドル"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "Krita ワークスペース"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "Krita の画面レイアウト"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "Krita セッション"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "Krita タスクセット"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "Krita 資料画像コレクション"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "Krita 色域マスク"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "Krita ショートカット配置"
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "カメラ RAW ファイル"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "OpenEXR (拡張)"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "Photoshop 画像 (Large)"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, kde-format
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "HEIC/HEIF 画像"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, kde-format
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "AVIF 画像"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, kde-format
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "SeExpr スクリプトパッケージ"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr "Krita 保存画像フォーマット"
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, kde-format
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "アニメーション PNG 画像"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, kde-format
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "JPEG-XL 画像"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "CSV ドキュメント"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, kde-format
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "Radiance RGBE 画像"
+
 #: libs/global/KoUnit.cpp:36
 #, kde-format
 msgid "Millimeters (mm)"
@@ -22960,229 +23183,6 @@ msgid ""
 msgstr ""
 "この画像には<b>非線形ガンマの sRGB</b> が紐づけされていません。この画像は "
 "sRGB に変換されます。"
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "GIMP ブラシ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "GIMP イメージホースブラシ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr "Adobe ブラシライブラリ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "Krita ブラシプリセット"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, kde-format
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "MyPaint ブラシ"
-
-# assistant は、いわゆる「ウィザード (対話型ユーザインタフェース)」ではなく、画像編集中に画面上に表示し、作画を補助するツールを指しています
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "Krita 補助線ファイル"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "R32 Heightmap"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "R16 Heightmap"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "R8 Heightmap"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr "Spriter SCML"
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, kde-format
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "Starview メタファイル"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "OpenRaster 画像"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "Photoshop レイヤースタイルライブラリ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "GIMP カラーパレット"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "Krita カラーパレット"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "OpenColorIO 設定"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "GIMP グラデーション"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "GIMP パターン"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "Krita リソースバンドル"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "Krita ワークスペース"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "Krita の画面レイアウト"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "Krita セッション"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "Krita タスクセット"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "Krita 資料画像コレクション"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "Krita 色域マスク"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "Krita ショートカット配置"
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "カメラ RAW ファイル"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "OpenEXR (拡張)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "Photoshop 画像 (Large)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, kde-format
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "HEIC/HEIF 画像"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, kde-format
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "AVIF 画像"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, kde-format
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "SeExpr スクリプトパッケージ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr "Krita 保存画像フォーマット"
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, kde-format
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "アニメーション PNG 画像"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, kde-format
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "JPEG-XL 画像"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "CSV ドキュメント"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, kde-format
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "Radiance RGBE 画像"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
 #: libs/ui/KisMainWindow.cpp:2388
@@ -41487,37 +41487,37 @@ msgstr "%1:"
 msgid "Color name:"
 msgstr "色名:"
 
-#: libs/widgets/kis_color_input.cpp:429
+#: libs/widgets/kis_color_input.cpp:424
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Hue'"
 msgid "H:"
 msgstr "H:"
 
-#: libs/widgets/kis_color_input.cpp:430
+#: libs/widgets/kis_color_input.cpp:425
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Saturation'"
 msgid "S:"
 msgstr "S:"
 
-#: libs/widgets/kis_color_input.cpp:509
+#: libs/widgets/kis_color_input.cpp:504
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Lightness' of HSL color model"
 msgid "L:"
 msgstr "L:"
 
-#: libs/widgets/kis_color_input.cpp:512
+#: libs/widgets/kis_color_input.cpp:507
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Luma' of HSY color model"
 msgid "Y:"
 msgstr "Y:"
 
-#: libs/widgets/kis_color_input.cpp:515
+#: libs/widgets/kis_color_input.cpp:510
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Intensity' of HSI color model"
 msgid "I:"
 msgstr "I:"
 
-#: libs/widgets/kis_color_input.cpp:519
+#: libs/widgets/kis_color_input.cpp:514
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Value' of HSV color model"
 msgid "V:"

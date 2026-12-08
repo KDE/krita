@@ -67,7 +67,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:03+0000\n"
+"POT-Creation-Date: 2026-12-08 00:57+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -20937,6 +20937,228 @@ msgstr ""
 msgid "Don't ask this again"
 msgstr ""
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, kde-format
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, kde-format
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, kde-format
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, kde-format
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, kde-format
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, kde-format
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, kde-format
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, kde-format
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr ""
+
 #: libs/global/KoUnit.cpp:36
 #, kde-format
 msgid "Millimeters (mm)"
@@ -22442,228 +22664,6 @@ msgctxt "image conversion warning"
 msgid ""
 "The image is not tagged as <b>non-linear gamma sRGB</b>. The image will be "
 "converted to sRGB."
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, kde-format
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, kde-format
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, kde-format
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, kde-format
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, kde-format
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, kde-format
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, kde-format
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, kde-format
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
 msgstr ""
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
@@ -39903,37 +39903,37 @@ msgstr ""
 msgid "Color name:"
 msgstr "رەڭ ئاتى:"
 
-#: libs/widgets/kis_color_input.cpp:429
+#: libs/widgets/kis_color_input.cpp:424
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Hue'"
 msgid "H:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:430
+#: libs/widgets/kis_color_input.cpp:425
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Saturation'"
 msgid "S:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:509
+#: libs/widgets/kis_color_input.cpp:504
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Lightness' of HSL color model"
 msgid "L:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:512
+#: libs/widgets/kis_color_input.cpp:507
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Luma' of HSY color model"
 msgid "Y:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:515
+#: libs/widgets/kis_color_input.cpp:510
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Intensity' of HSI color model"
 msgid "I:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:519
+#: libs/widgets/kis_color_input.cpp:514
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Value' of HSV color model"
 msgid "V:"

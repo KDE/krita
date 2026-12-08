@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:03+0000\n"
-"PO-Revision-Date: 2026-12-03 13:11+0100\n"
+"POT-Creation-Date: 2026-12-08 00:57+0000\n"
+"PO-Revision-Date: 2026-12-07 20:50+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -19515,7 +19515,7 @@ msgctxt "@tooltip"
 msgid ""
 "Replaces normal Greek script with glyphs intended for mathematical usage."
 msgstr ""
-"Substitueix l'alfabet grec normal per glifs destinats a l'ús matemàtic."
+"Substitueix l'escriptura grega normal per glifs destinats a l'ús matemàtic."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:165
 #, kde-format
@@ -19608,7 +19608,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title"
 msgid "Math script style alternates"
-msgstr "Estil alternatiu d'alfabet matemàtic"
+msgstr "Estil alternatiu d'escriptura matemàtica"
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:190
 #, kde-format
@@ -19794,7 +19794,7 @@ msgid ""
 "Controls substitution for above base forms in Khmer and other Indic scripts"
 msgstr ""
 "Controla la substitució per les formes de sobre la base en khmer i altres "
-"alfabets índics"
+"escriptures índiques"
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:249
 #, kde-format
@@ -19808,7 +19808,8 @@ msgstr "Posicionament de marques sobre la base"
 msgctxt "@tooltip"
 msgid "Controls above-base mark positioning for Indic scripts."
 msgstr ""
-"Controla el posicionament de les marques sobre la base als alfabets índics."
+"Controla el posicionament de les marques sobre la base a les escriptures "
+"índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:253
 #, kde-format
@@ -19822,8 +19823,8 @@ msgstr "Substitucions per sobre de la base"
 msgctxt "@tooltip"
 msgid "Controls above-base mark ligatures for Indic scripts."
 msgstr ""
-"Controla les lligadures de les marques per sobre de la base per als alfabets "
-"índics."
+"Controla les lligadures de les marques per sobre de la base per les "
+"escriptures índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:257
 #, kde-format
@@ -19836,7 +19837,7 @@ msgstr "Akhand"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Controls Akhand ligatures for Indic scripts."
-msgstr "Controla les lligadures Akhand per a alfabets índics."
+msgstr "Controla les lligadures Akhand per a escriptures índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:261
 #, kde-format
@@ -19850,7 +19851,8 @@ msgstr "Formes per sota de la base"
 msgctxt "@tooltip"
 msgid "Controls substitution for below base forms in Indic scripts."
 msgstr ""
-"Controla la substitució de les formes per sota de la base en alfabets índics."
+"Controla la substitució de les formes per sota de la base en escriptures "
+"índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:265
 #, kde-format
@@ -19864,8 +19866,8 @@ msgstr "Posicionament de marques sota de la base"
 msgctxt "@tooltip"
 msgid "Controls below-base mark positioning for Indic scripts."
 msgstr ""
-"Controla el posicionament sota la base de les marques per als alfabets "
-"índics."
+"Controla el posicionament sota la base de les marques per a les escriptures "
+"índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:269
 #, kde-format
@@ -19879,7 +19881,8 @@ msgstr "Substitucions sota de la base"
 msgctxt "@tooltip"
 msgid "Controls below-base mark ligatures for Indic scripts."
 msgstr ""
-"Controla les lligadures marcades sota de la base per als alfabets índics."
+"Controla les lligadures marcades sota de la base per les escriptures "
+"índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:273
 #, kde-format
@@ -19892,7 +19895,7 @@ msgstr "Forma conjunta després de Ro"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Controls glyphs following conjoined Ro in Khmer script."
-msgstr "Controla els glifs seguint la Ro conjunta en l'alfabet khmer."
+msgstr "Controla els glifs seguint la Ro conjunta en l'escriptura khmer."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:277
 #, kde-format
@@ -19905,7 +19908,7 @@ msgstr "Formes conjuntes"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Controls conjunct forms in Indic scripts."
-msgstr "Controla les formes conjuntes en alfabets índics."
+msgstr "Controla les formes conjuntes en escriptures índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:281
 #, kde-format
@@ -19918,7 +19921,8 @@ msgstr "Distàncies"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Controls distances in Indic scripts, to avoid collisions."
-msgstr "Controla les distàncies en alfabets índics, per a evitar col·lisions."
+msgstr ""
+"Controla les distàncies en escriptures índiques, per a evitar col·lisions."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:285
 #, kde-format
@@ -19932,7 +19936,7 @@ msgstr "Mitges formes"
 msgctxt "@tooltip"
 msgid "Replaces consonants in Indic scripts with their half forms."
 msgstr ""
-"Substitueix les consonants en els alfabets índics per les seves mitges "
+"Substitueix les consonants en les escriptures índiques per les seves mitges "
 "formes."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:289
@@ -19947,7 +19951,7 @@ msgstr "Formes Halant"
 msgctxt "@tooltip"
 msgid "Replaces consonants in Indic scripts with their halant forms."
 msgstr ""
-"Substitueix les consonants en els alfabets índics per les seves formes "
+"Substitueix les consonants en les escriptures índiques per les seves formes "
 "«halant»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:293
@@ -19964,8 +19968,8 @@ msgid ""
 "Replaces consonants combined with Nukta in Indic scripts with their Nukta "
 "forms."
 msgstr ""
-"Substitueix les consonants combinades amb «nukta» en els alfabets índics per "
-"les seves formes «nukta»."
+"Substitueix les consonants combinades amb «nukta» en les escriptures "
+"índiques per les seves formes «nukta»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:297
 #, kde-format
@@ -19981,7 +19985,7 @@ msgid ""
 "Replaces the pre-base form of a consonant in Khmer script, when a 'Coeng Ra' "
 "situation occurs."
 msgstr ""
-"Substitueix la forma prebase d'una consonant en alfabet khmer, quan es "
+"Substitueix la forma prebase d'una consonant en escriptura khmer, quan es "
 "produeix una situació «Coeng Ra»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:301
@@ -19996,8 +20000,8 @@ msgstr "Substitucions prebase"
 msgctxt "@tooltip"
 msgid "Replaces consonants with their pre-base forms in Indic scripts."
 msgstr ""
-"Substitueix les consonants per les seves formes prebase en els alfabets "
-"índics."
+"Substitueix les consonants per les seves formes prebase en les escriptures "
+"índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:305
 #, kde-format
@@ -20028,8 +20032,8 @@ msgctxt "@tooltip"
 msgid ""
 "Replaces base glyphs and post-base glyphs with a ligature in Indic scripts."
 msgstr ""
-"Substitueix els glifs base i els glifs postbase per una lligadura en els "
-"alfabets índics."
+"Substitueix els glifs base i els glifs postbase per una lligadura en les "
+"escriptures índiques."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:313
 #, kde-format
@@ -20043,7 +20047,7 @@ msgstr "Formes Rakar"
 msgctxt "@tooltip"
 msgid "Replaces sequences of glyphs in Indic scripts with their Rakar forms."
 msgstr ""
-"Substitueix seqüències de glifs en alfabets índics per les seves formes "
+"Substitueix seqüències de glifs en escriptures índiques per les seves formes "
 "«rakar»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:317
@@ -20059,8 +20063,8 @@ msgctxt "@tooltip"
 msgid ""
 "Replaces Reph forms in Indic scripts with a consonant and Halant sequence."
 msgstr ""
-"Substitueix les formes de Reph en els alfabets índics per una seqüència de "
-"consonant i «halant»."
+"Substitueix les formes de Reph en les escriptures índiques per una seqüència "
+"de consonant i «halant»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:321
 #, kde-format
@@ -20075,8 +20079,8 @@ msgctxt "@tooltip"
 msgid ""
 "Replaces ligatures in Indic scripts with a base consonant and Vattu form."
 msgstr ""
-"Substitueix lligadures en alfabets índics per una consonant base i forma "
-"«vattu»."
+"Substitueix lligadures en escriptures índiques per una consonant base i "
+"forma «vattu»."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:327
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:343
@@ -20108,7 +20112,7 @@ msgstr "Puntuació CJK centrada"
 #, kde-format
 msgctxt "@tooltip"
 msgid "Adjusts non-centered punctuation to be centered in CJK scripts."
-msgstr "Ajusta la puntuació no centrada a centrar-se en alfabets CJK."
+msgstr "Ajusta la puntuació no centrada a centrar-se en escriptures CJK."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:335
 #, kde-format
@@ -20580,8 +20584,8 @@ msgid ""
 "Replaces all horizontal-script glyphs with rotated variants for vertical "
 "layout."
 msgstr ""
-"Substitueix tots els glifs d'alfabet horitzontal per variants girades per a "
-"una disposició vertical."
+"Substitueix tots els glifs d'escriptura horitzontal per variants girades per "
+"a una disposició vertical."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:473
 #, kde-format
@@ -20609,8 +20613,8 @@ msgid ""
 "Replaces the final glyph in a sequence of glyphs in a joined script with its "
 "end form."
 msgstr ""
-"Substitueix el glif final en una seqüència de glifs en un alfabet unit per "
-"la seva forma final."
+"Substitueix el glif final en una seqüència de glifs en una escriptura unida "
+"per la seva forma final."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:481
 #, kde-format
@@ -20660,8 +20664,8 @@ msgid ""
 "Replaces the first glyph in a sequence of glyphs in a joined script with its "
 "start form."
 msgstr ""
-"Substitueix el primer glif en una seqüència de glifs en un alfabet unit per "
-"la seva forma inicial."
+"Substitueix el primer glif en una seqüència de glifs en una escriptura unida "
+"per la seva forma inicial."
 
 # skip-rule: kct-script
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:494
@@ -20671,8 +20675,8 @@ msgid ""
 "Replaces a glyph in a sequence of glyphs in a joined script with its "
 "isolated form."
 msgstr ""
-"Substitueix un glif en una seqüència de glifs en un alfabet unit per la seva "
-"forma aïllada."
+"Substitueix un glif en una seqüència de glifs en una escriptura unida per la "
+"seva forma aïllada."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:497
 #, kde-format
@@ -20713,8 +20717,8 @@ msgid ""
 "Replaces glyphs in the middle of a sequence of glyphs in a joined script "
 "with their medial forms."
 msgstr ""
-"Substitueix els glifs enmig d'una seqüència de glifs en un alfabet unit per "
-"les seves formes al mig."
+"Substitueix els glifs enmig d'una seqüència de glifs en una escriptura unida "
+"per les seves formes al mig."
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:509
 #, kde-format
@@ -21135,6 +21139,228 @@ msgstr "Error: Tipus incorrecte (%2) per al valor %1. S'esperava %3"
 #, kde-format
 msgid "Don't ask this again"
 msgstr "No ho tornis a preguntar"
+
+#: libs/global/KisMimeDatabase.cpp:169
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "Pinzell del Gimp"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, kde-format
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "Pinzell de mànega d'imatge del Gimp"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr "Biblioteca de pinzells de l'Adobe"
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "Pinzell predefinit del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, kde-format
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "Pinzell MyPaint"
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "Assistent del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, kde-format
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "Mapa d'altures R32"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, kde-format
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "Mapa d'altures R16"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, kde-format
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "Mapa d'altures R8"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr "Spriter SCML"
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, kde-format
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "Metafitxer Starview"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "Imatge OpenRaster"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "Biblioteca d'estil de la capa del Photoshop"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, kde-format
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "Paleta de colors"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "Paleta de colors del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "Configuració de l'OpenColorIO"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "Degradats del GIMP"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, kde-format
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "Patrons del GIMP"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "Paquet de recursos del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "Espai de treball del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "Disposició de la finestra del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "Sessió del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "Conjunt de tasques del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "Col·lecció d'imatges de referència del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "Màscares de gamma del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "Esquema de dreceres del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, kde-format
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "Fitxers RAW de la càmera"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, kde-format
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "OpenEXR (ampliat)"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, kde-format
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "Imatge del Photoshop (gran)"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, kde-format
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "Imatge HEIC/HEIF"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, kde-format
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "Imatge AVIF"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, kde-format
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "Paquet de scripts SeExpr"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr "Format d'imatge d'arxiu del Krita"
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, kde-format
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "Imatge PNG animada"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, kde-format
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "Imatge JPEG-XL"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, kde-format
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "Document CSV"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, kde-format
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "Imatge RGBE de Radiance"
 
 #: libs/global/KoUnit.cpp:36
 #, kde-format
@@ -22700,228 +22926,6 @@ msgid ""
 msgstr ""
 "La imatge no està etiquetada com a <b>sRGB amb interval no lineal</b>. La "
 "imatge es convertirà a sRGB."
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "Pinzell del Gimp"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, kde-format
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "Pinzell de mànega d'imatge del Gimp"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr "Biblioteca de pinzells de l'Adobe"
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "Pinzell predefinit del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, kde-format
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "Pinzell MyPaint"
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "Assistent del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, kde-format
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "Mapa d'altures R32"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, kde-format
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "Mapa d'altures R16"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, kde-format
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "Mapa d'altures R8"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr "Spriter SCML"
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, kde-format
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "Metafitxer Starview"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "Imatge OpenRaster"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "Biblioteca d'estil de la capa del Photoshop"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, kde-format
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "Paleta de colors"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "Paleta de colors del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "Configuració de l'OpenColorIO"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "Degradats del GIMP"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, kde-format
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "Patrons del GIMP"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "Paquet de recursos del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "Espai de treball del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "Disposició de la finestra del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "Sessió del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "Conjunt de tasques del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "Col·lecció d'imatges de referència del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "Màscares de gamma del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "Esquema de dreceres del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, kde-format
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "Fitxers RAW de la càmera"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, kde-format
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "OpenEXR (ampliat)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, kde-format
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "Imatge del Photoshop (gran)"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, kde-format
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "Imatge HEIC/HEIF"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, kde-format
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "Imatge AVIF"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, kde-format
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "Paquet de scripts SeExpr"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr "Format d'imatge d'arxiu del Krita"
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, kde-format
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "Imatge PNG animada"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, kde-format
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "Imatge JPEG-XL"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, kde-format
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "Document CSV"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, kde-format
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "Imatge RGBE de Radiance"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
 #: libs/ui/KisMainWindow.cpp:2388
@@ -41179,37 +41183,37 @@ msgstr "%1:"
 msgid "Color name:"
 msgstr "Nom del color:"
 
-#: libs/widgets/kis_color_input.cpp:429
+#: libs/widgets/kis_color_input.cpp:424
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Hue'"
 msgid "H:"
 msgstr "H:"
 
-#: libs/widgets/kis_color_input.cpp:430
+#: libs/widgets/kis_color_input.cpp:425
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Saturation'"
 msgid "S:"
 msgstr "S:"
 
-#: libs/widgets/kis_color_input.cpp:509
+#: libs/widgets/kis_color_input.cpp:504
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Lightness' of HSL color model"
 msgid "L:"
 msgstr "L:"
 
-#: libs/widgets/kis_color_input.cpp:512
+#: libs/widgets/kis_color_input.cpp:507
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Luma' of HSY color model"
 msgid "Y:"
 msgstr "Y:"
 
-#: libs/widgets/kis_color_input.cpp:515
+#: libs/widgets/kis_color_input.cpp:510
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Intensity' of HSI color model"
 msgid "I:"
 msgstr "I:"
 
-#: libs/widgets/kis_color_input.cpp:519
+#: libs/widgets/kis_color_input.cpp:514
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Value' of HSV color model"
 msgid "V:"
@@ -47033,7 +47037,8 @@ msgstr "Alfabètic"
 msgctxt "@info:tooltip"
 msgid "Align to the baseline for scripts that align at the bottom."
 msgstr ""
-"Alinea a la línia base per als alfabets que s'alineen a la part inferior."
+"Alinea a la línia base per a les escriptures que s'alineen a la part "
+"inferior."
 
 #: plugins/dockers/textproperties/qml/AlignmentBaseline.qml:86
 #: plugins/dockers/textproperties/qml/DominantBaseline.qml:84
@@ -47076,7 +47081,8 @@ msgstr "Suspensió"
 msgctxt "@info:tooltip"
 msgid "Align to the headstroke as used by North-Brahmic scripts."
 msgstr ""
-"Alinea al traç superior com es fa servir en els alfabets bràmics del nord."
+"Alinea al traç superior com es fa servir en les escriptures bràmiques del "
+"nord."
 
 #: plugins/dockers/textproperties/qml/AlignmentBaseline.qml:92
 #: plugins/dockers/textproperties/qml/DominantBaseline.qml:90
@@ -47761,7 +47767,7 @@ msgstr "Emmagatzema aquest idioma entre sessions."
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Script:"
-msgstr "Alfabet:"
+msgstr "Escriptura:"
 
 #: plugins/dockers/textproperties/qml/LetterSpacing.qml:14
 #, kde-format
@@ -47800,8 +47806,8 @@ msgid ""
 "Mostly used for CJK scripts, requires language being set."
 msgstr ""
 "Salt de línia permet triar una rigidesa per a l'algorisme de salt de línia. "
-"S'utilitza principalment per a alfabets CJK, requereix que s'estableixi un "
-"idioma."
+"S'utilitza principalment per a escriptures CJK, requereix que s'estableixi "
+"un idioma."
 
 #: plugins/dockers/textproperties/qml/LineBreak.qml:19
 #, kde-format

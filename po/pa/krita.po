@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:03+0000\n"
+"POT-Creation-Date: 2026-12-08 00:57+0000\n"
 "PO-Revision-Date: 2010-12-26 09:39+0530\n"
 "Last-Translator: A S Alam <aalam@users.sf.net>\n"
 "Language-Team: Punjabi/Panjabi <punjabi-users@lists.sf.net>\n"
@@ -22468,6 +22468,262 @@ msgstr ""
 "%1\n"
 "ਇੰਪੋਰਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ"
 
+#: libs/global/KisMimeDatabase.cpp:169
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "Gimp Brush"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:174
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "Gimp Image Hose Brush"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:179
+#, kde-format
+msgctxt "description of a file type"
+msgid "Adobe Brush Library"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:184
+#, fuzzy, kde-format
+#| msgid "Import Document"
+msgctxt "description of a file type"
+msgid "Krita Brush Preset"
+msgstr "ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:189
+#, fuzzy, kde-format
+#| msgid "Line Color"
+msgctxt "description of a file type"
+msgid "MyPaint Brush"
+msgstr "ਰੇਖਾ ਰੰਗ"
+
+#: libs/global/KisMimeDatabase.cpp:194
+#, fuzzy, kde-format
+#| msgid "Save"
+msgctxt "description of a file type"
+msgid "Krita Assistant"
+msgstr "ਸੰਭਾਲੋ"
+
+#: libs/global/KisMimeDatabase.cpp:199
+#, fuzzy, kde-format
+#| msgid "Height"
+msgctxt "description of a file type"
+msgid "R32 Heightmap"
+msgstr "ਉਚਾਈ"
+
+#: libs/global/KisMimeDatabase.cpp:204
+#, fuzzy, kde-format
+#| msgid "Height"
+msgctxt "description of a file type"
+msgid "R16 Heightmap"
+msgstr "ਉਚਾਈ"
+
+#: libs/global/KisMimeDatabase.cpp:209
+#, fuzzy, kde-format
+#| msgid "Height"
+msgctxt "description of a file type"
+msgid "R8 Heightmap"
+msgstr "ਉਚਾਈ"
+
+#: libs/global/KisMimeDatabase.cpp:214
+#, kde-format
+msgctxt "description of a file type"
+msgid "Spriter SCML"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:219
+#, fuzzy, kde-format
+#| msgid "Save"
+msgctxt "description of a file type"
+msgid "Starview Metafile"
+msgstr "ਸੰਭਾਲੋ"
+
+#: libs/global/KisMimeDatabase.cpp:224
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "OpenRaster Image"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:229
+#, fuzzy, kde-format
+#| msgid "Line Style"
+msgctxt "description of a file type"
+msgid "Photoshop Layer Style Library"
+msgstr "ਰੇਖਾ ਸਟਾਈਲ"
+
+#: libs/global/KisMimeDatabase.cpp:234
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "Color Palette"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:239
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "Krita Color Palette"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:244
+#, fuzzy, kde-format
+#| msgid "Configure"
+msgctxt "description of a file type"
+msgid "OpenColorIO Configuration"
+msgstr "ਸੰਰਚਨਾ"
+
+#: libs/global/KisMimeDatabase.cpp:249
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "GIMP Gradients"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:254
+#, fuzzy, kde-format
+#| msgid "Import Slideshow"
+msgctxt "description of a file type"
+msgid "GIMP Patterns"
+msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:259
+#, fuzzy, kde-format
+#| msgid "Delete shape"
+msgctxt "description of a file type"
+msgid "Krita Resource Bundle"
+msgstr "ਸ਼ਕਲ ਹਟਾਓ"
+
+#: libs/global/KisMimeDatabase.cpp:264
+#, fuzzy, kde-format
+#| msgid "Import Document"
+msgctxt "description of a file type"
+msgid "Krita Workspace"
+msgstr "ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:269
+#, fuzzy, kde-format
+#| msgid "Set background"
+msgctxt "description of a file type"
+msgid "Krita Window Layout"
+msgstr "ਬੈਕਗਰਾਊਂਡ ਸੈੱਟ ਕਰੋ"
+
+#: libs/global/KisMimeDatabase.cpp:274
+#, fuzzy, kde-format
+#| msgid "Save"
+msgctxt "description of a file type"
+msgid "Krita Session"
+msgstr "ਸੰਭਾਲੋ"
+
+#: libs/global/KisMimeDatabase.cpp:279
+#, fuzzy, kde-format
+#| msgid "Insert page"
+msgctxt "description of a file type"
+msgid "Krita Taskset"
+msgstr "ਸਫ਼ਾ ਸ਼ਾਮਲ"
+
+#: libs/global/KisMimeDatabase.cpp:284
+#, fuzzy, kde-format
+#| msgid "Replace"
+msgctxt "description of a file type"
+msgid "Krita Reference Image Collection"
+msgstr "ਤਬਦੀਲ"
+
+#: libs/global/KisMimeDatabase.cpp:289
+#, fuzzy, kde-format
+#| msgid "Delete shapes"
+msgctxt "description of a file type"
+msgid "Krita Gamut Mask"
+msgstr "ਸ਼ਕਲਾਂ ਹਟਾਓ"
+
+#: libs/global/KisMimeDatabase.cpp:294
+#, fuzzy, kde-format
+#| msgid "Import Document..."
+msgctxt "description of a file type"
+msgid "Krita Shortcut Scheme"
+msgstr "...ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
+
+#: libs/global/KisMimeDatabase.cpp:299
+#, fuzzy, kde-format
+#| msgid "Save"
+msgctxt "description of a file type"
+msgid "Camera Raw Files"
+msgstr "ਸੰਭਾਲੋ"
+
+#: libs/global/KisMimeDatabase.cpp:304
+#, fuzzy, kde-format
+#| msgid "Copy Page"
+msgctxt "description of a file type"
+msgid "OpenEXR (Extended)"
+msgstr "ਸਫ਼ਾ ਕਾਪੀ ਕਰੋ"
+
+#: libs/global/KisMimeDatabase.cpp:309
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "Photoshop Image (Large)"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:314
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "HEIC/HEIF Image"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:319
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "AVIF Image"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:329
+#, fuzzy, kde-format
+#| msgid "Script"
+msgctxt "description of a file type"
+msgid "SeExpr script package"
+msgstr "ਸਕ੍ਰਿਪਟ"
+
+#: libs/global/KisMimeDatabase.cpp:334
+#, kde-format
+msgctxt "description of a file type"
+msgid "Krita Archival Image Format"
+msgstr ""
+
+#: libs/global/KisMimeDatabase.cpp:339
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "Animated PNG Image"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:344
+#, fuzzy, kde-format
+#| msgid "Master Page"
+msgctxt "description of a file type"
+msgid "JPEG-XL Image"
+msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
+
+#: libs/global/KisMimeDatabase.cpp:349
+#, fuzzy, kde-format
+#| msgid "Document"
+msgctxt "description of a file type"
+msgid "CSV Document"
+msgstr "ਡੌਕੂਮੈਂਟ"
+
+#: libs/global/KisMimeDatabase.cpp:354
+#, fuzzy, kde-format
+#| msgid "Replace"
+msgctxt "description of a file type"
+msgid "Radiance RGBE Image"
+msgstr "ਤਬਦੀਲ"
+
 #: libs/global/KoUnit.cpp:36
 #, fuzzy, kde-format
 #| msgid "Delete Layer"
@@ -24210,262 +24466,6 @@ msgid ""
 "The image is not tagged as <b>non-linear gamma sRGB</b>. The image will be "
 "converted to sRGB."
 msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:169
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "Gimp Brush"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:174
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "Gimp Image Hose Brush"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:179
-#, kde-format
-msgctxt "description of a file type"
-msgid "Adobe Brush Library"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:184
-#, fuzzy, kde-format
-#| msgid "Import Document"
-msgctxt "description of a file type"
-msgid "Krita Brush Preset"
-msgstr "ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:189
-#, fuzzy, kde-format
-#| msgid "Line Color"
-msgctxt "description of a file type"
-msgid "MyPaint Brush"
-msgstr "ਰੇਖਾ ਰੰਗ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:194
-#, fuzzy, kde-format
-#| msgid "Save"
-msgctxt "description of a file type"
-msgid "Krita Assistant"
-msgstr "ਸੰਭਾਲੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:199
-#, fuzzy, kde-format
-#| msgid "Height"
-msgctxt "description of a file type"
-msgid "R32 Heightmap"
-msgstr "ਉਚਾਈ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:204
-#, fuzzy, kde-format
-#| msgid "Height"
-msgctxt "description of a file type"
-msgid "R16 Heightmap"
-msgstr "ਉਚਾਈ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:209
-#, fuzzy, kde-format
-#| msgid "Height"
-msgctxt "description of a file type"
-msgid "R8 Heightmap"
-msgstr "ਉਚਾਈ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:214
-#, kde-format
-msgctxt "description of a file type"
-msgid "Spriter SCML"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:219
-#, fuzzy, kde-format
-#| msgid "Save"
-msgctxt "description of a file type"
-msgid "Starview Metafile"
-msgstr "ਸੰਭਾਲੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:224
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "OpenRaster Image"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:229
-#, fuzzy, kde-format
-#| msgid "Line Style"
-msgctxt "description of a file type"
-msgid "Photoshop Layer Style Library"
-msgstr "ਰੇਖਾ ਸਟਾਈਲ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:234
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "Color Palette"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:239
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "Krita Color Palette"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:244
-#, fuzzy, kde-format
-#| msgid "Configure"
-msgctxt "description of a file type"
-msgid "OpenColorIO Configuration"
-msgstr "ਸੰਰਚਨਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:249
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "GIMP Gradients"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:254
-#, fuzzy, kde-format
-#| msgid "Import Slideshow"
-msgctxt "description of a file type"
-msgid "GIMP Patterns"
-msgstr "ਸਲਾਈਡਸ਼ੋ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:259
-#, fuzzy, kde-format
-#| msgid "Delete shape"
-msgctxt "description of a file type"
-msgid "Krita Resource Bundle"
-msgstr "ਸ਼ਕਲ ਹਟਾਓ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:264
-#, fuzzy, kde-format
-#| msgid "Import Document"
-msgctxt "description of a file type"
-msgid "Krita Workspace"
-msgstr "ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:269
-#, fuzzy, kde-format
-#| msgid "Set background"
-msgctxt "description of a file type"
-msgid "Krita Window Layout"
-msgstr "ਬੈਕਗਰਾਊਂਡ ਸੈੱਟ ਕਰੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:274
-#, fuzzy, kde-format
-#| msgid "Save"
-msgctxt "description of a file type"
-msgid "Krita Session"
-msgstr "ਸੰਭਾਲੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:279
-#, fuzzy, kde-format
-#| msgid "Insert page"
-msgctxt "description of a file type"
-msgid "Krita Taskset"
-msgstr "ਸਫ਼ਾ ਸ਼ਾਮਲ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:284
-#, fuzzy, kde-format
-#| msgid "Replace"
-msgctxt "description of a file type"
-msgid "Krita Reference Image Collection"
-msgstr "ਤਬਦੀਲ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:289
-#, fuzzy, kde-format
-#| msgid "Delete shapes"
-msgctxt "description of a file type"
-msgid "Krita Gamut Mask"
-msgstr "ਸ਼ਕਲਾਂ ਹਟਾਓ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:294
-#, fuzzy, kde-format
-#| msgid "Import Document..."
-msgctxt "description of a file type"
-msgid "Krita Shortcut Scheme"
-msgstr "...ਡੌਕੂਮੈਂਟ ਇੰਪੋਰਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:299
-#, fuzzy, kde-format
-#| msgid "Save"
-msgctxt "description of a file type"
-msgid "Camera Raw Files"
-msgstr "ਸੰਭਾਲੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:304
-#, fuzzy, kde-format
-#| msgid "Copy Page"
-msgctxt "description of a file type"
-msgid "OpenEXR (Extended)"
-msgstr "ਸਫ਼ਾ ਕਾਪੀ ਕਰੋ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:309
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "Photoshop Image (Large)"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:314
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "HEIC/HEIF Image"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:319
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "AVIF Image"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:329
-#, fuzzy, kde-format
-#| msgid "Script"
-msgctxt "description of a file type"
-msgid "SeExpr script package"
-msgstr "ਸਕ੍ਰਿਪਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:334
-#, kde-format
-msgctxt "description of a file type"
-msgid "Krita Archival Image Format"
-msgstr ""
-
-#: libs/koplugin/KisMimeDatabase.cpp:339
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "Animated PNG Image"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:344
-#, fuzzy, kde-format
-#| msgid "Master Page"
-msgctxt "description of a file type"
-msgid "JPEG-XL Image"
-msgstr "ਮਾਸਟਰ ਸਫ਼ਾ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:349
-#, fuzzy, kde-format
-#| msgid "Document"
-msgctxt "description of a file type"
-msgid "CSV Document"
-msgstr "ਡੌਕੂਮੈਂਟ"
-
-#: libs/koplugin/KisMimeDatabase.cpp:354
-#, fuzzy, kde-format
-#| msgid "Replace"
-msgctxt "description of a file type"
-msgid "Radiance RGBE Image"
-msgstr "ਤਬਦੀਲ"
 
 #: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
 #: libs/ui/KisMainWindow.cpp:2388
@@ -43669,38 +43669,38 @@ msgstr "%1 ਸਲਾਈਡ"
 msgid "Color name:"
 msgstr "ਰੇਖਾ ਰੰਗ"
 
-#: libs/widgets/kis_color_input.cpp:429
+#: libs/widgets/kis_color_input.cpp:424
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Hue'"
 msgid "H:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:430
+#: libs/widgets/kis_color_input.cpp:425
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Saturation'"
 msgid "S:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:509
+#: libs/widgets/kis_color_input.cpp:504
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Lightness' of HSL color model"
 msgid "L:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:512
+#: libs/widgets/kis_color_input.cpp:507
 #, fuzzy, kde-format
 #| msgid "Line Style"
 msgctxt "@label:slider Abbreviation for 'Luma' of HSY color model"
 msgid "Y:"
 msgstr "ਰੇਖਾ ਸਟਾਈਲ"
 
-#: libs/widgets/kis_color_input.cpp:515
+#: libs/widgets/kis_color_input.cpp:510
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Intensity' of HSI color model"
 msgid "I:"
 msgstr ""
 
-#: libs/widgets/kis_color_input.cpp:519
+#: libs/widgets/kis_color_input.cpp:514
 #, kde-format
 msgctxt "@label:slider Abbreviation for 'Value' of HSV color model"
 msgid "V:"

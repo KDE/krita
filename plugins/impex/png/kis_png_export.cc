@@ -62,7 +62,7 @@ KisImportExportErrorCode KisPNGExport::convert(KisDocument *document, QIODevice 
     options.storeMetaData = configuration->getBool("storeMetaData", false);
     options.downsample = configuration->getBool("downsample", false);
     options.storeColorSpaceInfo = configuration->getBool("storeColorSpaceInfo", true);
-    options.writeCicpIfPossible = configuration->getBool("writeCicpIfPossible", false);
+    options.writeOnlyCicpIfPossible = configuration->getBool("writeOnlyCicpIfPossible", false);
     options.storeExtraColorChunks = configuration->getBool("storeExtraColorChunks", false);
 
     const QString conversionOption = configuration->getString("floatingPointConversionOption", "KeepSame");
@@ -123,7 +123,7 @@ KisPropertiesConfigurationSP KisPNGExport::defaultConfiguration(const QByteArray
     cfg->setProperty("storeAuthor", false);
     cfg->setProperty("downsample", false);
     cfg->setProperty("storeColorSpaceInfo", true);
-    cfg->setProperty("writeCicpIfPossible", false);
+    cfg->setProperty("writeOnlyCicpIfPossible", false);
     cfg->setProperty("storeExtraColorChunks", false);
     cfg->setProperty("floatingPointConversionOption", "KeepSame");
     return cfg;
@@ -218,7 +218,7 @@ void KisWdgOptionsPNG::setConfiguration(const KisPropertiesConfigurationSP cfg)
     }
 
     gbSaveColorInfo->setChecked(cfg->getBool("storeColorSpaceInfo", true));
-    chkCICP->setChecked(cfg->getBool("writeCicpIfPossible", true));
+    chkCICP->setChecked(cfg->getBool("writeOnlyCicpIfPossible", true));
     chkExtraColorChunks->setChecked(cfg->getBool("storeExtraColorChunks", true));
 
 
@@ -294,7 +294,7 @@ KisPropertiesConfigurationSP KisWdgOptionsPNG::configuration() const
     cfg->setProperty("storeMetaData", storeMetaData);
     cfg->setProperty("downsample", downsample);
     cfg->setProperty("storeColorSpaceInfo", saveColorInfo);
-    cfg->setProperty("writeCicpIfPossible", saveCICP);
+    cfg->setProperty("writeOnlyCicpIfPossible", saveCICP);
     cfg->setProperty("storeExtraColorChunks", extraColor);
     cfg->setProperty("floatingPointConversionOption", conversionMode);
     return cfg;
@@ -307,7 +307,7 @@ void KisWdgOptionsPNG::on_alpha_toggled(bool checked)
 
 void KisWdgOptionsPNG::onConversionPolicyChanged()
 {
-    cmbFloatingConversion->setEnabled(m_floatingPoint && (chkCICP->isChecked() && chkCICP->isEnabled()));
+    cmbFloatingConversion->setEnabled(m_floatingPoint && (chkCICP->isEnabled()));
     const QString conversionMode = cmbFloatingConversion->currentData(Qt::UserRole+1).toString();
     if (cmbFloatingConversion->isEnabled()) {
         chkForceSRGB->setEnabled(conversionMode == "KeepSame");

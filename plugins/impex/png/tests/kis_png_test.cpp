@@ -67,7 +67,7 @@ void roundTripHdrImage(const KoColorSpace *savingColorSpace, const QString float
 
         KisPropertiesConfigurationSP exportConfiguration = new KisPropertiesConfiguration();
         exportConfiguration->setProperty("floatingPointConversionOption", floatingPointConversion);
-        exportConfiguration->setProperty("writeCicpIfPossible", true);
+        exportConfiguration->setProperty("writeOnlyCicpIfPossible", true);
         exportConfiguration->setProperty("storeColorSpaceInfo", true);
         exportConfiguration->setProperty("forceSRGB", false);
         doc->exportDocumentSync("test.png", "image/png", exportConfiguration);
@@ -214,7 +214,7 @@ void KisPngTest::testRoundtripCicpIccProfile()
     exportConfiguration->setProperty("saveSRGBProfile", false);
     exportConfiguration->setProperty("forceSRGB", false);
     exportConfiguration->setProperty("storeColorSpaceInfo", true);
-    exportConfiguration->setProperty("writeCicpIfPossible", cicpOnly);
+    exportConfiguration->setProperty("writeOnlyCicpIfPossible", cicpOnly);
     doc->exportDocumentSync(name, "image/png", exportConfiguration);
 
     //---//

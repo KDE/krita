@@ -1350,10 +1350,11 @@ KisImportExportErrorCode KisPNGConverter::buildFile(QIODevice* iodevice, const Q
 
         const bool cicpPossible = (colorProfile->getColorPrimaries() != PRIMARIES_UNSPECIFIED && colorProfile->getTransferCharacteristics() != TRC_UNSPECIFIED
                                    && colorProfile->getColorPrimaries() < 256 && colorProfile->getTransferCharacteristics() < 256);
-        dbgFile << options.writeCicpIfPossible << cicpPossible << colorProfilePQ << colorProfile->name();
+        dbgFile << options.writeOnlyCicpIfPossible << cicpPossible << colorProfilePQ << colorProfile->name();
         bool wroteCICP = false;
+        bool writeICCandCICP = !options.writeOnlyCicpIfPossible;
 #if defined(PNG_cICP_SUPPORTED)
-        if (options.writeCicpIfPossible && (cicpPossible || colorProfilePQ)) {
+        if ((cicpPossible || colorProfilePQ)) {
             png_byte primaries = colorProfile->getColorPrimaries();
             png_byte transfer = colorProfile->getTransferCharacteristics();
             if (colorProfilePQ) {
@@ -1364,8 +1365,10 @@ KisImportExportErrorCode KisPNGConverter::buildFile(QIODevice* iodevice, const Q
                 transfer = TRC_ITU_R_BT_2100_0_PQ;
             } else if (options.floatingPointConversion == ConversionPolicy::ApplyHLG) {
                 transfer = TRC_ITU_R_BT_2100_0_HLG;
+                writeICCandCICP = false;
             } else if (options.floatingPointConversion == ConversionPolicy::ApplySMPTE428) {
                 transfer = TRC_SMPTE_ST_428_1;
+                writeICCandCICP = false;
             }
             png_byte matrixCoef = 0;
             png_byte fullRange = 1;
@@ -1374,7 +1377,7 @@ KisImportExportErrorCode KisPNGConverter::buildFile(QIODevice* iodevice, const Q
             wroteCICP = true;
         }
 #endif
-        if (!wroteCICP) {
+        if (writeICCandCICP || !wroteCICP) {
 #if PNG_LIBPNG_VER_MAJOR >= 1 && PNG_LIBPNG_VER_MINOR >= 5
         const char *typeString = "icc";
         png_set_iCCP(png_ptr, info_ptr, (png_const_charp)typeString, PNG_COMPRESSION_TYPE_BASE, (png_const_bytep)colorProfileData.constData(), colorProfileData . size());

@@ -200,8 +200,11 @@ void KisWdgOptionsPNG::setConfiguration(const KisPropertiesConfigurationSP cfg)
         cmbFloatingConversion->setItemData(i, toolTipList.at(i), Qt::ToolTipRole);
         cmbFloatingConversion->setItemData(i, conversionOptionName.at(i), Qt::UserRole+1);
     }
-    QString optionName =
-        cfg->getString("floatingPointConversionOption", "KeepSame");
+
+    const bool isPQ = cfg->getPropertyLazy(KisImportExportFilter::CICPTransferCharacteristicsTag, int(TRC_UNSPECIFIED)) == int(TRC_ITU_R_BT_2100_0_PQ);
+    const bool isRec2020 = cfg->getPropertyLazy(KisImportExportFilter::CICPPrimariesTag, int(PRIMARIES_ITU_R_BT_709_5)) == int(PRIMARIES_ITU_R_BT_2020_2_AND_2100_0);
+
+    QString optionName = isPQ? isRec2020? "Rec2100PQ": "ApplyPQ": cfg->getString("floatingPointConversionOption", "KeepSame");
     if (conversionOptionName.contains(optionName)) {
         cmbFloatingConversion->setCurrentIndex(
             conversionOptionName.indexOf(optionName));

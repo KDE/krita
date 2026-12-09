@@ -762,7 +762,7 @@ class comic_meta_data_editor(QDialog):
             if self.spnSeriesVol.value() > 0:
                 config["seriesVolume"] = self.spnSeriesVol.value()
         config["language"] = str(self.cmbLanguage.codeForCurrentEntry()+"-"+self.cmbCountry.codeForCurrentEntry())
-        if self.cmbReadingMode.currentIndex() is int(Qt.LayoutDirection.LeftToRight):
+        if self.cmbReadingMode.currentIndex() == 0:#int(Qt.LayoutDirection.LeftToRight):
             config["readingDirection"] = "leftToRight"
         else:
             config["readingDirection"] = "rightToLeft"

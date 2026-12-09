@@ -14,9 +14,11 @@ struct KisSmoothingOptions::Private {
     {
         KisConfig cfg(true);
         smoothingType = (SmoothingType)cfg.lineSmoothingType(!useSavedSmoothing);
-        smoothnessDistanceMin = cfg.lineSmoothingDistanceMin(!useSavedSmoothing);
-        smoothnessDistanceMax = cfg.lineSmoothingDistanceMax(!useSavedSmoothing);
-        smoothnessDistanceKeepAspectRatio = cfg.lineSmoothingDistanceKeepAspectRatio(!useSavedSmoothing);
+        smoothnessDistanceWeightedMin = cfg.lineSmoothingDistanceWeightedMin(!useSavedSmoothing);
+        smoothnessDistanceWeightedMax = cfg.lineSmoothingDistanceWeightedMax(!useSavedSmoothing);
+        smoothnessDistanceWeightedKeepAspectRatio =
+            cfg.lineSmoothingDistanceWeightedKeepAspectRatio(!useSavedSmoothing);
+        smoothnessDistanceStabilizer = cfg.lineSmoothingDistanceStabilizer(!useSavedSmoothing);
         tailAggressiveness = cfg.lineSmoothingTailAggressiveness(!useSavedSmoothing);
         smoothPressure = cfg.lineSmoothingSmoothPressure(!useSavedSmoothing);
         useScalableDistance = cfg.lineSmoothingScalableDistance(!useSavedSmoothing);
@@ -29,9 +31,10 @@ struct KisSmoothingOptions::Private {
     KisSignalCompressor writeCompressor;
 
     SmoothingType smoothingType;
-    qreal smoothnessDistanceMin;
-    qreal smoothnessDistanceMax;
-    bool smoothnessDistanceKeepAspectRatio;
+    qreal smoothnessDistanceWeightedMin;
+    qreal smoothnessDistanceWeightedMax;
+    bool smoothnessDistanceWeightedKeepAspectRatio;
+    qreal smoothnessDistanceStabilizer;
     qreal tailAggressiveness;
     bool smoothPressure;
     bool useScalableDistance;
@@ -64,37 +67,47 @@ void KisSmoothingOptions::setSmoothingType(KisSmoothingOptions::SmoothingType va
     m_d->writeCompressor.start();
 }
 
-qreal KisSmoothingOptions::smoothnessDistanceMin() const
+qreal KisSmoothingOptions::smoothnessDistanceWeightedMin() const
 {
-    return m_d->smoothnessDistanceMin;
+    return m_d->smoothnessDistanceWeightedMin;
 }
 
-
-void KisSmoothingOptions::setSmoothnessDistanceMin(qreal value)
+void KisSmoothingOptions::setSmoothnessDistanceWeightedMin(qreal value)
 {
-    m_d->smoothnessDistanceMin = value;
+    m_d->smoothnessDistanceWeightedMin = value;
     m_d->writeCompressor.start();
 }
 
-qreal KisSmoothingOptions::smoothnessDistanceMax() const
+qreal KisSmoothingOptions::smoothnessDistanceWeightedMax() const
 {
-    return m_d->smoothnessDistanceMax;
+    return m_d->smoothnessDistanceWeightedMax;
 }
 
-void KisSmoothingOptions::setSmoothnessDistanceMax(qreal value)
+void KisSmoothingOptions::setSmoothnessDistanceWeightedMax(qreal value)
 {
-    m_d->smoothnessDistanceMax = value;
+    m_d->smoothnessDistanceWeightedMax = value;
     m_d->writeCompressor.start();
 }
 
-bool KisSmoothingOptions::smoothnessDistanceKeepAspectRatio() const
+bool KisSmoothingOptions::smoothnessDistanceWeightedKeepAspectRatio() const
 {
-    return m_d->smoothnessDistanceKeepAspectRatio;
+    return m_d->smoothnessDistanceWeightedKeepAspectRatio;
 }
 
-void KisSmoothingOptions::setSmoothnessDistanceKeepAspectRatio(bool value)
+void KisSmoothingOptions::setSmoothnessDistanceWeightedKeepAspectRatio(bool value)
 {
-    m_d->smoothnessDistanceKeepAspectRatio = value;
+    m_d->smoothnessDistanceWeightedKeepAspectRatio = value;
+    m_d->writeCompressor.start();
+}
+
+qreal KisSmoothingOptions::smoothnessDistanceStabilizer() const
+{
+    return m_d->smoothnessDistanceStabilizer;
+}
+
+void KisSmoothingOptions::setSmoothnessDistanceStabilizer(qreal value)
+{
+    m_d->smoothnessDistanceStabilizer = value;
     m_d->writeCompressor.start();
 }
 
@@ -183,9 +196,10 @@ void KisSmoothingOptions::slotWriteConfig()
 {
     KisConfig cfg(false);
     cfg.setLineSmoothingType(m_d->smoothingType);
-    cfg.setLineSmoothingDistanceMin(m_d->smoothnessDistanceMin);
-    cfg.setLineSmoothingDistanceMax(m_d->smoothnessDistanceMax);
-    cfg.setLineSmoothingDistanceKeepAspectRatio(m_d->smoothnessDistanceKeepAspectRatio);
+    cfg.setLineSmoothingDistanceWeightedMin(m_d->smoothnessDistanceWeightedMin);
+    cfg.setLineSmoothingDistanceWeightedMax(m_d->smoothnessDistanceWeightedMax);
+    cfg.setLineSmoothingDistanceWeightedKeepAspectRatio(m_d->smoothnessDistanceWeightedKeepAspectRatio);
+    cfg.setLineSmoothingDistanceStabilizer(m_d->smoothnessDistanceStabilizer);
     cfg.setLineSmoothingTailAggressiveness(m_d->tailAggressiveness);
     cfg.setLineSmoothingSmoothPressure(m_d->smoothPressure);
     cfg.setLineSmoothingScalableDistance(m_d->useScalableDistance);

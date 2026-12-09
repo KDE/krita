@@ -36,8 +36,12 @@ class KisDoubleSliderSpinBox;
 class KisToolBrush : public KisToolFreehand
 {
     Q_OBJECT
-    Q_PROPERTY(int smoothnessQualityMin READ smoothnessQualityMin WRITE slotSetSmoothnessDistanceMin NOTIFY smoothnessQualityChanged)
-    Q_PROPERTY(int smoothnessQualityMax READ smoothnessQualityMax WRITE slotSetSmoothnessDistanceMax NOTIFY smoothnessQualityChanged)
+    Q_PROPERTY(int smoothnessQualityWeightedMin READ smoothnessQualityWeightedMin WRITE
+                   slotSetSmoothnessDistanceWeightedMin NOTIFY smoothnessQualityChanged)
+    Q_PROPERTY(int smoothnessQualityWeightedMax READ smoothnessQualityWeightedMax WRITE
+                   slotSetSmoothnessDistanceWeightedMax NOTIFY smoothnessQualityChanged)
+    Q_PROPERTY(int smoothnessQualityStabilizer READ smoothnessQualityStabilizer WRITE
+                   slotSetSmoothnessDistanceStabilizer NOTIFY smoothnessQualityChanged)
     Q_PROPERTY(qreal smoothnessFactor READ smoothnessFactor WRITE slotSetTailAggressiveness NOTIFY smoothnessFactorChanged)
     Q_PROPERTY(bool smoothPressure READ smoothPressure WRITE setSmoothPressure NOTIFY smoothPressureChanged)
     Q_PROPERTY(int smoothingType READ smoothingType WRITE slotSetSmoothingType NOTIFY smoothingTypeChanged)
@@ -56,8 +60,9 @@ public:
 
     QWidget * createOptionWidget() override;
 
-    int smoothnessQualityMin() const;
-    int smoothnessQualityMax() const;
+    int smoothnessQualityStabilizer() const;
+    int smoothnessQualityWeightedMin() const;
+    int smoothnessQualityWeightedMax() const;
     qreal smoothnessFactor() const;
     bool smoothPressure() const;
     int smoothingType() const;
@@ -78,9 +83,10 @@ protected Q_SLOTS:
 public Q_SLOTS:
     void activate(const QSet<KoShape*> &shapes) override;
     void deactivate() override;
-    void slotSetSmoothnessDistanceMin(qreal distance);
-    void slotSetSmoothnessDistanceMax(qreal distance);
-    void slotSetSmoothnessDistanceKeepAspectRatio(bool value);
+    void slotSetSmoothnessDistanceWeightedMin(qreal distance);
+    void slotSetSmoothnessDistanceWeightedMax(qreal distance);
+    void slotSetSmoothnessDistanceWeightedKeepAspectRatio(bool value);
+    void slotSetSmoothnessDistanceStabilizer(qreal distance);
     void slotSetMagnetism(int magnetism);
     void slotSetSmoothingType(int index);
     void slotSetTailAggressiveness(qreal argh_rhhrr);
@@ -110,19 +116,20 @@ Q_SIGNALS:
 
 private:
     void addSmoothingAction(int enumId, const QString &id);
-    void updateSmoothnessDistanceLabel();
-private:
+
     QComboBox *m_cmbSmoothingType {0};
 
     QCheckBox *m_chkAssistant {0};
     KisSliderSpinBox *m_sliderMagnetism {0};
     QCheckBox *m_chkOnlyOneAssistant {0};
     QCheckBox *m_chkSnapEraser {0};
-    KisDoubleSliderSpinBox *m_sliderSmoothnessDistanceMin {0};
-    KisDoubleSliderSpinBox *m_sliderSmoothnessDistanceMax {0};
-    KoAspectButton *m_distanceAspectButton {0};
-    QLabel *m_lblSmoothnessDistanceMin {0};
-    QLabel *m_lblSmoothnessDistanceMax {0};
+    KisDoubleSliderSpinBox *m_sliderSmoothnessDistanceWeightedMin {0};
+    KisDoubleSliderSpinBox *m_sliderSmoothnessDistanceWeightedMax {0};
+    KisDoubleSliderSpinBox *m_sliderSmoothnessDistanceStabilizer {0};
+    KoAspectButton *m_distanceWeightedAspectButton {0};
+    QLabel *m_lblSmoothnessDistanceWeightedMin {0};
+    QLabel *m_lblSmoothnessDistanceWeightedMax {0};
+    QLabel *m_lblSmoothnessDistanceStabilizer {0};
     KisDoubleSliderSpinBox *m_sliderTailAggressiveness {0};
     QCheckBox *m_chkSmoothPressure {0};
     QCheckBox *m_chkUseScalableDistance {0};

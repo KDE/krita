@@ -103,14 +103,19 @@ bool KisToolBrush::smoothPressure() const
     return smoothingOptions()->smoothPressure();
 }
 
-int KisToolBrush::smoothnessQualityMin() const
+int KisToolBrush::smoothnessQualityWeightedMin() const
 {
-    return smoothingOptions()->smoothnessDistanceMin();
+    return smoothingOptions()->smoothnessDistanceWeightedMin();
 }
 
-int KisToolBrush::smoothnessQualityMax() const
+int KisToolBrush::smoothnessQualityWeightedMax() const
 {
-    return smoothingOptions()->smoothnessDistanceMax();
+    return smoothingOptions()->smoothnessDistanceWeightedMax();
+}
+
+int KisToolBrush::smoothnessQualityStabilizer() const
+{
+    return smoothingOptions()->smoothnessDistanceStabilizer();
 }
 
 qreal KisToolBrush::smoothnessFactor() const
@@ -131,11 +136,13 @@ void KisToolBrush::slotSetSmoothingType(int index)
     switch (index) {
     case KisSmoothingOptions::NO_SMOOTHING:
         smoothingOptions()->setSmoothingType(KisSmoothingOptions::NO_SMOOTHING);
-        m_lblSmoothnessDistanceMin->setVisible(false);
-        m_sliderSmoothnessDistanceMin->setVisible(false);
-        m_lblSmoothnessDistanceMax->setVisible(false);
-        m_sliderSmoothnessDistanceMax->setVisible(false);
-        m_distanceAspectButton->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMin->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMin->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMax->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMax->setVisible(false);
+        m_lblSmoothnessDistanceStabilizer->setVisible(false);
+        m_sliderSmoothnessDistanceStabilizer->setVisible(false);
+        m_distanceWeightedAspectButton->setVisible(false);
         showControl(m_sliderTailAggressiveness, false);
         showControl(m_chkSmoothPressure, false);
         showControl(m_chkUseScalableDistance, false);
@@ -145,11 +152,13 @@ void KisToolBrush::slotSetSmoothingType(int index)
         break;
     case KisSmoothingOptions::SIMPLE_SMOOTHING:
         smoothingOptions()->setSmoothingType(KisSmoothingOptions::SIMPLE_SMOOTHING);
-        m_lblSmoothnessDistanceMin->setVisible(false);
-        m_sliderSmoothnessDistanceMin->setVisible(false);
-        m_lblSmoothnessDistanceMax->setVisible(false);
-        m_sliderSmoothnessDistanceMax->setVisible(false);
-        m_distanceAspectButton->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMin->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMin->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMax->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMax->setVisible(false);
+        m_lblSmoothnessDistanceStabilizer->setVisible(false);
+        m_sliderSmoothnessDistanceStabilizer->setVisible(false);
+        m_distanceWeightedAspectButton->setVisible(false);
         showControl(m_sliderTailAggressiveness, false);
         showControl(m_chkSmoothPressure, false);
         showControl(m_chkUseScalableDistance, false);
@@ -159,11 +168,13 @@ void KisToolBrush::slotSetSmoothingType(int index)
         break;
     case KisSmoothingOptions::WEIGHTED_SMOOTHING:
         smoothingOptions()->setSmoothingType(KisSmoothingOptions::WEIGHTED_SMOOTHING);
-        m_lblSmoothnessDistanceMin->setVisible(true);
-        m_sliderSmoothnessDistanceMin->setVisible(true);
-        m_lblSmoothnessDistanceMax->setVisible(true);
-        m_sliderSmoothnessDistanceMax->setVisible(true);
-        m_distanceAspectButton->setVisible(true);
+        m_lblSmoothnessDistanceStabilizer->setVisible(false);
+        m_sliderSmoothnessDistanceStabilizer->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMin->setVisible(true);
+        m_sliderSmoothnessDistanceWeightedMin->setVisible(true);
+        m_lblSmoothnessDistanceWeightedMax->setVisible(true);
+        m_sliderSmoothnessDistanceWeightedMax->setVisible(true);
+        m_distanceWeightedAspectButton->setVisible(true);
         showControl(m_sliderTailAggressiveness, true);
         showControl(m_chkSmoothPressure, true);
         showControl(m_chkUseScalableDistance, true);
@@ -173,11 +184,13 @@ void KisToolBrush::slotSetSmoothingType(int index)
         break;
     case KisSmoothingOptions::STABILIZER:
         smoothingOptions()->setSmoothingType(KisSmoothingOptions::STABILIZER);
-        m_lblSmoothnessDistanceMin->setVisible(true);
-        m_sliderSmoothnessDistanceMin->setVisible(true);
-        m_lblSmoothnessDistanceMax->setVisible(true);
-        m_sliderSmoothnessDistanceMax->setVisible(true);
-        m_distanceAspectButton->setVisible(true);
+        m_lblSmoothnessDistanceWeightedMin->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMin->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMax->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMax->setVisible(false);
+        m_distanceWeightedAspectButton->setVisible(false);
+        m_lblSmoothnessDistanceStabilizer->setVisible(true);
+        m_sliderSmoothnessDistanceStabilizer->setVisible(true);
         showControl(m_sliderTailAggressiveness, false);
         showControl(m_chkSmoothPressure, false);
         showControl(m_sliderDelayDistance, true);
@@ -190,11 +203,13 @@ void KisToolBrush::slotSetSmoothingType(int index)
     case KisSmoothingOptions::PIXEL_PERFECT:
     default:
         smoothingOptions()->setSmoothingType(KisSmoothingOptions::PIXEL_PERFECT);
-        m_lblSmoothnessDistanceMin->setVisible(false);
-        m_sliderSmoothnessDistanceMin->setVisible(false);
-        m_lblSmoothnessDistanceMax->setVisible(false);
-        m_sliderSmoothnessDistanceMax->setVisible(false);
-        m_distanceAspectButton->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMin->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMin->setVisible(false);
+        m_lblSmoothnessDistanceWeightedMax->setVisible(false);
+        m_sliderSmoothnessDistanceWeightedMax->setVisible(false);
+        m_lblSmoothnessDistanceStabilizer->setVisible(false);
+        m_sliderSmoothnessDistanceStabilizer->setVisible(false);
+        m_distanceWeightedAspectButton->setVisible(false);
         showControl(m_sliderTailAggressiveness, false);
         showControl(m_chkSmoothPressure, false);
         showControl(m_chkUseScalableDistance, false);
@@ -202,74 +217,31 @@ void KisToolBrush::slotSetSmoothingType(int index)
         showControl(m_chkFinishStabilizedCurve, false);
         showControl(m_chkStabilizeSensors, false);
     }
-    updateSmoothnessDistanceLabel();
 
     Q_EMIT smoothingTypeChanged();
 }
 
-void KisToolBrush::updateSmoothnessDistanceLabel()
+void KisToolBrush::slotSetSmoothnessDistanceWeightedMin(qreal distance)
 {
-    const qreal oldValueMin = m_sliderSmoothnessDistanceMin->value();
-    const qreal oldValueMax = m_sliderSmoothnessDistanceMax->value();
-
-    if (smoothingType() == KisSmoothingOptions::STABILIZER) {
-        m_lblSmoothnessDistanceMin->setText(i18n("Sample Count at Max Speed:"));
-        m_sliderSmoothnessDistanceMin->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 0);
-        m_sliderSmoothnessDistanceMin->setSingleStep(1);
-        m_sliderSmoothnessDistanceMin->setExponentRatio(3.0); // help pick smaller values
-
-        if (!qFuzzyCompare(m_sliderSmoothnessDistanceMin->value(), oldValueMin)) {
-            // the slider will emit the change signal automatically
-            m_sliderSmoothnessDistanceMin->setValue(qRound(oldValueMin));
-        }
-
-        m_lblSmoothnessDistanceMax->setText(i18n("Sample Count at Min Speed:"));
-        m_sliderSmoothnessDistanceMax->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 0);
-        m_sliderSmoothnessDistanceMax->setSingleStep(1);
-        m_sliderSmoothnessDistanceMax->setExponentRatio(3.0); // help pick smaller values
-
-        if (!qFuzzyCompare(m_sliderSmoothnessDistanceMax->value(), oldValueMax)) {
-            // the slider will emit the change signal automatically
-            m_sliderSmoothnessDistanceMax->setValue(qRound(oldValueMax));
-        }
-    } else {
-        m_lblSmoothnessDistanceMin->setText(i18n("Distance at Max Speed:"));
-        m_sliderSmoothnessDistanceMin->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 1);
-        m_sliderSmoothnessDistanceMin->setSingleStep(1);
-        m_sliderSmoothnessDistanceMin->setExponentRatio(3.0); // help pick smaller values
-
-        if (!qFuzzyCompare(m_sliderSmoothnessDistanceMin->value(), oldValueMin)) {
-            // the slider will emit the change signal automatically
-            m_sliderSmoothnessDistanceMin->setValue(oldValueMin);
-        }
-
-        m_lblSmoothnessDistanceMax->setText(i18n("Distance at Min Speed:"));
-        m_sliderSmoothnessDistanceMax->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 1);
-        m_sliderSmoothnessDistanceMax->setSingleStep(1);
-        m_sliderSmoothnessDistanceMax->setExponentRatio(3.0); // help pick smaller values
-
-        if (!qFuzzyCompare(m_sliderSmoothnessDistanceMax->value(), oldValueMax)) {
-            // the slider will emit the change signal automatically
-            m_sliderSmoothnessDistanceMax->setValue(oldValueMax);
-        }
-    }
-}
-
-void KisToolBrush::slotSetSmoothnessDistanceMin(qreal distance)
-{
-    smoothingOptions()->setSmoothnessDistanceMin(distance);
+    smoothingOptions()->setSmoothnessDistanceWeightedMin(distance);
     Q_EMIT smoothnessQualityChanged();
 }
 
-void KisToolBrush::slotSetSmoothnessDistanceMax(qreal distance)
+void KisToolBrush::slotSetSmoothnessDistanceWeightedMax(qreal distance)
 {
-    smoothingOptions()->setSmoothnessDistanceMax(distance);
+    smoothingOptions()->setSmoothnessDistanceWeightedMax(distance);
     Q_EMIT smoothnessQualityChanged();
 }
 
-void KisToolBrush::slotSetSmoothnessDistanceKeepAspectRatio(bool value)
+void KisToolBrush::slotSetSmoothnessDistanceStabilizer(qreal distance)
 {
-    smoothingOptions()->setSmoothnessDistanceKeepAspectRatio(value);
+    smoothingOptions()->setSmoothnessDistanceStabilizer(distance);
+    Q_EMIT smoothnessQualityChanged();
+}
+
+void KisToolBrush::slotSetSmoothnessDistanceWeightedKeepAspectRatio(bool value)
+{
+    smoothingOptions()->setSmoothnessDistanceWeightedKeepAspectRatio(value);
 }
 
 void KisToolBrush::slotSetTailAggressiveness(qreal argh_rhhrr)
@@ -375,8 +347,9 @@ void KisToolBrush::updateSettingsViews()
 {
     m_cmbSmoothingType->setCurrentIndex(smoothingOptions()->smoothingType());
 
-    m_sliderSmoothnessDistanceMin->setValue(smoothingOptions()->smoothnessDistanceMin());
-    m_sliderSmoothnessDistanceMax->setValue(smoothingOptions()->smoothnessDistanceMax());
+    m_sliderSmoothnessDistanceWeightedMin->setValue(smoothingOptions()->smoothnessDistanceWeightedMin());
+    m_sliderSmoothnessDistanceWeightedMax->setValue(smoothingOptions()->smoothnessDistanceWeightedMax());
+    m_sliderSmoothnessDistanceStabilizer->setValue(smoothingOptions()->smoothnessDistanceStabilizer());
     m_chkDelayDistance->setChecked(smoothingOptions()->useDelayDistance());
     m_sliderDelayDistance->setValue(smoothingOptions()->delayDistance());
     m_sliderTailAggressiveness->setValue(smoothingOptions()->tailAggressiveness());
@@ -421,33 +394,44 @@ QWidget * KisToolBrush::createOptionWidget()
     addOptionWidgetOption(m_cmbSmoothingType, new QLabel(i18n("Brush Smoothing:"), optionsWidget));
 
     // Smoothness Distance
-    m_sliderSmoothnessDistanceMin = new KisDoubleSliderSpinBox(optionsWidget);
-    m_sliderSmoothnessDistanceMin->setEnabled(true);
-    m_lblSmoothnessDistanceMin = new QLabel(optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMin = new KisDoubleSliderSpinBox(optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMin->setEnabled(true);
+    m_lblSmoothnessDistanceWeightedMin = new QLabel(i18n("Distance at Max Speed:"), optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMin->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 1);
+    m_sliderSmoothnessDistanceWeightedMin->setSingleStep(1);
+    m_sliderSmoothnessDistanceWeightedMin->setExponentRatio(3.0);
 
-    m_sliderSmoothnessDistanceMax = new KisDoubleSliderSpinBox(optionsWidget);
-    m_sliderSmoothnessDistanceMax->setEnabled(true);
-    m_lblSmoothnessDistanceMax = new QLabel(optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMax = new KisDoubleSliderSpinBox(optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMax->setEnabled(true);
+    m_lblSmoothnessDistanceWeightedMax = new QLabel(i18n("Distance at Min Speed:"), optionsWidget);
+    m_sliderSmoothnessDistanceWeightedMax->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 1);
+    m_sliderSmoothnessDistanceWeightedMax->setSingleStep(1);
+    m_sliderSmoothnessDistanceWeightedMax->setExponentRatio(3.0);
 
-    updateSmoothnessDistanceLabel();
-    // make sure that initialization of the value happens **after** we
-    // have configured the slider's range in updateSmoothnessDistanceLabel()
-    m_sliderSmoothnessDistanceMin->setValue(smoothingOptions()->smoothnessDistanceMin());
-    m_sliderSmoothnessDistanceMax->setValue(smoothingOptions()->smoothnessDistanceMax());
+    m_sliderSmoothnessDistanceStabilizer = new KisDoubleSliderSpinBox(optionsWidget);
+    m_sliderSmoothnessDistanceStabilizer->setEnabled(true);
+    m_lblSmoothnessDistanceStabilizer = new QLabel(i18n("Sample Count:"), optionsWidget);
+    m_sliderSmoothnessDistanceStabilizer->setRange(3.0, MAXIMUM_SMOOTHNESS_DISTANCE, 1);
+    m_sliderSmoothnessDistanceStabilizer->setSingleStep(1);
+    m_sliderSmoothnessDistanceStabilizer->setExponentRatio(3.0);
+
+    m_sliderSmoothnessDistanceWeightedMin->setValue(smoothingOptions()->smoothnessDistanceWeightedMin());
+    m_sliderSmoothnessDistanceWeightedMax->setValue(smoothingOptions()->smoothnessDistanceWeightedMax());
+    m_sliderSmoothnessDistanceStabilizer->setValue(smoothingOptions()->smoothnessDistanceStabilizer());
 
     // Create KoAspectButton
-    m_distanceAspectButton = new KoAspectButton(optionsWidget);
-    m_distanceAspectButton->setKeepAspectRatio(smoothingOptions()->smoothnessDistanceKeepAspectRatio());
-    m_distanceAspectButton->setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
-    m_distanceAspectButton->setMinimumSize(QSize(24, 24));
+    m_distanceWeightedAspectButton = new KoAspectButton(optionsWidget);
+    m_distanceWeightedAspectButton->setKeepAspectRatio(smoothingOptions()->smoothnessDistanceWeightedKeepAspectRatio());
+    m_distanceWeightedAspectButton->setSizePolicy(QSizePolicy::Fixed, QSizePolicy::Fixed);
+    m_distanceWeightedAspectButton->setMinimumSize(QSize(24, 24));
 
     // Add distanceLabels
     QWidget* distanceLabelWidget = new QWidget(optionsWidget);
     QVBoxLayout* distanceLabelLayout = new QVBoxLayout(distanceLabelWidget);
     distanceLabelLayout->setContentsMargins(0,0,0,0);
     distanceLabelLayout->setSpacing(5);
-    distanceLabelLayout->addWidget(m_lblSmoothnessDistanceMin);
-    distanceLabelLayout->addWidget(m_lblSmoothnessDistanceMax);
+    distanceLabelLayout->addWidget(m_lblSmoothnessDistanceWeightedMin);
+    distanceLabelLayout->addWidget(m_lblSmoothnessDistanceWeightedMax);
 
     // Add distanceSliders
     QWidget* distanceSliderWidget = new QWidget(optionsWidget);
@@ -455,22 +439,27 @@ QWidget * KisToolBrush::createOptionWidget()
     distanceSliderLayout->setContentsMargins(0,0,0,0);
     distanceSliderLayout->setHorizontalSpacing(0);
     distanceSliderLayout->setVerticalSpacing(5);
-    distanceSliderLayout->addWidget(m_sliderSmoothnessDistanceMin, 0, 0, 1, 1);
-    distanceSliderLayout->addWidget(m_sliderSmoothnessDistanceMax, 1, 0, 1, 1);
-    distanceSliderLayout->addWidget(m_distanceAspectButton, 0, 1, 2, 1);
+    distanceSliderLayout->addWidget(m_sliderSmoothnessDistanceWeightedMin, 0, 0, 1, 1);
+    distanceSliderLayout->addWidget(m_sliderSmoothnessDistanceWeightedMax, 1, 0, 1, 1);
+    distanceSliderLayout->addWidget(m_distanceWeightedAspectButton, 0, 1, 2, 1);
 
     addOptionWidgetOption(distanceSliderWidget, distanceLabelWidget);
+    addOptionWidgetOption(m_sliderSmoothnessDistanceStabilizer, m_lblSmoothnessDistanceStabilizer);
 
     KisAspectRatioLocker *distanceAspectLocker = new KisAspectRatioLocker(this);
-    distanceAspectLocker->connectSpinBoxes(m_sliderSmoothnessDistanceMin, m_sliderSmoothnessDistanceMax, m_distanceAspectButton);
+    distanceAspectLocker->connectSpinBoxes(m_sliderSmoothnessDistanceWeightedMin, m_sliderSmoothnessDistanceWeightedMax, m_distanceWeightedAspectButton);
 
     connect(distanceAspectLocker, &KisAspectRatioLocker::aspectButtonToggled,
-        this, &KisToolBrush::slotSetSmoothnessDistanceKeepAspectRatio);
+        this, &KisToolBrush::slotSetSmoothnessDistanceWeightedKeepAspectRatio);
 
     connect(distanceAspectLocker, &KisAspectRatioLocker::sliderValueChanged, this, [this]() {
-        slotSetSmoothnessDistanceMin(m_sliderSmoothnessDistanceMin->value());
-        slotSetSmoothnessDistanceMax(m_sliderSmoothnessDistanceMax->value());
+        slotSetSmoothnessDistanceWeightedMin(m_sliderSmoothnessDistanceWeightedMin->value());
+        slotSetSmoothnessDistanceWeightedMax(m_sliderSmoothnessDistanceWeightedMax->value());
     });
+
+    connect(m_sliderSmoothnessDistanceStabilizer,
+            SIGNAL(valueChanged(qreal)),
+            SLOT(slotSetSmoothnessDistanceStabilizer(qreal)));
 
     // Finish stabilizer curve
     m_chkFinishStabilizedCurve = new QCheckBox(optionsWidget);

@@ -33,14 +33,17 @@ public:
     SmoothingType smoothingType() const;
     void setSmoothingType(SmoothingType value);
 
-    qreal smoothnessDistanceMin() const;
-    void setSmoothnessDistanceMin(qreal value);
+    qreal smoothnessDistanceWeightedMin() const;
+    void setSmoothnessDistanceWeightedMin(qreal value);
 
-    qreal smoothnessDistanceMax() const;
-    void setSmoothnessDistanceMax(qreal value);
+    qreal smoothnessDistanceWeightedMax() const;
+    void setSmoothnessDistanceWeightedMax(qreal value);
 
-    bool smoothnessDistanceKeepAspectRatio() const;
-    void setSmoothnessDistanceKeepAspectRatio(bool value);
+    bool smoothnessDistanceWeightedKeepAspectRatio() const;
+    void setSmoothnessDistanceWeightedKeepAspectRatio(bool value);
+
+    qreal smoothnessDistanceStabilizer() const;
+    void setSmoothnessDistanceStabilizer(qreal value);
 
     qreal tailAggressiveness() const;
     void setTailAggressiveness(qreal value);

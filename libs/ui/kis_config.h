@@ -639,14 +639,17 @@ public:
     int lineSmoothingType(bool defaultValue = false) const;
     void setLineSmoothingType(int value);
 
-    qreal lineSmoothingDistanceMin(bool defaultValue = false) const;
-    void setLineSmoothingDistanceMin(qreal value);
+    qreal lineSmoothingDistanceWeightedMin(bool defaultValue = false) const;
+    void setLineSmoothingDistanceWeightedMin(qreal value);
 
-    qreal lineSmoothingDistanceMax(bool defaultValue = false) const;
-    void setLineSmoothingDistanceMax(qreal value);
+    qreal lineSmoothingDistanceWeightedMax(bool defaultValue = false) const;
+    void setLineSmoothingDistanceWeightedMax(qreal value);
 
-    bool lineSmoothingDistanceKeepAspectRatio(bool defaultValue = false) const;
-    void setLineSmoothingDistanceKeepAspectRatio(bool value);
+    bool lineSmoothingDistanceWeightedKeepAspectRatio(bool defaultValue = false) const;
+    void setLineSmoothingDistanceWeightedKeepAspectRatio(bool value);
+
+    qreal lineSmoothingDistanceStabilizer(bool defaultValue = false) const;
+    void setLineSmoothingDistanceStabilizer(qreal value);
 
     qreal lineSmoothingTailAggressiveness(bool defaultValue = false) const;
     void setLineSmoothingTailAggressiveness(qreal value);

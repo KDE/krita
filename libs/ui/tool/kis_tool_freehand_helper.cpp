@@ -111,7 +111,9 @@ struct KisToolFreehandHelper::Private
     KisStabilizedEventsSampler stabilizedSampler;
     KisStabilizerDelayedPaintHelper stabilizerDelayedPaintHelper;
 
-    qreal effectiveSmoothnessDistance(qreal speed) const;
+    qreal effectiveSmoothnessDistanceWeighted(qreal speed) const;
+    qreal effectiveSmoothnessDistanceStabilizer() const;
+    qreal effectiveSmoothnessDistanceFor(qreal smoothness, bool useScalableDistance) const;
 
     bool isTentativePixel(const QPoint &currentPixelPos) const
     {
@@ -472,20 +474,28 @@ void KisToolFreehandHelper::paintBezierSegment(KisPaintInformation pi1, KisPaint
                      pi2);
 }
 
-qreal KisToolFreehandHelper::Private::effectiveSmoothnessDistance(qreal speed) const
+qreal KisToolFreehandHelper::Private::effectiveSmoothnessDistanceWeighted(qreal speed) const
 {
-    qreal zoomingCoeff = 1.0;
+    return effectiveSmoothnessDistanceFor(((1.0 - speed) * smoothingOptions->smoothnessDistanceWeightedMax())
+                                              + (speed * smoothingOptions->smoothnessDistanceWeightedMin()),
+                                          smoothingOptions->useScalableDistance());
+}
 
+qreal KisToolFreehandHelper::Private::effectiveSmoothnessDistanceStabilizer() const
+{
     /// stabilizer has inverted meaning of the "scalable distance", because
     /// it measures "samples", but not "distance"
+    return effectiveSmoothnessDistanceFor(smoothingOptions->smoothnessDistanceStabilizer(),
+                                          !smoothingOptions->useScalableDistance());
+}
 
-    if ((smoothingOptions->smoothingType() == KisSmoothingOptions::STABILIZER) ^
-         smoothingOptions->useScalableDistance()) {
-
-        zoomingCoeff = 1.0 / resources->effectiveZoom();
+qreal KisToolFreehandHelper::Private::effectiveSmoothnessDistanceFor(qreal smoothness, bool useScalableDistance) const
+{
+    if (useScalableDistance) {
+        return smoothness / resources->effectiveZoom();
+    } else {
+        return smoothness;
     }
-
-    return zoomingCoeff * ((1.0 - speed) * smoothingOptions->smoothnessDistanceMax() + speed * smoothingOptions->smoothnessDistanceMin());
 }
 
 void KisToolFreehandHelper::paintEvent(KoPointerEvent *event)
@@ -524,8 +534,8 @@ void KisToolFreehandHelper::paint(KisPaintInformation &info)
     KisPaintInformation lastUsedPaintInformation;
 
     if (m_d->smoothingOptions->smoothingType() == KisSmoothingOptions::WEIGHTED_SMOOTHING
-        && (m_d->smoothingOptions->smoothnessDistanceMin() > 0.0
-            || m_d->smoothingOptions->smoothnessDistanceMax() > 0.0)) {
+        && (m_d->smoothingOptions->smoothnessDistanceWeightedMin() > 0.0
+            || m_d->smoothingOptions->smoothnessDistanceWeightedMax() > 0.0)) {
 
         { // initialize current distance
             QPointF prevPos;
@@ -547,7 +557,9 @@ void KisToolFreehandHelper::paint(KisPaintInformation &info)
         qreal y = 0.0;
 
         if (m_d->history.size() > 3) {
-            const qreal sigma = m_d->effectiveSmoothnessDistance(m_d->previousPaintInformation.drawingSpeed()) / 3.0; // '3.0' for (3 * sigma) range
+            // '3.0' for (3 * sigma) range
+            const qreal sigma =
+                m_d->effectiveSmoothnessDistanceWeighted(m_d->previousPaintInformation.drawingSpeed()) / 3.0;
 
             qreal gaussianWeight = 1 / (sqrt(2 * M_PI) * sigma);
             qreal gaussianWeight2 = sigma * sigma;
@@ -787,7 +799,7 @@ void KisToolFreehandHelper::stabilizerStart(KisPaintInformation firstPaintInfo)
 {
     m_d->usingStabilizer = true;
     // FIXME: Ugly hack, this is no a "distance" in any way
-    int sampleSize = qRound(m_d->effectiveSmoothnessDistance(firstPaintInfo.drawingSpeed()));
+    int sampleSize = qRound(m_d->effectiveSmoothnessDistanceStabilizer());
     sampleSize = qMax(3, sampleSize);
 
     // Fill the deque with the current value repeated until filling the sample

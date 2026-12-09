@@ -2350,34 +2350,44 @@ void KisConfig::setLineSmoothingType(int value)
     m_cfg.writeEntry("LineSmoothingType", value);
 }
 
-qreal KisConfig::lineSmoothingDistanceMin(bool defaultValue) const
+qreal KisConfig::lineSmoothingDistanceWeightedMin(bool defaultValue) const
 {
     return (defaultValue ? 50.0 : m_cfg.readEntry("LineSmoothingDistanceMin", 50.0));
 }
 
-void KisConfig::setLineSmoothingDistanceMin(qreal value)
+void KisConfig::setLineSmoothingDistanceWeightedMin(qreal value)
 {
     m_cfg.writeEntry("LineSmoothingDistanceMin", value);
 }
 
-qreal KisConfig::lineSmoothingDistanceMax(bool defaultValue) const
+qreal KisConfig::lineSmoothingDistanceWeightedMax(bool defaultValue) const
 {
     return (defaultValue ? 50.0 : m_cfg.readEntry("LineSmoothingDistanceMax", 50.0));
 }
 
-void KisConfig::setLineSmoothingDistanceMax(qreal value)
+void KisConfig::setLineSmoothingDistanceWeightedMax(qreal value)
 {
     m_cfg.writeEntry("LineSmoothingDistanceMax", value);
 }
 
-bool KisConfig::lineSmoothingDistanceKeepAspectRatio(bool defaultValue) const
+bool KisConfig::lineSmoothingDistanceWeightedKeepAspectRatio(bool defaultValue) const
 {
     return (defaultValue ? true : m_cfg.readEntry("LineSmoothingDistanceKeepAspectRatio", true));
 }
 
-void KisConfig::setLineSmoothingDistanceKeepAspectRatio(bool value)
+void KisConfig::setLineSmoothingDistanceWeightedKeepAspectRatio(bool value)
 {
     m_cfg.writeEntry("LineSmoothingDistanceKeepAspectRatio", value);
+}
+
+qreal KisConfig::lineSmoothingDistanceStabilizer(bool defaultValue) const
+{
+    return (defaultValue ? 50.0 : m_cfg.readEntry("LineSmoothingDistance", 50.0));
+}
+
+void KisConfig::setLineSmoothingDistanceStabilizer(qreal value)
+{
+    m_cfg.writeEntry("LineSmoothingDistance", value);
 }
 
 qreal KisConfig::lineSmoothingTailAggressiveness(bool defaultValue) const

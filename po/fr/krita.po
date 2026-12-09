@@ -102,7 +102,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 00:57+0000\n"
+"POT-Creation-Date: 2026-12-09 01:02+0000\n"
 "PO-Revision-Date: 2026-09-11 15:32+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -16795,7 +16795,7 @@ msgstr "Refaire"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyUndo)
 #: libs/command/kundo2stack.cpp:1416 libs/ui/input/KisTouchGestureAction.cpp:21
 #: libs/widgetutils/xmlgui/kundoactions.cpp:50
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1889
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1899
 #, kde-format
 msgid "Undo"
 msgstr "Annuler"
@@ -23054,8 +23054,8 @@ msgstr ""
 "L'image n'est pas étiquetée avec un <b>Gamma « sRGB » non linéaire</b>. "
 "L'image sera convertie en « sRGB »."
 
-#: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2307
-#: libs/ui/KisMainWindow.cpp:2388
+#: libs/libkis/Document.cpp:986 libs/ui/KisMainWindow.cpp:2301
+#: libs/ui/KisMainWindow.cpp:2382
 #, kde-format
 msgid "Import frames"
 msgstr "Importer des images"
@@ -24472,9 +24472,9 @@ msgstr "Ressources locales"
 #: libs/ui/KisDocument.cpp:2085 libs/ui/KisDocument.cpp:2096
 #: libs/ui/KisMainWindow.cpp:1109 libs/ui/KisMainWindow.cpp:1179
 #: libs/ui/KisMainWindow.cpp:1323 libs/ui/KisMainWindow.cpp:1420
-#: libs/ui/KisMainWindow.cpp:2167 libs/ui/KisMainWindow.cpp:2176
-#: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2376
-#: libs/ui/KisMainWindow.cpp:2395 libs/ui/KisMainWindow.cpp:3038
+#: libs/ui/KisMainWindow.cpp:2163 libs/ui/KisMainWindow.cpp:2172
+#: libs/ui/KisMainWindow.cpp:2309 libs/ui/KisMainWindow.cpp:2370
+#: libs/ui/KisMainWindow.cpp:2389 libs/ui/KisMainWindow.cpp:3036
 #: libs/ui/KisPart.cpp:554 libs/ui/KisPart.cpp:557
 #: libs/ui/KisReferenceImage.cpp:198 libs/ui/KisRemoteFileFetcher.cpp:40
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
@@ -25028,7 +25028,7 @@ msgid "Delete resource"
 msgstr "Supprimer la ressource"
 
 #: libs/resourcewidgets/KisResourceItemChooser.cpp:338
-#: libs/ui/KisMainWindow.cpp:2831
+#: libs/ui/KisMainWindow.cpp:2829
 #: plugins/paintops/libpaintop/kis_predefined_brush_chooser.cpp:369
 #: qmlmodules/components/TagFilterProxyModelQmlWrapper.cpp:347
 #, kde-format
@@ -25548,7 +25548,7 @@ msgstr ""
 "de sortie sont incomplets."
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:65
-#: libs/ui/KisMainWindow.cpp:2418
+#: libs/ui/KisMainWindow.cpp:2412
 #, kde-format
 msgid "Render Animation"
 msgstr "Rendu de l'animation"
@@ -26219,7 +26219,7 @@ msgstr ""
 #: plugins/filters/colorsfilters/wdg_hsv_adjustment.ui:337
 #: plugins/filters/colorsfilters/wdg_perchannel.ui:346
 #: plugins/tools/basictools/wdgmultihandtool.ui:192
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:142
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:146
 #, kde-format
 msgid "Reset"
 msgstr "Ré-initialiser"
@@ -27700,7 +27700,7 @@ msgctxt "@title:window"
 msgid "Enter new style name"
 msgstr "Saisissez un nouveau nom de style"
 
-#: libs/ui/dialogs/kis_dlg_layer_style.cpp:319 libs/ui/KisMainWindow.cpp:2843
+#: libs/ui/dialogs/kis_dlg_layer_style.cpp:319 libs/ui/KisMainWindow.cpp:2841
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -30430,7 +30430,7 @@ msgstr "Couleur 2 :"
 #: plugins/generators/pattern/wdgpatternoptions.ui:248
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:414
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:172
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1969
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1979
 #, kde-format
 msgid "Size:"
 msgstr "Taille : "
@@ -31885,7 +31885,7 @@ msgstr "Faire pivoter :"
 #: plugins/paintops/gridbrush/wdggridoptions.ui:75
 #: plugins/paintops/hairy/wdgbristleoptions.ui:134
 #: plugins/paintops/libpaintop/forms/wdgBrushSizeOptions.ui:121
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2123
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2133
 #, kde-format
 msgid "Scale:"
 msgstr "Échelle :"
@@ -32043,7 +32043,7 @@ msgstr "Bleu :"
 #. i18n: ectx: property (text), widget (QLabel, label_shearX)
 #: libs/ui/forms/wdgimageproperties.ui:510
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1047
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1145
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1155
 #, kde-format
 msgid "x:"
 msgstr "x :"
@@ -32062,7 +32062,7 @@ msgstr "Rouge :"
 #. i18n: ectx: property (text), widget (QLabel, label_shearY)
 #: libs/ui/forms/wdgimageproperties.ui:524
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1095
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1186
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1196
 #, kde-format
 msgid "y:"
 msgstr "y :"
@@ -34092,7 +34092,7 @@ msgstr "Fixer les proportions"
 #. i18n: ectx: property (title), widget (QGroupBox, grpAngle)
 #: libs/ui/imagesize/wdg_canvassize.ui:148
 #: plugins/extensions/offsetimage/wdg_offsetimage.ui:24
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1867
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1877
 #, kde-format
 msgid "Offset"
 msgstr "Décalage"
@@ -35940,7 +35940,7 @@ msgstr "Débit : {n} %"
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:529
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:165
 #: plugins/tools/basictools/wdgmultihandtool.ui:129
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2058
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2068
 #, kde-format
 msgid "Rotation:"
 msgstr "Rotation :"
@@ -35966,7 +35966,7 @@ msgstr "Opacité :"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFlow)
 #: libs/ui/kis_paintop_box.cc:275
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2016
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2026
 #, kde-format
 msgid "Flow:"
 msgstr "Débit :"
@@ -37383,19 +37383,19 @@ msgstr "Exportation"
 msgid "Saving As"
 msgstr "Enregistrer sous"
 
-#: libs/ui/KisMainWindow.cpp:2136
+#: libs/ui/KisMainWindow.cpp:2132
 #, kde-format
 msgid "Layers/Masks"
 msgstr "Calques / Masques"
 
-#: libs/ui/KisMainWindow.cpp:2162
+#: libs/ui/KisMainWindow.cpp:2158
 #: plugins/extensions/resourcemanager/dlg_bundle_manager.cpp:201
 #: plugins/extensions/resourcemanager/dlg_bundle_manager.cpp:365
 #, kde-format
 msgid "You don't have any resource bundles enabled."
 msgstr "Vous n'avez aucun lot de ressources activé."
 
-#: libs/ui/KisMainWindow.cpp:2166
+#: libs/ui/KisMainWindow.cpp:2162
 #, kde-format
 msgid ""
 "\n"
@@ -37406,7 +37406,7 @@ msgstr ""
 "Il n'y a aucun préréglage de brosse disponible. Veuillez activer un lot "
 "possédant des préréglages de brosse, avant de continuer.\n"
 
-#: libs/ui/KisMainWindow.cpp:2176
+#: libs/ui/KisMainWindow.cpp:2172
 #: plugins/extensions/resourcemanager/dlg_bundle_manager.cpp:211
 #: plugins/extensions/resourcemanager/dlg_bundle_manager.cpp:377
 #, kde-format
@@ -37417,7 +37417,7 @@ msgstr ""
 "\n"
 "Seules vos ressources locales sont disponibles."
 
-#: libs/ui/KisMainWindow.cpp:2315 libs/ui/KisMainWindow.cpp:2395
+#: libs/ui/KisMainWindow.cpp:2309 libs/ui/KisMainWindow.cpp:2389
 #, kde-format
 msgid ""
 "Could not finish import animation:\n"
@@ -37426,42 +37426,42 @@ msgstr ""
 "Impossible de terminer l'importation de l'animation :\n"
 "%1"
 
-#: libs/ui/KisMainWindow.cpp:2376
+#: libs/ui/KisMainWindow.cpp:2370
 #, kde-format
 msgid "Failed to create new document. Animation import aborted."
 msgstr ""
 "Impossible de créer un nouveau document. Annulation de l'importation pour "
 "l'animation."
 
-#: libs/ui/KisMainWindow.cpp:2822
+#: libs/ui/KisMainWindow.cpp:2820
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Import Workspace..."
 msgstr "&Importer des espaces de travail..."
 
-#: libs/ui/KisMainWindow.cpp:2837
+#: libs/ui/KisMainWindow.cpp:2835
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&New Workspace..."
 msgstr "&Nouvel espace de travail..."
 
-#: libs/ui/KisMainWindow.cpp:2842
+#: libs/ui/KisMainWindow.cpp:2840
 #, kde-format
 msgctxt "@title:window"
 msgid "New Workspace..."
 msgstr "Nouvel espace de travail"
 
-#: libs/ui/KisMainWindow.cpp:2886
+#: libs/ui/KisMainWindow.cpp:2884
 #, kde-format
 msgid "&%1 %2"
 msgstr "&%1 %2"
 
-#: libs/ui/KisMainWindow.cpp:2889
+#: libs/ui/KisMainWindow.cpp:2887
 #, kde-format
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: libs/ui/KisMainWindow.cpp:3061
+#: libs/ui/KisMainWindow.cpp:3059
 #, kde-format
 msgid ""
 "The Krita LittleCMS color management plugin is not installed. Krita will "
@@ -37470,19 +37470,19 @@ msgstr ""
 "Le module externe « Gestionnaire de couleur Little-CMS de Calligra » n'est "
 "pas installé. Krita va s'arrêter maintenant."
 
-#: libs/ui/KisMainWindow.cpp:3077
+#: libs/ui/KisMainWindow.cpp:3075
 #, kde-format
 msgctxt "@title:window"
 msgid "Installation error"
 msgstr "Erreur à l'installation"
 
-#: libs/ui/KisMainWindow.cpp:3190
+#: libs/ui/KisMainWindow.cpp:3188
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Themes"
 msgstr "&Thèmes"
 
-#: libs/ui/KisMainWindow.cpp:3276
+#: libs/ui/KisMainWindow.cpp:3273
 #, kde-format
 msgid "Expanding Spacer"
 msgstr "Expansion de séparateur"
@@ -41463,7 +41463,7 @@ msgstr "Bouton "
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:646
 #: plugins/dockers/widegamutcolorselector/WdgWGSelectorSettings.ui:824
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:219
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2370
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2380
 #, kde-format
 msgid "Rows:"
 msgstr "Lignes :"
@@ -41478,7 +41478,7 @@ msgstr "Lignes :"
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:986
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:296
 #: plugins/extensions/clonesarray/wdg_clonesarray.ui:122
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2360
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2370
 #, kde-format
 msgid "Columns:"
 msgstr "Colonnes :"
@@ -44278,8 +44278,10 @@ msgid "Zoom vertically"
 msgstr "Zoomer verticalement"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
-#, kde-format
-msgid "Onion skins menu"
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
+#, fuzzy, kde-format
+#| msgid "Onion skins menu"
+msgid "Show Onion skins docker"
 msgstr "Menu en peaux d'oignon"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:179
@@ -44288,8 +44290,10 @@ msgid "Audio menu"
 msgstr "Menu audio"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
-#, kde-format
-msgid "Animation settings menu"
+#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
+#, fuzzy, kde-format
+#| msgid "Animation settings menu"
+msgid "Duration and timing menu"
 msgstr "Menu pour les paramètres d'animation"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
@@ -44376,12 +44380,6 @@ msgstr[1] "Ajuster %1 images clés"
 msgid "Animation Timeline"
 msgstr "Frise chronologique de l'animation"
 
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
-msgid "Show Onion skins docker"
-msgstr "Menu en peaux d'oignon"
-
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
 #, fuzzy, kde-format
 #| msgid "Auto"
@@ -44433,12 +44431,6 @@ msgstr "Volume : {n} %"
 #, kde-format
 msgid "Animation audio menu"
 msgstr "Menu pour animation audio"
-
-#: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
-msgid "duration and timing menu"
-msgstr "Menu pour les paramètres d'animation"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
@@ -54173,7 +54165,7 @@ msgstr "Canaux indépendants"
 #. i18n: ectx: property (text), widget (QLabel, labelMode)
 #: plugins/filters/halftone/KisHalftoneConfigWidget.ui:50
 #: plugins/python/highpass/highpass.py:67
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1950
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1960
 #, kde-format
 msgid "Mode:"
 msgstr "Mode :"
@@ -55692,7 +55684,7 @@ msgstr "Seuil de lissage :"
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, labelReverse)
 #: plugins/generators/gradient/KisGradientGeneratorConfigWidget.ui:139
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2051
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2061
 #, kde-format
 msgid "Reverse:"
 msgstr "Inverse :"
@@ -56388,8 +56380,8 @@ msgstr "Incrémental"
 #. i18n: ectx: property (text), widget (QToolButton, liquifySizePressureBox)
 #: plugins/impex/brush/KisWdgOptionsBrush.h:46
 #: plugins/paintops/mypaint/MyPaintSensorPack.h:17
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1976
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2298
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1986
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2308
 #, kde-format
 msgid "Pressure"
 msgstr "Pression"
@@ -56420,7 +56412,7 @@ msgstr "Classement"
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:206
 #: plugins/paintops/libpaintop/forms/wdgtextbrush.ui:152
 #: plugins/paintops/roundmarker/kis_roundmarker_option.ui:36
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2326
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2336
 #, kde-format
 msgid "Spacing:"
 msgstr "Espacement : "
@@ -57739,7 +57731,7 @@ msgstr "Survolez ce texte pour obtenir une info-bulle"
 #. i18n: ectx: property (whatsThis), widget (QFrame, liquifyOptionsLayout)
 #. i18n: ectx: property (toolTip), widget (QTabWidget, advancedParameters)
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:364
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1768
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1778
 #, kde-format
 msgid "<html><head/><body><p><br/></p></body></html>"
 msgstr "<html><head/><body><p><br/></p></body></html>"
@@ -61465,7 +61457,7 @@ msgstr "Tourbillon en sens antihoraire"
 #: plugins/paintops/deform/kis_deform_paintop_settings.cpp:143
 #: plugins/paintops/deform/wdgdeformoptions.ui:79
 #: plugins/tools/basictools/wdgmultihandtool.ui:173
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1798
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1808
 #, kde-format
 msgid "Move"
 msgstr "Déplacer"
@@ -62412,7 +62404,7 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:62
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2287
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2297
 #, kde-format
 msgid "Wash"
 msgstr "Laver"
@@ -66075,7 +66067,7 @@ msgstr "Module externe pour gérer les propriétés des documents sélectionnés
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRotate)
 #: plugins/python/documenttools/tools/rotatetool/rotatetool.py:15
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1823
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1833
 #, kde-format
 msgid "Rotate"
 msgstr "&Tourner"
@@ -66092,7 +66084,7 @@ msgstr "Degrés :"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyScale)
 #: plugins/python/documenttools/tools/scaletool/scaletool.py:16
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:875
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1845
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1855
 #, kde-format
 msgid "Scale"
 msgstr "Redimensionner"
@@ -67220,7 +67212,7 @@ msgid "Multibrush Tool"
 msgstr "Multi-brosse"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:41
-#: plugins/tools/tool_transform2/kis_tool_transform.h:374
+#: plugins/tools/tool_transform2/kis_tool_transform.h:375
 #, kde-format
 msgid "Transform Tool"
 msgstr "Outil de transformation"
@@ -71287,42 +71279,52 @@ msgstr "Tourner de 90° vers la gauche"
 msgid "Keep Aspect Ratio"
 msgstr "Conserver le ratio d'aspect"
 
+#. i18n: ectx: property (toolTip), widget (QCheckBox, chkConstrainMovement)
+#. i18n: ectx: property (text), widget (QCheckBox, chkConstrainMovement)
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
+#, fuzzy, kde-format
+#| msgid "Jitter Movement"
+msgid "Constrain Movement"
+msgstr "Mouvement agité"
+
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
 msgid "Apply"
 msgstr "Appliquer"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:429
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:434
 #, kde-format
 msgid "Transform Tool Actions"
 msgstr "Actions des outils de transformation"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:986
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:993
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform locked layers"
 msgstr "Impossible de transformer des calques verrouillés"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:992
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:999
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform hidden layers"
 msgstr "Impossible transformer des calques masqués"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:998
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1005
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot use transform tool on this set of layers"
 msgstr ""
 "Impossible d'utiliser l'outil de transformation sur cet ensemble de calques"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1014
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1022
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool"
 msgstr "Le type de calque ne peut être utilisé par l'outil de transformation."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1021
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1029
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Layer type cannot use the transform tool. Use transform mask instead."
@@ -71330,7 +71332,7 @@ msgstr ""
 "Le type de calque ne peut être utiliser par l'outil de transformation. "
 "Utiliser le masque de transformation à la place."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1040
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1050
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -71340,7 +71342,7 @@ msgstr ""
 "Le calque possède des enfants avec des masques de transformation. Veuillez "
 "les désactiver avant de procéder à la transformation."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1053
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1065
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Selections are not used when editing transform masks "
@@ -71348,14 +71350,14 @@ msgstr ""
 "Les sélections ne sont pas utilisées lors de l'édition de masques de "
 "transformation"
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1138
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1177
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1150
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1189
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid "Cannot transform empty layer "
 msgstr "Impossible transformer un calque vide "
 
-#: plugins/tools/tool_transform2/kis_tool_transform.cc:1164
+#: plugins/tools/tool_transform2/kis_tool_transform.cc:1176
 #, kde-format
 msgctxt "floating message in transformation tool"
 msgid ""
@@ -71365,7 +71367,7 @@ msgstr ""
 "Les sous-calques invisibles seront aussi transformés. Verrouiller les "
 "calques, si vous ne voulez pas qu'ils soient transformés."
 
-#: plugins/tools/tool_transform2/kis_tool_transform.h:373
+#: plugins/tools/tool_transform2/kis_tool_transform.h:374
 #, kde-format
 msgid "Transform a layer or a selection"
 msgstr "Transformer un calque ou une sélection"
@@ -71385,19 +71387,19 @@ msgstr "Fort (rigide)"
 msgid "Strongest (Similitude)"
 msgstr "Le plus fort (similitude)"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:218
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:219
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Size of the deformation brush"
 msgstr "Taille de la brosse de déformation"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:225
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:226
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Amount of the deformation you get"
 msgstr "Importance de la déformation obtenue"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:232
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:233
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -71406,7 +71408,7 @@ msgstr ""
 "Hors du mode de construction, indique à quelle vitesse la limite de "
 "déformation sera atteinte."
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:237
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:238
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -71419,13 +71421,13 @@ msgstr ""
 "limite, tandis que le mode lavage déforme la pièce graduellement jusqu'au "
 "niveau de déformation sélectionné."
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:245
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:246
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Space between two sequential applications of the deformation"
 msgstr "Espace entre deux applications successives de la déformation"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:250
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:251
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale <b>Size</b> value according to current stylus pressure"
@@ -71433,7 +71435,7 @@ msgstr ""
 "Dimensionner la valeur de la <interface>taille</interface> selon la pression "
 "courante sur le stylet."
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:255
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:256
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale <b>Amount</b> value according to current stylus pressure"
@@ -71441,44 +71443,44 @@ msgstr ""
 "Dimensionner la valeur de la <interface>quantité</interface> selon la "
 "pression courante sur le stylet."
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:260
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:261
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reverse direction of the current deformation tool"
 msgstr "Inverser le sens de l'outil de déformation actuel"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:278
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:279
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move: drag the image along the brush stroke"
 msgstr "Déplacer : fait glisser l'image le long du trait de brosse"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:279
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:280
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale: grow/shrink image under cursor"
 msgstr "Redimensionner : agrandir/réduire l'image sous le pointeur"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:280
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:281
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rotate: twirl image under cursor"
 msgstr "Tourner : fait tourner l'image sous le pointeur"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:281
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:282
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Offset: shift the image to the right of the stroke direction"
 msgstr ""
 "Décaler : déplace l'image vers la droite par rapport à la direction du tracé"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:282
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:283
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo: erase actions of other tools"
 msgstr "Annuler : efface les actions des autres outils"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:284
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:285
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -71486,63 +71488,63 @@ msgid ""
 "the affected area centered"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:304
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:305
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Rotate the affected area back toward its original orientation"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:305
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:306
 #, fuzzy, kde-format
 #| msgid "Set the rotation of the pattern"
 msgctxt "@info:tooltip"
 msgid "Keep the current rotation of the affected area"
 msgstr "Définir la rotation de la forme"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:306
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:307
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Scale the affected area back toward its original size"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:307
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:308
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep the current overall scale of the affected area"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:308
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:309
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove simple stretch or squash from the affected area"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:309
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:310
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep simple stretch or squash while removing shear-like distortion"
 msgstr ""
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:734
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:737
 #, kde-format
 msgid "Switch between editing and deforming cage"
 msgstr "Bascule entre l'édition et la cage de déformation"
 
 #. i18n: ectx: property (text), widget (QPushButton, lockUnlockPointsButton)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:798
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1588
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:801
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1598
 #, kde-format
 msgid "Lock Points"
 msgstr "Verrouiller les points"
 
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:800
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:803
 #, kde-format
 msgid "Unlock Points"
 msgstr "Déverrouiller les points"
 
 #. i18n: ectx: property (text), widget (QLabel, cageTransformDirections)
-#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:877
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1641
+#: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:880
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1651
 #, kde-format
 msgid "Create 3 points on the canvas to begin"
 msgstr "Créer 3 points sur le tableau pour commencer"
@@ -71794,121 +71796,121 @@ msgid "Mouse actions scale around the pivot point"
 msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1113
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1123
 #, kde-format
 msgid "Shear"
 msgstr "Cisaillement"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearX)
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearXBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1142
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1205
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1152
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1215
 #, kde-format
 msgid "Horizontal Shear"
 msgstr "Cisaillement horizontal"
 
 #. i18n: ectx: property (toolTip), widget (KisDoubleSliderSpinBox, shearYBox)
 #. i18n: ectx: property (toolTip), widget (QLabel, label_shearY)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1164
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1183
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1174
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1193
 #, kde-format
 msgid "Vertical Shear"
 msgstr "Cisaillement vertical"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipXButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1238
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1248
 #, kde-format
 msgid "Flip selection horizontally"
 msgstr "Retourner la sélection horizontalement"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, flipYButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1263
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1273
 #, kde-format
 msgid "Flip selection vertically"
 msgstr "Retourner la sélection verticalement"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1304
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1314
 #, kde-format
 msgid "Rotate selection counter-clockwise 90 degrees"
 msgstr "Tourner la sélection de 90° vers la gauche"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, rotateCWButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1329
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1339
 #, kde-format
 msgid "Rotate the selection clockwise 90 degrees"
 msgstr "Tourner la sélection de 90° vers la droite"
 
 #. i18n: ectx: property (text), widget (QLabel, flexibilityLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1408
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1418
 #, kde-format
 msgid "Fle&xibility:"
 msgstr "Fle&xibilité :"
 
 #. i18n: ectx: property (text), widget (QLabel, warpTypeLabel)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1437
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1447
 #, kde-format
 msgid "Anc&hor Strength:"
 msgstr "Force de l'an&crage :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1455
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1465
 #, kde-format
 msgid "Anchor Points"
 msgstr "Points d'ancrage"
 
 #. i18n: ectx: property (text), widget (QRadioButton, defaultRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1490
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1500
 #, kde-format
 msgid "Subdi&vide"
 msgstr "Subdi&viser"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customRadioButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1547
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1557
 #, kde-format
 msgid "Draw"
 msgstr "Tracer"
 
 #. i18n: ectx: property (text), widget (QPushButton, resetPointsButton)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1581
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1591
 #, kde-format
 msgid "Clear Points"
 msgstr "Effacer les points"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageAddEditRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1648
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1658
 #, kde-format
 msgid "Add/Ed&it Anchor Points"
 msgstr "Ajouter/modifier des points d'ancrage"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cageDeformRadio)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1664
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1674
 #, kde-format
 msgid "Defor&m Selection"
 msgstr "Déformer la sélection"
 
 #. i18n: ectx: property (text), widget (QLabel, adjustGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1695
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1705
 #, kde-format
 msgid "Adjust Granularity :"
 msgstr "Ajuster la granularité :"
 
 #. i18n: ectx: property (text), widget (QLabel, previewGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1704
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1714
 #, kde-format
 msgctxt "The Granularity value for Cage Transformation Preview"
 msgid "Preview"
 msgstr "Aperçu"
 
 #. i18n: ectx: property (text), widget (QLabel, realGranularity)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1721
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1731
 #, kde-format
 msgctxt "The Granularity value for Cage Transformation Result"
 msgid "Real"
 msgstr "Réel"
 
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShape)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1911
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:1921
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Reorder shapes"
@@ -71918,9 +71920,9 @@ msgstr "Réorganiser les formes"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScaleOriginal)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchOriginal)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2076
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2141
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2206
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2086
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2151
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2216
 #, fuzzy, kde-format
 #| msgid "Original"
 msgid "To original"
@@ -71929,9 +71931,9 @@ msgstr "Original"
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeRotationPreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeScalePreserve)
 #. i18n: ectx: property (text), widget (QToolButton, liquifyRestoreShapeStretchPreserve)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2095
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2160
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2225
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2105
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2170
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2235
 #, fuzzy, kde-format
 #| msgctxt "Transparency behavior button in propagate colors filter"
 #| msgid "Preserve"
@@ -71939,45 +71941,45 @@ msgid "Preserve"
 msgstr "Préserver"
 
 #. i18n: ectx: property (text), widget (QLabel, lblLiquifyShapeStretch)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2188
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2198
 #, fuzzy, kde-format
 #| msgid "Stretched"
 msgid "Stretch:"
 msgstr "Étiré"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAmount)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2265
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2275
 #, kde-format
 msgctxt "Amount of transformation"
 msgid "Amount:"
 msgstr "Quantité :"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2282
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2292
 #, kde-format
 msgid "Build Up"
 msgstr "Construction"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2354
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2364
 #, kde-format
 msgid "Mesh size"
 msgstr "Taille du maillage"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkShowControlPoints)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2383
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2393
 #, kde-format
 msgid "Show handles"
 msgstr "Afficher les poignées"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSymmetricalHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2390
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2400
 #, kde-format
 msgid "Lock handles symmetrically"
 msgstr "Verrouiller symétriquement les poignées"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleHandles)
-#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2397
+#: plugins/tools/tool_transform2/wdg_tool_transform.ui:2407
 #, kde-format
 msgid "Scale handles proportionally"
 msgstr "La mise à l'échelle est gérée proportionnellement."
@@ -72333,6 +72335,12 @@ msgstr ""
 "Basculer entre la gamme complète et une sous-gamme.\n"
 "Gamme complète : [%1, %2]\n"
 "Sous-gamme : [%3, %4]"
+
+#~ msgid "Onion skins menu"
+#~ msgstr "Menu en peaux d'oignon"
+
+#~ msgid "Animation settings menu"
+#~ msgstr "Menu pour les paramètres d'animation"
 
 #~ msgid "Transform around pivot point (Alt)"
 #~ msgstr "Transformer autour du point de pivot (Alt)"

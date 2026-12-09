@@ -1011,21 +1011,15 @@ QFont KisWelcomePageWidget::largerFont()
 
 void KisWelcomePageWidget::recentFilesResized()
 {
-    int scrollSize = qApp->style()->pixelMetric(QStyle::PM_SliderThickness);
     int spacing = 8;
+    int iconDefaultWidth = KisRecentDocumentsModelWrapper::DEFAULT_ICON_SIZE_LENGTH + spacing;
+    int scrollWidth = qApp->style()->pixelMetric(QStyle::PM_SliderThickness);
+    int availableWidth = recentDocumentsListView->width() - scrollWidth - 2;
 
-    int iconLength = KisRecentDocumentsModelWrapper::DEFALT_ICON_SIZE_LENGTH + spacing;
+    int iconsPerRow = qMax(1, int(availableWidth / iconDefaultWidth));
+    int iconWidth = floor(availableWidth / iconsPerRow) - spacing;
 
-    int currentSize = recentDocumentsListView->size().width()-scrollSize-2;
-    int iconAmount = floor(currentSize/iconLength);
-    int length;
-    if (iconAmount > 0) {
-        length = qMax(1, int(floor(currentSize / iconAmount) - spacing));
-    } else {
-        length = 1;
-    }
-
-    recentDocumentsListView->setIconSize(QSize(length,length));
+    recentDocumentsListView->setIconSize(QSize(iconWidth, iconWidth));
 }
 
 void KisWelcomePageWidget::newsStateChanged(bool hasNews)

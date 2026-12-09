@@ -279,10 +279,13 @@ def write_opf_file(path, configDictionary, htmlFiles, pagesList, coverpageurl, c
         refine2.appendChild(opfFile.createTextNode("1"))
         opfMeta.appendChild(refine2)
 
+        # series, via dc:title.
         seriesTitle = opfFile.createElement("dc:title")
         seriesTitle.appendChild(opfFile.createTextNode(str(configDictionary["seriesName"])))
         seriesTitle.setAttribute("id", "series")
         opfMeta.appendChild(seriesTitle)
+
+
 
         refineS = opfFile.createElement("meta")
         refineS.setAttribute("refines", "#series")
@@ -290,18 +293,41 @@ def write_opf_file(path, configDictionary, htmlFiles, pagesList, coverpageurl, c
         refineS.appendChild(opfFile.createTextNode("collection"))
         opfMeta.appendChild(refineS)
 
+
         refineS2 = opfFile.createElement("meta")
         refineS2.setAttribute("refines", "#series")
         refineS2.setAttribute("property", "display-seq")
         refineS2.appendChild(opfFile.createTextNode("2"))
         opfMeta.appendChild(refineS2)
 
+        seriesAlt = opfFile.createElement("meta")
+        seriesAlt.setAttribute("property", "belongs-to-collection")
+        seriesAlt.setAttribute("id", "series2")
+        seriesAlt.appendChild(opfFile.createTextNode(str(configDictionary["seriesName"])))
+        opfMeta.appendChild(seriesAlt)
+
+        refineSAlt = opfFile.createElement("meta")
+        refineSAlt.setAttribute("refines", "#series2")
+        refineSAlt.setAttribute("property", "collection-type")
+        refineSAlt.appendChild(opfFile.createTextNode("series"))
+        opfMeta.appendChild(refineSAlt)
+
         if "seriesNumber" in configDictionary.keys():
             refineS3 = opfFile.createElement("meta")
             refineS3.setAttribute("refines", "#series")
             refineS3.setAttribute("property", "group-position")
-            refineS3.appendChild(opfFile.createTextNode(str(configDictionary["seriesNumber"])))
+            sequenceNo = str(configDictionary["seriesNumber"]);
+            if "seriesVolume" in configDictionary.keys():
+                sequenceNo = str(configDictionary["seriesVolume"])+"."+sequenceNo
+            refineS3.appendChild(opfFile.createTextNode(sequenceNo))
             opfMeta.appendChild(refineS3)
+            refineS3Alt = opfFile.createElement("meta")
+            refineS3Alt.setAttribute("refines", "#series2")
+            refineS3Alt.setAttribute("property", "group-position")
+            refineS3Alt.appendChild(opfFile.createTextNode(sequenceNo))
+            opfMeta.appendChild(refineS3Alt)
+
+
 
     uuid = str(configDictionary["uuid"])
     uuid = uuid.strip("{")
@@ -709,7 +735,7 @@ def write_nav_file(path, configDictionary, htmlFiles, listOfNavItems):
         li = navDoc.createElement("li")
         anchor = navDoc.createElement("a")
         anchor.setAttribute("href", os.path.relpath(htmlFiles[1], str(path)))
-        anchor.appendChild(navDoc.createTextNode(str(i)))
+        anchor.appendChild(navDoc.createTextNode(str(i+1)))
         li.appendChild(anchor)
         olpages.appendChild(li)
     pageslist.appendChild(olpages)
@@ -779,8 +805,9 @@ def write_ncx_file(path, configDictionary, htmlFiles, listOfNavItems):
     navPoint.setAttribute("id", "navPoint-1")
     navPoint.setAttribute("playOrder", "1")
     navLabel = tocDoc.createElement("navLabel")
-    navLabelText = tocDoc.createElement("text")
-    navLabelText.appendChild(tocDoc.createTextNode("Start"))
+    if len(listOfNavItems.keys()) == 0:
+        navLabelText = tocDoc.createElement("text")
+        navLabelText.appendChild(tocDoc.createTextNode("Start"))
     navLabel.appendChild(navLabelText)
     navContent = tocDoc.createElement("content")
     navContent.setAttribute("src", os.path.relpath(htmlFiles[0], str(path)))

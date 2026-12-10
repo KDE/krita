@@ -312,6 +312,15 @@ public:
     static DisplayProtocol preferedDisplayProtocol(const QSettings *settings, bool defaultValue = false);
     DisplayProtocol preferredDisplayProtocol(bool defaultValue = false) const;
     void setPreferredDisplayProtocol(DisplayProtocol value);
+
+    enum AssumedPickedColorColorSpace {
+        AssumeSRgb,
+        AssumeRec709G22
+    };
+
+    AssumedPickedColorColorSpace assumedPickedColorColorSpace(bool defaultValue = false) const;
+    void setAssumedPickedColorColorSpace(AssumedPickedColorColorSpace value);
+
 #endif /* HAVE_WAYLAND */
 
     bool forceOpenGLFenceWorkaround(bool defaultValue = false) const;

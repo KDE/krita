@@ -1181,6 +1181,35 @@ void KisConfig::setPreferredDisplayProtocol(DisplayProtocol value)
     kritarc.setValue("preferredDisplayProtocol", displayProtocolToString(value));
 }
 
+KisConfig::AssumedPickedColorColorSpace KisConfig::assumedPickedColorColorSpace(bool defaultValue) const
+{
+    const QString colorSpaceStr = defaultValue
+        ? "srgb"
+        : m_cfg.readEntry("assumedPickedColorColorSpace", "srgb");
+
+    if (colorSpaceStr == "rec709g22") {
+        return AssumedPickedColorColorSpace::AssumeRec709G22;
+    }
+
+    return AssumedPickedColorColorSpace::AssumeSRgb;
+}
+
+void KisConfig::setAssumedPickedColorColorSpace(AssumedPickedColorColorSpace value)
+{
+    QString colorSpaceStr;
+
+    switch (value) {
+        case AssumedPickedColorColorSpace::AssumeSRgb:
+            colorSpaceStr = "srgb";
+            break;
+        case AssumedPickedColorColorSpace::AssumeRec709G22:
+            colorSpaceStr = "rec709g22";
+            break;
+    }
+
+    m_cfg.writeEntry("assumedPickedColorColorSpace", colorSpaceStr);
+}
+
 #endif /* HAVE_WAYLAND */
 
 int KisConfig::openGLTextureSize(bool defaultValue) const
@@ -3254,4 +3283,3 @@ QDebug operator<<(QDebug debug, const KisConfig::CanvasSurfaceBitDepthMode &mode
 
     return debug.space();
 }
-

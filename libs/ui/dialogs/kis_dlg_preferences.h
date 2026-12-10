@@ -226,6 +226,9 @@ public:
     void setDefault();
     WdgColorSettings  *m_page;
     QButtonGroup m_pasteBehaviourGroup;
+#ifdef HAVE_WAYLAND
+    QButtonGroup m_pickedColorColorSpaceGroup;
+#endif
     QList<QLabel*> m_monitorProfileLabels;
     QList<KisSqueezedComboBox*> m_monitorProfileWidgets;
     QScopedPointer<KisProofingConfigModel> m_proofModel;

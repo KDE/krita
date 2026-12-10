@@ -359,7 +359,14 @@ void KisScreenColorSampler::colorPicked(const QColor& color)
 {
     KoColor col(Qt::white, KoColorSpaceRegistry::instance()->rgb8());
     col.fromQColor(color);
-    if (qEnvironmentVariableIsSet("KRITA_USE_GAMMA22_FOR_COLOR_PICKING")) {
+
+    /**
+     * KWin doesn't follow the XDG Desktop Portal specification, so we should
+     * let the user assign a different profile to it.
+     *
+     * See: https://bugs.kde.org/show_bug.cgi?id=527521
+     */
+    if (KisConfig(true).assumedPickedColorColorSpace() == KisConfig::AssumeRec709G22) {
         const KoColorProfile *profile = KoColorSpaceRegistry::instance()->profileFor(KoColorProfileQuery(PRIMARIES_ITU_R_BT_709_5, TRC_ITU_R_BT_470_6_SYSTEM_M));
         col.setProfile(profile);
     }

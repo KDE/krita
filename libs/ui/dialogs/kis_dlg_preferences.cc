@@ -1383,6 +1383,22 @@ ColorSettingsTab::ColorSettingsTab(QWidget *parent, const char *name)
     m_page->cmbWorkingColorSpace->setCurrent(cfg.workingColorSpace());
     m_page->cmbWorkingColorSpace->setEnabled(cfg.useDefaultColorSpace());
 
+#ifdef HAVE_WAYLAND
+    {
+        m_pickedColorColorSpaceGroup.addButton(m_page->radioAssumeSRgb, KisConfig::AssumeSRgb);
+        m_pickedColorColorSpaceGroup.addButton(m_page->radioAssumeRec709G22, KisConfig::AssumeRec709G22);
+
+        QAbstractButton *button = m_pickedColorColorSpaceGroup.button(cfg.assumedPickedColorColorSpace());
+        KIS_ASSERT(button);
+
+        if (button) {
+            button->setChecked(true);
+        }
+    }
+#else
+    grpPickedColorColorSpace->setVisible(false);
+#endif
+
     if (!m_colorManagedByOS) {
         m_page->bnAddColorProfile->setIcon(koIcon("document-import-16"));
         connect(m_page->bnAddColorProfile, SIGNAL(clicked()), SLOT(installProfile()));
@@ -1693,11 +1709,22 @@ void ColorSettingsTab::setDefault()
     m_page->chkAllowLCMSOptimization->setChecked(cfg.allowLCMSOptimization(true));
     m_page->chkForcePaletteColor->setChecked(cfg.forcePaletteColors(true));
     m_page->cmbMonitorIntent->setCurrentIndex(cfg.monitorRenderIntent(true));
-    QAbstractButton *button = m_pasteBehaviourGroup.button(cfg.pasteBehaviour(true));
-    Q_ASSERT(button);
-    if (button) {
-        button->setChecked(true);
+    {
+        QAbstractButton *button = m_pasteBehaviourGroup.button(cfg.pasteBehaviour(true));
+        Q_ASSERT(button);
+        if (button) {
+            button->setChecked(true);
+        }
     }
+#ifdef HAVE_WAYLAND
+    {
+        QAbstractButton *button = m_pickedColorColorSpaceGroup.button(cfg.assumedPickedColorColorSpace(true));
+        Q_ASSERT(button);
+        if (button) {
+            button->setChecked(true);
+        }
+    }
+#endif /* HAVE_WAYLAND */
 }
 
 
@@ -3327,6 +3354,9 @@ bool KisDlgPreferences::editPreferences(std::optional<PageDesc>page)
         cfg.setAllowLCMSOptimization(m_colorSettings->m_page->chkAllowLCMSOptimization->isChecked());
         cfg.setForcePaletteColors(m_colorSettings->m_page->chkForcePaletteColor->isChecked());
         cfg.setPasteBehaviour(m_colorSettings->m_pasteBehaviourGroup.checkedId());
+#ifdef HAVE_WAYLAND
+        cfg.setAssumedPickedColorColorSpace(KisConfig::AssumedPickedColorColorSpace(m_colorSettings->m_pickedColorColorSpaceGroup.checkedId()));
+#endif /* HAVE_WAYLAND */
         cfg.setRenderIntent(m_colorSettings->m_page->cmbMonitorIntent->currentIndex());
 
         // Tablet settings

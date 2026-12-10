@@ -33,7 +33,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:02+0000\n"
-"PO-Revision-Date: 2026-11-29 00:14+0100\n"
+"PO-Revision-Date: 2026-12-07 19:15+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -43889,10 +43889,9 @@ msgstr "Ingrandimento in verticale"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Menu bucce di cipolla"
+msgstr "Mostra l'area di aggancio Bucce di cipolla"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:179
 #, kde-format
@@ -43991,10 +43990,9 @@ msgid "Animation Timeline"
 msgstr "Linea temporale dell'animazione"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Automatica"
+msgstr "Chiave automatica"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -44007,10 +44005,9 @@ msgid "AutoKey Duplicate"
 msgstr "Chiave automatica - duplicato"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Menu audio"
+msgstr "menu chiave automatica"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -68233,11 +68230,9 @@ msgstr ""
 "%1"
 
 #: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
-#, fuzzy
-#| msgid "Load Reference Images"
 msgctxt "(qtundo-format)"
 msgid "Crop Reference Image"
-msgstr "Carica le immagini di riferimento"
+msgstr "Ritaglia l'immagine di riferimento"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
@@ -71194,12 +71189,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Usa il punto pivot anche quando ridimensioni utilizzando le maniglie sulla "
+"tela. Premi il tasto Alt per ignorare la scelta corrente."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Le azioni del mouse ridimensionano attorno al punto pivot"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1123

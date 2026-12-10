@@ -83,7 +83,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:02+0000\n"
-"PO-Revision-Date: 2026-12-03 07:54+0200\n"
+"PO-Revision-Date: 2026-12-09 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -44326,8 +44326,7 @@ msgstr "Меню звука"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "duration and timing menu"
+#, kde-format
 msgid "Duration and timing menu"
 msgstr "Меню длительности и временных параметров"
 
@@ -71328,10 +71327,9 @@ msgstr "Сохранить пропорции"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "Дрожание при движении"
+msgstr "Ограничить перемещение"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format

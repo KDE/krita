@@ -229,16 +229,6 @@ extern "C" MAIN_EXPORT int MAIN_FN(int argc, char **argv)
 
     bool runningInKDE = !qgetenv("KDE_FULL_SESSION").isEmpty();
 
-#if defined HAVE_X11
-    if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
-        qputenv("QT_QPA_PLATFORM", "xcb");
-    }
-#elif defined Q_OS_WIN
-    if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
-        qputenv("QT_QPA_PLATFORM", "windows:darkmode=1");
-    }
-#endif
-
     // Workaround a bug in QNetworkManager
     qputenv("QT_BEARER_POLL_TIMEOUT", QByteArray::number(-1));
 
@@ -404,6 +394,23 @@ extern "C" MAIN_EXPORT int MAIN_FN(int argc, char **argv)
         if (kritarc.value("EnableHiDPIFractionalScaling", false).toBool()) {
             QGuiApplication::setHighDpiScaleFactorRoundingPolicy(Qt::HighDpiScaleFactorRoundingPolicy::PassThrough);
         }
+#endif
+
+#if defined HAVE_WAYLAND
+    KisConfig::DisplayProtocol preferredDisplayProtocol = KisConfig::preferedDisplayProtocol(&kritarc);
+    if (preferredDisplayProtocol == KisConfig::DisplayProtocolDefault) {
+        // if not explicitly requested by the user or distribution,
+        // force XCB
+        if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
+            qputenv("QT_QPA_PLATFORM", "xcb");
+        }
+    } else {
+        qputenv("QT_QPA_PLATFORM", KisConfig::preferedDisplayProtocol(&kritarc) == KisConfig::DisplayProtocolWayland ? "wayland" : "xcb");
+    }
+#elif defined HAVE_X11
+    if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
+        qputenv("QT_QPA_PLATFORM", "xcb");
+    }
 #endif
 
 #ifdef HAVE_X11

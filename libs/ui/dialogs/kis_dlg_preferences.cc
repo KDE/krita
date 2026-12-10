@@ -2303,6 +2303,55 @@ DisplaySettingsTab::DisplaySettingsTab(QWidget *parent, const char *name)
 {
     KisConfig cfg(true);
 
+#ifdef HAVE_WAYLAND
+    {
+        const QString protocolDefault = i18nc("@item:inlistbox", "Default");
+        const QString protocolX11 = i18nc("@item:inlistbox", "X11");
+        const QString protocolWayland = i18nc("@item:inlistbox", "Wayland");
+
+        const KisConfig::DisplayProtocol preferredProtocol = cfg.preferredDisplayProtocol();
+
+        auto currentProtocol = []() -> std::optional<KisConfig::DisplayProtocol> {
+            const QString platformName = qApp->platformName();
+            if (platformName == "wayland") {
+                return KisConfig::DisplayProtocolWayland;
+            } else if (platformName == "xcb") {
+                return KisConfig::DisplayProtocolXcb;
+            } else {
+                qWarning().nospace() << "WARNING: Unknown plaform plugin name reported by QApplication: \""
+                                     << platformName << "\"";
+            }
+
+            return std::nullopt;
+        }();
+
+        if (currentProtocol) {
+            lblCurrentDisplayProtocolValue->setText(*currentProtocol == KisConfig::DisplayProtocolWayland ? protocolWayland : protocolX11);
+        } else {
+            lblCurrentDisplayProtocolValue->setText(i18nc("display protocol", "Unknown"));
+        }
+
+        cmbPreferredDisplayProtocol->addItem(protocolDefault, KisConfig::DisplayProtocolDefault);
+        cmbPreferredDisplayProtocol->addItem(protocolX11, KisConfig::DisplayProtocolXcb);
+        cmbPreferredDisplayProtocol->addItem(protocolWayland, KisConfig::DisplayProtocolWayland);
+
+        cmbPreferredDisplayProtocol->setToolTip(i18nc("@info:tooltip",
+            "<p>Selects a preferred display protocol. Needs restart.</p>"));
+
+        int index = cmbPreferredDisplayProtocol->findData(preferredProtocol);
+
+        KIS_SAFE_ASSERT_RECOVER(index >= 0) {
+            index = 0;
+        }
+        cmbPreferredDisplayProtocol->setCurrentIndex(index);
+    }
+#else
+    lblCurrentDisplayProtocolValue->setVisible(false);
+    cmbPreferredDisplayProtocol->setVisible(false);
+    lblPreferredDisplayProtocol->setVisible(false);
+    lblCurrentDisplayProtocol->setVisible(false);
+#endif /* HAVE_WAYLAND */
+
     const QString rendererOpenGLText = i18nc("canvas renderer", "OpenGL");
     const QString rendererSoftwareText = i18nc("canvas renderer", "Software Renderer (very slow)");
 #ifdef Q_OS_WIN
@@ -2610,6 +2659,24 @@ void DisplaySettingsTab::setDefault()
 
     cmbPreferedRootSurfaceFormat->setCurrentIndex(formatToIndex(KisConfig::BT709_G22));
     slotPreferredSurfaceFormatChanged(cmbPreferedRootSurfaceFormat->currentIndex());
+
+    if (KisOpenGL::xcbGlProviderProtocol().has_value()) {
+        cfg.setPreferXcbEglProvider(cfg.preferXcbEglProvider(true));
+    }
+
+#ifdef HAVE_WAYLAND
+    {
+        auto defaultValue = cfg.preferredDisplayProtocol(true);
+        cfg.setPreferredDisplayProtocol(defaultValue);
+        int index = cmbPreferredDisplayProtocol->findData(defaultValue);
+
+        KIS_SAFE_ASSERT_RECOVER(index >= 0)
+        {
+            index = 0;
+        }
+        cmbPreferredDisplayProtocol->setCurrentIndex(index);
+    }
+#endif
 }
 
 void DisplaySettingsTab::slotUseOpenGLToggled(bool isChecked)
@@ -3324,6 +3391,10 @@ bool KisDlgPreferences::editPreferences(std::optional<PageDesc>page)
         if (KisOpenGL::xcbGlProviderProtocol().has_value()) {
             cfg.setPreferXcbEglProvider(m_displaySettings->cmbPreferredXcbGlApi->currentData().value<KisOpenGL::XcbGLProviderProtocol>() == KisOpenGL::XCB_EGL);
         }
+
+#ifdef HAVE_WAYLAND
+        cfg.setPreferredDisplayProtocol(m_displaySettings->cmbPreferredDisplayProtocol->currentData().value<KisConfig::DisplayProtocol>());
+#endif
 
         cfg.setUseOpenGLTextureBuffer(m_displaySettings->chkUseTextureBuffer->isChecked());
         cfg.setOpenGLFilteringMode(m_displaySettings->cmbFilterMode->currentIndex());

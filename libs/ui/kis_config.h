@@ -302,6 +302,18 @@ public:
     bool preferXcbEglProvider(bool defaultValue = false) const;
     void setPreferXcbEglProvider(bool value);
 
+#ifdef HAVE_WAYLAND
+    enum DisplayProtocol {
+        DisplayProtocolDefault,
+        DisplayProtocolXcb,
+        DisplayProtocolWayland,
+    };
+
+    static DisplayProtocol preferedDisplayProtocol(const QSettings *settings, bool defaultValue = false);
+    DisplayProtocol preferredDisplayProtocol(bool defaultValue = false) const;
+    void setPreferredDisplayProtocol(DisplayProtocol value);
+#endif /* HAVE_WAYLAND */
+
     bool forceOpenGLFenceWorkaround(bool defaultValue = false) const;
 
     int numMipmapLevels(bool defaultValue = false) const;

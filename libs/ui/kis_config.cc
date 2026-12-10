@@ -1130,6 +1130,59 @@ void KisConfig::setPreferXcbEglProvider(bool value)
     kritarc.setValue("preferXcbEglProvider", value);
 }
 
+#ifdef HAVE_WAYLAND
+
+namespace {
+    KisConfig::DisplayProtocol stringToDisplayProtocol(const QString &value) {
+        if (value == "default") {
+            return KisConfig::DisplayProtocolDefault;
+        } else if (value == "wayland") {
+            return KisConfig::DisplayProtocolWayland;
+        } else if (value == "xcb") {
+            return KisConfig::DisplayProtocolXcb;
+        } else {
+            qWarning().nospace() << "WARNING: Unknown display protocol value in config file: \"" << value << "\", falling back to \"default\"";
+        }
+
+        return KisConfig::DisplayProtocolDefault;
+    }
+
+    QString displayProtocolToString(KisConfig::DisplayProtocol value) {
+        switch (value) {
+        case KisConfig::DisplayProtocolDefault:
+            return "default";
+        case KisConfig::DisplayProtocolXcb:
+            return "xcb";
+        case KisConfig::DisplayProtocolWayland:
+            return "wayland";
+        }
+
+        Q_UNREACHABLE_RETURN("default");
+    }
+}
+
+KisConfig::DisplayProtocol KisConfig::preferedDisplayProtocol(const QSettings *settings, bool defaultValue)
+{
+    if (defaultValue) return DisplayProtocolDefault;
+    return stringToDisplayProtocol(settings->value("preferredDisplayProtocol", "default").toString());
+}
+
+KisConfig::DisplayProtocol KisConfig::preferredDisplayProtocol(bool defaultValue) const
+{
+    const QString configPath = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
+    QSettings kritarc(configPath + QStringLiteral("/kritadisplayrc"), QSettings::IniFormat);
+    return preferedDisplayProtocol(&kritarc, defaultValue);
+}
+
+void KisConfig::setPreferredDisplayProtocol(DisplayProtocol value)
+{
+    const QString configPath = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
+    QSettings kritarc(configPath + QStringLiteral("/kritadisplayrc"), QSettings::IniFormat);
+    kritarc.setValue("preferredDisplayProtocol", displayProtocolToString(value));
+}
+
+#endif /* HAVE_WAYLAND */
+
 int KisConfig::openGLTextureSize(bool defaultValue) const
 {
     return (defaultValue ? 256 : m_cfg.readEntry("textureSize", 256));

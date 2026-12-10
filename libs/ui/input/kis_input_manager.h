@@ -56,6 +56,12 @@ public:
 
     void registerPopupWidget(KisPopupWidgetInterface *popupWidget);
 
+    /**
+     * If there's an on-screen popup widget, this will dismiss it and return
+     * true. Otherwise it does nothing and returns false.
+     */
+    bool dismissPopupWidget();
+
     void toggleTabletLogger();
 
     /**

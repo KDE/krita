@@ -121,6 +121,16 @@ void KisInputManager::deregisterPopupWidget()
     d->popupWidget = nullptr;
 }
 
+bool KisInputManager::dismissPopupWidget()
+{
+    if (d->popupWidget && d->popupWidget->onScreen()) {
+        d->popupWidget->dismiss();
+        return true;
+    } else {
+        return false;
+    }
+}
+
 void KisInputManager::slotConfigChanged()
 {
 #ifdef Q_OS_WIN

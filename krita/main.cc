@@ -397,15 +397,21 @@ extern "C" MAIN_EXPORT int MAIN_FN(int argc, char **argv)
 #endif
 
 #if defined HAVE_WAYLAND
-    KisConfig::DisplayProtocol preferredDisplayProtocol = KisConfig::preferedDisplayProtocol(&kritarc);
-    if (preferredDisplayProtocol == KisConfig::DisplayProtocolDefault) {
-        // if not explicitly requested by the user or distribution,
-        // force XCB
-        if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
-            qputenv("QT_QPA_PLATFORM", "xcb");
-        }
+    if (qEnvironmentVariableIsSet("KRITA_QPA_PLATFORM_OVERRIDE")) {
+        qputenv("QT_QPA_PLATFORM", qgetenv("KRITA_QPA_PLATFORM_OVERRIDE"));
     } else {
-        qputenv("QT_QPA_PLATFORM", KisConfig::preferedDisplayProtocol(&kritarc) == KisConfig::DisplayProtocolWayland ? "wayland" : "xcb");
+        KisConfig::DisplayProtocol preferredDisplayProtocol = KisConfig::preferedDisplayProtocol(&kritarc);
+        if (preferredDisplayProtocol == KisConfig::DisplayProtocolDefault) {
+            // if not explicitly requested by the user or distribution,
+            // force XCB
+            if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
+                qputenv("QT_QPA_PLATFORM", "xcb");
+            }
+        } else {
+            qputenv("QT_QPA_PLATFORM",
+                    KisConfig::preferedDisplayProtocol(&kritarc) == KisConfig::DisplayProtocolWayland ? "wayland"
+                                                                                                      : "xcb");
+        }
     }
 #elif defined HAVE_X11
     if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {

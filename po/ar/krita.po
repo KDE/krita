@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:02+0000\n"
-"PO-Revision-Date: 2026-12-04 16:12+0400\n"
+"PO-Revision-Date: 2026-12-10 09:08+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -43421,8 +43421,7 @@ msgstr "قائمة الصوت"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "duration and timing menu"
+#, kde-format
 msgid "Duration and timing menu"
 msgstr "قائمة المدة والتوقيت"
 
@@ -69787,10 +69786,9 @@ msgstr "أبق التناسب"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "حركة الارتجاف"
+msgstr "الحركة المقيدة"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format

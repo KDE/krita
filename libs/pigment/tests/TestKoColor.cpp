@@ -374,4 +374,27 @@ void TestKoColor::testSVGParsing()
 
 }
 
+void TestKoColor::testWhiteF32FromQColor()
+{
+    /**
+     * The standard lcms' sRGB profile have a little bit offset chromacity
+     * coordinates, so when converting lcms-sRGB color into into elle-sRGB
+     * color in F32 precision, a slight offset may happen. To avoid this
+     * issue, we should use Elle's profile for QColor conversions.
+     */
+
+    QDomDocument doc;
+
+    const KoColorSpace *rgbaF32Space = KoColorSpaceRegistry::instance()->colorSpace(RGBAColorModelID.id(), Float32BitsColorDepthID.id());
+    const QString srgbWhiteXML = QString("<RGB r='1.0' g='1.0' b='1.0' a='1.0' space='%1'/>").arg(rgbaF32Space->profile()->name());
+    doc.setContent(srgbWhiteXML);
+
+    KoColor koWhite = KoColor::fromXML(doc.documentElement(), Float32BitsColorDepthID.id());
+    QColor qcWhite(255, 255, 255, 255);
+    KoColor koQc(qcWhite, koWhite.colorSpace());
+
+    QVERIFY(qcWhite == Qt::white);
+    QVERIFY(koWhite == koQc);
+}
+
 KISTEST_MAIN(TestKoColor)

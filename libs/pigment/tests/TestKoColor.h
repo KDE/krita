@@ -26,6 +26,8 @@ private Q_SLOTS:
     void testComparisonQVariant();
 
     void testSVGParsing();
+
+    void testWhiteF32FromQColor();
 };
 
 #endif

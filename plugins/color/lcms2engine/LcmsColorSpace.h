@@ -202,7 +202,40 @@ protected:
         KIS_ASSERT(d->profile);
 
         if (KoLcmsDefaultTransformations::s_RGBProfile == 0) {
-            KoLcmsDefaultTransformations::s_RGBProfile = cmsCreate_sRGBProfile();
+            /**
+             * The standard lcms' sRGB profile have a little bit offset chromacity
+             * coordinates, so when converting lcms-sRGB color into into elle-sRGB
+             * color in F32 precision, a slight offset may happen. To avoid this
+             * issue, we should use Elle's profile for QColor conversions.
+             *
+             * Elle's 'chrm' tag:
+             *
+             *    Colorant 0, x = 0.639999, y = 0.330017:
+             *    Colorant 1, x = 0.300003, y = 0.600006:
+             *    Colorant 2, x = 0.150009, y = 0.059998:
+             *
+             * Lcms' 'chrm' tag:
+             *
+             *    Colorant 0, x = 0.639999, y = 0.330002:
+             *    Colorant 1, x = 0.300003, y = 0.600006:
+             *    Colorant 2, x = 0.149994, y = 0.059998:
+             */
+
+            const KoColorProfile *kritaSrgbProfile = KoColorSpaceRegistry::instance()->profileByName("sRGB-elle-V2-srgbtrc.icc");
+
+            if (kritaSrgbProfile) {
+                const IccColorProfile *iccProfile = dynamic_cast<const IccColorProfile*>(kritaSrgbProfile);
+                KIS_SAFE_ASSERT_RECOVER_NOOP(iccProfile);
+                if (iccProfile) {
+                    KoLcmsDefaultTransformations::s_RGBProfile = iccProfile->asLcms()->lcmsProfile();
+                }
+            }
+
+            if (!KoLcmsDefaultTransformations::s_RGBProfile) {
+                qWarning() << "WARNING: failed to load Krita's sRGB profile, falling back to the Lcms's one."
+                           << "Conversions to/from QColor may be imprecise in Float32 color spaces.";
+                KoLcmsDefaultTransformations::s_RGBProfile = cmsCreate_sRGBProfile();
+            }
         }
         d->defaultTransformations = KoLcmsDefaultTransformations::s_transformations[this->id()][ d->profile];
         if (!d->defaultTransformations) {

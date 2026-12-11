@@ -11,7 +11,7 @@
     <x>0</x>
     <y>0</y>
     <width>616</width>
-    <height>484</height>
+    <height>489</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -174,14 +174,14 @@
           <item>
            <widget class="QRadioButton" name="radioAssumeSRgb">
             <property name="text">
-             <string>Assume sRGB (as per XDG Desktop Portal specification)</string>
+             <string>Assume sRGB (recommended)</string>
             </property>
            </widget>
           </item>
           <item>
            <widget class="QRadioButton" name="radioAssumeRec709G22">
             <property name="text">
-             <string>Assume Rec 709 with gamma 2.2 (for some compositors)</string>
+             <string>Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)</string>
             </property>
            </widget>
           </item>

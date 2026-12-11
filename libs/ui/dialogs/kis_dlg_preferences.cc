@@ -2333,8 +2333,18 @@ DisplaySettingsTab::DisplaySettingsTab(QWidget *parent, const char *name)
 #ifdef HAVE_WAYLAND
     {
         const QString protocolDefault = i18nc("@item:inlistbox", "Default");
-        const QString protocolX11 = i18nc("@item:inlistbox", "X11");
-        const QString protocolWayland = i18nc("@item:inlistbox", "Wayland");
+        const QString protocolX11 = i18nc("@item:inlistbox", "X11 (stable)");
+        const QString protocolX11Tooltip =
+            i18nc("@item:tooltip",
+                  "Stable, has proper tablet support, but may lack color "
+                  "management when working on a Wayland desktop via XWayland "
+                  "compatibility layer.");
+        const QString protocolWayland = i18nc("@item:inlistbox", "Wayland (experimental)");
+        const QString protocolWaylandTooltip =
+            i18nc("@item:tooltip",
+                  "Experimental, may have issues with tablet support, has "
+                  "correct color management on Wayland desktop, "
+                  "required for HDR support.");
 
         const KisConfig::DisplayProtocol preferredProtocol = cfg.preferredDisplayProtocol();
 
@@ -2354,6 +2364,7 @@ DisplaySettingsTab::DisplaySettingsTab(QWidget *parent, const char *name)
 
         if (currentProtocol) {
             lblCurrentDisplayProtocolValue->setText(*currentProtocol == KisConfig::DisplayProtocolWayland ? protocolWayland : protocolX11);
+            lblCurrentDisplayProtocolValue->setToolTip(*currentProtocol == KisConfig::DisplayProtocolWayland ? protocolWaylandTooltip : protocolX11Tooltip);
         } else {
             lblCurrentDisplayProtocolValue->setText(i18nc("display protocol", "Unknown"));
         }
@@ -2361,6 +2372,9 @@ DisplaySettingsTab::DisplaySettingsTab(QWidget *parent, const char *name)
         cmbPreferredDisplayProtocol->addItem(protocolDefault, KisConfig::DisplayProtocolDefault);
         cmbPreferredDisplayProtocol->addItem(protocolX11, KisConfig::DisplayProtocolXcb);
         cmbPreferredDisplayProtocol->addItem(protocolWayland, KisConfig::DisplayProtocolWayland);
+
+        cmbPreferredDisplayProtocol->setItemData(1, protocolX11Tooltip, Qt::ToolTipRole);
+        cmbPreferredDisplayProtocol->setItemData(2, protocolWaylandTooltip, Qt::ToolTipRole);
 
         cmbPreferredDisplayProtocol->setToolTip(i18nc("@info:tooltip",
             "<p>Selects a preferred display protocol. Needs restart.</p>"));

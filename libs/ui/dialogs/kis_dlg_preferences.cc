@@ -1396,7 +1396,7 @@ ColorSettingsTab::ColorSettingsTab(QWidget *parent, const char *name)
         }
     }
 #else
-    grpPickedColorColorSpace->setVisible(false);
+    m_page->grpPickedColorColorSpace->setVisible(false);
 #endif
 
     if (!m_colorManagedByOS) {

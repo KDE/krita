@@ -360,6 +360,8 @@ void KisScreenColorSampler::colorPicked(const QColor& color)
     KoColor col(Qt::white, KoColorSpaceRegistry::instance()->rgb8());
     col.fromQColor(color);
 
+#ifdef HAVE_WAYLAND
+
     /**
      * KWin doesn't follow the XDG Desktop Portal specification, so we should
      * let the user assign a different profile to it.
@@ -370,6 +372,8 @@ void KisScreenColorSampler::colorPicked(const QColor& color)
         const KoColorProfile *profile = KoColorSpaceRegistry::instance()->profileFor(KoColorProfileQuery(PRIMARIES_ITU_R_BT_709_5, TRC_ITU_R_BT_470_6_SYSTEM_M));
         col.setProfile(profile);
     }
+
+#endif /* HAVE_WAYLAND */
 
     setCurrentColor(col);
 

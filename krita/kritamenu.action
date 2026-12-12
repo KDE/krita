@@ -1940,10 +1940,10 @@
     </Action>
     <Action name="help_report_bug">
       <icon>tools-report-bug</icon>
-      <text>&amp;Report Bug...</text>
+      <text>&amp;Report Issue...</text>
       <whatsThis></whatsThis>
-      <toolTip>Report Bug</toolTip>
-      <iconText>Report Bug</iconText>
+      <toolTip>Report bugs or other issues</toolTip>
+      <iconText>Report bugs or other issues</iconText>
       <shortcut></shortcut>
       <isCheckable>false</isCheckable>
       <statusTip></statusTip>

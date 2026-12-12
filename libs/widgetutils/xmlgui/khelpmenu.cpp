@@ -27,7 +27,6 @@
 #include <QDebug>
 
 #include "kaboutkdedialog_p.h"
-#include "kbugreport.h"
 #include "kswitchlanguagedialog_p.h"
 
 #include <kaboutdata.h>
@@ -35,6 +34,7 @@
 #include <kstandardaction.h>
 
 #include <kritaversion.h>
+#include <KisWebsiteLanguages.h>
 
 using namespace KDEPrivate;
 
@@ -50,7 +50,6 @@ public:
         delete mMenu;
         delete mAboutApp;
         delete mAboutKDE;
-        delete mBugReport;
         delete mSwitchApplicationLanguage;
     }
 
@@ -59,7 +58,6 @@ public:
     QMenu *mMenu {nullptr};
     QDialog *mAboutApp {nullptr};
     KisKAboutKdeDialog *mAboutKDE {nullptr};
-    KisKBugReport *mBugReport {nullptr};
     KisKSwitchLanguageDialog *mSwitchApplicationLanguage {nullptr};
     // TODO evaluate if we use static_cast<QWidget*>(parent()) instead of mParent to win that bit of memory
     QWidget *mParent {nullptr};
@@ -231,15 +229,9 @@ void KisKHelpMenu::aboutKDE()
 
 void KisKHelpMenu::reportBug()
 {
-#ifdef KRITA_STABLE
-    QDesktopServices::openUrl(QUrl("https://docs.krita.org/en/untranslatable_pages/reporting_bugs.html"));
-#else
-    if (!d->mBugReport) {
-        d->mBugReport = new KisKBugReport(d->mAboutData, d->mParent);
-        connect(d->mBugReport, SIGNAL(finished(int)), this, SLOT(dialogFinished()));
-    }
-    d->mBugReport->show();
-#endif
+    QDesktopServices::openUrl(
+        QUrl(QStringLiteral("https://krita.org/%1/report-a-bug/?pk_campaign=main-menu&pk_kwd=report-bug")
+                 .arg(KisWebsiteLanguages::getAutoKritaOrgLang())));
 }
 
 void KisKHelpMenu::switchApplicationLanguage()
@@ -262,9 +254,6 @@ void KisKHelpMenu::timerExpired()
         delete d->mAboutKDE; d->mAboutKDE = 0;
     }
 
-    if (d->mBugReport && !d->mBugReport->isVisible()) {
-        delete d->mBugReport; d->mBugReport = 0;
-    }
     if (d->mSwitchApplicationLanguage && !d->mSwitchApplicationLanguage->isVisible()) {
         delete d->mSwitchApplicationLanguage; d->mSwitchApplicationLanguage = 0;
     }

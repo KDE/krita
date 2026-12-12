@@ -15,6 +15,8 @@ struct KRITAWIDGETUTILS_EXPORT Lang {
 
 KRITAWIDGETUTILS_EXPORT QVector<Lang> getKritaOrgLanguages();
 
+KRITAWIDGETUTILS_EXPORT QString getAutoKritaOrgLang();
+
 KRITAWIDGETUTILS_EXPORT QString getAutoNewsLang();
 
 } // namespace KisWebsiteLanguages

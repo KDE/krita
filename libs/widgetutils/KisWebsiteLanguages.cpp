@@ -42,6 +42,18 @@ QVector<Lang> getKritaOrgLanguages()
     };
 }
 
+QString getAutoKritaOrgLang()
+{
+    QVector<Lang> langs = getKritaOrgLanguages();
+    QString guess = getAutoNewsLang();
+    for (const Lang &lang : langs) {
+        if (lang.siteCode == guess) {
+            return lang.siteCode;
+        }
+    }
+    return QStringLiteral("en");
+}
+
 QString getAutoNewsLang()
 {
     QStringList uiLangs = KLocalizedString::languages();

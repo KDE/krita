@@ -496,8 +496,7 @@ void KisWelcomePageWidget::setupNewsLangSelection(QMenu *newsOptionsMenu)
     for (const auto &lang : newsLangs) {
         QAction *langItem = newsOptionsMenu->addAction(lang.name);
         langItem->setCheckable(true);
-        // We can copy `code` into the lambda because its backing string is a
-        // static string literal.
+
         const QString code = lang.siteCode;
         connect(langItem, &QAction::toggled, newsWidget, [=](bool checked) {
             newsWidget->toggleNewsLanguage(code, checked);

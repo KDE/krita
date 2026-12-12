@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:02+0000\n"
+"POT-Creation-Date: 2026-12-12 01:01+0000\n"
 "PO-Revision-Date: 2022-03-29 20:36+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -16630,32 +16630,32 @@ msgid "Change Interface Scale"
 msgstr "चतुर्भुज बदलें"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, KisRecoverNamedAutosaveDialog)
-#: krita/main.cc:724 libs/ui/dialogs/KisRecoverNamedAutosaveDialog.ui:21
+#: krita/main.cc:737 libs/ui/dialogs/KisRecoverNamedAutosaveDialog.ui:21
 #: libs/ui/kis_splash_screen.cpp:70
 #, kde-format
 msgid "Krita"
 msgstr "क्रिता"
 
-#: krita/main.cc:726
+#: krita/main.cc:739
 #, kde-format
 msgid "Krita is the full-featured digital art studio"
 msgstr ""
 
-#: krita/main.cc:728
+#: krita/main.cc:741
 #, fuzzy, kde-format
 #| msgid "(c) 1999-2007 The Krita team.\n"
 msgctxt "@info:credit"
 msgid "© 1999–2026 The Krita Developers"
 msgstr "(c) 1999-2007 केरिता टोली.\n"
 
-#: krita/main.cc:825 libs/ui/KisApplication.cpp:506
+#: krita/main.cc:838 libs/ui/KisApplication.cpp:506
 #: libs/ui/KisApplication.cpp:855
 #, kde-format
 msgctxt "@title:window"
 msgid "Krita: Warning"
 msgstr "क्रिता : चेतावनी"
 
-#: krita/main.cc:826
+#: krita/main.cc:839
 #, kde-format
 msgid ""
 "You are running an unsupported version of Windows: %1.\n"
@@ -21728,8 +21728,8 @@ msgstr "आकार"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1417
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1420
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1483
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2076
-#: libs/ui/forms/wdgdisplaysettings.ui:379
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2103
+#: libs/ui/forms/wdgdisplaysettings.ui:414
 #: libs/ui/forms/wdggeneralsettings.ui:361
 #: libs/ui/forms/wdgrectangleconstraints.ui:59
 #: libs/ui/forms/wdgrectangleconstraints.ui:98
@@ -24903,11 +24903,9 @@ msgid "Some resources are missing:"
 msgstr ""
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_hsx)
-#. i18n: ectx: property (text), widget (QLabel, lblCurrentRenderer)
 #: libs/resources/KisResourceStorage.h:117
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2463
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2467
-#: libs/ui/forms/wdgdisplaysettings.ui:77 libs/ui/KoDocumentInfo.cpp:37
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2553
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2557 libs/ui/KoDocumentInfo.cpp:37
 #: libs/widgets/KisDlgInternalColorSelector.cpp:336
 #: libs/widgets/WdgDlgInternalColorSelector.ui:89
 #: plugins/python/channels2layers/channels2layers.py:879
@@ -25796,7 +25794,7 @@ msgid "Dimensions larger than 1920 pixels are not widely supported."
 msgstr ""
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:721
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2500
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2590
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Warning"
@@ -26812,8 +26810,8 @@ msgstr "परत मिटाएं"
 #. i18n: ectx: attribute (title), widget (QWidget, general)
 #: libs/ui/animation/VideoImportDialog.ui:34
 #: libs/ui/animation/wdg_animationrenderer.ui:24
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2768
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2770
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2876
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2878
 #: libs/ui/forms/wdgcolorsettings.ui:40 libs/ui/forms/wdggeneralsettings.ui:311
 #: libs/ui/forms/wdgperformancesettings.ui:49 libs/ui/KoDocumentInfoDlg.cpp:91
 #: libs/ui/KoDocumentInfoDlg.cpp:92
@@ -27290,7 +27288,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFilterMode)
 #: libs/ui/canvas/kis_canvas_controller.cpp:420
-#: libs/ui/forms/wdgdisplaysettings.ui:147
+#: libs/ui/forms/wdgdisplaysettings.ui:182
 #, kde-format
 msgid "Nearest Neighbour"
 msgstr "निकटस्थ पड़ोसी"
@@ -27716,12 +27714,12 @@ msgstr "परत गुण"
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1490
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1493
 #: libs/ui/dialogs/kis_dlg_preferences.cc:355
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1989
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1993
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1997
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2082
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2551
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2609 libs/ui/kis_paintop_box.cc:280
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2016
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2020
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2024
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2109
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2641
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2699 libs/ui/kis_paintop_box.cc:280
 #: libs/ui/kis_paintop_box.cc:281
 #: libs/ui/widgets/kis_custom_image_widget.cc:105
 #: libs/ui/widgets/KisAutoLevelsWidget.cpp:19
@@ -28150,8 +28148,8 @@ msgctxt "@info resource folder"
 msgid "<b>Warning:</b> this location is not writable."
 msgstr "2. %1 पर संसाधन स्थान लिखने योग्य नहीं है।"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1417
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1727
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1433
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1754
 #, kde-format
 msgctxt ""
 "The number of the screen (ordinal) and shortened 'name' of the screen (model "
@@ -28159,18 +28157,18 @@ msgctxt ""
 msgid "Screen %1 (%2):"
 msgstr "स्क्रीन %1 (%2):"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1438
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1454
 #, kde-format
 msgid "Display's color space is managed by the operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1445
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1461
 #, fuzzy, kde-format
 #| msgid "Color Management"
 msgid "Enable canvas color management"
 msgstr "रंग प्रबंधन"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1448
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1464
 #, kde-format
 msgid ""
 "<p>Enabling canvas color management automatically creates a separate native "
@@ -28182,47 +28180,47 @@ msgid ""
 "\",         i.e. paper white proofing will become impossible</li></ol></p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1468
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1484
 #, fuzzy, kde-format
 #| msgid "&Target color space:"
 msgid "Canvas surface color space:"
 msgstr "लक्ष्य रंग स्पेस: (&T)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1471
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1487
 #, kde-format
 msgid "Preferred by operating system"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1472
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1488
 #, kde-format
 msgid "Rec 709 Gamma 2.2"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1473
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
 #, kde-format
 msgid "Rec 709 Linear"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1474
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1490
 #, fuzzy, kde-format
 #| msgctxt "Color space name"
 #| msgid "Rec 2100 PQ"
 msgid "Rec 2020 PQ"
 msgstr "आरइसी. २१०० पीक्यू"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1475
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1491
 #, kde-format
 msgid "Unmanaged (testing only)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1478
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1494
 #, kde-format
 msgid ""
 "<p>Color space of the pixels that are transferred to the window compositor. "
 "Use \"preferred\" space unless you know what you are doing</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1485
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1501
 #, fuzzy, kde-format
 #| msgid "Brush Flow Mode (needs restart):"
 msgid "Canvas surface bit depth (needs restart):"
@@ -28231,7 +28229,7 @@ msgstr "ब्रश फ्लो मोड (क्रिता को पुन
 #. i18n: ectx: property (text), item, widget (QComboBox, patternValueModeComboBox)
 #. i18n: ectx: property (text), widget (QCheckBox, autoPrecisionCheckBox)
 #. i18n: ectx: property (text), widget (QCheckBox, chkAutoMidPoint)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1488
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1504
 #: libs/ui/widgets/KisDitherWidget.ui:119
 #: plugins/paintops/libpaintop/forms/wdgbrushchooser.ui:72
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:244
@@ -28239,19 +28237,19 @@ msgstr "ब्रश फ्लो मोड (क्रिता को पुन
 msgid "Auto"
 msgstr "स्वतः"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1489
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1505
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1513
 #, kde-format
 msgid "8-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1490
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1497
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1506
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1513
 #, kde-format
 msgid "10-bit"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1493
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1509
 #, kde-format
 msgid ""
 "<p>The bit depth of the color that is passed to the window compositor. You "
@@ -28259,71 +28257,71 @@ msgid ""
 "display</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1498
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1514
 #, fuzzy, kde-format
 #| msgid "&Target color space:"
 msgid "Current canvas surface bit depth:"
 msgstr "लक्ष्य रंग स्पेस: (&T)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1506
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1522
 #, kde-format
 msgid ""
 "Color space preferred by the operating system:\n"
 "%1"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1512
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1528
 #, fuzzy, kde-format
 #| msgid "Emboss Diagonal"
 msgid "Diagram:"
 msgstr "तिर्यक एम्बॉज़"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1515
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1531
 #, fuzzy, kde-format
 #| msgid "Preferences"
 msgctxt "@info:radiobutton"
 msgid "Preferred Space"
 msgstr "प्राथमिकताएँ"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1517
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1533
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space preferred by the operating system."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1520
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1536
 #, fuzzy, kde-format
 #| msgid "Current Display Format"
 msgctxt "@info:radiobutton"
 msgid "Current Display"
 msgstr "वर्तमान प्रदर्शक फॉर्मेट"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1523
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1539
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "This is the space representing the currently active display."
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1620
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1636
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:799
 #: libs/ui/widgets/kis_color_space_selector.cc:197
 #, kde-format
 msgid "Install Color Profiles"
 msgstr "रंग प्रोफ़ाइलें स्थापित करें"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1873
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1900
 #, kde-format
 msgid "Tablet Input API (currently active API: \"%1\")"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1887
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1914
 #, kde-format
 msgid ""
 "Use tablet driver timestamps for brush speed (may cause severe artifacts "
 "when using WinTab tablet API)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1889
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1916
 #, kde-format
 msgid "Use tablet driver timestamps for brush speed"
 msgstr ""
@@ -28331,7 +28329,7 @@ msgstr ""
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1929
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1956
 #, fuzzy, kde-format
 #| msgid "Maximum brush size:"
 msgid "Maximum brush speed: {n} px/ms"
@@ -28342,7 +28340,7 @@ msgstr[1] "अधिकतम ब्रुश आकार :"
 #. i18n: This is meant to be used in a spinbox so keep the {n} in the text
 #. and it will be substituted by the number. The text before will be
 #. used as the prefix and the text after as the suffix
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1938
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1965
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Brush Smoothing: Disabled"
@@ -28351,19 +28349,19 @@ msgid_plural "Brush speed smoothing: {n} samples"
 msgstr[0] "ब्रश की चिकनाहट : निष्क्रिय"
 msgstr[1] "ब्रश की चिकनाहट : निष्क्रिय"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:1945
+#: libs/ui/dialogs/kis_dlg_preferences.cc:1972
 #, fuzzy, kde-format
 msgid "Pen tilt direction offset: "
 msgstr "संतृप्ति :"
 
 #. i18n: ectx: property (suffix), widget (KisIntParseSpinBox, intSwapSize)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2043
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2070
 #: libs/ui/forms/wdgperformancesettings.ui:214
 #, kde-format
 msgid " GiB"
 msgstr "जीबी"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2064
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2091
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:59
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:81
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:93
@@ -28372,30 +28370,79 @@ msgctxt "suffix for \"seconds\""
 msgid " sec"
 msgstr " सेक."
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2067
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2094
 #, kde-format
 msgid " fps"
 msgstr " एफपीएस"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2306
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2335
+#, fuzzy, kde-format
+#| msgid "Default"
+msgctxt "@item:inlistbox"
+msgid "Default"
+msgstr "डिफ़ॉल्ट"
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2336
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "X11 (stable)"
+msgstr ""
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2339
+#, kde-format
+msgctxt "@item:tooltip"
+msgid ""
+"Stable, has proper tablet support, but may lack color management when "
+"working on a Wayland desktop via XWayland compatibility layer."
+msgstr ""
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2342
+#, fuzzy, kde-format
+#| msgid "Radius"
+msgctxt "@item:inlistbox"
+msgid "Wayland (experimental)"
+msgstr "त्रिज्या"
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2345
+#, kde-format
+msgctxt "@item:tooltip"
+msgid ""
+"Experimental, may have issues with tablet support, has correct color "
+"management on Wayland desktop, required for HDR support."
+msgstr ""
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2369
+#, fuzzy, kde-format
+#| msgid "Unknown"
+msgctxt "display protocol"
+msgid "Unknown"
+msgstr "अज्ञात"
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2380
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
+msgstr ""
+
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL"
 msgstr "ओपन-जीएल"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2307
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2397
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Software Renderer (very slow)"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2311
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2401
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Direct3D 11 via ANGLE"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2312
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2402
 #, fuzzy, kde-format
 #| msgctxt "canvas renderer"
 #| msgid "OpenGL ES"
@@ -28403,51 +28450,51 @@ msgctxt "canvas renderer"
 msgid "OpenGL via ANGLE"
 msgstr "ओपन-जीएल ईएस"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2314
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2404
 #, kde-format
 msgctxt "canvas renderer"
 msgid "OpenGL ES"
 msgstr "ओपन-जीएल ईएस"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2321
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2411
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Unknown"
 msgstr "अज्ञात"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2341
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2431
 #, kde-format
 msgctxt "canvas renderer"
 msgid "Auto (%1)"
 msgstr "स्वतः (%1)"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2400
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2490
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "GLX (current)"
 msgstr "मौज़ूदा"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2401
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2491
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "GLX"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2402
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2492
 #, fuzzy, kde-format
 #| msgid "Current"
 msgctxt "@item:inlistbox"
 msgid "EGL (current)"
 msgstr "मौज़ूदा"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2403
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2493
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "EGL"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2409
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2499
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -28455,78 +28502,78 @@ msgid ""
 "switching between EGL and GLX</p>"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2449
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2539
 #, kde-format
 msgid "Display Id: %1"
 msgstr "प्रदर्शक आइडी : %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2450
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2540
 #, kde-format
 msgid "Display Name: %1 %2"
 msgstr "प्रदर्शक का नाम : %1 %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2451
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2541
 #, kde-format
 msgid "Min Luminance: %1"
 msgstr "न्यूनतम ज्योतिर्मयता : %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2452
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2542
 #, kde-format
 msgid "Max Luminance: %1"
 msgstr "अधिकतम ज्योतिर्मयता : %1"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2453
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2543
 #, kde-format
 msgid "Max Full Frame Luminance: %1"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2454
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2544
 #, kde-format
 msgid "Red Primary: %1, %2"
 msgstr "लाल प्राथमिक : %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2455
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2545
 #, kde-format
 msgid "Green Primary: %1, %2"
 msgstr "हरा प्राथमिक : %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2456
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2546
 #, kde-format
 msgid "Blue Primary: %1, %2"
 msgstr "नीला प्राथमिक : %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2457
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2547
 #, kde-format
 msgid "White Point: %1, %2"
 msgstr "श्वेत बिन्दु : %1, %2"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2638
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2746
 #, kde-format
 msgid "<b>Warning:</b> current display doesn't support HDR rendering"
 msgstr ""
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2761
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2869
 #, kde-format
 msgid "Configure Krita"
 msgstr "क्रिता को विन्यस्त करें"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2778
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2886
 #, kde-format
 msgid "Keyboard Shortcuts"
 msgstr "कुंजीपटल शार्टकट"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2780
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2888
 #: libs/widgetutils/xmlgui/KisShortcutsEditor_p.cpp:282
 #, kde-format
 msgid "Shortcuts"
 msgstr "शॉर्टकट्स"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2790
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2898
 #, kde-format
 msgid "Canvas Input Settings"
 msgstr "कैनवास इन्पुट सेटिंग्स"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2791
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2899
 #, kde-format
 msgid "Canvas Input"
 msgstr "कैनवास इन्पुट"
@@ -28534,74 +28581,74 @@ msgstr "कैनवास इन्पुट"
 #. i18n: ectx: attribute (title), widget (QWidget, Display)
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgDisplaySettings)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2798
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2800
-#: libs/ui/forms/wdgcolorsettings.ui:172 libs/ui/forms/wdgdisplaysettings.ui:24
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2906
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2908
+#: libs/ui/forms/wdgcolorsettings.ui:195 libs/ui/forms/wdgdisplaysettings.ui:24
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:444
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:234
 #, kde-format
 msgid "Display"
 msgstr "प्रदर्शन"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2808
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2916
 #: plugins/dockers/logdocker/LogDockerDock.cpp:324
 #, kde-format
 msgid "Color Management"
 msgstr "रंग प्रबंधन"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2810
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2918
 #, kde-format
 msgctxt "Label of color as in Color Management"
 msgid "Color"
 msgstr "रंग"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2818
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2820
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2926
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2928
 #: plugins/dockers/logdocker/LogDockerDock.cpp:320
 #, kde-format
 msgid "Performance"
 msgstr "निष्पादन"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2828
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2936
 #, kde-format
 msgid "Tablet settings"
 msgstr "टैबलेट सेटिंग्स"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2830
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2938
 #, kde-format
 msgid "Tablet"
 msgstr "टेबलेट"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2838
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2946
 #, kde-format
 msgid "Canvas-only settings"
 msgstr "सिर्फ कैनवास सेटिंग्स"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2840
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2948
 #, kde-format
 msgid "Canvas-only"
 msgstr "सिर्फ कैनवास"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2848
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2850
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2956
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2958
 #, kde-format
 msgid "Pop-up Palette"
 msgstr "पॉप-आप रंग पट्टिका"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2858
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2966
 #, kde-format
 msgctxt "@title:tab Author page"
 msgid "Author"
 msgstr "चित्रकार"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2860
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2968
 #: libs/ui/KoDocumentInfoDlg.cpp:114
 #: plugins/python/comics_project_management_tools/exporters/CPMT_EPUB_exporter.py:234
 #, kde-format
 msgid "Author"
 msgstr "चित्रकार"
 
-#: libs/ui/dialogs/kis_dlg_preferences.cc:2867
+#: libs/ui/dialogs/kis_dlg_preferences.cc:2975
 #, kde-format
 msgctxt "@action:button"
 msgid "Restore Defaults"
@@ -29794,7 +29841,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPerceptual)
 #. i18n: ectx: property (text), item, widget (KComboBox, cmbMonitorIntent)
-#: libs/ui/forms/wdgapplyprofile.ui:100 libs/ui/forms/wdgcolorsettings.ui:198
+#: libs/ui/forms/wdgapplyprofile.ui:100 libs/ui/forms/wdgcolorsettings.ui:221
 #: libs/ui/forms/wdgconvertcolorspace.ui:55
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:491
 #, kde-format
@@ -29827,7 +29874,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioSaturation)
 #. i18n: ectx: property (text), item, widget (KComboBox, cmbMonitorIntent)
-#: libs/ui/forms/wdgapplyprofile.ui:120 libs/ui/forms/wdgcolorsettings.ui:208
+#: libs/ui/forms/wdgapplyprofile.ui:120 libs/ui/forms/wdgcolorsettings.ui:231
 #: libs/ui/forms/wdgconvertcolorspace.ui:99
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:500
 #, kde-format
@@ -29899,11 +29946,11 @@ msgstr "रंग विन्यास"
 msgid "Use Default color model for new images"
 msgstr "नई छवियों के लिये पूर्वन्यस्त रंग मॉडल का उपयोग करें"
 
-#. i18n: ectx: property (title), widget (QGroupBox, grpPasteFrom)
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
-#: libs/ui/forms/wdgcolorsettings.ui:77 libs/ui/forms/wdggeneralsettings.ui:250
-#, kde-format
-msgid "When Pasting Into Krita From Other Applications"
+#: libs/ui/forms/wdgcolorsettings.ui:77
+#, fuzzy, kde-format
+#| msgid "When Pasting Into Krita From Other Applications"
+msgid "When pasting into Krita from other applications"
 msgstr "जब अन्य अनुप्रयोगों से क्रिता में चिपकाया जा रहा हो"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
@@ -29958,34 +30005,53 @@ msgstr ""
 msgid "Color profile for imported EXR files:"
 msgstr ""
 
+#. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
+#: libs/ui/forms/wdgcolorsettings.ui:171
+#, fuzzy, kde-format
+#| msgid "When Pasting Into Krita From Other Applications"
+msgid "When picking color from other applications"
+msgstr "जब अन्य अनुप्रयोगों से क्रिता में चिपकाया जा रहा हो"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
+#: libs/ui/forms/wdgcolorsettings.ui:177
+#, kde-format
+msgid "Assume sRGB (recommended)"
+msgstr ""
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
+#: libs/ui/forms/wdgcolorsettings.ui:184
+#, kde-format
+msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
+msgstr ""
+
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
-#: libs/ui/forms/wdgcolorsettings.ui:178
+#: libs/ui/forms/wdgcolorsettings.ui:201
 #, kde-format
 msgid "The icm profile for your calibrated monitor"
 msgstr "आपके कैलिब्रेटेड मॉनीटर के लिए आईसीएम प्रोफ़ाइल"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRenderingIntent)
-#: libs/ui/forms/wdgcolorsettings.ui:181
+#: libs/ui/forms/wdgcolorsettings.ui:204
 #, kde-format
 msgid "&Rendering intent:"
 msgstr "रेंडरिंग इंटेंट : (&R)"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cmbMonitorIntent)
-#: libs/ui/forms/wdgcolorsettings.ui:203
+#: libs/ui/forms/wdgcolorsettings.ui:226
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:494
 #, kde-format
 msgid "Relative Colorimetric"
 msgstr "सापेक्ष कलरमेट्रिक"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, cmbMonitorIntent)
-#: libs/ui/forms/wdgcolorsettings.ui:213
+#: libs/ui/forms/wdgcolorsettings.ui:236
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:497
 #, kde-format
 msgid "Absolute Colorimetric"
 msgstr "निरपेक्ष कलरमेट्रिक"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAddColorProfile)
-#: libs/ui/forms/wdgcolorsettings.ui:237
+#: libs/ui/forms/wdgcolorsettings.ui:260
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:67
 #: libs/ui/widgets/kis_color_space_selector.cc:55
 #, kde-format
@@ -29993,13 +30059,13 @@ msgid "Import profile"
 msgstr "प्रोफ़ाइल आयात करें"
 
 #. i18n: ectx: attribute (title), widget (QWidget, SoftProofing)
-#: libs/ui/forms/wdgcolorsettings.ui:258
+#: libs/ui/forms/wdgcolorsettings.ui:281
 #, kde-format
 msgid "Soft Proofing"
 msgstr "सॉफ्ट प्रूफिंग"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: libs/ui/forms/wdgcolorsettings.ui:264
+#: libs/ui/forms/wdgcolorsettings.ui:287
 #, kde-format
 msgid "Note: these are the default proofing settings for new images."
 msgstr ""
@@ -30237,27 +30303,41 @@ msgstr "पूर्वपारिभाषित पैटर्न में 
 msgid "Canvas Acceleration"
 msgstr "कैन्वस वेगवृद्धि"
 
+#. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
+#: libs/ui/forms/wdgdisplaysettings.ui:54
+#, fuzzy, kde-format
+#| msgid "Preferences"
+msgid "Preferred display protocol:"
+msgstr "प्राथमिकताएँ"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
+#: libs/ui/forms/wdgdisplaysettings.ui:71
+#, fuzzy, kde-format
+#| msgid "Current Display Format"
+msgid "Current display protocol:"
+msgstr "वर्तमान प्रदर्शक फॉर्मेट"
+
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
-#: libs/ui/forms/wdgdisplaysettings.ui:58
+#: libs/ui/forms/wdgdisplaysettings.ui:93
 #, fuzzy, kde-format
 #| msgid "Canvas Acceleration"
 msgid "Canvas &Graphics Acceleration"
 msgstr "कैन्वस वेगवृद्धि"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
-#: libs/ui/forms/wdgdisplaysettings.ui:67
+#: libs/ui/forms/wdgdisplaysettings.ui:102
 #, kde-format
 msgid "Current Renderer:"
 msgstr "मौज़ूदा रेंडरर :"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredRenderer)
-#: libs/ui/forms/wdgdisplaysettings.ui:90
+#: libs/ui/forms/wdgdisplaysettings.ui:125
 #, kde-format
 msgid "Preferred Renderer (needs restart):"
 msgstr "पसंदीदा रेंडरर (क्रिता को पुनः आरंभ करना होगा)"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredXcbGlApi)
-#: libs/ui/forms/wdgdisplaysettings.ui:111
+#: libs/ui/forms/wdgdisplaysettings.ui:146
 #, fuzzy, kde-format
 #| msgid "Preferred Renderer (needs restart):"
 msgid ""
@@ -30266,37 +30346,37 @@ msgid ""
 msgstr "पसंदीदा रेंडरर (क्रिता को पुनः आरंभ करना होगा)"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: libs/ui/forms/wdgdisplaysettings.ui:127
+#: libs/ui/forms/wdgdisplaysettings.ui:162
 #, kde-format
 msgid "Scaling Mode:"
 msgstr "स्केलिंग मोड"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFilterMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:152
+#: libs/ui/forms/wdgdisplaysettings.ui:187
 #, kde-format
 msgid "Bilinear Filtering"
 msgstr "द्विरेखीय फिल्टर"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFilterMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:157
+#: libs/ui/forms/wdgdisplaysettings.ui:192
 #, kde-format
 msgid "Trilinear Filtering"
 msgstr "त्रिरेखीय सेंसर"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbFilterMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:162
+#: libs/ui/forms/wdgdisplaysettings.ui:197
 #, kde-format
 msgid "High Quality Filtering"
 msgstr "उच्च गुणवत्ता फिल्टरिंग"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAssistantsDrawMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:176
+#: libs/ui/forms/wdgdisplaysettings.ui:211
 #, fuzzy, kde-format
 msgid "Assistants Mode:"
 msgstr "गॉसियन:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, cmbAssistantsDrawMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:193
+#: libs/ui/forms/wdgdisplaysettings.ui:228
 #, kde-format
 msgid ""
 "<html><head/><body><p>Can be used to troubleshoot performance or artifacting "
@@ -30306,26 +30386,26 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAssistantsDrawMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:200
+#: libs/ui/forms/wdgdisplaysettings.ui:235
 #, kde-format
 msgid "Direct (Recommended)"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAssistantsDrawMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:205
+#: libs/ui/forms/wdgdisplaysettings.ui:240
 #, fuzzy, kde-format
 #| msgid "Animation Cache"
 msgid "Pixmap Cache"
 msgstr "एनिमेशन केशे"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbAssistantsDrawMode)
-#: libs/ui/forms/wdgdisplaysettings.ui:210
+#: libs/ui/forms/wdgdisplaysettings.ui:245
 #, kde-format
 msgid "Large Pixmap Cache"
 msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkUseTextureBuffer)
-#: libs/ui/forms/wdgdisplaysettings.ui:224
+#: libs/ui/forms/wdgdisplaysettings.ui:259
 #, kde-format
 msgid ""
 "<html><head/><body><p>Use Texture Buffering. This can be faster on some GPU/"
@@ -30334,63 +30414,63 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkUseTextureBuffer)
-#: libs/ui/forms/wdgdisplaysettings.ui:227
+#: libs/ui/forms/wdgdisplaysettings.ui:262
 #, kde-format
 msgid "Use texture buffer"
 msgstr "टेक्श्चर बफर का उपयोग करें"
 
 #. i18n: ectx: attribute (title), widget (QWidget, HDR)
-#: libs/ui/forms/wdgdisplaysettings.ui:261
+#: libs/ui/forms/wdgdisplaysettings.ui:296
 #, kde-format
 msgid "HDR Settings"
 msgstr "एचडिआर विन्यास"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayFormat)
-#: libs/ui/forms/wdgdisplaysettings.ui:267
+#: libs/ui/forms/wdgdisplaysettings.ui:302
 #, kde-format
 msgid "Current Display Format"
 msgstr "वर्तमान प्रदर्शक फॉर्मेट"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
-#: libs/ui/forms/wdgdisplaysettings.ui:274
+#: libs/ui/forms/wdgdisplaysettings.ui:309
 #, kde-format
 msgid "Display Format:"
 msgstr "प्रदर्शक फॉर्मेट :"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentRootSurfaceFormat)
-#: libs/ui/forms/wdgdisplaysettings.ui:281
+#: libs/ui/forms/wdgdisplaysettings.ui:316
 #, kde-format
 msgid "Current Surface Value"
 msgstr "मौज़ूदा सतह मूल्य"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: libs/ui/forms/wdgdisplaysettings.ui:288
+#: libs/ui/forms/wdgdisplaysettings.ui:323
 #, kde-format
 msgid "Current Output Format:"
 msgstr "मौज़ूदा आउटपुट फॉर्मेट :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
-#: libs/ui/forms/wdgdisplaysettings.ui:298
+#: libs/ui/forms/wdgdisplaysettings.ui:333
 #, fuzzy, kde-format
 #| msgid "Current Output Format:"
 msgid "Preferred Output Format:"
 msgstr "मौज़ूदा आउटपुट फॉर्मेट :"
 
 #. i18n: ectx: attribute (title), widget (QWidget, CanvasDecoration)
-#: libs/ui/forms/wdgdisplaysettings.ui:326
+#: libs/ui/forms/wdgdisplaysettings.ui:361
 #, fuzzy, kde-format
 #| msgid "Decorations"
 msgid "Canvas Decorations"
 msgstr "सजावट"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: libs/ui/forms/wdgdisplaysettings.ui:332
+#: libs/ui/forms/wdgdisplaysettings.ui:367
 #, kde-format
 msgid "Transparency Checkerboard:"
 msgstr "पारदर्शिता बिसात"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: libs/ui/forms/wdgdisplaysettings.ui:338
+#: libs/ui/forms/wdgdisplaysettings.ui:373
 #, fuzzy, kde-format
 #| msgctxt "Default name for a color swatch"
 #| msgid "Color %1"
@@ -30398,7 +30478,7 @@ msgid "Color 1:"
 msgstr "रंग %1"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: libs/ui/forms/wdgdisplaysettings.ui:365
+#: libs/ui/forms/wdgdisplaysettings.ui:400
 #, fuzzy, kde-format
 #| msgid "Color:"
 msgid "Color 2:"
@@ -30410,7 +30490,7 @@ msgstr "रंगः"
 #. i18n: ectx: property (text), widget (QLabel, pageSizeLabel)
 #. i18n: ectx: property (text), widget (QLabel, labelSize)
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: libs/ui/forms/wdgdisplaysettings.ui:372 libs/ui/kis_paintop_box.cc:269
+#: libs/ui/forms/wdgdisplaysettings.ui:407 libs/ui/kis_paintop_box.cc:269
 #: libs/ui/kis_paintop_box.cc:276
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:50
 #: plugins/generators/pattern/wdgpatternoptions.ui:248
@@ -30422,13 +30502,13 @@ msgid "Size:"
 msgstr "आकार :"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCanvasBorderColor)
-#: libs/ui/forms/wdgdisplaysettings.ui:395
+#: libs/ui/forms/wdgdisplaysettings.ui:430
 #, kde-format
 msgid "Canvas Border Color:"
 msgstr "केनवस किनारा रंग :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
-#: libs/ui/forms/wdgdisplaysettings.ui:415
+#: libs/ui/forms/wdgdisplaysettings.ui:450
 #, kde-format
 msgid "Pixel Grid:"
 msgstr "पिक्सेल के ग्रिड:"
@@ -30443,7 +30523,7 @@ msgstr "पिक्सेल के ग्रिड:"
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #. i18n: ectx: property (text), widget (QLabel, label_20)
-#: libs/ui/forms/wdgdisplaysettings.ui:421 libs/ui/layerstyles/WdgStroke.ui:163
+#: libs/ui/forms/wdgdisplaysettings.ui:456 libs/ui/layerstyles/WdgStroke.ui:163
 #: libs/ui/widgets/KoFillConfigWidget.ui:176
 #: plugins/dockers/advancedcolorselector/wdg_color_selector_settings.ui:220
 #: plugins/filters/colors/wdgcolortoalphabase.ui:44
@@ -30457,7 +30537,7 @@ msgid "Color:"
 msgstr "रंगः"
 
 #. i18n: ectx: property (text), widget (QLabel, gridThresholdLabel)
-#: libs/ui/forms/wdgdisplaysettings.ui:438
+#: libs/ui/forms/wdgdisplaysettings.ui:473
 #, kde-format
 msgid "Start showing at:"
 msgstr "यहां दिखाना शुरू करें :"
@@ -30480,7 +30560,7 @@ msgstr "यहां दिखाना शुरू करें :"
 #. i18n: ectx: property (suffix), widget (KisSliderSpinBox, modularMATreeLearningPercent)
 #. i18n: ectx: property (suffix), widget (KisDoubleSliderSpinBox, spbScaleWidth)
 #. i18n: ectx: property (suffix), widget (KisDoubleSliderSpinBox, spbScaleHeight)
-#: libs/ui/forms/wdgdisplaysettings.ui:445
+#: libs/ui/forms/wdgdisplaysettings.ui:480
 #: libs/ui/layerstyles/wdgInnerGlow.ui:220
 #: libs/ui/layerstyles/wdgInnerGlow.ui:322
 #: libs/ui/layerstyles/wdgInnerGlow.ui:351
@@ -30521,76 +30601,76 @@ msgid "%"
 msgstr "%"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
-#: libs/ui/forms/wdgdisplaysettings.ui:458
+#: libs/ui/forms/wdgdisplaysettings.ui:493
 #, kde-format
 msgid "Selection Overlay:"
 msgstr "चयन ओवरले :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: libs/ui/forms/wdgdisplaysettings.ui:470
+#: libs/ui/forms/wdgdisplaysettings.ui:505
 #, fuzzy, kde-format
 #| msgid "Selection Overlay:"
 msgid "Outline opacity:"
 msgstr "चयन ओवरले :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: libs/ui/forms/wdgdisplaysettings.ui:483
+#: libs/ui/forms/wdgdisplaysettings.ui:518
 #, fuzzy, kde-format
 #| msgid "Overlay Mode"
 msgid "Overlay color:"
 msgstr "ओवरले मोड"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: libs/ui/forms/wdgdisplaysettings.ui:503
+#: libs/ui/forms/wdgdisplaysettings.ui:538
 #, fuzzy, kde-format
 msgid "Overlay opacity:"
 msgstr "अपारदर्शिता:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, Miscellaneous)
-#: libs/ui/forms/wdgdisplaysettings.ui:524
+#: libs/ui/forms/wdgdisplaysettings.ui:559
 #: libs/ui/forms/wdggeneralsettings.ui:1364
 #, kde-format
 msgid "Miscellaneous"
 msgstr "विविध"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hideScrollbars)
-#: libs/ui/forms/wdgdisplaysettings.ui:543
+#: libs/ui/forms/wdgdisplaysettings.ui:578
 #, kde-format
 msgid "Hide Canvas Scrollbars"
 msgstr "कैनवास स्क्रॉलबार छिपाएँ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCurveAntialiasing)
-#: libs/ui/forms/wdgdisplaysettings.ui:553
+#: libs/ui/forms/wdgdisplaysettings.ui:588
 #, kde-format
 msgid "Enable curve anti-aliasing"
 msgstr " वक्र एन्टी-अलियासिं सक्षम करें"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkHidePopups)
-#: libs/ui/forms/wdgdisplaysettings.ui:560
+#: libs/ui/forms/wdgdisplaysettings.ui:595
 #, kde-format
 msgid "Hide layer thumbnail popup"
 msgstr "परत लघुछवि पॉपअप को छुपाएं"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkChannelsAsColor)
-#: libs/ui/forms/wdgdisplaysettings.ui:567
+#: libs/ui/forms/wdgdisplaysettings.ui:602
 #, kde-format
 msgid "Color channels in color"
 msgstr "रंग चैनल को रंगीन दिखाएँ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkSelectionOutlineAntialiasing)
-#: libs/ui/forms/wdgdisplaysettings.ui:577
+#: libs/ui/forms/wdgdisplaysettings.ui:612
 #, kde-format
 msgid "Enable selection outline anti-aliasing"
 msgstr "चयन आउटलाइन एन्टी-अलियासिंग सक्षम करें"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkMoving)
-#: libs/ui/forms/wdgdisplaysettings.ui:584
+#: libs/ui/forms/wdgdisplaysettings.ui:619
 #, kde-format
 msgid "If checked, the checkers will move when scrolling the canvas."
 msgstr "यदि चेक किया जाता है, जब केनवास को स्क्रॉल किया जाता है तो चेकर खिसकेगा."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkMoving)
-#: libs/ui/forms/wdgdisplaysettings.ui:587
+#: libs/ui/forms/wdgdisplaysettings.ui:622
 #, kde-format
 msgid ""
 "Determines whether the checks will stay put or whether they will scroll "
@@ -30598,7 +30678,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkMoving)
-#: libs/ui/forms/wdgdisplaysettings.ui:590
+#: libs/ui/forms/wdgdisplaysettings.ui:625
 #, kde-format
 msgid "&Move checkers when scrolling"
 msgstr "जब स्क्रॉलिंग की जाए तो चेकर खिसकाएं (&M)"
@@ -30955,6 +31035,12 @@ msgstr "डिफ़ॉल्ट प्रिंटर प्रोफ़ाइ�
 #| msgid "Painting"
 msgid "Pasting"
 msgstr "चित्रकारी"
+
+#. i18n: ectx: property (title), widget (QGroupBox, grpPasteFrom)
+#: libs/ui/forms/wdggeneralsettings.ui:250
+#, kde-format
+msgid "When Pasting Into Krita From Other Applications"
+msgstr "जब अन्य अनुप्रयोगों से क्रिता में चिपकाया जा रहा हो"
 
 #. i18n: ectx: property (text), widget (QRadioButton, btnDownload)
 #: libs/ui/forms/wdggeneralsettings.ui:256
@@ -75532,11 +75618,6 @@ msgstr ""
 #, fuzzy
 #~ msgid "General Settings"
 #~ msgstr "अनुच्छेद विन्यास\n"
-
-#, fuzzy
-#~| msgid "Radius"
-#~ msgid "DeltaXML (Experimental)"
-#~ msgstr "त्रिज्या"
 
 #, fuzzy
 #~ msgid "Author Name"

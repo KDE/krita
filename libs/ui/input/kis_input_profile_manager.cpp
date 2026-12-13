@@ -346,27 +346,26 @@ KisInputProfile* KisInputProfileManager::loadProfileInternal(const QString &full
 
 KisInputProfile* KisInputProfileManager::loadProfileWithMigration(const ProfileEntry &profileEntry)
 {
-    QList<KisShortcutConfiguration> parsedShortcuts;
-
-    if (profileEntry.version == 5) {
-        KisInputProfileMigratorFrom5 migratorFromV5(this);
-        parsedShortcuts = migratorFromV5.migrate(profileEntry);
-    } else if (profileEntry.version == 6) {
-        KisInputProfileMigratorFrom6 migratorFromV6(this);
-        parsedShortcuts = migratorFromV6.migrate(profileEntry);
-    } else if (profileEntry.version == 7) {
-        KisInputProfileMigratorFrom7 migratorFromV7(this);
-        parsedShortcuts = migratorFromV7.migrate(profileEntry);
-    } else {
+    if (profileEntry.version < 5 || profileEntry.version >= PROFILE_VERSION) {
         warnKrita << "Unable to migrate input profile: unknown version:" << profileEntry.version << "("
                   << profileEntry.fullpath << ")";
         return nullptr;
     }
 
-    // v5 and v6 profiles have only been brought up to v7 above, so apply the 7 -> 8 step too.
-    if (profileEntry.version < 7) {
+    QList<KisShortcutConfiguration> parsedShortcuts =
+        KisInputProfileMigrator::getShortcutsFromProfile(profileEntry.fullpath, this);
+
+    if (profileEntry.version <= 5) {
+        KisInputProfileMigratorFrom5 migratorFromV5(this);
+        parsedShortcuts = migratorFromV5.migrate(parsedShortcuts);
+    }
+    if (profileEntry.version <= 6) {
+        KisInputProfileMigratorFrom6 migratorFromV6(this);
+        parsedShortcuts = migratorFromV6.migrate(parsedShortcuts);
+    }
+    if (profileEntry.version <= 7) {
         KisInputProfileMigratorFrom7 migratorFromV7(this);
-        parsedShortcuts = migratorFromV7.migrateShortcuts(parsedShortcuts);
+        parsedShortcuts = migratorFromV7.migrate(parsedShortcuts);
     }
 
     dbgKrita << "Migrating a profile " << profileEntry.name << "(" << profileEntry.fullpath << ")" << "from version" << profileEntry.version;

@@ -77,7 +77,7 @@ void KisInputProfileMigratorFrom5::filterShortcuts(QList<KisShortcutConfiguratio
     }
 }
 
-QList<KisShortcutConfiguration> KisInputProfileMigrator::getShortcutsFromProfile(QString profile, KisInputProfileManager *manager)
+QList<KisShortcutConfiguration> KisInputProfileMigrator::getShortcutsFromProfile(const QString &profile, KisInputProfileManager *manager)
 {
     QList<KisShortcutConfiguration> shortcuts;
 
@@ -102,10 +102,8 @@ QList<KisShortcutConfiguration> KisInputProfileMigrator::getShortcutsFromProfile
     return shortcuts;
 }
 
-QList<KisShortcutConfiguration> KisInputProfileMigratorFrom5::migrate(const ProfileEntry &profile)
+QList<KisShortcutConfiguration> KisInputProfileMigratorFrom5::migrate(QList<KisShortcutConfiguration> shortcuts)
 {
-    QList<KisShortcutConfiguration> shortcuts = getShortcutsFromProfile(profile.fullpath, m_manager);
-
     // we ignore the touch shortcuts, because they're from an older version
     filterShortcuts(shortcuts, [](KisShortcutConfiguration shortcut) {
         return shortcut.type() != KisShortcutConfiguration::TouchGestureType
@@ -130,14 +128,13 @@ KisInputProfileMigratorFrom6::~KisInputProfileMigratorFrom6()
 
 }
 
-QList<KisShortcutConfiguration> KisInputProfileMigratorFrom6::migrate(const ProfileEntry &profile)
+QList<KisShortcutConfiguration> KisInputProfileMigratorFrom6::migrate(QList<KisShortcutConfiguration> shortcuts)
 {
     /**
      * Firstly, remove all native gesture shortcuts, since they change
      * semantics in Version 7
      */
 
-    auto shortcuts = getShortcutsFromProfile(profile.fullpath, m_manager);
     for (auto it = shortcuts.begin(); it != shortcuts.end();) {
         if (it->type() == KisShortcutConfiguration::NativeGestureType) {
             it = shortcuts.erase(it);
@@ -203,12 +200,7 @@ KisInputProfileMigratorFrom7::~KisInputProfileMigratorFrom7()
 {
 }
 
-QList<KisShortcutConfiguration> KisInputProfileMigratorFrom7::migrate(const ProfileEntry &profile)
-{
-    return migrateShortcuts(getShortcutsFromProfile(profile.fullpath, m_manager));
-}
-
-QList<KisShortcutConfiguration> KisInputProfileMigratorFrom7::migrateShortcuts(QList<KisShortcutConfiguration> shortcuts)
+QList<KisShortcutConfiguration> KisInputProfileMigratorFrom7::migrate(QList<KisShortcutConfiguration> shortcuts)
 {
     auto actions = m_manager->actions();
     auto actionIt = std::find_if(actions.begin(), actions.end(), kismpl::mem_equal_to(&KisAbstractInputAction::id, "Temporary Straight Ruler"));

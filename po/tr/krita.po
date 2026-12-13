@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:01+0000\n"
-"PO-Revision-Date: 2026-12-09 21:34+0300\n"
+"PO-Revision-Date: 2026-12-12 17:19+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -27955,18 +27955,16 @@ msgid " fps"
 msgstr " FPS"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Varsayılan"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (yazılım)"
+msgstr "X11 (Kararlı)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -27975,12 +27973,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Kararlı; tablet desteği düzgün; ancak XWayland uyumluluk katmanı "
+"aracılığıyla bir Wayland masaüstünde çalışırken renk yönetimi konusunda "
+"eksiklikleri olabilir."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (Deneysel)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -27989,10 +27990,11 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Deneysel; tablet desteğiyle ilgili sorunlar olabilir, Wayland masaüstünde "
+"doğru renk yönetimine sahiptir, HDR desteği için gereklidir."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "Bilinmeyen"
@@ -28002,6 +28004,7 @@ msgstr "Bilinmeyen"
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
 msgstr ""
+"<p>Yeğlenen bir görüntü protokolünü seçer. Yeniden başlatma gerektirir.</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29545,8 +29548,7 @@ msgstr "Yeni görseller için varsayılan renk modelini kullan"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Diğer Uygulamalardan Krita’ya Yapıştırırken"
 
@@ -29609,29 +29611,27 @@ msgstr "İçe aktarılan EXR dosyaları için renk profili:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Diğer Uygulamalardan Krita’ya Yapıştırırken"
+msgstr "Diğer Uygulamalardan Renk Seçerken"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Doğrudan (Önerilen)"
+msgstr "sRGB varsay (önerilen)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
-msgstr ""
+msgstr "Gama 2.2 ile Rec 709 varsay (kimi masaüstleri için gerekli olabilir)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
 #, kde-format
 msgid "The icm profile for your calibrated monitor"
-msgstr "Ayarlanmış ekranınız için icm profili"
+msgstr "Ayarlanmış ekranınız için olan ICM profili"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:204
@@ -29940,18 +29940,15 @@ msgstr "Tuval İvmelendirmesi"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Tercih edilen uzay"
+msgstr "Tercih görüntü protokolü"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Geçerli Görüntüleme Biçimi"
+msgstr "Geçerli görüntü protokolü:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93

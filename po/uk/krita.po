@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:01+0000\n"
-"PO-Revision-Date: 2026-12-09 08:42+0200\n"
+"PO-Revision-Date: 2026-12-12 14:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -28291,18 +28291,16 @@ msgid " fps"
 msgstr " кд/с"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Типовий"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (програмний)"
+msgstr "X11 (стабільний)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -28311,12 +28309,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Стабільний, має належну підтримку графічних планшетів, проте в ньому може "
+"бракувати засобів керування кольором під час роботи в середовищі Wayland "
+"через шар сумісності XWayland."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (експериментальний)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -28325,19 +28326,21 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Експериментальний варіант; можливі проблеми з підтримкою графічних "
+"планшетів; забезпечує коректне керування кольором у середовищі Wayland; "
+"необхідна для підтримки широкого динамічного діапазону."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
-msgstr "Невідома"
+msgstr "Невідомий"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2380
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
-msgstr ""
+msgstr "<p>Вибирає бажаний протокол показу. Потребує перезапуску.</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29889,8 +29892,7 @@ msgstr "Типова модель кольору для нових зображ�
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Коли вставляєте в Krita з інших програм"
 
@@ -29954,23 +29956,23 @@ msgstr "Профіль кольорів для імпортованих файл
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Коли вставляєте в Krita з інших програм"
+msgstr "Коли вибираєте колір з інших програм"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Безпосередній (рекомендований)"
+msgstr "Припускати sRGB (рекомендовано)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Припускати Rec 709 зі значенням гамми 2,2 (може бути необхідним для деяких "
+"стільничних середовищ)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -30288,18 +30290,15 @@ msgstr "Прискорення на полотні"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Пріоритетний простір"
+msgstr "Пріоритетний протокол показу:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Поточний формат показу"
+msgstr "Поточний протокол показу:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93

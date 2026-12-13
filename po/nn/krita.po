@@ -70880,9 +70880,3 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
-
-#~ msgid "Onion skins menu"
-#~ msgstr "Gjennomskinsmodus-meny"
-
-#~ msgid "Animation settings menu"
-#~ msgstr "Animasjonsval-meny"

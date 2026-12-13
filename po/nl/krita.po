@@ -63,7 +63,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:01+0000\n"
-"PO-Revision-Date: 2026-12-10 16:30+0100\n"
+"PO-Revision-Date: 2026-12-12 18:12+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -28083,18 +28083,16 @@ msgid " fps"
 msgstr " fps"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Standaard"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (software)"
+msgstr "X11 (stabiel)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -28103,13 +28101,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Stabiel, met goede ondersteuning voor tablets, maar mogelijk zonder "
+"kleurbeheer wanneer er op een Wayland-bureaublad wordt gewerkt via de "
+"XWayland-compatibiliteitslaag."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
-#, fuzzy, kde-format
-#| msgid "DeltaXML (Experimental)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr "DeltaXML (Experimenteel)"
+msgstr "Wayland (experimenteel)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -28118,10 +28118,12 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Experimenteel; kan problemen geven met ondersteuning voor tablets, beschikt "
+"over correct kleurbeheer op een Wayland-bureaublad en is vereist voor HDR-"
+"ondersteuning."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "Onbekend"
@@ -28130,7 +28132,7 @@ msgstr "Onbekend"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
-msgstr ""
+msgstr "<p>Selecteert een voorkeursweergaveprotocol. Vereist een herstart.</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29680,10 +29682,9 @@ msgstr "Standaard kleurmodel voor nieuwe afbeeldingen gebruiken:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
-msgstr "Bij het plakken naar Krita vanuit andere toepassingen"
+msgstr "Bij het plakken in Krita vanuit andere toepassingen"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
 #: libs/ui/forms/wdgcolorsettings.ui:83
@@ -29745,23 +29746,22 @@ msgstr "Kleurprofiel voor geïmporteerde EXR-bestanden:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Bij het plakken naar Krita vanuit andere toepassingen"
+msgstr "Bij het kiezen van kleur uit andere toepassingen"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Direct (aanbevolen)"
+msgstr "Ga uit van sRGB (aanbevolen)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Ga uit van Rec 709 met gamma 2.2 (kan nodig zijn voor sommige desktops)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -30080,18 +30080,15 @@ msgstr "Versnelling van werkveld"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Ruimte met voorkeur"
+msgstr "Schermprotocol met voorkeur:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Huidig schermformaat"
+msgstr "Huidig schermprotocol:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93

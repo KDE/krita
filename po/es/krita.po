@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:01+0000\n"
-"PO-Revision-Date: 2026-12-06 10:05+0100\n"
+"PO-Revision-Date: 2026-12-13 01:26+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -28032,18 +28032,16 @@ msgid " fps"
 msgstr " fps"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Predeterminado"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (software)"
+msgstr "X11 (estable)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -28052,12 +28050,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Es estable y cuenta con una adecuada compatibilidad para tabletas, pero "
+"podría carecer de gestión del color al trabajar en un escritorio Wayland a "
+"través de la capa de compatibilidad XWayland."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (experimental)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -28066,10 +28067,12 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Es experimental y puede presentar problemas con la compatibilidad de "
+"tabletas. Cuenta con una gestión del color correcta en el entorno de "
+"escritorio Wayland y es necesario para la compatibilidad con HDR."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "Desconocido"
@@ -28079,6 +28082,7 @@ msgstr "Desconocido"
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
 msgstr ""
+"<p>Selecciona un protocolo de pantalla preferido. Necesita reinicio.</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29629,8 +29633,7 @@ msgstr "Usar el modelo de color predeterminado para las imágenes nuevas"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Al pegar en Krita desde otras aplicaciones"
 
@@ -29696,23 +29699,23 @@ msgstr "Perfil de color para archivos EXR importados:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Al pegar en Krita desde otras aplicaciones"
+msgstr "Al escoger color desde otras aplicaciones"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Directo (recomendado)"
+msgstr "Asumir sRGB (recomendado)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Asumir la Rec 709 con gamma 2.2 (puede ser necesario para algunos "
+"escritorios)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -30030,18 +30033,15 @@ msgstr "Aceleración del lienzo"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Espacio preferido"
+msgstr "Protocolo de pantalla preferido:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Formato de la pantalla actual"
+msgstr "Protocolo de pantalla actual:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -43931,10 +43931,9 @@ msgstr "Menú de sonido"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "duration and timing menu"
+#, kde-format
 msgid "Duration and timing menu"
-msgstr "menú de duración y temporización"
+msgstr "Menú de duración y temporización"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
@@ -70703,10 +70702,9 @@ msgstr "Mantener las proporciones"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "Movimiento fluctuante"
+msgstr "Restringir el movimiento"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
@@ -71746,9 +71744,3 @@ msgstr ""
 "Cambiar entre intervalo completo y subintervalo.\n"
 "Intervalo completo: [%1, %2]\n"
 "Subintervalo: [%3, %4]"
-
-#~ msgid "Onion skins menu"
-#~ msgstr "Menú de pieles de cebolla"
-
-#~ msgid "Animation settings menu"
-#~ msgstr "Menú de preferencias de animación"

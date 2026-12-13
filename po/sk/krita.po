@@ -23382,14 +23382,13 @@ msgstr "Ľahké stmavenie"
 #, kde-format
 msgctxt "Blending mode - Burn (SAI)"
 msgid "Burn (SAI)"
-msgstr ""
+msgstr "Stmaviť (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:70
-#, fuzzy, kde-format
-#| msgid "Shade (IFS_Illusions)"
+#, kde-format
 msgctxt "Blending mode - Shade (SAI)"
 msgid "Shade (SAI)"
-msgstr "Tieň (IFS_Illusions)"
+msgstr "Tieň (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:72
 #, kde-format
@@ -23542,12 +23541,10 @@ msgid "Luminosity/Shine (SAI)"
 msgstr "Svietivosť/Lesk (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:97
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Dodge"
+#, kde-format
 msgctxt "Blending mode - Dodge (SAI)"
 msgid "Dodge (SAI)"
-msgstr "Rozjasniť"
+msgstr "Rozjasniť (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:99
 #, kde-format
@@ -23592,12 +23589,10 @@ msgid "Difference"
 msgstr "Rozdiel"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Difference"
-#| msgid "Difference"
+#, kde-format
 msgctxt "Blending mode - Difference (SAI)"
 msgid "Difference (SAI)"
-msgstr "Rozdiel"
+msgstr "Rozdiel (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:108
 #, kde-format
@@ -23672,12 +23667,10 @@ msgid "Alpha Darken"
 msgstr "Alfa stmavenie"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:122
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Alpha Darken"
-#| msgid "Alpha Darken"
+#, kde-format
 msgctxt "Blending mode - Alpha Darken Clamp"
 msgid "Alpha Darken Clamp"
-msgstr "Alfa stmavenie"
+msgstr "Alfa stmavenie s orezaním"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:123
 #, kde-format
@@ -23710,12 +23703,10 @@ msgid "Hard Mix Softer (Photoshop)"
 msgstr "Tvrdé miešanie mäkšie (Photoshop)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "Blending mode - Hard Mix"
-#| msgid "Hard Mix"
+#, kde-format
 msgctxt "Blending mode - Hard Mix (SAI)"
 msgid "Hard Mix (SAI)"
-msgstr "Tvrdé miešanie"
+msgstr "Tvrdé miešanie (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:129
 #, kde-format
@@ -23811,14 +23802,13 @@ msgstr "Polotieň D"
 #, kde-format
 msgctxt "Blending mode - Burn/Dodge (SAI)"
 msgid "Burn/Dodge (SAI)"
-msgstr ""
+msgstr "Stmaviť/rozjasniť (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:145
-#, fuzzy, kde-format
-#| msgid "Luminosity/Shine (SAI)"
+#, kde-format
 msgctxt "Blending mode - Shade/Shine (SAI)"
 msgid "Shade/Shine (SAI)"
-msgstr "Svietivosť/Lesk (SAI)"
+msgstr "Tieň/Lesk (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:147
 #, kde-format
@@ -25302,7 +25292,7 @@ msgstr "Nebol poskytnutý žiadny platný binárny súbor FFmpeg..."
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:636
 #, kde-format
 msgid "ProRes 4444 Video"
-msgstr ""
+msgstr "Video ProRes 4444"
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:696
 #, kde-format
@@ -25766,11 +25756,13 @@ msgid ""
 "opaque background layers before rendering. Playback requires a player that "
 "supports video transparency."
 msgstr ""
+"Zachová alfa kanál animácie vo videu WebM alebo Matroska. Pred vykreslením "
+"skryte nepriehľadné vrstvy pozadia. Prehrávanie vyžaduje prehrávač, ktorý "
+"podporuje priehľadnosť videa."
 
 #. i18n: ectx: property (text), widget (QCheckBox, vp9PreserveTransparency)
 #: libs/ui/animation/video_export_options_dialog.ui:272
-#, fuzzy, kde-format
-#| msgid "Preserve Transparency"
+#, kde-format
 msgid "Preserve transparency"
 msgstr "Zachovať priehľadnosť"
 
@@ -25879,6 +25871,8 @@ msgid ""
 "ProRes 4444 preserves transparency in MOV video. Hide opaque background "
 "layers before rendering."
 msgstr ""
+"ProRes 4444 zachováva priehľadnosť vo videu MOV. Pred vykreslením skryte "
+"nepriehľadné vrstvy pozadia."
 
 #. i18n: ectx: property (title), widget (QGroupBox, chkCustomLine)
 #: libs/ui/animation/video_export_options_dialog.ui:480
@@ -26284,11 +26278,10 @@ msgid "VP9"
 msgstr "VP9"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:310
-#, fuzzy, kde-format
-#| msgid "Grayscale (without transparency)"
+#, kde-format
 msgctxt "ProRes codec name"
 msgid "ProRes 4444 (with transparency)"
-msgstr "Odtiene šedej (bez priehľadnosti)"
+msgstr "ProRes 4444 (s priehľadnosťou)"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:313
 #, kde-format
@@ -27937,18 +27930,16 @@ msgid " fps"
 msgstr " fps"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Predvolené"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (softvérovo)"
+msgstr "X11 (stabilné)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -27957,13 +27948,14 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Stabilné, má správnu podporu tabletov, ale pri práci na pracovnej ploche "
+"Wayland cez vrstvu kompatibility XWayland môže chýbať správa farieb."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
-#, fuzzy, kde-format
-#| msgid "DeltaXML (Experimental)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr "DeltaXML (experimentálne)"
+msgstr "Wayland (experimentálne)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -27972,10 +27964,11 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Experimentálne, môže mať problémy s podporou tabletov, má správnu správu "
+"farieb na pracovnej ploche Wayland, potrebné pre podporu HDR."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "Neznáme"
@@ -27984,7 +27977,7 @@ msgstr "Neznáme"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
-msgstr ""
+msgstr "<p>Vyberie uprednostňovaný zobrazovací protokol. Vyžaduje reštart.</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -28767,10 +28760,9 @@ msgid "Support Krita"
 msgstr "Podporte Krita"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#, fuzzy, kde-format
-#| msgid "Do not show the splash screen"
+#, kde-format
 msgid "Become a supporter to change the splash screen."
-msgstr "Nezobrazovať úvodnú obrazovku"
+msgstr "Ak chcete zmeniť úvodnú obrazovku, staňte sa podporovateľom."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:34
 #, kde-format
@@ -28778,46 +28770,47 @@ msgid ""
 "Changing the splash screen is only available for supporters through the Play "
 "Store."
 msgstr ""
+"Zmena úvodnej obrazovky je dostupná len pre podporovateľov cez Obchod Play."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:37
 #, kde-format
 msgid ""
 "Purchase Krita to change the splash screen and receive automatic updates."
 msgstr ""
+"Kúpte si Kritu, aby ste mohli zmeniť úvodnú obrazovku a dostávať automatické "
+"aktualizácie."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:40
 #, kde-format
 msgid "Get Krita on Steam"
-msgstr ""
+msgstr "Získať Kritu na Steame"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:42
 #, kde-format
 msgid "Get Krita on the Epic Games Store"
-msgstr ""
+msgstr "Získať Kritu v obchode Epic Games Store"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:43
 #, kde-format
 msgid "Get Krita on the Microsoft Store"
-msgstr ""
+msgstr "Získať Kritu v obchode Microsoft Store"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:46
 #, kde-format
 msgid "Get Krita on the App Store"
-msgstr ""
+msgstr "Získať Kritu v obchode App Store"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, KisSplashSourceDialog)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:14
-#, fuzzy, kde-format
-#| msgctxt "(qtundo-format)"
-#| msgid "Change parameter"
+#, kde-format
 msgid "Change Splash Screen"
-msgstr "Zmeniť parameter"
+msgstr "Zmeniť úvodnú obrazovku"
 
 #. i18n: ectx: property (text), widget (QLabel, m_explanationLabel)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:23
 #, kde-format
 msgid "Explanation goes here."
-msgstr ""
+msgstr "Sem patrí vysvetlenie."
 
 #: libs/ui/flake/kis_shape_controller.cpp:237
 #, kde-format
@@ -29522,8 +29515,7 @@ msgstr "Použiť predvolený farebný model pre nové obrázky"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Pri vkladaní do programu Krita z iných aplikácií"
 
@@ -29583,23 +29575,23 @@ msgstr "Farebný profil pre importované súbory EXR:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Pri vkladaní do programu Krita z iných aplikácií"
+msgstr "Pri výbere farby z iných aplikácií"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Direct (Recommended)"
+msgstr "Predpokladať sRGB (odporúča sa)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Predpokladať Rec 709 s gamou 2,2 (pre niektoré pracovné prostredia môže byť "
+"potrebné)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -29913,18 +29905,15 @@ msgstr "Akcelerácia plátna"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Preferovaný priestor"
+msgstr "Uprednostňovaný zobrazovací protokol:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Aktuálna formát displeja"
+msgstr "Aktuálny zobrazovací protokol:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -31430,17 +31419,15 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, m_btnChangeSplash)
 #: libs/ui/forms/wdggeneralsettings.ui:1856
-#, fuzzy, kde-format
-#| msgid "Change Log"
+#, kde-format
 msgid "Change…"
-msgstr "Zoznam zmien"
+msgstr "Zmeniť…"
 
 #. i18n: ectx: property (text), widget (QLabel, m_lblSplashTitle)
 #: libs/ui/forms/wdggeneralsettings.ui:1878
-#, fuzzy, kde-format
-#| msgid "Screen"
+#, kde-format
 msgid "Splash screen:"
-msgstr "Obrazovka"
+msgstr "Úvodná obrazovka:"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgGeometryOptions)
 #: libs/ui/forms/wdggeometryoptions.ui:18
@@ -33613,7 +33600,7 @@ msgstr ""
 #: libs/ui/forms/wdgtabletsettings.ui:215
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "Skryť kurzor pera (obchádzka pre zariadenia Wacom a XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:228
@@ -35747,22 +35734,16 @@ msgid "Select Opaque"
 msgstr "Vybrať nepriehľadné"
 
 #: libs/ui/kis_splash_screen.cpp:48
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "This is appended to the color profile which is the default for the given "
-#| "colorspace and bit-depth"
-#| msgid "(Default)"
+#, kde-format
 msgctxt "Splash image default"
 msgid "%1 (default)"
-msgstr "(Predvolené)"
+msgstr "%1 (default)"
 
 #: libs/ui/kis_splash_screen.cpp:53
-#, fuzzy, kde-format
-#| msgctxt "in-app purchases, a bundle that the user can't acquire"
-#| msgid "Not available."
+#, kde-format
 msgctxt "Splash image unavailable"
 msgid "%1 (not available)"
-msgstr "Nie je dostupné."
+msgstr "%1 (nedostupné)"
 
 #: libs/ui/kis_splash_screen.cpp:62
 #, kde-format
@@ -35774,23 +35755,19 @@ msgstr "Grafická úprava od: %1"
 #, kde-format
 msgctxt "Splash screen option showing Kiki"
 msgid "Mascot"
-msgstr ""
+msgstr "Maskot"
 
 #: libs/ui/kis_splash_screen.cpp:197
-#, fuzzy, kde-format
-#| msgctxt "Normal splash artist name"
-#| msgid "Tyson Tan"
+#, kde-format
 msgctxt "Splash artist name"
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
 #: libs/ui/kis_splash_screen.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Plain Text"
+#, kde-format
 msgctxt "Splash screen option without Kiki"
 msgid "Plain"
-msgstr "Nájsť text"
+msgstr "Obyčajné"
 
 #: libs/ui/kis_statusbar.cc:231
 #, kde-format
@@ -38688,10 +38665,9 @@ msgid "Brush Size: %1 px"
 msgstr "Veľkosť štetca: %1 px"
 
 #: libs/ui/tool/kis_tool_utils.cpp:434
-#, fuzzy, kde-format
-#| msgid "Layer can be painted in Wash Mode only."
+#, kde-format
 msgid "Layer can't be painted in Build Up mode."
-msgstr "Vrstva môže byť maľovaná iba v režime umytia."
+msgstr "Vrstvu nemožno maľovať v režime nanášania."
 
 #: libs/ui/tool/kis_tool_utils.cpp:436
 #, kde-format
@@ -43728,10 +43704,9 @@ msgstr "Prevrátiť vertikálne"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "Ponuke pre cibuľové šupky"
+msgstr "Zobraziť panel cibuľových šupiek"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:179
 #, kde-format
@@ -43740,10 +43715,9 @@ msgstr "Ponuka pre zvuk"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "Duration and timing menu"
-msgstr "Ponuka nastavení animácie"
+msgstr "Ponuka trvania a časovania"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
@@ -43831,10 +43805,9 @@ msgid "Animation Timeline"
 msgstr "Časová os animácie"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "Auto"
+msgstr "AutoKey"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43847,10 +43820,9 @@ msgid "AutoKey Duplicate"
 msgstr "AutoKey duplikát"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "Ponuka pre zvuk"
+msgstr "ponuka automatických kľúčových snímok"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -45264,11 +45236,10 @@ msgid "Pin navigation controls"
 msgstr "Pripnúť navigačné ovládacie prvky"
 
 #: plugins/dockers/overview/overviewdocker_page.cpp:178
-#, fuzzy, kde-format
-#| msgid "RGB Grayscale levels"
+#, kde-format
 msgctxt "Show the overview docker preview in shades of gray"
 msgid "Grayscale preview"
-msgstr "Úrovne odtieňov šedej RGB"
+msgstr "Náhľad v odtieňoch šedej"
 
 #. i18n: ectx: property (text), widget (QLabel, paletteLabel)
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:57
@@ -61554,6 +61525,9 @@ msgid ""
 "blend mode that prevents it, such as Marker or Greater. Not available with "
 "masked brushes."
 msgstr ""
+"Nanáša ťahy priamo, pričom krytie sa na vrstve hromadí, pokiaľ nepoužijete "
+"režim miešania, ktorý tomu bráni, napríklad Fixka alebo Väčšie. Nie je "
+"dostupné s maskovanými štetcami."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioWash)
 #. i18n: ectx: property (text), item, widget (QComboBox, buildupModeComboBox)
@@ -61569,12 +61543,13 @@ msgstr "Umytie"
 msgid ""
 "Maintains uniform opacity within each stroke, even when it overlaps itself."
 msgstr ""
+"Zachováva rovnomerné krytie v rámci každého ťahu, aj keď sa sám prekrýva."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:82
 #, kde-format
 msgid "Clamp"
-msgstr ""
+msgstr "Svorka"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:89
@@ -61583,6 +61558,8 @@ msgid ""
 "Prevents opacity from building up at all during a stroke, keeping edges soft "
 "and not compounding textures. Also known as \"Soft\" in other software."
 msgstr ""
+"Úplne zabraňuje hromadeniu krytia počas ťahu, takže okraje ostávajú mäkké a "
+"textúry sa nenásobia. V iných programoch je známe aj ako „Soft“."
 
 #. i18n: ectx: property (text), widget (QPushButton, customButton)
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:81
@@ -62265,12 +62242,10 @@ msgid "Vertically"
 msgstr "Vertikálne"
 
 #: plugins/paintops/libpaintop/KisPaintingModeOptionWidget.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Only wash mode is possible when using a masked brush."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Build up mode is not available when using a masked brush."
-msgstr "Iba režim umytia je možný pri použití maskovaného štetca."
+msgstr "Režim nanášania nie je dostupný pri použití maskovaného štetca."
 
 #: plugins/paintops/libpaintop/KisPredefinedBrushModel.cpp:27
 #, kde-format
@@ -64028,10 +64003,8 @@ msgid "Export not Possible"
 msgstr "Export nie je možný"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Žiadne snímky na export."
+msgstr "Žiadne strany na export."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."
@@ -67858,11 +67831,9 @@ msgstr ""
 "%1"
 
 #: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
-#, fuzzy
-#| msgid "Load Reference Images"
 msgctxt "(qtundo-format)"
 msgid "Crop Reference Image"
-msgstr "Načítať referenčné obrázky"
+msgstr "Orezať referenčný obrázok"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
@@ -70304,10 +70275,9 @@ msgstr "Zachovať pomer strán"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "Vibračný pohyb"
+msgstr "Obmedziť pohyb"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
@@ -70803,12 +70773,14 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"Použiť stredový bod aj pri zmene mierky pomocou úchytov na plátne. Stlačením "
+"klávesu Alt aktuálnu voľbu prepíšete."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "Akcie myši menia mierku okolo stredového bodu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1123

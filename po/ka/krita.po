@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:01+0000\n"
-"PO-Revision-Date: 2026-12-09 06:01+0100\n"
+"PO-Revision-Date: 2026-12-12 06:48+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -23354,7 +23354,7 @@ msgstr "ადვილი გამუქება"
 #, kde-format
 msgctxt "Blending mode - Burn (SAI)"
 msgid "Burn (SAI)"
-msgstr ""
+msgstr "დაწვა (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:70
 #, kde-format
@@ -23774,7 +23774,7 @@ msgstr "ნახევარჩრდილი D"
 #, kde-format
 msgctxt "Blending mode - Burn/Dodge (SAI)"
 msgid "Burn/Dodge (SAI)"
-msgstr ""
+msgstr "დაწვა/აცილება (SAI)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:145
 #, kde-format
@@ -25268,7 +25268,7 @@ msgstr "მითითებულია არასწორი FFmpeg-ის
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:636
 #, kde-format
 msgid "ProRes 4444 Video"
-msgstr ""
+msgstr "ProRes 4444 იდეო"
 
 #: libs/ui/animation/KisDlgAnimationRenderer.cpp:696
 #, kde-format
@@ -25735,6 +25735,9 @@ msgid ""
 "opaque background layers before rendering. Playback requires a player that "
 "supports video transparency."
 msgstr ""
+"Preserve the animation's alpha channel in WebM or Matroska video. Hide "
+"opaque background layers before rendering. Playback requires a player that "
+"supports video transparency."
 
 #. i18n: ectx: property (text), widget (QCheckBox, vp9PreserveTransparency)
 #: libs/ui/animation/video_export_options_dialog.ui:272
@@ -27843,18 +27846,16 @@ msgid " fps"
 msgstr " კადრი/წმ"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "ნაგულისხმევი"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (პროგრამული)"
+msgstr "X11 (სტაბილური)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -27868,7 +27869,7 @@ msgstr ""
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (ექსპერიმენტული)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -27879,8 +27880,7 @@ msgid ""
 msgstr ""
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "უცნობი"
@@ -28677,26 +28677,28 @@ msgstr ""
 msgid ""
 "Purchase Krita to change the splash screen and receive automatic updates."
 msgstr ""
+"შეიძინეთ Krita გაშვების ეკრანის შესაცვლელად და ავტომატური განახლებების "
+"მისაღებად."
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:40
 #, kde-format
 msgid "Get Krita on Steam"
-msgstr ""
+msgstr "მიიღეთ Krita Steam-დან"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:42
 #, kde-format
 msgid "Get Krita on the Epic Games Store"
-msgstr ""
+msgstr "მიიღეთ Krita 'Epic Games Store'-დან"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:43
 #, kde-format
 msgid "Get Krita on the Microsoft Store"
-msgstr ""
+msgstr "მიიღეთ Krita 'Microsoft Store'-დან"
 
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:46
 #, kde-format
 msgid "Get Krita on the App Store"
-msgstr ""
+msgstr "მიიღეთ Krita 'App Store'-დან"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, KisSplashSourceDialog)
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:14
@@ -28708,7 +28710,7 @@ msgstr "მისალმების ფანჯრის შეცვლა"
 #: libs/ui/dialogs/KisSplashSourceDialog.ui:23
 #, kde-format
 msgid "Explanation goes here."
-msgstr ""
+msgstr "აქ ჩაწერეთ აღწერა."
 
 #: libs/ui/flake/kis_shape_controller.cpp:237
 #, kde-format
@@ -28948,7 +28950,7 @@ msgstr "განახლების ავტომატური შემ�
 #: libs/ui/forms/KisWelcomePage.ui:1631
 #, kde-format
 msgid "Retrieve news and updates from krita.org now."
-msgstr ""
+msgstr "მიიღეთ სიახლეები და განახლებები krita.org-დან ახლავე."
 
 #. i18n: ectx: property (text), widget (QPushButton, checkNowButton)
 #: libs/ui/forms/KisWelcomePage.ui:1634
@@ -29404,8 +29406,7 @@ msgstr "ნაგულისხმევი ფერის მოდელი�
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
 msgstr "Krita-ში ჩასმისას სხვა აპლიკაციებიდან"
 
@@ -29469,17 +29470,15 @@ msgstr "ფერთა პროფილი შემოტანილი EXR
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Krita-ში ჩასმისას სხვა აპლიკაციებიდან"
+msgstr "ფერის სხვა აპლიკაციებიდან არჩევისას"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "პირდაპირი (რეკომენდებულია)"
+msgstr "sRGB-ის ჩათვლა (რეკომენდებულია)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
@@ -29771,18 +29770,15 @@ msgstr "ტილოს აჩქარება"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "სასურველი სივრცე"
+msgstr "სასურველი ჩვენების პროტოკოლი:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "მიმდინარე ჩვენების ფორმატი"
+msgstr "მიმდინარე ჩვენების პროტოკოლი:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93

@@ -10959,7 +10959,7 @@ msgstr "跳帧"
 #, kde-format
 msgctxt "action"
 msgid "Drop Frames, enable to preserve playback timing."
-msgstr "跳帧 - 用于在低性能环境下保持正常播放速度。"
+msgstr "跳帧 - 用于在低性能环境下保持播放帧频。"
 
 #. i18n: context: text @ Action (pin_to_timeline), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2108
@@ -27728,18 +27728,16 @@ msgid " fps"
 msgstr " 帧/秒"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "默认"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (软件)"
+msgstr ""
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -27764,8 +27762,7 @@ msgid ""
 msgstr ""
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "未知"
@@ -29287,10 +29284,9 @@ msgstr "新建图像默认色彩模型："
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
-msgstr "从其他程序粘贴图像至 Krita 时"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
 #: libs/ui/forms/wdgcolorsettings.ui:83
@@ -29346,17 +29342,15 @@ msgstr "EXR 文件导入时的默认色彩特性文件："
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "从其他程序粘贴图像至 Krita 时"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "直接绘制 (推荐)"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
@@ -29666,18 +29660,15 @@ msgstr "显卡加速"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "系统首选空间"
+msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "当前显示格式"
+msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -31527,7 +31518,7 @@ msgstr "从 0 号槽开始索引帧"
 #: libs/ui/forms/wdgimportimagesequence.ui:92
 #, kde-format
 msgid "Timing"
-msgstr "时间设置"
+msgstr "帧频"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libs/ui/forms/wdgimportimagesequence.ui:98
@@ -43183,10 +43174,9 @@ msgstr "垂直缩放"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:171
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:148
-#, fuzzy, kde-format
-#| msgid "Onion skins menu"
+#, kde-format
 msgid "Show Onion skins docker"
-msgstr "绘图纸外观面板"
+msgstr "显示绘图纸外观面板"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:179
 #, kde-format
@@ -43195,10 +43185,9 @@ msgstr "音频控制菜单"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "Animation settings menu"
+#, kde-format
 msgid "Duration and timing menu"
-msgstr "动画选项菜单"
+msgstr "时长和帧频菜单"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:199
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:259
@@ -43284,10 +43273,9 @@ msgid "Animation Timeline"
 msgstr "动画时间轴"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
-#| msgid "Auto"
+#, kde-format
 msgid "AutoKey"
-msgstr "自动"
+msgstr "自动关键帧"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43300,10 +43288,9 @@ msgid "AutoKey Duplicate"
 msgstr "自动关键帧 - 重复"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
-#| msgid "Audio menu"
+#, kde-format
 msgid "auto key menu"
-msgstr "音频控制菜单"
+msgstr "自动关键帧菜单"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:202
 #, kde-format
@@ -43338,7 +43325,7 @@ msgstr "动画音频菜单"
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:652
 #, kde-format
 msgid "Enable to preserve playback timing."
-msgstr "用于在低性能环境下保持正常播放速度。"
+msgstr "用于在低性能环境下保持播放帧频。"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:662
 #, kde-format
@@ -43586,7 +43573,7 @@ msgstr "插入帧数："
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Frame timing:"
-msgstr "每帧时长："
+msgstr "帧频："
 
 #: plugins/dockers/animation/timeline_insert_keyframe_dialog.cpp:48
 #, kde-format
@@ -45311,7 +45298,7 @@ msgstr "0 B"
 #: plugins/dockers/recorder/recorder_writer.cpp:631
 #, kde-format
 msgid "Stopping recording"
-msgstr "录像工具正在处理末尾帧"
+msgstr "正在等待录像工具完成写入"
 
 #. i18n: ectx: property (text), widget (QLabel, labelDirectory)
 #: plugins/dockers/recorder/recorderdocker.ui:95
@@ -45453,7 +45440,7 @@ msgstr "<html><head/><body><p>录制时跟踪聚焦画布视图区域。</p></bo
 #: plugins/dockers/recorder/recorderdocker.ui:377
 #, kde-format
 msgid "Record focused area"
-msgstr "录制时跟踪聚焦画布视图区域"
+msgstr "仅录制画布视图显示的区域"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonRecordToggle)
 #: plugins/dockers/recorder/recorderdocker.ui:396
@@ -66964,11 +66951,9 @@ msgstr ""
 "%1"
 
 #: plugins/tools/defaulttool/referenceimagestool/ReferenceImageCropCommand.cpp:31
-#, fuzzy
-#| msgid "Load Reference Images"
 msgctxt "(qtundo-format)"
 msgid "Crop Reference Image"
-msgstr "打开参考图像集合"
+msgstr "裁剪参考图像"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImages.cpp:106
 #, kde-format
@@ -69382,10 +69367,9 @@ msgstr "保持宽高比"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "抖动位移"
+msgstr "限制移动方向"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
@@ -69867,12 +69851,13 @@ msgid ""
 "Use pivot point when scaling using handles on the canvas as well. Press Alt "
 "key to override the current choice."
 msgstr ""
+"鼠标拖拽控制点缩放时，以枢轴点为中心进行缩放。按 Alt 键可覆盖当前选择。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkScaleAroundAnchor)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1005
 #, kde-format
 msgid "Mouse actions scale around the pivot point"
-msgstr ""
+msgstr "鼠标拖拽缩放时以枢轴点为中心"
 
 #. i18n: ectx: property (title), widget (QGroupBox, shearGroup)
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1123
@@ -70404,12 +70389,3 @@ msgstr ""
 "切换全范围/子范围模式。\n"
 "全范围：[%1, %2]\n"
 "子范围：[%3, %4]"
-
-#~ msgid "Onion skins menu"
-#~ msgstr "绘图纸外观面板"
-
-#~ msgid "Animation settings menu"
-#~ msgstr "动画选项菜单"
-
-#~ msgid "Transform around pivot point (Alt)"
-#~ msgstr "围绕参照点变形 (Alt)"

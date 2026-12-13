@@ -6,6 +6,8 @@
 
 #include "KisInputProfileManagerTest.h"
 
+#include <QSet>
+
 #include <simpletest.h>
 #include <testutil.h>
 
@@ -24,6 +26,7 @@
 #include <input/KisInputProfileMigrator.h>
 #include <input/kis_zoom_and_rotate_action.h>
 #include <input/kis_pan_action.h>
+#include <input/kis_temporary_straight_ruler_action.h>
 
 
 void KisInputProfileManagerTest::testProfileCreation()
@@ -120,6 +123,89 @@ void KisInputProfileManagerTest::testLoadProfileV6()
         }
 
         QCOMPARE(numInvalidWheelShortcuts, 0);
+    } else {
+        qFatal("Unknown testing mode: %s", mode.toLatin1().data());
+    }
+
+    profileManager->removeProfile(profile->name());
+}
+
+void KisInputProfileManagerTest::testLoadProfileV7_data()
+{
+    QTest::addColumn<QString>("mode");
+    QTest::addRow("line-tool-to-temporary-straight-ruler-convert") << "temporary-straight-ruler";
+    QTest::addRow("snap-to-angle-ruler-add") << "temporary-straight-ruler-snap";
+}
+
+void KisInputProfileManagerTest::testLoadProfileV7()
+{
+    auto *profileManager = KisInputProfileManager::instance();
+
+    const QString profileFileName = TestUtil::fetchDataFileLazy("krita_default_input_profile_v7.profile");
+
+    ProfileEntry profileEntry;
+    profileEntry.fullpath = profileFileName;
+
+    {
+        KConfig config(profileFileName, KConfig::SimpleConfig);
+        profileEntry.version = config.group("General").readEntry("version", 0);
+        profileEntry.name = config.group("General").readEntry("name");
+    }
+
+    auto *profile = profileManager->loadProfileWithMigration(profileEntry);
+
+    QVERIFY(profile);
+    QCOMPARE(profile->name(), "Test V7 Profile");
+
+    QList<KisShortcutConfiguration *> shortcuts = profile->allShortcuts();
+
+    QFETCH(QString, mode);
+
+    if (mode == "temporary-straight-ruler") {
+        KisShortcutConfiguration *foundRulerShortcut = nullptr;
+        int totalVShortcuts = 0;
+        int numLineToolShortcuts = 0;
+
+        Q_FOREACH (KisShortcutConfiguration *shortcut, shortcuts) {
+            if (shortcut->action()->id() == "Tool Invocation" &&
+                shortcut->mode() == KisToolInvocationAction::LineToolShortcut) {
+                numLineToolShortcuts++;
+            }
+            if (shortcut->type() == KisShortcutConfiguration::MouseButtonType &&
+                shortcut->buttons() == Qt::LeftButton &&
+                shortcut->keys() == QList<Qt::Key>{Qt::Key_V}) {
+                totalVShortcuts++;
+                foundRulerShortcut = shortcut;
+            }
+        }
+
+        QCOMPARE(numLineToolShortcuts, 0);
+        QCOMPARE(totalVShortcuts, 1);
+        if (foundRulerShortcut) {
+            QCOMPARE(foundRulerShortcut->action()->id(), "Temporary Straight Ruler");
+            QCOMPARE(foundRulerShortcut->mode(), uint(KisTemporaryStraightRulerAction::NormalShortcut));
+        }
+    } else if (mode == "temporary-straight-ruler-snap") {
+        const QSet<Qt::Key> shiftV = {Qt::Key_Shift, Qt::Key_V};
+        KisShortcutConfiguration *foundSnapRulerShortcut = nullptr;
+        int totalShiftVShortcuts = 0;
+
+        Q_FOREACH (KisShortcutConfiguration *shortcut, shortcuts) {
+            if (shortcut->type() == KisShortcutConfiguration::MouseButtonType &&
+                shortcut->buttons() == Qt::LeftButton) {
+                const QList<Qt::Key> keys = shortcut->keys();
+                if (QSet<Qt::Key>(keys.begin(), keys.end()) == shiftV) {
+                    totalShiftVShortcuts++;
+                    foundSnapRulerShortcut = shortcut;
+                }
+            }
+        }
+
+        QCOMPARE(totalShiftVShortcuts, 1);
+        if (foundSnapRulerShortcut) {
+            QCOMPARE(foundSnapRulerShortcut->action()->id(), "Temporary Straight Ruler");
+            QCOMPARE(foundSnapRulerShortcut->mode(), uint(KisTemporaryStraightRulerAction::SnapToAngleShortcut));
+        }
     } else {
         qFatal("Unknown testing mode: %s", mode.toLatin1().data());
     }

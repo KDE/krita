@@ -18,6 +18,9 @@ private Q_SLOTS:
     void testLoadProfileV6_data();
     void testLoadProfileV6();
 
+    void testLoadProfileV7_data();
+    void testLoadProfileV7();
+
     void testShortcutConfigurationTouchGesture_data();
     void testShortcutConfigurationTouchGesture();
 

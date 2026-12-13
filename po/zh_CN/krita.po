@@ -10957,7 +10957,7 @@ msgstr "跳帧"
 #, kde-format
 msgctxt "action"
 msgid "Drop Frames, enable to preserve playback timing."
-msgstr "跳帧 - 用于在低性能环境下保持正常播放速度。"
+msgstr "跳帧 - 用于在低性能环境下保持播放帧频。"
 
 #. i18n: context: text @ Action (pin_to_timeline), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2108
@@ -31005,7 +31005,7 @@ msgstr "从 0 号槽开始索引帧"
 #: libs/ui/forms/wdgimportimagesequence.ui:92
 #, kde-format
 msgid "Timing"
-msgstr "时间设置"
+msgstr "帧频"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libs/ui/forms/wdgimportimagesequence.ui:98
@@ -42777,7 +42777,7 @@ msgstr "自动关键帧 - 重复"
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:627
 #, kde-format
 msgid "Enable to preserve playback timing."
-msgstr "用于在低性能环境下保持正常播放速度。"
+msgstr "用于在低性能环境下保持播放帧频。"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:637
 #, kde-format
@@ -43025,7 +43025,7 @@ msgstr "插入帧数："
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Frame timing:"
-msgstr "每帧时长："
+msgstr "帧频："
 
 #: plugins/dockers/animation/timeline_insert_keyframe_dialog.cpp:48
 #, kde-format

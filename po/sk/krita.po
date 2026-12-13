@@ -33068,7 +33068,7 @@ msgstr ""
 #: libs/ui/forms/wdgtabletsettings.ui:208
 #, kde-format
 msgid "Hide stylus cursor (workaround for Wacom and XP-PEN devices)"
-msgstr ""
+msgstr "Skryť kurzor pera (obchádzka pre zariadenia Wacom a XP-PEN)"
 
 #. i18n: ectx: property (toolTip), widget (KisSliderSpinBox, intMaxAllowedBrushSpeed)
 #: libs/ui/forms/wdgtabletsettings.ui:221
@@ -63046,10 +63046,8 @@ msgid "Export not Possible"
 msgstr "Export nie je možný"
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:119
-#, fuzzy
-#| msgid "No frames to export."
 msgid "No pages to export."
-msgstr "Žiadne snímky na export."
+msgstr "Žiadne strany na export."
 
 #: plugins/python/comics_project_management_tools/comics_exporter.py:144
 msgid "Preparing export."

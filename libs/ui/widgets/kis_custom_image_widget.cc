@@ -327,9 +327,8 @@ KisDocument* KisCustomImageWidget::createNewImage()
     width = static_cast<qint32>(0.5  + KoUnit(KoUnit::Pixel, resolution).toUserValuePrecise(m_width));
     height = static_cast<qint32>(0.5 + KoUnit(KoUnit::Pixel, resolution).toUserValuePrecise(m_height));
 
-    QColor qc = cmbColor->color().toQColor();
-    qc.setAlpha(backgroundOpacity());
-    KoColor bgColor(qc, cs);
+    KoColor bgColor(cmbColor->color(), cs);
+    bgColor.setOpacity(backgroundOpacity());
 
     KisConfig::BackgroundStyle bgStyle = KisConfig::CANVAS_COLOR;
     if( radioBackgroundAsRaster->isChecked() ){

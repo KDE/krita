@@ -9,6 +9,7 @@
 
 #include "kritapaintop_export.h"
 #include <QSharedData>
+#include <vector>
 
 struct KisSensorData;
 struct KisCurveOptionDataCommon;

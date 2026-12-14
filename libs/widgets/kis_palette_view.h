@@ -92,9 +92,13 @@ public:
 
     void scrollTo(const QModelIndex &index, ScrollHint hint = EnsureVisible) override;
 
+protected:
+    void mousePressEvent(QMouseEvent *event) override;
+
 Q_SIGNALS:
     void sigIndexSelected(const QModelIndex &index);
     void sigColorSelected(const KoColor &);
+    void sigBGColorSelected(const KoColor &);
 
 public Q_SLOTS:
     /**

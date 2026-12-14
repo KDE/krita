@@ -6,6 +6,7 @@
 
 #include "kis_palette_view.h"
 
+#include <QMouseEvent>
 #include <QWheelEvent>
 #include <QHeaderView>
 #include <QFormLayout>
@@ -189,6 +190,21 @@ void KisPaletteView::scrollTo(const QModelIndex &index, ScrollHint hint)
     if(!d->foregroundColorChangeInProgress) {
         QTableView::scrollTo(index, hint);
     }
+}
+
+void KisPaletteView::mousePressEvent(QMouseEvent *event)
+{
+    if (d->model && event->button() == Qt::LeftButton && event->modifiers() == Qt::ShiftModifier) {
+        const QModelIndex index = indexAt(event->pos());
+        if (index.isValid()
+            && !index.data(KisPaletteModel::IsGroupNameRole).toBool()
+            && index.data(KisPaletteModel::CheckSlotRole).toBool()) {
+            Q_EMIT sigBGColorSelected(d->model->getSwatch(index).color());
+            event->accept();
+            return;
+        }
+    }
+    QTableView::mousePressEvent(event);
 }
 
 bool KisPaletteView::removeEntryWithDialog(QModelIndex index)

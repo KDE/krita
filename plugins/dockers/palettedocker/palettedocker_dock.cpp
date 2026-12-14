@@ -103,6 +103,7 @@ PaletteDockerDock::PaletteDockerDock( )
     connect(m_actSavePalette.data(), SIGNAL(triggered()), SLOT(slotSavePalette()));
     connect(m_ui->paletteView, SIGNAL(sigIndexSelected(QModelIndex)), SLOT(slotPaletteIndexSelected(QModelIndex)));
     connect(m_ui->paletteView, SIGNAL(clicked(QModelIndex)), SLOT(slotPaletteIndexClicked(QModelIndex)));
+    connect(m_ui->paletteView, SIGNAL(sigBGColorSelected(KoColor)), SLOT(slotBGColorSelected(KoColor)));
     connect(m_ui->paletteView, SIGNAL(doubleClicked(QModelIndex)),
             SLOT(slotPaletteIndexDoubleClicked(QModelIndex)));
     connect(m_model, SIGNAL(sigPaletteModified()), SLOT(slotUpdateLblPaletteName()));
@@ -377,6 +378,13 @@ void PaletteDockerDock::setFGColorByPalette(const KisSwatch &entry)
         m_colorSelfUpdate = true;
         m_resourceProvider->setFGColor(entry.color());
         m_colorSelfUpdate = false;
+    }
+}
+
+void PaletteDockerDock::slotBGColorSelected(const KoColor &color)
+{
+    if (m_resourceProvider) {
+        m_resourceProvider->setBGColor(color);
     }
 }
 

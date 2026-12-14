@@ -470,6 +470,17 @@ set(kritaui_LIB_SRCS
     KisViewManager.cpp
     kis_mirror_manager.cpp
 
+    collaboration/KisCollaborationConnection.cpp
+    collaboration/KisCollaborationCursorsDecoration.cpp
+    collaboration/KisCollaborationManager.cpp
+    collaboration/KisCollaborationNodePropertiesCommand.cpp
+    collaboration/KisCollaborationSession.cpp
+    collaboration/KisCollaborationSynchronizer.cpp
+    collaboration/KisCollaborationTilesCommand.cpp
+    collaboration/KisCollaborationUpdate.cpp
+    collaboration/KisCollaborationUtils.cpp
+    collaboration/KisDlgCollaboration.cpp
+
     qtsingleapplication/qtlocalpeer.cpp
     qtsingleapplication/qtsingleapplication.cpp
 
@@ -598,6 +609,8 @@ ki18n_wrap_ui(kritaui_LIB_SRCS
     forms/wdgaboutapplication.ui
     forms/wdgdlgpngimport.ui
     forms/wdgfullscreensettings.ui
+
+    collaboration/WdgCollaboration.ui
     forms/wdgsegmentgradienteditor.ui
     forms/wdggeneralsettings.ui
     forms/wdgperformancesettings.ui

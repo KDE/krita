@@ -32,6 +32,7 @@ kis_add_tests(
     kis_shape_layer_test.cpp
     KisSafeDocumentLoaderTest.cpp
     KisInputProfileManagerTest.cpp
+    KisCollaborationTest.cpp
 
     LINK_LIBRARIES kritaui kritalibkis kritatestsdk
     )

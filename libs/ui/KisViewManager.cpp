@@ -90,6 +90,7 @@
 #include "kis_mainwindow_observer.h"
 #include "kis_mask_manager.h"
 #include "kis_mirror_manager.h"
+#include "collaboration/KisCollaborationManager.h"
 #include "kis_node_commands_adapter.h"
 #include "kis_node.h"
 #include "kis_node_manager.h"
@@ -169,6 +170,7 @@ public:
         , guiUpdateCompressor(30, KisSignalCompressor::POSTPONE, _q)
         , actionCollection(_actionCollection)
         , mirrorManager(_q)
+        , collaborationManager(_q)
         , inputManager(_q, &toolManager)
         , zoomRotationMessageTimer(Qt::CoarseTimer)
     {
@@ -232,6 +234,7 @@ public:
     KisSignalCompressor guiUpdateCompressor;
     KisKActionCollection *actionCollection {nullptr};
     KisMirrorManager mirrorManager;
+    KisCollaborationManager collaborationManager;
     KisInputManager inputManager;
     KisIdleTasksManager idleTasksManager;
     KisTextPropertiesManager textPropertyManager;
@@ -562,6 +565,7 @@ void KisViewManager::setCurrentView(KisView *view)
     d->statusBar.setView(imageView);
     d->paintingAssistantsManager.setView(imageView);
     d->mirrorManager.setView(imageView);
+    d->collaborationManager.setView(imageView);
     // the tool manager is initialized the latest, since
     // it may activate some tools which will request canvas
     // managers
@@ -849,6 +853,8 @@ void KisViewManager::setupManagers()
     d->canvasControlsManager.setup(actionManager());
 
     d->mirrorManager.setup(actionCollection());
+
+    d->collaborationManager.setup(actionManager());
 }
 
 void KisViewManager::updateGUI()

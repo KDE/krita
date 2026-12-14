@@ -208,6 +208,42 @@
       <isCheckable>false</isCheckable>
       <statusTip></statusTip>
     </Action>
+    <Action name="collaboration_host">
+      <icon></icon>
+      <text>&amp;Host Collaboration Session...</text>
+      <whatsThis></whatsThis>
+      <toolTip>Host Collaboration Session</toolTip>
+      <iconText>Host Collaboration Session</iconText>
+      <activationFlags>1</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut></shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip></statusTip>
+    </Action>
+    <Action name="collaboration_join">
+      <icon></icon>
+      <text>&amp;Join Collaboration Session...</text>
+      <whatsThis></whatsThis>
+      <toolTip>Join Collaboration Session</toolTip>
+      <iconText>Join Collaboration Session</iconText>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut></shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip></statusTip>
+    </Action>
+    <Action name="collaboration_leave">
+      <icon></icon>
+      <text>&amp;Leave Collaboration Session</text>
+      <whatsThis></whatsThis>
+      <toolTip>Leave Collaboration Session</toolTip>
+      <iconText>Leave Collaboration Session</iconText>
+      <activationFlags>1</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut></shortcut>
+      <isCheckable>false</isCheckable>
+      <statusTip></statusTip>
+    </Action>
     <Action name="file_documentinfo">
       <icon>document-information</icon>
       <text>&amp;Document Information</text>

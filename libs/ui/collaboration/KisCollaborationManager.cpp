@@ -6,6 +6,7 @@
 
 #include "KisCollaborationManager.h"
 
+#include <QApplication>
 #include <QEvent>
 #include <QHostAddress>
 #include <QMessageBox>
@@ -68,11 +69,7 @@ void KisCollaborationManager::setup(KisActionManager *actionManager)
 
 void KisCollaborationManager::setView(QPointer<KisView> imageView)
 {
-    if (m_canvasWidget) {
-        m_canvasWidget->removeEventFilter(this);
-        m_canvasWidget = nullptr;
-    }
-
+    m_canvasWidget = nullptr;
     m_imageView = imageView;
 
     if (m_imageView && m_imageView->canvasBase()) {
@@ -83,7 +80,6 @@ void KisCollaborationManager::setView(QPointer<KisView> imageView)
         }
 
         m_canvasWidget = canvas->canvasWidget();
-        m_canvasWidget->installEventFilter(this);
     }
 
     updateSession();
@@ -152,9 +148,9 @@ void KisCollaborationManager::slotHost()
 
     const QStringList addresses = localAddresses();
     const QString message = addresses.isEmpty() ?
-        i18n("The image is shared on port %1.", session->port()) :
+        i18n("The image is shared on port %1.", QString::number(session->port())) :
         i18n("The image is shared on port %1. Other users can join it using one of these addresses: %2",
-             session->port(), addresses.join(", "));
+             QString::number(session->port()), addresses.join(", "));
 
     QMessageBox::information(m_viewManager->mainWindow(), i18nc("@title:window", "Krita"), message);
 }
@@ -213,6 +209,14 @@ void KisCollaborationManager::updateSession()
     m_session = session;
     m_peerNames.clear();
 
+    // The input manager eats the canvas events while a stroke is running,
+    // so the cursor is tracked by an application-wide event filter instead
+    if (m_session) {
+        qApp->installEventFilter(this);
+    } else {
+        qApp->removeEventFilter(this);
+    }
+
     if (m_session) {
         connect(m_session, SIGNAL(sigPeersChanged()), SLOT(slotPeersChanged()));
         connect(m_session, SIGNAL(sigCursorsChanged()), SLOT(slotCursorsChanged()));
@@ -263,6 +267,7 @@ void KisCollaborationManager::slotSessionEnded(const QString &reason)
     }
     if (session == m_session) {
         m_session = nullptr;
+        qApp->removeEventFilter(this);
     }
 
     if (reason.isEmpty()) {

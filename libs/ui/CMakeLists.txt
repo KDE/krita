@@ -473,6 +473,7 @@ set(kritaui_LIB_SRCS
     collaboration/KisCollaborationConnection.cpp
     collaboration/KisCollaborationCursorsDecoration.cpp
     collaboration/KisCollaborationManager.cpp
+    collaboration/KisCollaborationMoveNodeCommand.cpp
     collaboration/KisCollaborationNodePropertiesCommand.cpp
     collaboration/KisCollaborationSession.cpp
     collaboration/KisCollaborationSynchronizer.cpp

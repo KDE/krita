@@ -29,7 +29,6 @@
 #include <KoShapeControllerBase.h>
 #include <kis_time_span.h>
 #include <commands/kis_image_layer_add_command.h>
-#include <commands/kis_image_layer_move_command.h>
 #include <commands/kis_image_layer_remove_command.h>
 #include <commands_new/kis_image_resize_command.h>
 #include <commands_new/kis_image_set_resolution_command.h>
@@ -44,6 +43,7 @@
 
 #include "KisCollaborationUtils.h"
 #include "KisCollaborationTilesCommand.h"
+#include "KisCollaborationMoveNodeCommand.h"
 #include "KisCollaborationNodePropertiesCommand.h"
 
 namespace {
@@ -657,7 +657,7 @@ void KisCollaborationSynchronizer::Private::replaceNode(KisNodeSP oldNode,
     KisNodeSP child = oldNode->firstChild();
     while (child) {
         KisNodeSP next = child->nextSibling();
-        executeCommand(command, new KisImageLayerMoveCommand(image, child, newNode, above));
+        executeCommand(command, new KisCollaborationMoveNodeCommand(image, child, newNode, above));
         above = child;
         child = next;
     }
@@ -724,7 +724,7 @@ void KisCollaborationSynchronizer::Private::applyStructure(const KisCollaboratio
         } else if (node->parent() != parent ||
                    KisCollaborationUtils::synchronizedSiblingBelow(node) != above) {
 
-            executeCommand(command, new KisImageLayerMoveCommand(image, node, parent, above));
+            executeCommand(command, new KisCollaborationMoveNodeCommand(image, node, parent, above));
         }
     }
 

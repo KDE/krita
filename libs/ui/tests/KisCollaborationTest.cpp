@@ -20,6 +20,8 @@
 #include <kis_paint_layer.h>
 #include <kis_transaction.h>
 #include <kis_undo_adapter.h>
+#include <KoShapeControllerBase.h>
+#include <flake/kis_dummies_facade_base.h>
 #include <kundo2stack.h>
 #include <commands/kis_image_layer_add_command.h>
 #include <commands/kis_image_layer_move_command.h>
@@ -419,6 +421,12 @@ void KisCollaborationTest::testLayerStructure()
     QCOMPARE(hostLayer->parent()->uuid(), group->uuid());
     QCOMPARE(pixelColor(hostLayer, QPoint(35, 35)), QColor(Qt::yellow));
 
+    // the client works on the group
+    KisDummiesFacadeBase *clientDummies =
+        dynamic_cast<KisDummiesFacadeBase*>(session.clientDocuments[0]->shapeController());
+    QVERIFY(clientDummies);
+    clientDummies->setLastActivatedNode(group);
+
     // the host moves the layer out of the group to the bottom
     hostImage->undoAdapter()->addCommand(
         new KisImageLayerMoveCommand(hostImage, hostLayer, hostImage->root(), KisNodeSP()));
@@ -426,6 +434,9 @@ void KisCollaborationTest::testLayerStructure()
     QTRY_COMPARE_WITH_TIMEOUT(layer->parent().data(), clientImage->root().data(), Timeout);
     QCOMPARE(clientImage->root()->firstChild().data(), layer.data());
     WAIT_FOR_SAME_IMAGES(session);
+
+    // the moves of the others do not change the active layer
+    QCOMPARE(clientDummies->lastActivatedNode().data(), static_cast<KisNode*>(group.data()));
 
     // the client removes the group
     clientImage->undoAdapter()->addCommand(new KisImageLayerRemoveCommand(clientImage, group));

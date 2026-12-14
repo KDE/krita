@@ -70486,6 +70486,45 @@ msgstr ""
 #~ msgid "This is the space representing the currently active display."
 #~ msgstr "Bu, geçerli etkin görüntüyü temsil eden uzaydır."
 
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Default"
+#~ msgstr "Varsayılan"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "X11 (stable)"
+#~ msgstr "X11 (Kararlı)"
+
+#~ msgctxt "@item:tooltip"
+#~ msgid ""
+#~ "Stable, has proper tablet support, but may lack color management when "
+#~ "working on a Wayland desktop via XWayland compatibility layer."
+#~ msgstr ""
+#~ "Kararlı; tablet desteği düzgün; ancak XWayland uyumluluk katmanı "
+#~ "aracılığıyla bir Wayland masaüstünde çalışırken renk yönetimi konusunda "
+#~ "eksiklikleri olabilir."
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Wayland (experimental)"
+#~ msgstr "Wayland (Deneysel)"
+
+#~ msgctxt "@item:tooltip"
+#~ msgid ""
+#~ "Experimental, may have issues with tablet support, has correct color "
+#~ "management on Wayland desktop, required for HDR support."
+#~ msgstr ""
+#~ "Deneysel; tablet desteğiyle ilgili sorunlar olabilir, Wayland masaüstünde "
+#~ "doğru renk yönetimine sahiptir, HDR desteği için gereklidir."
+
+#~ msgctxt "display protocol"
+#~ msgid "Unknown"
+#~ msgstr "Bilinmeyen"
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
+#~ msgstr ""
+#~ "<p>Yeğlenen bir görüntü protokolünü seçer. Yeniden başlatma gerektirir.</"
+#~ "p>"
+
 #~ msgid "Become a supporter to change the splash screen."
 #~ msgstr "Açılış ekranını değiştirmek için bir destekçi olun."
 
@@ -70534,6 +70573,25 @@ msgstr ""
 
 #~ msgid "Check Now"
 #~ msgstr "Şimdi Denetle"
+
+#~ msgid "When pasting into Krita from other applications"
+#~ msgstr "Diğer Uygulamalardan Krita’ya Yapıştırırken"
+
+#~ msgid "When picking color from other applications"
+#~ msgstr "Diğer Uygulamalardan Renk Seçerken"
+
+#~ msgid "Assume sRGB (recommended)"
+#~ msgstr "sRGB varsay (önerilen)"
+
+#~ msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
+#~ msgstr ""
+#~ "Gama 2.2 ile Rec 709 varsay (kimi masaüstleri için gerekli olabilir)"
+
+#~ msgid "Preferred display protocol:"
+#~ msgstr "Tercih görüntü protokolü"
+
+#~ msgid "Current display protocol:"
+#~ msgstr "Geçerli görüntü protokolü:"
 
 #~ msgid "Icons in menu:"
 #~ msgstr "Menülerdeki simgeler:"
@@ -70751,14 +70809,14 @@ msgstr ""
 #~ msgid "Show Onion skins docker"
 #~ msgstr "Soğan Zarları Panelini Göster"
 
+#~ msgid "Duration and timing menu"
+#~ msgstr "Süre ve Zamanlama Menüsü"
+
 #~ msgid "AutoKey"
 #~ msgstr "Otomatik Anahtar"
 
 #~ msgid "auto key menu"
 #~ msgstr "Otomatik Anahtar Menüsü"
-
-#~ msgid "duration and timing menu"
-#~ msgstr "Süre ve Zamanlama Menüsü"
 
 #~ msgctxt "@info:tooltip"
 #~ msgid "Toggle logarithmic histogram."
@@ -71209,6 +71267,9 @@ msgstr ""
 #~ msgctxt "(qtundo-format)"
 #~ msgid "Crop Reference Image"
 #~ msgstr "Başvurulan Görseli Kırp"
+
+#~ msgid "Constrain Movement"
+#~ msgstr "Hareketi kısıtla"
 
 #~ msgctxt "@info:tooltip"
 #~ msgid ""

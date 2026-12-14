@@ -39,7 +39,6 @@ kis_add_tests(
 
 # With Qt5 the test needs the surface color spaces that only
 # the Qt patched by Krita has
-set(HAVE_SURFACE_COLOR_SPACES TRUE)
 if (QT_MAJOR_VERSION STREQUAL "5")
     include(CheckCXXSourceCompiles)
     set(CMAKE_REQUIRED_INCLUDES ${Qt5Core_INCLUDE_DIRS} ${Qt5Gui_INCLUDE_DIRS})
@@ -56,6 +55,8 @@ if (QT_MAJOR_VERSION STREQUAL "5")
 
     unset(CMAKE_REQUIRED_INCLUDES)
     unset(CMAKE_REQUIRED_LIBRARIES)
+else()
+    set(HAVE_SURFACE_COLOR_SPACES TRUE)
 endif()
 
 if (HAVE_SURFACE_COLOR_SPACES)

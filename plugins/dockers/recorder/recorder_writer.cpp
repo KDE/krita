@@ -5,6 +5,7 @@
  */
 
 #include "recorder_writer.h"
+#include "kis_assert.h"
 #include "recorder_image_copying_job.h"
 #include "kis_async_action_feedback.h"
 #include "recorder_const.h"
@@ -741,11 +742,11 @@ void RecorderWriterManager::onTimer()
         if (sourceAspect > targetAspect) {
             // Expanding vertically
             out.setHeight(source.width() / targetAspect);
-            out.moveTop(out.top() - ((source.height() - out.height()) / 2));
+            out.moveTop(out.top() - (abs(source.height() - out.height()) / 2));
         } else {
             // Expanding horizontally
             out.setWidth(source.height() * targetAspect);
-            out.moveLeft(out.left() + ((source.width() - out.width()) / 2));
+            out.moveLeft(out.left() - (abs(source.width() - out.width()) / 2));
 
         }
 
@@ -760,6 +761,23 @@ void RecorderWriterManager::onTimer()
         }
         if (out.left() < target.left()) {
             out.moveLeft(target.left());
+        }
+
+        //Sanity check
+        if (!out.contains(source.topLeft())    ||
+            !out.contains(source.topRight())   ||
+            !out.contains(source.bottomLeft()) ||
+            !out.contains(source.bottomRight())) {
+
+            qWarning() << "Got" << out << "from" << source << "going to" << target;
+
+            if (sourceAspect > targetAspect) {
+                qWarning("Expanded horizontally");
+            } else {
+                qWarning("Expanded vertically");
+            }
+
+            KIS_SAFE_ASSERT_RECOVER_NOOP(false);
         }
 
         return out;

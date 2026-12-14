@@ -1,0 +1,147 @@
+# SPDX-License-Identifier: CC0-1.0
+#
+# Builds Krita on Windows for every push and pull request, like the
+# windows-build jobs of build-tools/ci-scripts/windows.yml do on
+# invent.kde.org: the same KDE CI scripts build Krita against the
+# prebuilt krita-deps from KDE's package registry, with the llvm-mingw
+# toolchain the dependencies were built with.
+#
+# Differences from KDE's CI: the binaries are not signed, and the unit
+# tests are neither built nor run (the build would not fit in the time
+# limit of a GitHub runner; the Linux workflow runs the tests).
+
+name: Windows build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    # makes a failing command fail the whole pipeline, e.g. "build | tee"
+    shell: bash
+
+env:
+  # the branches of krita-deps-management and of the dependencies, as
+  # DEPS_REPO_BRANCH_NAME_WINDOWS and DEPS_BRANCH_NAME_WINDOWS in .gitlab-ci.yml
+  DEPS_REPO_BRANCH_NAME: master
+  DEPS_BRANCH_NAME: master
+
+jobs:
+  windows-build:
+    runs-on: windows-2022
+    timeout-minutes: 350
+    env:
+      KDECI_BUILD_TYPE: Release
+      KDECI_CC_CACHE: ${{ github.workspace }}\.ccache
+      KDECI_CACHE_PATH: ${{ github.workspace }}\.kdeci-artifacts
+      KDECI_GITLAB_SERVER: https://invent.kde.org/
+      KDECI_PACKAGE_PROJECT: teams/ci-artifacts/krita-windows
+      KDECI_REPO_METADATA_PATH: ${{ github.workspace }}\krita-deps-management\repo-metadata
+      KDECI_COMPRESS_PACKAGES_ON_DOWNLOAD: false
+      KDECI_EXTRA_CMAKE_ARGS: -DHIDE_SAFE_ASSERTS=OFF -DBUILD_TESTING=OFF
+      KDECI_ONLY_BUILD: true
+      KDECI_SIGN_BINARIES: false
+      KRITACI_SKIP_DEBUG_PACKAGE: true
+      KRITACI_BUILD_INSTALLERS: false
+      # the dependency branches are pinned above, so the branch of this
+      # fork does not have to be mapped to a branch of KDE's repositories
+      CI_COMMIT_REF_PROTECTED: "true"
+      CCACHE_MAXSIZE: 3G
+      CC: clang
+      CXX: clang++
+      PYTHONUTF8: 1
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Fetch KDE CI tooling
+        run: |
+          git clone https://invent.kde.org/packaging/krita-deps-management.git -b "$DEPS_REPO_BRANCH_NAME" --depth=1
+          git clone https://invent.kde.org/packaging/krita-ci-utilities.git krita-deps-management/ci-utilities --depth=1
+          git clone https://invent.kde.org/sysadmin/ci-utilities.git upstream-ci-utilities --depth=1
+          for repo in krita-deps-management krita-deps-management/ci-utilities upstream-ci-utilities; do
+            echo "$repo: $(git -C "$repo" log -1 --format='%h %ci %s')"
+          done
+
+      - name: Install llvm-mingw
+        run: |
+          # use the toolchain the prebuilt dependencies were built with
+          toolchain=$(grep -rhoE 'llvm-mingw-[0-9]{8}-ucrt-x86_64' krita-deps-management | sort -u | tail -n 1)
+          if [ -z "$toolchain" ]; then
+            echo "::error::krita-deps-management does not name an llvm-mingw toolchain"
+            exit 1
+          fi
+          release=$(echo "$toolchain" | grep -oE '[0-9]{8}')
+          echo "Using $toolchain"
+          curl -sSfL -o "$RUNNER_TEMP/llvm-mingw.zip" \
+            "https://github.com/mstorsjo/llvm-mingw/releases/download/$release/$toolchain.zip"
+          7z x -y -o"$RUNNER_TEMP" "$RUNNER_TEMP/llvm-mingw.zip" > /dev/null
+          echo "$RUNNER_TEMP\\$toolchain\\bin" >> "$GITHUB_PATH"
+          echo "$RUNNER_TEMP\\$toolchain\\x86_64-w64-mingw32\\bin" >> "$GITHUB_PATH"
+
+      - name: Set up Python environment
+        run: |
+          python -m venv venv --upgrade-deps
+          source venv/Scripts/activate
+          pip install -r krita-deps-management/requirements.txt
+          pip install -r krita-deps-management/ci-utilities/requirements-windows.txt
+          pip install ninja
+          echo "$(cygpath -w "$PWD/venv/Scripts")" >> "$GITHUB_PATH"
+          choco install ccache --no-progress -y
+
+      - name: Show the toolchain
+        run: |
+          which python clang clang++ cmake ninja ccache
+          clang --version
+          cmake --version
+
+      - name: Restore ccache
+        uses: actions/cache@v4
+        with:
+          path: .ccache
+          key: ccache-windows-${{ github.ref_name }}-${{ github.sha }}
+          restore-keys: |
+            ccache-windows-${{ github.ref_name }}-
+            ccache-windows-
+
+      - name: Build
+        run: |
+          git config --global --add safe.directory "$PWD"
+          python -u krita-deps-management/tools/replace-branch-in-seed-file.py krita-deps-management/latest/krita-deps.yml \
+            -p -o branch-corrected-deps.yml -d "$DEPS_BRANCH_NAME"
+          python -u krita-deps-management/tools/generate-deps-file.py -s branch-corrected-deps.yml -o .kde-ci.yml
+          python -u krita-deps-management/ci-utilities/run-ci-build.py --project krita \
+            --branch master --platform Windows/Qt5/Shared --skip-publishing 2>&1 | tee build-krita.log
+
+      - name: Build package
+        run: |
+          export CI_COMMIT_SHORT_SHA=${GITHUB_SHA::8}
+          python -u build-tools/ci-scripts/build-windows-package.py 2>&1 | tee build-installers.log
+
+      - name: Upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: krita-windows
+          path: krita-*.zip
+          if-no-files-found: error
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-build-logs
+          path: |
+            *.log
+            _build/CMakeCache.txt
+            _build/CMakeFiles/CMakeConfigureLog.yaml
+          if-no-files-found: ignore

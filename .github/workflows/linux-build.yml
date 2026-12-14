@@ -1,0 +1,106 @@
+# SPDX-License-Identifier: CC0-1.0
+#
+# Builds Krita on Linux for every push and pull request, like the
+# linux-build job on invent.kde.org does. KDE's CI uses the prebuilt
+# krita-deps; here the dependencies come from the Ubuntu archive instead.
+
+name: Linux build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    # makes a failing command fail the whole pipeline, e.g. "build | tee"
+    shell: bash
+
+jobs:
+  linux-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    env:
+      DEBIAN_FRONTEND: noninteractive
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 2G
+      CCACHE_COMPRESS: true
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # a full build with debug info needs more space than the runner has free
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Install dependencies
+        run: >
+          sudo apt-get update &&
+          sudo apt-get install -y --no-install-recommends
+          ccache ninja-build cmake g++ gettext python3 xvfb xauth
+          extra-cmake-modules
+          qtbase5-dev qtbase5-private-dev libqt5svg5-dev libqt5x11extras5-dev
+          libqt5opengl5-dev qttools5-dev qtdeclarative5-dev qtquickcontrols2-5-dev
+          qml-module-qtquick-controls2 qml-module-qtquick2
+          qml-module-qtquick-layouts qml-module-qtquick-window2
+          libkf5config-dev libkf5widgetsaddons-dev libkf5completion-dev
+          libkf5coreaddons-dev libkf5guiaddons-dev libkf5i18n-dev
+          libkf5itemviews-dev libkf5crash-dev libkf5kdcraw-dev
+          libboost-dev libboost-system-dev libeigen3-dev libexiv2-dev
+          liblcms2-dev libpng-dev zlib1g-dev libfreetype-dev libharfbuzz-dev
+          libfontconfig-dev libfribidi-dev libunibreak-dev
+          libimmer-dev libzug-dev liblager-dev libxsimd-dev libgsl-dev
+          libxi-dev libx11-dev libgl-dev libegl-dev
+          libtiff-dev libjpeg-dev libturbojpeg0-dev libgif-dev libwebp-dev
+          libheif-dev libopenjp2-7-dev libopenexr-dev libraw-dev
+          libfftw3-dev libquazip5-dev libmypaint-dev libopencolorio-dev
+          libpoppler-qt5-dev libkseexpr-dev
+
+      - name: Restore ccache
+        uses: actions/cache@v4
+        with:
+          path: .ccache
+          key: ccache-linux-${{ github.ref_name }}-${{ github.sha }}
+          restore-keys: |
+            ccache-linux-${{ github.ref_name }}-
+            ccache-linux-
+
+      - name: Configure
+        run: >
+          cmake -S . -B build -G Ninja
+          -DCMAKE_BUILD_TYPE=RelWithDebInfo
+          -DCMAKE_INSTALL_PREFIX=${{ github.workspace }}/_install
+          -DCMAKE_C_COMPILER_LAUNCHER=ccache
+          -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
+          -DKRITA_ENABLE_PCH=OFF
+          -DBUILD_TESTING=ON
+
+      - name: Build
+        run: cmake --build build 2>&1 | tee build-step.log
+
+      - name: Install
+        run: cmake --install build > install-step.log 2>&1
+
+      - name: Run collaboration tests
+        working-directory: build
+        run: xvfb-run -a ctest --output-on-failure -R "KisCollaboration"
+
+      - name: Show ccache statistics
+        if: always()
+        run: ccache --show-stats
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-build-logs
+          path: |
+            build-step.log
+            install-step.log
+          if-no-files-found: ignore

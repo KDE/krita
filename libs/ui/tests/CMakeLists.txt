@@ -31,11 +31,38 @@ kis_add_tests(
     kis_animation_frame_cache_test.cpp
     kis_shape_layer_test.cpp
     KisSafeDocumentLoaderTest.cpp
-    KisSurfaceColorSpaceWrapperTest.cpp
     KisInputProfileManagerTest.cpp
 
     LINK_LIBRARIES kritaui kritalibkis kritatestsdk
     )
+
+# With Qt5 the test needs the surface color spaces that only
+# the Qt patched by Krita has
+set(HAVE_SURFACE_COLOR_SPACES TRUE)
+if (QT_MAJOR_VERSION STREQUAL "5")
+    include(CheckCXXSourceCompiles)
+    set(CMAKE_REQUIRED_INCLUDES ${Qt5Core_INCLUDE_DIRS} ${Qt5Gui_INCLUDE_DIRS})
+    set(CMAKE_REQUIRED_LIBRARIES ${Qt5Core_LIBRARIES} ${Qt5Gui_LIBRARIES})
+
+    check_cxx_source_compiles("
+        #include <QSurfaceFormat>
+        int main() {
+            return QSurfaceFormat::scRGBColorSpace + QSurfaceFormat::bt2020PQColorSpace;
+        }
+        "
+        HAVE_SURFACE_COLOR_SPACES
+    )
+
+    unset(CMAKE_REQUIRED_INCLUDES)
+    unset(CMAKE_REQUIRED_LIBRARIES)
+endif()
+
+if (HAVE_SURFACE_COLOR_SPACES)
+    kis_add_test(KisSurfaceColorSpaceWrapperTest.cpp
+        TEST_NAME KisSurfaceColorSpaceWrapperTest
+        LINK_LIBRARIES kritaui kritatestsdk
+    )
+endif()
 
 kis_add_tests(
     kis_doc2_test.cpp

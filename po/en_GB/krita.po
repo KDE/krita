@@ -62,7 +62,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:01+0000\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
 "PO-Revision-Date: 2024-11-23 12:48+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -24666,7 +24666,7 @@ msgstr "Local Resources"
 #: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:455
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -40615,7 +40615,7 @@ msgstr ""
 "Press \"Ok\" to create a 8-bit integer linear RGB colour space or \"Cancel\" "
 "to return to the settings dialogue."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:457
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, fuzzy, kde-format
 #| msgid ""
@@ -40628,7 +40628,7 @@ msgstr ""
 "Could not save %1.\n"
 "Reason: %2"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:559
+#: libs/ui/widgets/kis_custom_image_widget.cc:558
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "

@@ -102,7 +102,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:01+0000\n"
+"POT-Creation-Date: 2026-12-14 01:05+0000\n"
 "PO-Revision-Date: 2026-09-11 15:32+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -24483,7 +24483,7 @@ msgstr "Ressources locales"
 #: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:455
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -40621,7 +40621,7 @@ msgstr ""
 "Choisissez « Ok » pour créer un espace colorimétrique RVB linéaire avec "
 "entier sur 8 bits ou « Annuler » pour revenir à la fenêtre de réglage."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:457
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, kde-format
 msgid ""
@@ -40631,7 +40631,7 @@ msgstr ""
 "Il est impossible d'enregistrer %1.\n"
 "Raison : %2"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:559
+#: libs/ui/widgets/kis_custom_image_widget.cc:558
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "

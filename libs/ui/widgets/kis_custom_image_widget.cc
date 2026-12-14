@@ -376,11 +376,12 @@ quint8 KisCustomImageWidget::backgroundOpacity() const
     if (!opacity)
         return 0;
 
-    return (opacity * 255) / 100;
+    return qRound(opacity * 255 / 100.0);
 }
 
-void KisCustomImageWidget::setBackgroundOpacity(quint8 value) {
-  sliderOpacity->setValue((value * 100) / 255);
+void KisCustomImageWidget::setBackgroundOpacity(quint8 value)
+{
+    sliderOpacity->setValue(value * 100 / 255.0);
 }
 
 void KisCustomImageWidget::fillPredefined()

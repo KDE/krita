@@ -23,6 +23,11 @@ private Q_SLOTS:
     void testUndo();
     void testConcurrentPainting();
     void testThreeUsers();
+    void testImageSizeAndColorSpace();
+    void testGuides();
+    void testMasks();
+    void testVectorLayer();
+    void testAnimationFrames();
     void testCursors();
     void testLeave();
 };

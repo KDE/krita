@@ -27,6 +27,13 @@
 #include <commands/kis_node_opacity_command.h>
 #include <commands/KisNodeRenameCommand.h>
 #include <commands/kis_node_property_list_command.h>
+#include <KoPathShape.h>
+#include <KoShapeMoveCommand.h>
+#include <kis_guides_config.h>
+#include <kis_keyframe_channel.h>
+#include <kis_raster_keyframe_channel.h>
+#include <kis_shape_layer.h>
+#include <kis_transparency_mask.h>
 #include <kis_layer_properties_icons.h>
 
 #include <collaboration/KisCollaborationSession.h>
@@ -535,6 +542,153 @@ void KisCollaborationTest::testThreeUsers()
 
     QVERIFY(findNodeByName(hostImage, "From client 1"));
     QTRY_COMPARE_WITH_TIMEOUT(session.clients[1]->peers().size(), 2, Timeout);
+}
+
+void KisCollaborationTest::testImageSizeAndColorSpace()
+{
+    Session session;
+    QVERIFY(session.waitForClients());
+
+    KisImageSP hostImage = session.hostDocument->image();
+    KisImageSP clientImage = session.clientImage();
+    KisNodeSP hostLayer = hostImage->root()->firstChild();
+
+    fillRect(hostImage, hostLayer, QRect(0, 0, 300, 200), Qt::red);
+    WAIT_FOR_SAME_IMAGES(session);
+
+    hostImage->resizeImage(QRect(-20, -10, 400, 250));
+    hostImage->waitForDone();
+
+    QTRY_COMPARE_WITH_TIMEOUT(clientImage->size(), QSize(400, 250), Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
+
+    const KoColorSpace *colorSpace = KoColorSpaceRegistry::instance()->rgb16();
+    hostImage->convertImageColorSpace(colorSpace,
+                                      KoColorConversionTransformation::internalRenderingIntent(),
+                                      KoColorConversionTransformation::internalConversionFlags());
+    hostImage->waitForDone();
+
+    QTRY_VERIFY_WITH_TIMEOUT(*clientImage->colorSpace() == *colorSpace, Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
+
+    KisNodeSP clientLayer = findNode(clientImage, hostLayer->uuid());
+    QCOMPARE(clientLayer->colorSpace()->id(), colorSpace->id());
+    QCOMPARE(pixelColor(clientLayer, QPoint(30, 30)), QColor(Qt::red));
+}
+
+void KisCollaborationTest::testGuides()
+{
+    Session session;
+    QVERIFY(session.waitForClients());
+
+    KisDocument *hostDocument = session.hostDocument;
+    KisDocument *clientDocument = session.clientDocuments[0];
+
+    KisGuidesConfig guides = hostDocument->guidesConfig();
+    guides.addGuideLine(Qt::Horizontal, 42);
+    guides.addGuideLine(Qt::Vertical, 17);
+    hostDocument->setGuidesConfig(guides);
+
+    QTRY_COMPARE_WITH_TIMEOUT(clientDocument->guidesConfig().horizontalGuideLines(), QList<qreal>({42}), Timeout);
+    QCOMPARE(clientDocument->guidesConfig().verticalGuideLines(), QList<qreal>({17}));
+
+    // the visibility of the guides is a personal setting
+    KisGuidesConfig hiddenGuides = clientDocument->guidesConfig();
+    hiddenGuides.setShowGuides(false);
+    clientDocument->setGuidesConfig(hiddenGuides);
+    QTest::qWait(200);
+    QCOMPARE(hostDocument->guidesConfig().showGuides(), guides.showGuides());
+}
+
+void KisCollaborationTest::testMasks()
+{
+    Session session;
+    QVERIFY(session.waitForClients());
+
+    KisImageSP hostImage = session.hostDocument->image();
+    KisImageSP clientImage = session.clientImage();
+    KisLayerSP hostLayer = qobject_cast<KisLayer*>(hostImage->root()->firstChild().data());
+
+    KisTransparencyMaskSP mask = new KisTransparencyMask(hostImage, "Mask");
+    mask->initSelection(hostLayer);
+    hostImage->undoAdapter()->addCommand(new KisImageLayerAddCommand(hostImage, mask, hostLayer, KisNodeSP()));
+
+    QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, mask->uuid()), Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
+
+    // the client paints on the mask
+    KisNodeSP clientMask = findNode(clientImage, mask->uuid());
+    QCOMPARE(clientMask->parent()->uuid(), hostLayer->uuid());
+    fillRect(clientImage, clientMask, QRect(0, 0, 100, 100), Qt::black);
+
+    WAIT_FOR_SAME_IMAGES(session);
+    QCOMPARE(pixelColor(mask, QPoint(50, 50)), pixelColor(clientMask, QPoint(50, 50)));
+}
+
+void KisCollaborationTest::testVectorLayer()
+{
+    Session session;
+    QVERIFY(session.waitForClients());
+
+    KisImageSP hostImage = session.hostDocument->image();
+    KisImageSP clientImage = session.clientImage();
+
+    KisShapeLayerSP layer = new KisShapeLayer(session.hostDocument->shapeController(), hostImage, "Vector", OPACITY_OPAQUE_U8);
+
+    KoPathShape *shape = new KoPathShape();
+    shape->moveTo(QPointF(10, 10));
+    shape->lineTo(QPointF(50, 10));
+    shape->lineTo(QPointF(50, 50));
+    shape->close();
+    shape->normalize();
+    layer->addShape(shape);
+
+    hostImage->undoAdapter()->addCommand(
+        new KisImageLayerAddCommand(hostImage, layer, hostImage->root(), hostImage->root()->lastChild()));
+
+    QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, layer->uuid()), Timeout);
+
+    KisShapeLayer *clientLayer = qobject_cast<KisShapeLayer*>(findNode(clientImage, layer->uuid()).data());
+    QVERIFY(clientLayer);
+    QCOMPARE(clientLayer->shapeCount(), 1);
+    QCOMPARE(clientLayer->shapes().first()->absolutePosition(), shape->absolutePosition());
+
+    // the host moves the shape
+    hostImage->undoAdapter()->addCommand(new KoShapeMoveCommand({shape}, QPointF(20, 5)));
+
+    QTRY_COMPARE_WITH_TIMEOUT(qobject_cast<KisShapeLayer*>(findNode(clientImage, layer->uuid()).data())->shapes().first()->absolutePosition(),
+                              shape->absolutePosition(), Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
+}
+
+void KisCollaborationTest::testAnimationFrames()
+{
+    Session session;
+    QVERIFY(session.waitForClients());
+
+    KisImageSP hostImage = session.hostDocument->image();
+    KisImageSP clientImage = session.clientImage();
+    KisNodeSP hostLayer = hostImage->root()->firstChild();
+
+    hostLayer->enableAnimation();
+    KisKeyframeChannel *channel = hostLayer->getKeyframeChannel(KisKeyframeChannel::Raster.id(), true);
+    QVERIFY(channel);
+
+    KUndo2Command *command = new KUndo2Command();
+    channel->addKeyframe(10, command);
+    hostImage->postExecutionUndoAdapter()->addCommand(KUndo2CommandSP(command));
+
+    QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, hostLayer->uuid())->getKeyframeChannel(KisKeyframeChannel::Raster.id()) &&
+                             findNode(clientImage, hostLayer->uuid())->getKeyframeChannel(KisKeyframeChannel::Raster.id())->keyframeAt(10),
+                             Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
+
+    // the client paints on the current frame
+    KisNodeSP clientLayer = findNode(clientImage, hostLayer->uuid());
+    fillRect(clientImage, clientLayer, QRect(0, 0, 64, 64), Qt::green);
+
+    QTRY_COMPARE_WITH_TIMEOUT(pixelColor(hostLayer, QPoint(10, 10)), QColor(Qt::green), Timeout);
+    WAIT_FOR_SAME_IMAGES(session);
 }
 
 void KisCollaborationTest::testCursors()

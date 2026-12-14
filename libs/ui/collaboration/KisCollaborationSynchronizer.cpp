@@ -955,7 +955,10 @@ void KisCollaborationSynchronizer::applyUpdate(const KisCollaborationUpdate &upd
     }
 
     if (guidesChanged && !newGuides.hasSamePositionAs(m_d->document->guidesConfig())) {
-        image->undoAdapter()->addCommand(new KisChangeGuidesCommand(m_d->document, m_d->document->guidesConfig(), newGuides));
+        // the command skips its first redo, the guides are changed beforehand
+        const KisGuidesConfig oldGuides = m_d->document->guidesConfig();
+        m_d->document->setGuidesConfig(newGuides);
+        image->undoAdapter()->addCommand(new KisChangeGuidesCommand(m_d->document, oldGuides, newGuides));
     }
 
     m_d->imageProperties = m_d->readImageProperties();

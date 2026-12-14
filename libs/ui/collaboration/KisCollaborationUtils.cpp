@@ -403,7 +403,14 @@ QByteArray serializeNode(KisNodeSP node)
     }
     copy->setUuid(node->uuid());
 
-    tempImage->addNode(copy, tempImage->root());
+    // a mask cannot be a child of the root, it is saved inside an empty stand-in layer
+    KisNodeSP parent = tempImage->root();
+    if (copy->inherits("KisMask")) {
+        parent = new KisPaintLayer(tempImage, "parent", OPACITY_OPAQUE_U8);
+        tempImage->addNode(parent, tempImage->root());
+    }
+
+    tempImage->addNode(copy, parent);
 
     while (copy->firstChild()) {
         tempImage->removeNode(copy->firstChild());

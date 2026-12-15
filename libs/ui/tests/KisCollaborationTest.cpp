@@ -76,19 +76,43 @@ KisNodeSP findNodeByName(KisImageSP image, const QString &name)
     return KisNodeSP();
 }
 
+/**
+ * Locks the image for reading: the devices are written by the update jobs
+ */
+struct ReadLocker {
+    ReadLocker(KisImageSP image) : m_image(image) { m_image->barrierLock(true); }
+    ~ReadLocker() { m_image->unlock(); }
+    KisImageSP m_image;
+};
+
 void fillRect(KisImageSP image, KisNodeSP node, const QRect &rect, const QColor &color)
 {
     KisPaintDeviceSP device = node->paintDevice();
 
+    // the devices are written by the update jobs as well
+    image->barrierLock();
     KisTransaction transaction(kundo2_noi18n("fill"), device);
     device->fill(rect, KoColor(color, device->colorSpace()));
     transaction.commit(image->undoAdapter());
+    image->unlock();
 
     node->setDirty(rect);
 }
 
+/**
+ * Executes a command the way Krita's strokes do: while no update job runs
+ */
+void execute(KisImageSP image, KUndo2Command *command)
+{
+    image->barrierLock();
+    image->undoAdapter()->addCommand(command);
+    image->unlock();
+}
+
 QColor pixelColor(KisNodeSP node, const QPoint &point)
 {
+    ReadLocker locker(node->image());
+
     QColor color;
     node->paintDevice()->pixel(point.x(), point.y(), &color);
     return color;
@@ -100,8 +124,8 @@ QColor pixelColor(KisNodeSP node, const QPoint &point)
  */
 QString imageDifference(KisImageSP image1, KisImageSP image2)
 {
-    image1->waitForDone();
-    image2->waitForDone();
+    ReadLocker locker1(image1);
+    ReadLocker locker2(image2);
 
     if (image1->bounds() != image2->bounds()) {
         return "image size";
@@ -407,11 +431,11 @@ void KisCollaborationTest::testLayerStructure()
 
     // the client adds a group with a layer inside
     KisGroupLayerSP group = new KisGroupLayer(clientImage, "Group", OPACITY_OPAQUE_U8);
-    clientImage->undoAdapter()->addCommand(
+    execute(clientImage,
         new KisImageLayerAddCommand(clientImage, group, clientImage->root(), clientImage->root()->lastChild()));
 
     KisPaintLayerSP layer = new KisPaintLayer(clientImage, "Inner", OPACITY_OPAQUE_U8);
-    clientImage->undoAdapter()->addCommand(new KisImageLayerAddCommand(clientImage, layer, group, KisNodeSP()));
+    execute(clientImage, new KisImageLayerAddCommand(clientImage, layer, group, KisNodeSP()));
     fillRect(clientImage, layer, QRect(30, 30, 20, 20), Qt::yellow);
 
     QTRY_VERIFY_WITH_TIMEOUT(findNode(hostImage, layer->uuid()), Timeout);
@@ -428,7 +452,7 @@ void KisCollaborationTest::testLayerStructure()
     clientDummies->setLastActivatedNode(group);
 
     // the host moves the layer out of the group to the bottom
-    hostImage->undoAdapter()->addCommand(
+    execute(hostImage,
         new KisImageLayerMoveCommand(hostImage, hostLayer, hostImage->root(), KisNodeSP()));
 
     QTRY_COMPARE_WITH_TIMEOUT(layer->parent().data(), clientImage->root().data(), Timeout);
@@ -439,7 +463,7 @@ void KisCollaborationTest::testLayerStructure()
     QCOMPARE(clientDummies->lastActivatedNode().data(), static_cast<KisNode*>(group.data()));
 
     // the client removes the group
-    clientImage->undoAdapter()->addCommand(new KisImageLayerRemoveCommand(clientImage, group));
+    execute(clientImage, new KisImageLayerRemoveCommand(clientImage, group));
 
     QTRY_VERIFY_WITH_TIMEOUT(!findNode(hostImage, group->uuid()), Timeout);
     WAIT_FOR_SAME_IMAGES(session);
@@ -455,8 +479,8 @@ void KisCollaborationTest::testNodeProperties()
     KisNodeSP hostLayer = hostImage->root()->firstChild();
     KisNodeSP clientLayer = findNode(clientImage, hostLayer->uuid());
 
-    hostImage->undoAdapter()->addCommand(new KisNodeRenameCommand(hostLayer, hostLayer->name(), "Renamed"));
-    hostImage->undoAdapter()->addCommand(new KisNodeOpacityCommand(hostLayer, 100));
+    execute(hostImage, new KisNodeRenameCommand(hostLayer, hostLayer->name(), "Renamed"));
+    execute(hostImage, new KisNodeOpacityCommand(hostLayer, 100));
 
     QTRY_COMPARE_WITH_TIMEOUT(clientLayer->name(), QString("Renamed"), Timeout);
     QTRY_COMPARE_WITH_TIMEOUT(int(clientLayer->opacity()), 100, Timeout);
@@ -468,7 +492,7 @@ void KisCollaborationTest::testNodeProperties()
             properties[i].state = false;
         }
     }
-    clientImage->undoAdapter()->addCommand(new KisNodePropertyListCommand(clientLayer, properties));
+    execute(clientImage, new KisNodePropertyListCommand(clientLayer, properties));
 
     QTRY_VERIFY_WITH_TIMEOUT(!hostLayer->visible(), Timeout);
     WAIT_FOR_SAME_IMAGES(session);
@@ -540,7 +564,7 @@ void KisCollaborationTest::testThreeUsers()
     KisImageSP hostImage = session.hostDocument->image();
 
     KisPaintLayerSP layer = new KisPaintLayer(session.clientImage(0), "From client 1", OPACITY_OPAQUE_U8);
-    session.clientImage(0)->undoAdapter()->addCommand(
+    execute(session.clientImage(0),
         new KisImageLayerAddCommand(session.clientImage(0), layer, session.clientImage(0)->root(), KisNodeSP()));
 
     QTRY_VERIFY_WITH_TIMEOUT(findNode(session.clientImage(1), layer->uuid()), Timeout);
@@ -622,7 +646,7 @@ void KisCollaborationTest::testMasks()
 
     KisTransparencyMaskSP mask = new KisTransparencyMask(hostImage, "Mask");
     mask->initSelection(hostLayer);
-    hostImage->undoAdapter()->addCommand(new KisImageLayerAddCommand(hostImage, mask, hostLayer, KisNodeSP()));
+    execute(hostImage, new KisImageLayerAddCommand(hostImage, mask, hostLayer, KisNodeSP()));
 
     QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, mask->uuid()), Timeout);
     WAIT_FOR_SAME_IMAGES(session);
@@ -654,7 +678,7 @@ void KisCollaborationTest::testVectorLayer()
     shape->normalize();
     layer->addShape(shape);
 
-    hostImage->undoAdapter()->addCommand(
+    execute(hostImage,
         new KisImageLayerAddCommand(hostImage, layer, hostImage->root(), hostImage->root()->lastChild()));
 
     QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, layer->uuid()), Timeout);
@@ -665,7 +689,7 @@ void KisCollaborationTest::testVectorLayer()
     QCOMPARE(clientLayer->shapes().first()->absolutePosition(), shape->absolutePosition());
 
     // the host moves the shape
-    hostImage->undoAdapter()->addCommand(new KoShapeMoveCommand({shape}, QPointF(20, 5)));
+    execute(hostImage, new KoShapeMoveCommand({shape}, QPointF(20, 5)));
 
     QTRY_COMPARE_WITH_TIMEOUT(qobject_cast<KisShapeLayer*>(findNode(clientImage, layer->uuid()).data())->shapes().first()->absolutePosition(),
                               shape->absolutePosition(), Timeout);
@@ -681,13 +705,16 @@ void KisCollaborationTest::testAnimationFrames()
     KisImageSP clientImage = session.clientImage();
     KisNodeSP hostLayer = hostImage->root()->firstChild();
 
+    hostImage->barrierLock();
     hostLayer->enableAnimation();
     KisKeyframeChannel *channel = hostLayer->getKeyframeChannel(KisKeyframeChannel::Raster.id(), true);
-    QVERIFY(channel);
-
     KUndo2Command *command = new KUndo2Command();
-    channel->addKeyframe(10, command);
+    if (channel) {
+        channel->addKeyframe(10, command);
+    }
     hostImage->postExecutionUndoAdapter()->addCommand(KUndo2CommandSP(command));
+    hostImage->unlock();
+    QVERIFY(channel);
 
     QTRY_VERIFY_WITH_TIMEOUT(findNode(clientImage, hostLayer->uuid())->getKeyframeChannel(KisKeyframeChannel::Raster.id()) &&
                              findNode(clientImage, hostLayer->uuid())->getKeyframeChannel(KisKeyframeChannel::Raster.id())->keyframeAt(10),

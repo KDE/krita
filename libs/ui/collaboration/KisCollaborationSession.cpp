@@ -455,8 +455,9 @@ void KisCollaborationSession::slotMessageReceived(const QByteArray &message)
          * should be ready before the user makes any change, otherwise the
          * change would be taken for a part of the shared document.
          */
-        document->image()->waitForDone();
+        document->image()->barrierLock(true);
         m_d->synchronizer->resetSynchronizedState();
+        document->image()->unlock();
         m_d->synchronizedStateIsReady = true;
 
         connect(document, SIGNAL(destroyed(QObject*)), SLOT(slotDocumentDestroyed()));

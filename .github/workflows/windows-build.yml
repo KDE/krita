@@ -91,8 +91,8 @@ jobs:
           source venv/Scripts/activate
           pip install -r krita-deps-management/requirements.txt
           pip install -r krita-deps-management/ci-utilities/requirements-windows.txt
-          # the CMake version of KDE's build machines
-          pip install cmake==3.31.8 ninja
+          # KDE's build machines have CMake 3.31.8, PyPI has 3.31.10 of that series
+          pip install cmake==3.31.10 ninja
           echo "$(cygpath -w "$PWD/venv/Scripts")" >> "$GITHUB_PATH"
           choco install ccache --no-progress -y
 

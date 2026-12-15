@@ -33,7 +33,7 @@ env:
 
 jobs:
   macos-build:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 350
     env:
       KDECI_BUILD_TYPE: Release
@@ -71,9 +71,9 @@ jobs:
             echo "$repo: $(git -C "$repo" log -1 --format='%h %ci %s')"
           done
 
+      # cmake, ninja and ccache, as on KDE's build machines
       - name: Set up tools
         run: |
-          brew install ccache
           python3 -m venv venv --upgrade-deps
           source venv/bin/activate
           pip install -r krita-deps-management/requirements.txt

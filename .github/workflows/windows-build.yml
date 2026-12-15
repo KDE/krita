@@ -75,17 +75,13 @@ jobs:
 
       - name: Install llvm-mingw
         run: |
-          # use the toolchain the prebuilt dependencies were built with
-          toolchain=$(grep -rhoE 'llvm-mingw-[0-9]{8}-ucrt-x86_64' krita-deps-management | sort -u | tail -n 1)
-          if [ -z "$toolchain" ]; then
-            echo "::error::krita-deps-management does not name an llvm-mingw toolchain"
-            exit 1
-          fi
-          release=$(echo "$toolchain" | grep -oE '[0-9]{8}')
-          echo "Using $toolchain"
-          curl -sSfL -o "$RUNNER_TEMP/llvm-mingw.zip" \
-            "https://github.com/mstorsjo/llvm-mingw/releases/download/$release/$toolchain.zip"
-          7z x -y -o"$RUNNER_TEMP" "$RUNNER_TEMP/llvm-mingw.zip" > /dev/null
+          # the toolchain of KDE's Windows build machines (ci-images/krita-windows-clang21-twinpy),
+          # which the prebuilt dependencies were built with
+          toolchain=llvm-mingw-20251118-ucrt-x86_64
+          curl -sSfL -o "$RUNNER_TEMP/$toolchain.zip" \
+            "https://github.com/mstorsjo/llvm-mingw/releases/download/20251118/$toolchain.zip"
+          echo "e1d6a0c135733bfabbb466a692f11ee7  $RUNNER_TEMP/$toolchain.zip" | md5sum -c -
+          7z x -y -o"$RUNNER_TEMP" "$RUNNER_TEMP/$toolchain.zip" > /dev/null
           echo "$RUNNER_TEMP\\$toolchain\\bin" >> "$GITHUB_PATH"
           echo "$RUNNER_TEMP\\$toolchain\\x86_64-w64-mingw32\\bin" >> "$GITHUB_PATH"
 
@@ -95,7 +91,8 @@ jobs:
           source venv/Scripts/activate
           pip install -r krita-deps-management/requirements.txt
           pip install -r krita-deps-management/ci-utilities/requirements-windows.txt
-          pip install ninja
+          # the CMake version of KDE's build machines
+          pip install cmake==3.31.8 ninja
           echo "$(cygpath -w "$PWD/venv/Scripts")" >> "$GITHUB_PATH"
           choco install ccache --no-progress -y
 

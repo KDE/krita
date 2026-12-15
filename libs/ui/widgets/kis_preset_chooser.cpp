@@ -307,6 +307,8 @@ KisPresetChooser::KisPresetChooser(QWidget *parent)
     m_chooser->showImportExportBtns(false);
     layout->addWidget(m_chooser);
 
+    connect(KisResourceItemChooserSync::instance(), SIGNAL(sizeChanged(int)),
+            this, SLOT(slotBaseLengthChanged(int)));
     connect(KisResourceItemChooserSync::instance(), SIGNAL(baseLengthChanged(int)),
             this, SLOT(slotBaseLengthChanged(int)));
     connect(m_chooser, SIGNAL(resourceSelected(KoResourceSP )),

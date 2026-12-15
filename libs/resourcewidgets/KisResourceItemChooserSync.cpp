@@ -43,9 +43,7 @@ void KisResourceItemChooserSync::setBaseLength(int length)
     Q_EMIT baseLengthChanged(d->baseLength);
 }
 
-
-
-
-
-
-
+void KisResourceItemChooserSync::updateSize(int length)
+{
+    Q_EMIT sizeChanged(length);
+}

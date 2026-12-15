@@ -34,11 +34,16 @@ public:
     /// Set the base length 
     /// @param length base length for the items, will be clamped if outside range
     void setBaseLength(int length);
+
+    ///Forced an update of the size
+    void updateSize(int length);
     
 Q_SIGNALS:
     /// Signal is emitted when the base length is changed and will trigger and update in
     /// the resource item choosers
     void baseLengthChanged(int length);
+
+    void sizeChanged(int length);
     
 private:
 

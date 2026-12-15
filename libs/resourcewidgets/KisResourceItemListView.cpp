@@ -12,6 +12,7 @@
 #include <QHelpEvent>
 
 #include "KisIconToolTip.h"
+#include "KisResourceItemChooserSync.h"
 
 
 struct  Q_DECL_HIDDEN KisResourceItemListView::Private
@@ -125,6 +126,8 @@ void KisResourceItemListView::setItemSize(QSize size)
         break;
     }
     }
+
+    KisResourceItemChooserSync::instance()->updateSize(size.width());
 }
 
 void KisResourceItemListView::setStrictSelectionMode(bool enable)
@@ -224,6 +227,8 @@ void KisResourceItemListView::resizeEvent(QResizeEvent *event)
         const int height = event->size().height();
         setGridSize(QSize(height, height));
         setIconSize(QSize(height, height));
+
+        KisResourceItemChooserSync::instance()->updateSize(height);
         break;
     }
     case ListViewMode::Detail: {

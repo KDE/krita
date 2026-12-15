@@ -114,7 +114,7 @@ Krita as a whole is licensed under the GNU Public License, Version 3. Individual
 
 ### AI Moratorium
 
-Since the Krita developer community cannot currently find consensus on whether the use of AI tools to assist development is acceptable or not, we have decided to put a moratorium on the use of these tools until October 2026. 
+Since the Krita developer community cannot currently find consensus on whether the use of AI tools to assist development is acceptable or not, we have decided to put a moratorium on the use of these tools until October 2027. 
 
 The reason for pushing this off to October are:
 

@@ -92,17 +92,25 @@ KRITAUI_EXPORT bool loadDocument(KisDocument *document, const QByteArray &data);
 
 /**
  * Saves \p node without its children into a .kra file in memory.
+ *
+ * @param workDocument a temporary document to do the work in. It should
+ *        live as long as the session: every deleted document releases the
+ *        memory pools of the tiles, which is not safe while other images
+ *        are being updated.
  */
-KRITAUI_EXPORT QByteArray serializeNode(KisNodeSP node);
+KRITAUI_EXPORT QByteArray serializeNode(KisNodeSP node, KisDocument *workDocument);
 
 /**
  * Loads the node with \p uuid from the data written by serializeNode().
  * The returned node is not connected to any image yet.
+ *
+ * @param workDocument a temporary document to do the work in, see serializeNode()
  */
 KRITAUI_EXPORT KisNodeSP deserializeNode(const QByteArray &data,
                                          const QUuid &uuid,
                                          KisImageSP image,
-                                         KoShapeControllerBase *shapeController);
+                                         KoShapeControllerBase *shapeController,
+                                         KisDocument *workDocument);
 
 }
 

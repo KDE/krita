@@ -12,6 +12,7 @@
 
 #include <KoColorSpace.h>
 #include <KoColorProfile.h>
+#include <KoColorSpaceRegistry.h>
 #include <KoProperties.h>
 #include <KoShapeLayer.h>
 #include <SvgWriter.h>
@@ -380,12 +381,21 @@ bool loadDocument(KisDocument *document, const QByteArray &data)
     return filter->convert(document, &device).isOk() && document->image();
 }
 
-QByteArray serializeNode(KisNodeSP node)
+/**
+ * Replaces the image of the work document with an empty one, so that the
+ * copied nodes do not stay in memory until the next use of the document
+ */
+static void releaseWorkImage(KisDocument *document)
+{
+    KisImageSP emptyImage = new KisImage(document->createUndoStore(), 1, 1,
+                                         KoColorSpaceRegistry::instance()->rgb8(), "collaboration");
+    document->setCurrentImage(emptyImage);
+}
+
+QByteArray serializeNode(KisNodeSP node, KisDocument *document)
 {
     KisImageSP image = node->image();
     KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(image, QByteArray());
-
-    QScopedPointer<KisDocument> document(KisPart::instance()->createTemporaryDocument());
 
     KisImageSP tempImage = new KisImage(document->createUndoStore(),
                                         image->width(),
@@ -429,18 +439,21 @@ QByteArray serializeNode(KisNodeSP node)
 
     tempImage->waitForDone();
 
-    return document->serializeToNativeByteArray();
+    const QByteArray data = document->serializeToNativeByteArray();
+    releaseWorkImage(document);
+
+    return data;
 }
 
 KisNodeSP deserializeNode(const QByteArray &data,
                           const QUuid &uuid,
                           KisImageSP image,
-                          KoShapeControllerBase *shapeController)
+                          KoShapeControllerBase *shapeController,
+                          KisDocument *document)
 {
-    QScopedPointer<KisDocument> document(KisPart::instance()->createTemporaryDocument());
-
-    if (!loadDocument(document.data(), data)) {
+    if (!loadDocument(document, data)) {
         qWarning() << "KisCollaborationUtils: failed to load a node received from another user";
+        releaseWorkImage(document);
         return KisNodeSP();
     }
 
@@ -450,6 +463,7 @@ KisNodeSP deserializeNode(const QByteArray &data,
     KisNodeSP node = findNodeByUuid(tempImage->root(), uuid);
     if (!node || node == tempImage->root()) {
         qWarning() << "KisCollaborationUtils: the received node is missing in the data";
+        releaseWorkImage(document);
         return KisNodeSP();
     }
 
@@ -469,6 +483,9 @@ KisNodeSP deserializeNode(const QByteArray &data,
             cloneLayer->setCopyFrom(source);
         }
     }
+
+    tempImage = 0;
+    releaseWorkImage(document);
 
     return node;
 }

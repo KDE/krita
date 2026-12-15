@@ -36,6 +36,7 @@
 #include <commands_new/KisChangeCloneLayersCommand.h>
 
 #include "KisDocument.h"
+#include "KisPart.h"
 #include "kis_guides_config.h"
 #include "kis_change_guides_command.h"
 #include "flake/kis_shape_layer.h"
@@ -235,6 +236,13 @@ struct KisCollaborationSynchronizer::Private
 {
     KisDocument *document {nullptr};
 
+    /**
+     * The temporary document the nodes are serialized in. It is created once:
+     * every deleted document releases the memory pools of the tiles, which is
+     * not safe while the shared image is being updated.
+     */
+    QScopedPointer<KisDocument> workDocument;
+
     QVariantMap imageProperties;
     QVector<KisCollaborationUpdate::NodePlacement> structure;
     QHash<QUuid, NodeState> nodes;
@@ -289,6 +297,7 @@ KisCollaborationSynchronizer::KisCollaborationSynchronizer(KisDocument *document
     , m_d(new Private)
 {
     m_d->document = document;
+    m_d->workDocument.reset(KisPart::instance()->createTemporaryDocument());
 }
 
 KisCollaborationSynchronizer::~KisCollaborationSynchronizer()
@@ -516,7 +525,7 @@ KisCollaborationUpdate KisCollaborationSynchronizer::captureChanges(bool checkCo
         if (sendWholeNode) {
             KisCollaborationUpdate::NodeContent content;
             content.uuid = uuid;
-            content.data = KisCollaborationUtils::serializeNode(node);
+            content.data = KisCollaborationUtils::serializeNode(node, m_d->workDocument.data());
             update.nodeContents.append(content);
 
             m_d->nodes.insert(uuid, m_d->createNodeState(node));
@@ -913,7 +922,8 @@ void KisCollaborationSynchronizer::applyUpdate(const KisCollaborationUpdate &upd
         KisNodeSP node = KisCollaborationUtils::deserializeNode(content.data,
                                                                content.uuid,
                                                                image,
-                                                               m_d->document->shapeController());
+                                                               m_d->document->shapeController(),
+                                                               m_d->workDocument.data());
         if (!node) continue;
 
         KisNodeSP oldNode = nodes.value(content.uuid);

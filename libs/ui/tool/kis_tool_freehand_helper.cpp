@@ -850,17 +850,24 @@ KisToolFreehandHelper::getStabilizedPaintInfo(const QQueue<KisPaintInformation> 
          */
         it++;
         int i = 2;
+        // The incoming sample is newest; queued samples run oldest to newest.
+        // Linear recency weighting reduces lag without changing the sample window.
+        qreal totalWeight = queue.size();
 
         if (m_d->smoothingOptions->stabilizeSensors()) {
             while (it != end) {
-                qreal k = qreal(i - 1) / i; // coeff for uniform averaging
+                const qreal weight = i - 1;
+                const qreal k = totalWeight / (totalWeight + weight);
+                totalWeight += weight;
                 result.KisPaintInformation::mixOtherWithoutTime(k, *it);
                 it++;
                 i++;
             }
         } else{
             while (it != end) {
-                qreal k = qreal(i - 1) / i; // coeff for uniform averaging
+                const qreal weight = i - 1;
+                const qreal k = totalWeight / (totalWeight + weight);
+                totalWeight += weight;
                 result.KisPaintInformation::mixOtherOnlyPosition(k, *it);
                 it++;
                 i++;

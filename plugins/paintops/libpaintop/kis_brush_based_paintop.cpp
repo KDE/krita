@@ -100,6 +100,10 @@ KisBrushBasedPaintOp::KisBrushBasedPaintOp(const KisPaintOpSettingsSP settings, 
             m_brush = KisBrushRegistry::instance()->createBrush(element, settings->resourcesInterface()).resource<KisBrush>();
             Q_ASSERT(m_brush);
         }
+
+        if (m_brush->applyingGradient() && painter->gradient()) {
+            m_brush->setGradient(painter->gradient());
+        }
     }
 
     m_brush->notifyStrokeStarted();

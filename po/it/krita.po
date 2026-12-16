@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2026-12-07 19:15+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -13448,7 +13448,7 @@ msgstr "Script"
 msgid "Setti&ngs"
 msgstr "Impostazio&ni"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -16193,9 +16193,11 @@ msgstr "Manuale di Krita"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "&Report Bug..."
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "Segnalazione e&rrori..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -16203,10 +16205,11 @@ msgstr "Segnalazione e&rrori..."
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Report Bugs or Wishes"
 msgctxt "action"
-msgid "Report Bug"
-msgstr "Segnalazione errori"
+msgid "Report bugs or other issues"
+msgstr "Segnala errori o p&roposte"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -21506,7 +21509,7 @@ msgstr "Dimensione"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -24320,10 +24323,10 @@ msgstr "Risorse locali"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -28902,7 +28905,7 @@ msgstr "Nuovo nome:"
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, kde-format
 msgid "Support Krita"
@@ -29046,7 +29049,7 @@ msgid "Start"
 msgstr "Inizia"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr "DEV BUILD"
@@ -29086,37 +29089,37 @@ msgid "Community"
 msgstr "Comunità"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, kde-format
 msgid "User Manual"
 msgstr "Manuale utente"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr "Fornito da KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, kde-format
 msgid "Source Code"
 msgstr "Codice sorgente"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, kde-format
 msgid "Getting Started"
 msgstr "Per cominciare"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, kde-format
 msgid "User Community"
 msgstr "Comunità utenti"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, kde-format
 msgid "Krita Website"
 msgstr "Sito web di Krita"
@@ -29181,7 +29184,7 @@ msgid "Show details"
 msgstr "Mostra i dettagli"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -29191,7 +29194,7 @@ msgstr ""
 "devi avere una connessione Internet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, kde-format
 msgid "Automatically check for updates"
 msgstr "Controlla automaticamente gli aggiornamenti"
@@ -29254,7 +29257,7 @@ msgid "Manage Supporter Benefits"
 msgstr "Gestisci vantaggi sostenitori"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, kde-format
 msgid "Support Krita!"
 msgstr "Sostieni Krita!"
@@ -37304,7 +37307,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "Rimozione del campione di colori"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -37317,14 +37320,14 @@ msgid "Color %1"
 msgstr "Colore %1"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new Color Swatch"
 msgstr "Aggiungi un nuovo campione di colori"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -37336,31 +37339,31 @@ msgstr ""
 "chiamato colore a retinatura."
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, kde-format
 msgid "Swatch ID:"
 msgstr "ID campione:"
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, kde-format
 msgid "Color swatch name:"
 msgstr "Nome del campione colori:"
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, kde-format
 msgctxt "Color as the Color of a Swatch in a Palette"
 msgid "Color:"
 msgstr "Colore:"
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, kde-format
 msgid "Spot color:"
 msgstr "Colore a tinta piatta:"
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, kde-format
 msgid "Swatch Group:"
 msgstr "Gruppo campioni:"
@@ -37718,49 +37721,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "Anonimo"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, kde-format
 msgid "Language"
 msgstr "Lingua"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr "Le novità in lingua inglese sono sempre aggiornate."
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, kde-format
 msgid "Forget \"%1\""
 msgstr "Dimentica «%1»"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr "È disponibile una nuova versione di Krita."
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, kde-format
 msgid "An error occurred during the update"
 msgstr "Si è verificato un errore durante l'aggiornamento"
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr "È richiesto il riavvio."
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr "Diventa un sostenitore!"
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr "I sostenitori ottengono pacchetti di pennelli e altro ancora."
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr "I contributi mantengono vivo lo sviluppo."
@@ -40250,7 +40253,7 @@ msgstr ""
 "Premi «Ok» per creare uno spazio di colore RGB lineare intero a 8-bit o "
 "«Annulla» per tornare alla finestra delle impostazioni."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, kde-format
 msgid ""
@@ -40260,7 +40263,7 @@ msgstr ""
 "Impossibile salvare %1.\n"
 "Motivo: %2."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "
@@ -41323,37 +41326,37 @@ msgstr "Seleziona un file da caricare..."
 msgid "Select a directory to load..."
 msgstr "Seleziona una cartella da caricare..."
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, kde-format
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "Predefinito"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, kde-format
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "Colore"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "Aggiungi un nuovo gruppo"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "Gruppo di colori"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, kde-format
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "Nome"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -41406,7 +41409,7 @@ msgid "Reset angle"
 msgstr "Ripristina l'angolo"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, kde-format
 msgid "Load a palette"
 msgstr "Carica una tavolozza"
@@ -42110,75 +42113,6 @@ msgstr "&Unisciti a KDE"
 #, kde-format
 msgid "&Support KDE"
 msgstr "&Sostieni KDE"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr "Invia una segnalazione di errore"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-"L'applicazione per la quale vuoi inviare una segnalazione di errore; se non "
-"è quella giusta, usa la voce del menu Segnala un errore dell'applicazione "
-"corretta"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, kde-format
-msgid "Application: "
-msgstr "Applicazione: "
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr ""
-"La versione di questa applicazione - prima di inviare una segnalazione di "
-"errore, assicurati che non sia disponibile una versione più recente"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, kde-format
-msgid "Version:"
-msgstr "Versione:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr "nessuna versione impostata (errore del programmatore)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, kde-format
-msgid "OS:"
-msgstr "Sistema operativo:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-"<qt><p>Leggi <b><a href=\"https://docs.krita.org/en/untranslatable_pages/"
-"reporting_bugs.html\">questa guida</a></b> prima di segnalare errori.</"
-"p><p>Per inviare una segnalazione di errore, fai clic sul pulsante qui "
-"sotto. Si aprirà una finestra del browser all'indirizzo <a href=\"https://"
-"bugs.kde.org\">https://bugs.kde.org</a>, dove troverai un modulo da "
-"compilare.</p><p><b>Incolla le seguenti informazioni nella segnalazione di "
-"errore.</b></p></qt>"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, kde-format
-msgid "&Submit Bug Report"
-msgstr "Invia una &segnalazione di errore"
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -45550,18 +45484,18 @@ msgstr "Modifica la tavolozza attuale"
 msgid "Save current palette"
 msgstr "Salva la tavolozza attuale"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, kde-format
 msgid "Export Palette"
 msgstr "Esporta tavolozza"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, kde-format
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "Tavolozza esportata correttamente"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
@@ -45570,7 +45504,7 @@ msgstr ""
 "Salva esplicitamente la tavolozza, azione eseguita anche automaticamente "
 "all'uscita di Krita."
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -46137,7 +46071,7 @@ msgstr "Spazio da liberare:"
 msgid "0 B"
 msgstr "0 B"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, kde-format
 msgid "Stopping recording"
 msgstr "Interruzione registrazione"
@@ -58782,8 +58716,9 @@ msgstr "Salva informazioni sullo spazio dei colori"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, kde-format
-msgid "Save CICP if possible"
+#, fuzzy, kde-format
+#| msgid "Save CICP if possible"
+msgid "Save only CICP if possible"
 msgstr "Salva CICP, se possibile"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -64342,6 +64277,10 @@ msgstr ""
 msgid "ACBF UID:"
 msgstr "UID ACBF:"
 
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+msgid "Version:"
+msgstr "Versione:"
+
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 msgid "Version history:"
 msgstr "Cronologia della versione:"
@@ -66659,8 +66598,8 @@ msgid "Calligraphy"
 msgstr "Calligrafia"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, kde-format
 msgid "Freehand Brush Tool"
 msgstr "Strumento pennello a mano libera"
@@ -67038,97 +66977,94 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "Tratto pennello a mano libera"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, kde-format
-msgid "Sample Count at Max Speed:"
-msgstr "Conteggio campioni alla velocità massima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, kde-format
-msgid "Sample Count at Min Speed:"
-msgstr "Conteggio campioni alla velocità minima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, kde-format
-msgid "Distance at Max Speed:"
-msgstr "Distanza alla velocità massima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, kde-format
-msgid "Distance at Min Speed:"
-msgstr "Distanza alla velocità minima:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "Nessuna"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "Di base"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "Pesata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "Stabilizzatore"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "Pixel"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, kde-format
 msgid "Brush Smoothing:"
 msgstr "Smussatura pennello:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, kde-format
+msgid "Distance at Max Speed:"
+msgstr "Distanza alla velocità massima:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, kde-format
+msgid "Distance at Min Speed:"
+msgstr "Distanza alla velocità minima:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, fuzzy, kde-format
+#| msgctxt "@label:textfield"
+#| msgid "Sample Text:"
+msgid "Sample Count:"
+msgstr "Testo campione:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
 msgid "Delay:"
 msgstr "Ritardo:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr "Ritarda il tratto del pennello per creare una linea più smussata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr "Raggio dove il pennello è bloccato"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, kde-format
 msgid "Finish line:"
 msgstr "Linea di fine:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, kde-format
 msgid "Stabilize Sensors:"
 msgstr "Stabilizza sensori:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, kde-format
 msgid "Stroke Ending:"
 msgstr "Fine del tratto:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, kde-format
 msgid "Smooth Pressure"
 msgstr "Pressione smussata"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -67139,38 +67075,38 @@ msgstr ""
 "visivamente costante la distanza, qualsiasi sia il livello di ingrandimento "
 "scelto"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, kde-format
 msgid "Scalable Distance"
 msgstr "Distanza scalabile"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, kde-format
 msgid "Snap to Assistants"
 msgstr "Aggancia ad assistenti"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, kde-format
 msgid "You need to add Assistants before this tool will work."
 msgstr "Devi aggiungere degli assistenti affinché questo strumento funzioni."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, kde-format
 msgid "Assistant Magnetism"
 msgstr "Magnetismo assistente"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, kde-format
 msgid "Magnetism:"
 msgstr "Magnetismo:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, kde-format
 msgid "Snap to Single Line"
 msgstr "Aggancia alla singola linea"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -67180,13 +67116,13 @@ msgstr ""
 "Permette un solo aggancio a una singola linea assistente, in modo da "
 "prevenire confusione tra gli agganci quando usi infiniti assistenti."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, kde-format
 msgid "Snap Eraser"
 msgstr "Aggancio gomma"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -71820,6 +71756,63 @@ msgstr ""
 "Alterna tra intervallo intero e subintervallo.\n"
 "Intervallo intero: [%1, %2]\n"
 "Subintervallo: [%3, %4]"
+
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "Segnalazione errori"
+
+#~ msgid "Submit Bug Report"
+#~ msgstr "Invia una segnalazione di errore"
+
+#~ msgid ""
+#~ "The application for which you wish to submit a bug report - if incorrect, "
+#~ "please use the Report Bug menu item of the correct application"
+#~ msgstr ""
+#~ "L'applicazione per la quale vuoi inviare una segnalazione di errore; se "
+#~ "non è quella giusta, usa la voce del menu Segnala un errore "
+#~ "dell'applicazione corretta"
+
+#~ msgid "Application: "
+#~ msgstr "Applicazione: "
+
+#~ msgid ""
+#~ "The version of this application - please make sure that no newer version "
+#~ "is available before sending a bug report"
+#~ msgstr ""
+#~ "La versione di questa applicazione - prima di inviare una segnalazione di "
+#~ "errore, assicurati che non sia disponibile una versione più recente"
+
+#~ msgid "no version set (programmer error)"
+#~ msgstr "nessuna versione impostata (errore del programmatore)"
+
+#~ msgid "OS:"
+#~ msgstr "Sistema operativo:"
+
+#~ msgid ""
+#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
+#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
+#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
+#~ "p><p><b>Please paste the following information into the bug report!</b></"
+#~ "p></qt>"
+#~ msgstr ""
+#~ "<qt><p>Leggi <b><a href=\"https://docs.krita.org/en/untranslatable_pages/"
+#~ "reporting_bugs.html\">questa guida</a></b> prima di segnalare errori.</"
+#~ "p><p>Per inviare una segnalazione di errore, fai clic sul pulsante qui "
+#~ "sotto. Si aprirà una finestra del browser all'indirizzo <a href=\"https://"
+#~ "bugs.kde.org\">https://bugs.kde.org</a>, dove troverai un modulo da "
+#~ "compilare.</p><p><b>Incolla le seguenti informazioni nella segnalazione "
+#~ "di errore.</b></p></qt>"
+
+#~ msgid "&Submit Bug Report"
+#~ msgstr "Invia una &segnalazione di errore"
+
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "Conteggio campioni alla velocità massima:"
+
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "Conteggio campioni alla velocità minima:"
 
 #~ msgid "Onion skins menu"
 #~ msgstr "Menu bucce di cipolla"

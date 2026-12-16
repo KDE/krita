@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2026-06-11 17:03+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -13426,7 +13426,7 @@ msgstr "指令稿"
 msgid "Setti&ngs"
 msgstr "設定(&N)"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -16166,9 +16166,11 @@ msgstr "Krita 使用手冊"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "&Report Bug..."
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "回報錯誤(&R)…"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -16176,10 +16178,11 @@ msgstr "回報錯誤(&R)…"
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Report Bugs or Wishes"
 msgctxt "action"
-msgid "Report Bug"
-msgstr "回報錯誤"
+msgid "Report bugs or other issues"
+msgstr "回報錯誤或需求(&R)"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -21693,7 +21696,7 @@ msgstr "大小"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -24525,10 +24528,10 @@ msgstr "本機資源"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -29122,7 +29125,7 @@ msgstr "新名稱："
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, kde-format
 msgid "Support Krita"
@@ -29265,7 +29268,7 @@ msgid "Start"
 msgstr "開始作業"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr "開發建置版本"
@@ -29305,37 +29308,37 @@ msgid "Community"
 msgstr "社群資源"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, kde-format
 msgid "User Manual"
 msgstr "使用者手冊"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr "本軟體基於 KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, kde-format
 msgid "Source Code"
 msgstr "原始碼"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, kde-format
 msgid "Getting Started"
 msgstr "新手入門"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, kde-format
 msgid "User Community"
 msgstr "使用者社群"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, kde-format
 msgid "Krita Website"
 msgstr "Krita 官方網站"
@@ -29400,7 +29403,7 @@ msgid "Show details"
 msgstr "顯示詳細資料"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -29408,7 +29411,7 @@ msgid ""
 msgstr "顯示 Krita 的新聞：這需要透過網際網路從 krita.org 網站檢索資訊"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, kde-format
 msgid "Automatically check for updates"
 msgstr ""
@@ -29483,7 +29486,7 @@ msgid "Manage Supporter Benefits"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, kde-format
 msgid "Support Krita!"
 msgstr "支援 Krita！"
@@ -37411,7 +37414,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "正在移除色塊群組"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -37424,14 +37427,14 @@ msgid "Color %1"
 msgstr "色彩 %1"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new Color Swatch"
 msgstr "新增色塊"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -37442,31 +37445,31 @@ msgstr ""
 "色。"
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, kde-format
 msgid "Swatch ID:"
 msgstr "色塊 ID："
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, kde-format
 msgid "Color swatch name:"
 msgstr "色塊名稱："
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, kde-format
 msgctxt "Color as the Color of a Swatch in a Palette"
 msgid "Color:"
 msgstr "色彩："
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, kde-format
 msgid "Spot color:"
 msgstr "印刷專色："
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, kde-format
 msgid "Swatch Group:"
 msgstr "色塊群組："
@@ -37823,49 +37826,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "匿名"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, kde-format
 msgid "Language"
 msgstr "語言"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr "英文新聞永遠是最更新的。"
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, kde-format
 msgid "Forget \"%1\""
 msgstr "忘記「%1」"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr "Krita 有新版可用。"
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, kde-format
 msgid "An error occurred during the update"
 msgstr "更新時發生錯誤"
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr "需要重新啟動。"
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr ""
@@ -40241,7 +40244,7 @@ msgstr ""
 "點擊「確定」建立 8 位元整數線性 RGB 色彩空間，或者點擊「取消」回到設定對話"
 "框。"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, fuzzy, kde-format
 #| msgid ""
@@ -40254,7 +40257,7 @@ msgstr ""
 "無法儲存 %1\n"
 "原因：%2"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "
@@ -41325,37 +41328,37 @@ msgstr "選擇要載入的檔案…"
 msgid "Select a directory to load..."
 msgstr "選擇要載入的目錄…"
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, kde-format
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "預設"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, kde-format
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "色彩"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "新增色彩群組"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "色彩群組"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, kde-format
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "名稱"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -41406,7 +41409,7 @@ msgid "Reset angle"
 msgstr "重設角度"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, kde-format
 msgid "Load a palette"
 msgstr "載入調色板"
@@ -42084,70 +42087,6 @@ msgstr "加入 KDE 團隊(&J)"
 #, kde-format
 msgid "&Support KDE"
 msgstr "資助 KDE(&S)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr "提交錯誤報告"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-"正在提交錯誤報告的應用程式。如果不正確，請使用正確的程式選單中的「回報錯誤」"
-"選項"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, kde-format
-msgid "Application: "
-msgstr "應用程式："
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr "此應用程式的版本。請在發送錯誤報告前確定應用程式沒有新的版本"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, kde-format
-msgid "Version:"
-msgstr "版本："
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr "沒有設定版本 (編程器錯誤)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, kde-format
-msgid "OS:"
-msgstr "作業系統："
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-"<qt><p>回報問題前，請先閱讀<b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">這篇指南</a></b>！</p><p>要回報錯"
-"誤報告，請按下方的按鈕。這會開啟一個網址是 <a href=\"https://bugs.kde.org"
-"\">https://bugs.kde.org</a> 的瀏覽器視窗，這裡您能看到能讓您填寫的表單。</"
-"p><p><b>請把下面的資訊貼到錯誤報告中！</b></p></qt>"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, kde-format
-msgid "&Submit Bug Report"
-msgstr "提交錯誤報告(&S)"
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -45490,25 +45429,25 @@ msgstr "移除目前調色板"
 msgid "Save current palette"
 msgstr "儲存目前調色板"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, kde-format
 msgid "Export Palette"
 msgstr "匯出調色板"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, kde-format
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "調色板匯出成功"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
 "Save palette explicitly, will also happen automatically on exiting Krita."
 msgstr "手動儲存調色板。在關閉 Krita 時調色板也會自動儲存。"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -46068,7 +46007,7 @@ msgstr "要釋出的空間："
 msgid "0 B"
 msgstr "0 B"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, fuzzy, kde-format
 #| msgid "Start Recording"
 msgid "Stopping recording"
@@ -58691,7 +58630,7 @@ msgstr "色彩扭曲"
 #: plugins/impex/png/kis_wdg_options_png.ui:213
 #, fuzzy, kde-format
 #| msgid "Save as indexed PNG, if possible"
-msgid "Save CICP if possible"
+msgid "Save only CICP if possible"
 msgstr "嘗試儲存為索引 PNG"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -64100,6 +64039,10 @@ msgstr ""
 msgid "ACBF UID:"
 msgstr "ACBF UUID："
 
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+msgid "Version:"
+msgstr "版本："
+
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 msgid "Version history:"
 msgstr "版本歷史："
@@ -66408,8 +66351,8 @@ msgid "Calligraphy"
 msgstr "西方書法"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, kde-format
 msgid "Freehand Brush Tool"
 msgstr "手繪筆刷工具"
@@ -66885,104 +66828,99 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "手繪筆刷筆畫"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, fuzzy, kde-format
-#| msgid "Sample count:"
-msgid "Sample Count at Max Speed:"
-msgstr "取樣數："
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, fuzzy, kde-format
-#| msgid "Sample count:"
-msgid "Sample Count at Min Speed:"
-msgstr "取樣數："
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, fuzzy, kde-format
-#| msgctxt "EXIF: autofocus"
-#| msgid "D&istance range:"
-msgid "Distance at Max Speed:"
-msgstr "距離範圍(&I)："
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, fuzzy, kde-format
-#| msgctxt "EXIF: autofocus"
-#| msgid "D&istance range:"
-msgid "Distance at Min Speed:"
-msgstr "距離範圍(&I)："
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "無"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "基本"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "權衡"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "防抖"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, fuzzy, kde-format
 #| msgid "Pixel"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "像素"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, kde-format
 msgid "Brush Smoothing:"
 msgstr "筆刷平滑："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, fuzzy, kde-format
+#| msgctxt "EXIF: autofocus"
+#| msgid "D&istance range:"
+msgid "Distance at Max Speed:"
+msgstr "距離範圍(&I)："
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, fuzzy, kde-format
+#| msgctxt "EXIF: autofocus"
+#| msgid "D&istance range:"
+msgid "Distance at Min Speed:"
+msgstr "距離範圍(&I)："
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, fuzzy, kde-format
+#| msgctxt "@label:textfield"
+#| msgid "Sample Text:"
+msgid "Sample Count:"
+msgstr "範例文字："
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
 msgid "Delay:"
 msgstr "延遲："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr "延遲筆畫響應以平滑線條"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr "筆刷延遲的半徑大小"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, kde-format
 msgid "Finish line:"
 msgstr "筆末挑尖："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, kde-format
 msgid "Stabilize Sensors:"
 msgstr "穩定感測器："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, kde-format
 msgid "Stroke Ending:"
 msgstr "筆末跟隨："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, kde-format
 msgid "Smooth Pressure"
 msgstr "平滑壓力"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -66990,38 +66928,38 @@ msgid ""
 "visually constant whatever zoom level is chosen"
 msgstr "按照畫布縮放比例縮放距離，使任意畫布縮放下的距離在視覺上一致"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, kde-format
 msgid "Scalable Distance"
 msgstr "隨檢視縮放距離"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, kde-format
 msgid "Snap to Assistants"
 msgstr "吸附到輔助尺"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, kde-format
 msgid "You need to add Assistants before this tool will work."
 msgstr "此工具在新增輔助尺後才能作業。"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, kde-format
 msgid "Assistant Magnetism"
 msgstr "輔助尺磁性"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, kde-format
 msgid "Magnetism:"
 msgstr "磁性："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, kde-format
 msgid "Snap to Single Line"
 msgstr "吸附單一輔助尺："
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -67029,13 +66967,13 @@ msgid ""
 "using the infinite assistants."
 msgstr "只吸附至單一輔助尺，可避免在使用無限延伸輔助尺時吸附失靈。"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, kde-format
 msgid "Snap Eraser"
 msgstr "擦除模式時吸附"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -71723,6 +71661,62 @@ msgstr ""
 "在全範圍與子範圍之間切換。\n"
 "全範圍：[%1, %2]\n"
 "子範圍：[%3, %4]"
+
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "回報錯誤"
+
+#~ msgid "Submit Bug Report"
+#~ msgstr "提交錯誤報告"
+
+#~ msgid ""
+#~ "The application for which you wish to submit a bug report - if incorrect, "
+#~ "please use the Report Bug menu item of the correct application"
+#~ msgstr ""
+#~ "正在提交錯誤報告的應用程式。如果不正確，請使用正確的程式選單中的「回報錯"
+#~ "誤」選項"
+
+#~ msgid "Application: "
+#~ msgstr "應用程式："
+
+#~ msgid ""
+#~ "The version of this application - please make sure that no newer version "
+#~ "is available before sending a bug report"
+#~ msgstr "此應用程式的版本。請在發送錯誤報告前確定應用程式沒有新的版本"
+
+#~ msgid "no version set (programmer error)"
+#~ msgstr "沒有設定版本 (編程器錯誤)"
+
+#~ msgid "OS:"
+#~ msgstr "作業系統："
+
+#~ msgid ""
+#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
+#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
+#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
+#~ "p><p><b>Please paste the following information into the bug report!</b></"
+#~ "p></qt>"
+#~ msgstr ""
+#~ "<qt><p>回報問題前，請先閱讀<b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">這篇指南</a></b>！</p><p>要回報"
+#~ "錯誤報告，請按下方的按鈕。這會開啟一個網址是 <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> 的瀏覽器視窗，這裡您能看到能讓您填寫的表"
+#~ "單。</p><p><b>請把下面的資訊貼到錯誤報告中！</b></p></qt>"
+
+#~ msgid "&Submit Bug Report"
+#~ msgstr "提交錯誤報告(&S)"
+
+#, fuzzy
+#~| msgid "Sample count:"
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "取樣數："
+
+#, fuzzy
+#~| msgid "Sample count:"
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "取樣數："
 
 #~ msgid "Onion skins menu"
 #~ msgstr "洋蔥皮選單"

@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2024-08-20 23:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -14317,7 +14317,7 @@ msgstr "스크립트"
 msgid "Setti&ngs"
 msgstr "설정(&N)"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -17122,9 +17122,11 @@ msgstr "Krita 도움말"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "&Report Bug..."
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "버그 보고(&R)..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -17132,10 +17134,11 @@ msgstr "버그 보고(&R)..."
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Report Bugs or Wishes"
 msgctxt "action"
-msgid "Report Bug"
-msgstr "버그 보고"
+msgid "Report bugs or other issues"
+msgstr "버그나 요구 사항 보고(&R)"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -22673,7 +22676,7 @@ msgstr "크기"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -25543,10 +25546,10 @@ msgstr "로컬 리소스"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -30283,7 +30286,7 @@ msgstr "새 이름:"
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, kde-format
 msgid "Support Krita"
@@ -30427,7 +30430,7 @@ msgid "Start"
 msgstr "시작"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr "개발 빌드"
@@ -30468,37 +30471,37 @@ msgid "Community"
 msgstr "커뮤니티"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, kde-format
 msgid "User Manual"
 msgstr "사용자 설명서"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr "KDE에서 지원함"
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, kde-format
 msgid "Source Code"
 msgstr "소스 코드"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, kde-format
 msgid "Getting Started"
 msgstr "시작하기"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, kde-format
 msgid "User Community"
 msgstr "사용자 커뮤니티"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, kde-format
 msgid "Krita Website"
 msgstr "Krita 웹사이트"
@@ -30564,7 +30567,7 @@ msgid "Show details"
 msgstr "자세한 정보 표시"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -30574,7 +30577,7 @@ msgstr ""
 "야 합니다"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, fuzzy, kde-format
 #| msgid "Check for updates"
 msgid "Automatically check for updates"
@@ -30653,7 +30656,7 @@ msgid "Manage Supporter Benefits"
 msgstr "리소스 번들 관리"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, fuzzy, kde-format
 #| msgid "Support Krita"
 msgid "Support Krita!"
@@ -38811,7 +38814,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "그룹 삭제"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -38824,7 +38827,7 @@ msgid "Color %1"
 msgstr "%1 색상"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, fuzzy, kde-format
 #| msgctxt "@title:dialog"
 #| msgid "Add a new Colorset Entry"
@@ -38833,7 +38836,7 @@ msgid "Add a new Color Swatch"
 msgstr "새 색상 세트 항목 추가"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -38844,7 +38847,7 @@ msgstr ""
 "그 반대는 원색(프로세스 색상)입니다."
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, fuzzy, kde-format
 #| msgctxt "./krita/data/palettes/swatch-rgb.gpl"
 #| msgid "Swatch RGB"
@@ -38852,7 +38855,7 @@ msgid "Swatch ID:"
 msgstr "스와치 RGB"
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, fuzzy, kde-format
 #| msgctxt "Name of the color swatch"
 #| msgid "Color swatch name"
@@ -38860,7 +38863,7 @@ msgid "Color swatch name:"
 msgstr "색상 견본 이름"
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, fuzzy, kde-format
 #| msgid "Color:"
 msgctxt "Color as the Color of a Swatch in a Palette"
@@ -38868,13 +38871,13 @@ msgid "Color:"
 msgstr "색상:"
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, fuzzy, kde-format
 #| msgid "Spot color"
 msgid "Spot color:"
 msgstr "별색"
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, fuzzy, kde-format
 #| msgctxt "Name for a swatch group"
 #| msgid "Swatch group name"
@@ -39227,49 +39230,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "익명"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, kde-format
 msgid "Language"
 msgstr "언어"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr "영어 뉴스는 항상 최신 뉴스를 포함합니다."
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, kde-format
 msgid "Forget \"%1\""
 msgstr "\"%1\" 잊기"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr "새 Krita 버전을 사용할 수 있습니다."
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, kde-format
 msgid "An error occurred during the update"
 msgstr "업데이트 중 오류 발생"
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr "다시 시작해야 합니다."
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr ""
@@ -41730,7 +41733,7 @@ msgstr ""
 "\"확인\"을 누르면 8비트 선형 RGB 색 공간을 만들고, \"취소\"를 누르면 설정 대"
 "화 상자로 돌아갑니다."
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, fuzzy, kde-format
 #| msgid ""
@@ -41743,7 +41746,7 @@ msgstr ""
 "%1을(를) 저장할 수 없음\n"
 "이유: %2"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel "
@@ -42855,39 +42858,39 @@ msgstr "불러올 파일 선택..."
 msgid "Select a directory to load..."
 msgstr "불러올 디렉터리 선택..."
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "기본값"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, fuzzy, kde-format
 #| msgid "Color"
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "색상"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "새 그룹 추가"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "색상 그룹"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, kde-format
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "이름"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -42939,7 +42942,7 @@ msgid "Reset angle"
 msgstr "각도 초기화"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, fuzzy, kde-format
 #| msgid "Add a new palette"
 msgid "Load a palette"
@@ -43624,73 +43627,6 @@ msgstr "KDE에 참여하기(&J)"
 #, kde-format
 msgid "&Support KDE"
 msgstr "KDE 지원(&S)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr "버그 보고서 보내기"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-"버그 보고서와 관련된 앱입니다. 앱 이름을 정확히 기입하지 못할 경우 문제가 되"
-"는 앱의 버그 보내기 메뉴 항목을 사용하여 주십시오"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, kde-format
-msgid "Application: "
-msgstr "앱: "
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr ""
-"이 앱의 버전 번호입니다. 이 버그 보고서를 보내기 전에 새 버전의 앱이 없는지 "
-"확인하여 주십시오."
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, kde-format
-msgid "Version:"
-msgstr "버전:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr "버전이 설정되지 않음(프로그래머 오류)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, kde-format
-msgid "OS:"
-msgstr "OS:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-"<qt><p>버그를 보고하기 전에 <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">이 안내서</a></b>를 읽어 주십시오!"
-"</p><p>버그 보고서를 전달하려면 아래의 단추를 클릭하십시오. 웹 브라우저 창이 "
-"열리고 <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> 사이트가 열"
-"리면서 채워 넣을 양식이 보입니다.<p><b>버그 보고서에 아래 정보를 붙여 넣으십"
-"시오!</b></p></qt>"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, kde-format
-msgid "&Submit Bug Report"
-msgstr "버그 보고서 보내기(&S)"
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -47097,26 +47033,26 @@ msgstr "현재 팔레트 삭제"
 msgid "Save current palette"
 msgstr "현재 팔레트 삭제"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, kde-format
 msgid "Export Palette"
 msgstr "팔레트 내보내기"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, fuzzy, kde-format
 #| msgid "Import successful"
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "가져오기 성공"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
 "Save palette explicitly, will also happen automatically on exiting Krita."
 msgstr "팔레트를 명시적으로 저장합니다. Krita를 끝낼 때에도 수행합니다."
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -47699,7 +47635,7 @@ msgstr "정리 후 확보되는 용량:"
 msgid "0 B"
 msgstr "0 B"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Start recording macro"
@@ -60596,7 +60532,7 @@ msgstr "색상 왜곡"
 #: plugins/impex/png/kis_wdg_options_png.ui:213
 #, fuzzy, kde-format
 #| msgid "Save as indexed PNG, if possible"
-msgid "Save CICP if possible"
+msgid "Save only CICP if possible"
 msgstr "가능하면 색인화된 PNG로 저장"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -66103,6 +66039,10 @@ msgstr ""
 msgid "ACBF UID:"
 msgstr "ACBF UID:"
 
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+msgid "Version:"
+msgstr "버전:"
+
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 msgid "Version history:"
 msgstr "버전 이력:"
@@ -68446,8 +68386,8 @@ msgid "Calligraphy"
 msgstr "서예"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, kde-format
 msgid "Freehand Brush Tool"
 msgstr "자유형 브러시 도구"
@@ -68919,103 +68859,103 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "자유형 브러시 획 그리기"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, fuzzy, kde-format
-#| msgid "Sample count:"
-msgid "Sample Count at Max Speed:"
-msgstr "샘플 개수:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, fuzzy, kde-format
-#| msgid "Sample count:"
-msgid "Sample Count at Min Speed:"
-msgstr "샘플 개수:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, fuzzy, kde-format
-#| msgid "Distance to paragraph:"
-msgid "Distance at Max Speed:"
-msgstr "문단으로부터의 거리:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, fuzzy, kde-format
-#| msgctxt "EXIF: autofocus"
-#| msgid "D&istance range:"
-msgid "Distance at Min Speed:"
-msgstr "거리 범위(&I):"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "없음"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "기본"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "가중치 있음"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "안정화 도구"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, fuzzy, kde-format
 #| msgid "Pixel"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "픽셀"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, kde-format
 msgid "Brush Smoothing:"
 msgstr "손떨림 보정:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, fuzzy, kde-format
+#| msgid "Distance to paragraph:"
+msgid "Distance at Max Speed:"
+msgstr "문단으로부터의 거리:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, fuzzy, kde-format
+#| msgctxt "EXIF: autofocus"
+#| msgid "D&istance range:"
+msgid "Distance at Min Speed:"
+msgstr "거리 범위(&I):"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "This is a label before a combobox with different choices regarding which "
+#| "layers to take into considerationg when calculating the area to fill. "
+#| "Options together with the label are: /Sample current layer/ /Sample all "
+#| "layers/ /Sample color labeled layers/. Sample is a verb here and means "
+#| "something akin to 'take into account'."
+#| msgid "Sample:"
+msgid "Sample Count:"
+msgstr "샘플:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
 msgid "Delay:"
 msgstr "지연:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr "브러시 획 긋기를 지연시켜 선을 부드럽게 합니다"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr "다음 반지름 내에서 브러시 동작 방지"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, kde-format
 msgid "Finish line:"
 msgstr "선 닫기:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, kde-format
 msgid "Stabilize Sensors:"
 msgstr "센서 안정화:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, kde-format
 msgid "Stroke Ending:"
 msgstr "선 끝내기:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, kde-format
 msgid "Smooth Pressure"
 msgstr "부드러운 압력"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -69025,39 +68965,39 @@ msgstr ""
 "거리 자동 조정은 확대/축소 단계를 고려하여 선택한 확대/축소 단계에 관계 없이 "
 "시각적으로 거리를 일정하게 만듭니다"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, kde-format
 msgid "Scalable Distance"
 msgstr "거리 자동 조정"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, kde-format
 msgid "Snap to Assistants"
 msgstr "도우미에 스냅"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, kde-format
 msgid "You need to add Assistants before this tool will work."
 msgstr "이 도구를 사용하기 전에 도우미를 추가해야 합니다."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, kde-format
 msgid "Assistant Magnetism"
 msgstr "도우미 자력"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, kde-format
 msgid "Magnetism:"
 msgstr "자력:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, fuzzy, kde-format
 #| msgid "Snap Single:"
 msgid "Snap to Single Line"
 msgstr "단독 스냅:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid ""
@@ -69071,14 +69011,14 @@ msgstr ""
 "단 하나의 도우미에게만 스냅할 수 있도록 하고, 무한 도우미를 사용하는 동안 스"
 "냅이 지저분해지는 것을 방지합니다."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, fuzzy, kde-format
 #| msgid "Eraser"
 msgid "Snap Eraser"
 msgstr "지우개"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -73927,6 +73867,65 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "버그 보고"
+
+#~ msgid "Submit Bug Report"
+#~ msgstr "버그 보고서 보내기"
+
+#~ msgid ""
+#~ "The application for which you wish to submit a bug report - if incorrect, "
+#~ "please use the Report Bug menu item of the correct application"
+#~ msgstr ""
+#~ "버그 보고서와 관련된 앱입니다. 앱 이름을 정확히 기입하지 못할 경우 문제가 "
+#~ "되는 앱의 버그 보내기 메뉴 항목을 사용하여 주십시오"
+
+#~ msgid "Application: "
+#~ msgstr "앱: "
+
+#~ msgid ""
+#~ "The version of this application - please make sure that no newer version "
+#~ "is available before sending a bug report"
+#~ msgstr ""
+#~ "이 앱의 버전 번호입니다. 이 버그 보고서를 보내기 전에 새 버전의 앱이 없는"
+#~ "지 확인하여 주십시오."
+
+#~ msgid "no version set (programmer error)"
+#~ msgstr "버전이 설정되지 않음(프로그래머 오류)"
+
+#~ msgid "OS:"
+#~ msgstr "OS:"
+
+#~ msgid ""
+#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
+#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
+#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
+#~ "p><p><b>Please paste the following information into the bug report!</b></"
+#~ "p></qt>"
+#~ msgstr ""
+#~ "<qt><p>버그를 보고하기 전에 <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">이 안내서</a></b>를 읽어 주십시"
+#~ "오!</p><p>버그 보고서를 전달하려면 아래의 단추를 클릭하십시오. 웹 브라우"
+#~ "저 창이 열리고 <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> "
+#~ "사이트가 열리면서 채워 넣을 양식이 보입니다.<p><b>버그 보고서에 아래 정보"
+#~ "를 붙여 넣으십시오!</b></p></qt>"
+
+#~ msgid "&Submit Bug Report"
+#~ msgstr "버그 보고서 보내기(&S)"
+
+#, fuzzy
+#~| msgid "Sample count:"
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "샘플 개수:"
+
+#, fuzzy
+#~| msgid "Sample count:"
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "샘플 개수:"
 
 #~ msgid "Onion skins menu"
 #~ msgstr "어니언 스킨 메뉴"

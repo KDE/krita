@@ -97,7 +97,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2012-11-26 15:40+0200\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -13842,7 +13842,7 @@ msgstr "Δείκτης"
 msgid "Setti&ngs"
 msgstr "Ρυθμίσεις"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -16624,7 +16624,7 @@ msgstr ""
 #: krita/kritamenu.action:1943
 #, fuzzy, kde-format
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "Εξαγωγή"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -16634,7 +16634,7 @@ msgstr "Εξαγωγή"
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
 #, fuzzy, kde-format
 msgctxt "action"
-msgid "Report Bug"
+msgid "Report bugs or other issues"
 msgstr "Ε&ξαγωγή..."
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
@@ -21997,7 +21997,7 @@ msgstr "Μέγεθος"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -25006,10 +25006,10 @@ msgstr "Αρχεία πηγής:"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -29596,7 +29596,7 @@ msgstr "Όνομα:"
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, fuzzy, kde-format
 msgid "Support Krita"
@@ -29742,7 +29742,7 @@ msgid "Start"
 msgstr "Αστέρι"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr ""
@@ -29783,40 +29783,40 @@ msgid "Community"
 msgstr "Σχόλια"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, fuzzy, kde-format
 #| msgid "Manual"
 msgid "User Manual"
 msgstr "Χειροκίνητο"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, fuzzy, kde-format
 #| msgid "Source"
 msgid "Source Code"
 msgstr "Πηγή"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, fuzzy, kde-format
 #| msgid "Setting up Shader"
 msgid "Getting Started"
 msgstr "Ρύθμιση shader"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, fuzzy, kde-format
 msgid "User Community"
 msgstr "Εισαγωγή ονόματος"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, fuzzy, kde-format
 msgid "Krita Website"
 msgstr "Ισορροπία λευκού:"
@@ -29885,7 +29885,7 @@ msgid "Show details"
 msgstr "Εμφάνιση όλων"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -29893,7 +29893,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, fuzzy, kde-format
 #| msgid "&Autoupdate"
 msgid "Automatically check for updates"
@@ -29958,7 +29958,7 @@ msgid "Manage Supporter Benefits"
 msgstr "&Πόροι"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, fuzzy, kde-format
 msgid "Support Krita!"
 msgstr "Krita"
@@ -37992,7 +37992,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "Αφαίρεση στρώματος"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, fuzzy, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -38006,14 +38006,14 @@ msgid "Color %1"
 msgstr "Χρώμα"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, fuzzy, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new Color Swatch"
 msgstr "Άνοιγμα χρωματικού προφίλ"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -38022,20 +38022,20 @@ msgid ""
 msgstr ""
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, fuzzy, kde-format
 msgid "Swatch ID:"
 msgstr "Sc_Scratches"
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, fuzzy, kde-format
 #| msgid "Color name:"
 msgid "Color swatch name:"
 msgstr "Όνομα χρώματος:"
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, fuzzy, kde-format
 #| msgid "Color:"
 msgctxt "Color as the Color of a Swatch in a Palette"
@@ -38043,13 +38043,13 @@ msgid "Color:"
 msgstr "Χρώμα:"
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, fuzzy, kde-format
 #| msgid "Stop color."
 msgid "Spot color:"
 msgstr "Διακοπή χρωματισμού."
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, fuzzy, kde-format
 #| msgid "Enter group name:"
 msgid "Swatch Group:"
@@ -38403,49 +38403,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "Ανώνυμη κατάσταση"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, fuzzy, kde-format
 msgid "Language"
 msgstr "Τελευταία σελίδα:"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, fuzzy, kde-format
 msgid "Forget \"%1\""
 msgstr "Εξαγωγή"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, fuzzy, kde-format
 msgid "An error occurred during the update"
 msgstr "Επιλέξτε τη λειτουργία ανάμειξης για το στρώμα."
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr ""
@@ -40742,7 +40742,7 @@ msgid ""
 "to return to the settings dialog."
 msgstr ""
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, fuzzy, kde-format
 msgid ""
@@ -40750,7 +40750,7 @@ msgid ""
 "Reason: %2."
 msgstr "Επιλογή διανύσματος"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "
@@ -41861,21 +41861,21 @@ msgstr "Επιλογή LUT αρχείου"
 msgid "Select a directory to load..."
 msgstr "Επιλογή LUT αρχείου"
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, fuzzy, kde-format
 #| msgid "Default"
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "Προκαθορισμένο"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, fuzzy, kde-format
 #| msgid "Color"
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "Χρώμα"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Add shapes to group"
@@ -41883,20 +41883,20 @@ msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "Προσθήκη σχημάτων στην ομάδα"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, fuzzy, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "Χρώμα:"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, fuzzy, kde-format
 #| msgid "Name"
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "Όνομα"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, fuzzy, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -41949,7 +41949,7 @@ msgid "Reset angle"
 msgstr "Ορθογώνιο"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, fuzzy, kde-format
 #| msgid "Add New Palette"
 msgid "Load a palette"
@@ -42621,64 +42621,6 @@ msgstr ""
 #, fuzzy, kde-format
 msgid "&Support KDE"
 msgstr "Krita"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr ""
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, fuzzy, kde-format
-msgid "Application: "
-msgstr "&Θέση:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr ""
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, fuzzy, kde-format
-msgid "Version:"
-msgstr "Έκδοση"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr ""
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, fuzzy, kde-format
-#| msgid "S"
-msgid "OS:"
-msgstr "S"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, kde-format
-msgid "&Submit Bug Report"
-msgstr ""
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -46121,25 +46063,25 @@ msgstr "Διαγραφή τρέχοντος στρώματος"
 msgid "Save current palette"
 msgstr "Διαγραφή τρέχοντος στρώματος"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, fuzzy, kde-format
 msgid "Export Palette"
 msgstr "Εισαγωγή γραμμών:"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, fuzzy, kde-format
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "Λειτουργία έκθεσης:"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
 "Save palette explicitly, will also happen automatically on exiting Krita."
 msgstr ""
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -46719,7 +46661,7 @@ msgstr "Αποθήκευση στις προρυθμίσεις"
 msgid "0 B"
 msgstr "0 s"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, fuzzy, kde-format
 msgid "Stopping recording"
 msgstr "Έναρξη εγγραφής μακροεντολής"
@@ -59546,7 +59488,7 @@ msgstr "Παραμόρφωση χρώματος"
 #: plugins/impex/png/kis_wdg_options_png.ui:213
 #, fuzzy, kde-format
 #| msgid "Save as indexed PNG, if possible"
-msgid "Save CICP if possible"
+msgid "Save only CICP if possible"
 msgstr "Αποθήκευση ως δεικτοδοτημένη PNG, αν γίνεται"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -64991,6 +64933,11 @@ msgstr ""
 msgid "ACBF UID:"
 msgstr ""
 
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+#, fuzzy
+msgid "Version:"
+msgstr "Έκδοση"
+
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 #, fuzzy
 msgid "Version history:"
@@ -67641,8 +67588,8 @@ msgid "Calligraphy"
 msgstr "Καλλιγραφία"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, fuzzy, kde-format
 msgid "Freehand Brush Tool"
 msgstr "Ελεύθερη πινελιά"
@@ -68092,105 +68039,99 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "Ελεύθερη πινελιά"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, fuzzy, kde-format
-#| msgid "Samples"
-msgid "Sample Count at Max Speed:"
-msgstr "Δείγματα"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, fuzzy, kde-format
-#| msgid "Samples"
-msgid "Sample Count at Min Speed:"
-msgstr "Δείγματα"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, fuzzy, kde-format
-#| msgid "Distance to paragraph:"
-msgid "Distance at Max Speed:"
-msgstr "Απόσταση από παράγραφο:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, fuzzy, kde-format
-#| msgid "Distance range:"
-msgid "Distance at Min Speed:"
-msgstr "Εύρος απόστασης:"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "Κανένα"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, fuzzy, kde-format
 #| msgid "Basic"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "Βασικό"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, fuzzy, kde-format
 #| msgid "Height:"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "Ύψος:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "Σταθερές"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, fuzzy, kde-format
 #| msgid "Pixel"
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "Εικονοστοιχείο"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, fuzzy, kde-format
 msgid "Brush Smoothing:"
 msgstr "Ρυθμίσεις πινέλου"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, fuzzy, kde-format
+#| msgid "Distance to paragraph:"
+msgid "Distance at Max Speed:"
+msgstr "Απόσταση από παράγραφο:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, fuzzy, kde-format
+#| msgid "Distance range:"
+msgid "Distance at Min Speed:"
+msgstr "Εύρος απόστασης:"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, fuzzy, kde-format
+#| msgid "Samples"
+msgid "Sample Count:"
+msgstr "Δείγματα"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, fuzzy, kde-format
 msgid "Delay:"
 msgstr "Προβολή"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, fuzzy, kde-format
 msgid "Finish line:"
 msgstr "&Τερματισμός συνεχούς γραμμής"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, fuzzy, kde-format
 msgid "Stabilize Sensors:"
 msgstr "Σταθερές"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, fuzzy, kde-format
 msgid "Stroke Ending:"
 msgstr "διάρκεια πινελιάς"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, fuzzy, kde-format
 msgid "Smooth Pressure"
 msgstr "Πίεση"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68198,18 +68139,18 @@ msgid ""
 "visually constant whatever zoom level is chosen"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, fuzzy, kde-format
 msgid "Scalable Distance"
 msgstr "Απόσταση θέματος:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, fuzzy, kde-format
 msgid "Snap to Assistants"
 msgstr "Βοηθός:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, fuzzy, kde-format
 #| msgid "You need to add Ruler Assistants before this tool will work."
 msgid "You need to add Assistants before this tool will work."
@@ -68217,23 +68158,23 @@ msgstr ""
 "Χρειάζεται να προσθέσετε βοηθητικούς κανόνες πριν λειτουργήσει το εργαλείο "
 "αυτό."
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, fuzzy, kde-format
 msgid "Assistant Magnetism"
 msgstr "Μαγνητισμός:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, fuzzy, kde-format
 #| msgid "Magnetify"
 msgid "Magnetism:"
 msgstr "Μαγνητισμός"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, fuzzy, kde-format
 msgid "Snap to Single Line"
 msgstr "Γωνία διάτμησης X:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -68241,14 +68182,14 @@ msgid ""
 "using the infinite assistants."
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, fuzzy, kde-format
 #| msgid "Eraser"
 msgid "Snap Eraser"
 msgstr "Γόμα"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -73004,6 +72945,30 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#, fuzzy
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "Ε&ξαγωγή..."
+
+#, fuzzy
+#~ msgid "Application: "
+#~ msgstr "&Θέση:"
+
+#, fuzzy
+#~| msgid "S"
+#~ msgid "OS:"
+#~ msgstr "S"
+
+#, fuzzy
+#~| msgid "Samples"
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "Δείγματα"
+
+#, fuzzy
+#~| msgid "Samples"
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "Δείγματα"
 
 #, fuzzy
 #~ msgid "Onion skins menu"

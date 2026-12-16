@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-14 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2024-12-18 14:36+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -13563,7 +13563,7 @@ msgstr "Skriftur"
 msgid "Setti&ngs"
 msgstr "Stilli&ngar"
 
-#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:133
+#: krita/krita5.xmlgui:416 libs/widgetutils/xmlgui/khelpmenu.cpp:131
 #: libs/widgetutils/xmlgui/ui_standards.xmlgui:177
 #, kde-format
 msgid "&Help"
@@ -16321,9 +16321,11 @@ msgstr "Krita handbókin"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "action"
+#| msgid "&Report Bug..."
 msgctxt "action"
-msgid "&Report Bug..."
+msgid "&Report Issue..."
 msgstr "Senda &villuskýrslu..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
@@ -16331,10 +16333,11 @@ msgstr "Senda &villuskýrslu..."
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Report Bugs or Wishes"
 msgctxt "action"
-msgid "Report Bug"
-msgstr "Senda villuskýrslu"
+msgid "Report bugs or other issues"
+msgstr "Senda &villuskýrslu eða ósk"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -21607,7 +21610,7 @@ msgstr "Stærð"
 #: plugins/paintops/spray/KisSprayShapeOptionModel.cpp:88
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:36
 #: plugins/paintops/spray/KisSprayShapeOptionWidget.cpp:40
-#: plugins/tools/basictools/kis_tool_brush.cc:498
+#: plugins/tools/basictools/kis_tool_brush.cc:487
 #: plugins/tools/basictools/kis_tool_fill.cc:582
 #: plugins/tools/basictools/kis_tool_fill.cc:598
 #: plugins/tools/basictools/kis_tool_fill.cc:610
@@ -24492,10 +24495,10 @@ msgstr "Mynd"
 #: libs/ui/KisRemoteFileFetcher.cpp:64 libs/ui/KisRemoteFileFetcher.cpp:91
 #: libs/ui/KisTemplateCreateDia.cpp:284 libs/ui/KisTemplateCreateDia.cpp:390
 #: libs/ui/KisView.cpp:689 libs/ui/KisView.cpp:1176
-#: libs/ui/KisWelcomePageWidget.cpp:726 libs/ui/KisWindowLayoutResource.cpp:390
+#: libs/ui/KisWelcomePageWidget.cpp:666 libs/ui/KisWindowLayoutResource.cpp:390
 #: libs/ui/opengl/KisOpenGLCanvasRenderer.cpp:335
 #: libs/ui/widgets/kis_custom_image_widget.cc:298
-#: libs/ui/widgets/kis_custom_image_widget.cc:455
+#: libs/ui/widgets/kis_custom_image_widget.cc:456
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1606
 #: plugins/assistants/Assistants/kis_assistant_tool.cc:1609
 #: plugins/dockers/gamutmask/gamutmask_dock.cpp:293
@@ -28913,7 +28916,7 @@ msgstr "Nafn:"
 #. i18n: ectx: property (text), widget (QLabel, supportKritaLink)
 #. i18n: ectx: property (text), widget (QPushButton, m_btnSupport)
 #: libs/ui/dialogs/KisSplashSourceDialog.cpp:24
-#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:363
+#: libs/ui/forms/KisWelcomePage.ui:525 libs/ui/KisWelcomePageWidget.cpp:364
 #: plugins/extensions/resourcemanager/KisSupporterBundleWidget.ui:173
 #, fuzzy, kde-format
 #| msgid "&Support KDE"
@@ -29060,7 +29063,7 @@ msgid "Start"
 msgstr "Upphaf:"
 
 #. i18n: ectx: property (text), widget (QLabel, devBuildLabel)
-#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:595
+#: libs/ui/forms/KisWelcomePage.ui:164 libs/ui/KisWelcomePageWidget.cpp:535
 #, kde-format
 msgid "DEV BUILD"
 msgstr ""
@@ -29101,37 +29104,37 @@ msgid "Community"
 msgstr "Athugasemd"
 
 #. i18n: ectx: property (text), widget (QLabel, manualLink)
-#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:360
+#: libs/ui/forms/KisWelcomePage.ui:435 libs/ui/KisWelcomePageWidget.cpp:361
 #, fuzzy, kde-format
 msgid "User Manual"
 msgstr "Handvirkt"
 
 #. i18n: ectx: property (text), widget (QLabel, poweredByKDELink)
-#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:372
+#: libs/ui/forms/KisWelcomePage.ui:615 libs/ui/KisWelcomePageWidget.cpp:373
 #, kde-format
 msgid "Powered by KDE"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, sourceCodeLink)
-#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:369
+#: libs/ui/forms/KisWelcomePage.ui:705 libs/ui/KisWelcomePageWidget.cpp:370
 #, fuzzy, kde-format
 msgid "Source Code"
 msgstr "Uppruni"
 
 #. i18n: ectx: property (text), widget (QLabel, gettingStartedLink)
-#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:357
+#: libs/ui/forms/KisWelcomePage.ui:792 libs/ui/KisWelcomePageWidget.cpp:358
 #, fuzzy, kde-format
 msgid "Getting Started"
 msgstr "Snúningur"
 
 #. i18n: ectx: property (text), widget (QLabel, userCommunityLink)
-#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:354
+#: libs/ui/forms/KisWelcomePage.ui:879 libs/ui/KisWelcomePageWidget.cpp:355
 #, fuzzy, kde-format
 msgid "User Community"
 msgstr "Setja inn athugasemd"
 
 #. i18n: ectx: property (text), widget (QLabel, kritaWebsiteLink)
-#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:366
+#: libs/ui/forms/KisWelcomePage.ui:966 libs/ui/KisWelcomePageWidget.cpp:367
 #, fuzzy, kde-format
 msgid "Krita Website"
 msgstr "Stillingar"
@@ -29196,7 +29199,7 @@ msgid "Show details"
 msgstr "Sýna allt"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:152
+#: libs/ui/forms/KisWelcomePage.ui:1608 libs/ui/KisWelcomePageWidget.cpp:153
 #, kde-format
 msgid ""
 "Show news about Krita: this needs internet to retrieve information from the "
@@ -29204,7 +29207,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableNewsBox)
-#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:151
+#: libs/ui/forms/KisWelcomePage.ui:1611 libs/ui/KisWelcomePageWidget.cpp:152
 #, fuzzy, kde-format
 msgid "Automatically check for updates"
 msgstr "Mettun"
@@ -29253,7 +29256,7 @@ msgid "Manage Supporter Benefits"
 msgstr "Mynd"
 
 #. i18n: ectx: property (text), widget (QPushButton, bnAndroidSupport)
-#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:845
+#: libs/ui/forms/KisWelcomePage.ui:1846 libs/ui/KisWelcomePageWidget.cpp:785
 #, fuzzy, kde-format
 #| msgid "&Support KDE"
 msgid "Support Krita!"
@@ -37123,7 +37126,7 @@ msgctxt "@title:dialog"
 msgid "Removing Swatch Group"
 msgstr "Fjarlægi hóp"
 
-#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:202
+#: libs/ui/KisPaletteEditor.cpp:280 libs/widgets/kis_palette_view.cpp:218
 #, fuzzy, kde-format
 msgctxt "Shows up when deleting a swatch group"
 msgid "Keep the Colors"
@@ -37136,14 +37139,14 @@ msgid "Color %1"
 msgstr "Litir"
 
 #: libs/ui/KisPaletteEditor.cpp:393 libs/ui/KisPaletteEditor.cpp:439
-#: libs/widgets/kis_palette_view.cpp:129
+#: libs/widgets/kis_palette_view.cpp:130
 #, fuzzy, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new Color Swatch"
 msgstr "Mynstur"
 
 #: libs/ui/KisPaletteEditor.cpp:408 libs/ui/KisPaletteEditor.cpp:458
-#: libs/widgets/kis_palette_view.cpp:140
+#: libs/widgets/kis_palette_view.cpp:141
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -37152,7 +37155,7 @@ msgid ""
 msgstr ""
 
 #: libs/ui/KisPaletteEditor.cpp:412 libs/ui/KisPaletteEditor.cpp:461
-#: libs/widgets/kis_palette_view.cpp:142
+#: libs/widgets/kis_palette_view.cpp:143
 #, fuzzy, kde-format
 #| msgctxt "./krita/data/palettes/swatch-rgb.gpl"
 #| msgid "Swatch RGB"
@@ -37160,25 +37163,25 @@ msgid "Swatch ID:"
 msgstr "RGB litaprufa"
 
 #: libs/ui/KisPaletteEditor.cpp:413 libs/ui/KisPaletteEditor.cpp:462
-#: libs/widgets/kis_palette_view.cpp:143
+#: libs/widgets/kis_palette_view.cpp:144
 #, fuzzy, kde-format
 msgid "Color swatch name:"
 msgstr "Eða heiti:"
 
 #: libs/ui/KisPaletteEditor.cpp:414 libs/ui/KisPaletteEditor.cpp:463
-#: libs/widgets/kis_palette_view.cpp:144
+#: libs/widgets/kis_palette_view.cpp:145
 #, fuzzy, kde-format
 msgctxt "Color as the Color of a Swatch in a Palette"
 msgid "Color:"
 msgstr "Litur:"
 
 #: libs/ui/KisPaletteEditor.cpp:415 libs/ui/KisPaletteEditor.cpp:464
-#: libs/widgets/kis_palette_view.cpp:145
+#: libs/widgets/kis_palette_view.cpp:146
 #, fuzzy, kde-format
 msgid "Spot color:"
 msgstr "Litur stoppmerkis"
 
-#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:141
+#: libs/ui/KisPaletteEditor.cpp:460 libs/widgets/kis_palette_view.cpp:142
 #, fuzzy, kde-format
 #| msgid "Enter group name:"
 msgid "Swatch Group:"
@@ -37520,49 +37523,49 @@ msgctxt "choice for author profile"
 msgid "Anonymous"
 msgstr "Nafnlaust"
 
-#: libs/ui/KisWelcomePageWidget.cpp:155
+#: libs/ui/KisWelcomePageWidget.cpp:156
 #: plugins/python/comics_project_management_tools/comics_metadata_dialog.py:357
 #, fuzzy, kde-format
 msgid "Language"
 msgstr "Tungumál:"
 
-#: libs/ui/KisWelcomePageWidget.cpp:156
+#: libs/ui/KisWelcomePageWidget.cpp:157
 #, kde-format
 msgid "English news is always up to date."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:635
+#: libs/ui/KisWelcomePageWidget.cpp:575
 #: plugins/dockers/presethistory/presethistory_dock.cpp:302
 #, fuzzy, kde-format
 msgid "Forget \"%1\""
 msgstr "Flytja út"
 
-#: libs/ui/KisWelcomePageWidget.cpp:747
+#: libs/ui/KisWelcomePageWidget.cpp:687
 #, kde-format
 msgid "New version of Krita is available."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:778
+#: libs/ui/KisWelcomePageWidget.cpp:718
 #, fuzzy, kde-format
 msgid "An error occurred during the update"
 msgstr "Gat ekki lesið upphaf skráarinnar."
 
-#: libs/ui/KisWelcomePageWidget.cpp:785
+#: libs/ui/KisWelcomePageWidget.cpp:725
 #, kde-format
 msgid "Restart is required."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:844
+#: libs/ui/KisWelcomePageWidget.cpp:784
 #, kde-format
 msgid "Become a Supporter!"
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:848
+#: libs/ui/KisWelcomePageWidget.cpp:788
 #, kde-format
 msgid "Supporters get brush packs and more."
 msgstr ""
 
-#: libs/ui/KisWelcomePageWidget.cpp:849
+#: libs/ui/KisWelcomePageWidget.cpp:789
 #, kde-format
 msgid "Contributions keep development going."
 msgstr ""
@@ -39798,7 +39801,7 @@ msgid ""
 "to return to the settings dialog."
 msgstr ""
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:456
+#: libs/ui/widgets/kis_custom_image_widget.cc:457
 #: plugins/dockers/logdocker/LogDockerDock.cpp:228
 #, fuzzy, kde-format
 #| msgid ""
@@ -39811,7 +39814,7 @@ msgstr ""
 "Gat ekki vistað %1\n"
 "Ástæða: %2"
 
-#: libs/ui/widgets/kis_custom_image_widget.cc:558
+#: libs/ui/widgets/kis_custom_image_widget.cc:559
 #, kde-format
 msgctxt ""
 "arg1: width. arg2: height. arg3: colorspace name. arg4: size of a channel in "
@@ -40880,37 +40883,37 @@ msgstr "Select a file to load."
 msgid "Select a directory to load..."
 msgstr "Velja allt"
 
-#: libs/widgets/kis_palette_view.cpp:133
+#: libs/widgets/kis_palette_view.cpp:134
 #, fuzzy, kde-format
 msgctxt "Name for default swatch group"
 msgid "Default"
 msgstr "Sjálfgefið"
 
-#: libs/widgets/kis_palette_view.cpp:147
+#: libs/widgets/kis_palette_view.cpp:148
 #, fuzzy, kde-format
 msgctxt "Prefix of a color swatch default name, as in Color 1"
 msgid "Color"
 msgstr "Litir"
 
-#: libs/widgets/kis_palette_view.cpp:173
+#: libs/widgets/kis_palette_view.cpp:174
 #, fuzzy, kde-format
 msgctxt "@title:dialog"
 msgid "Add a new group"
 msgstr "Bæta við hópi"
 
-#: libs/widgets/kis_palette_view.cpp:176
+#: libs/widgets/kis_palette_view.cpp:177
 #, fuzzy, kde-format
 msgctxt "Part of default name for a new group"
 msgid "Color Group"
 msgstr "bakgrunnur"
 
-#: libs/widgets/kis_palette_view.cpp:177
+#: libs/widgets/kis_palette_view.cpp:178
 #, fuzzy, kde-format
 msgctxt "Name for a group"
 msgid "Name"
 msgstr "Nafn"
 
-#: libs/widgets/kis_palette_view.cpp:199
+#: libs/widgets/kis_palette_view.cpp:215
 #, fuzzy, kde-format
 msgctxt "@title:dialog"
 msgid "Removing Group"
@@ -40961,7 +40964,7 @@ msgid "Reset angle"
 msgstr "Rétthyrningur"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:123
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
 #, fuzzy, kde-format
 msgid "Load a palette"
 msgstr "Mynstur"
@@ -41645,73 +41648,6 @@ msgstr "&Ganga í KDE hópinn"
 #, kde-format
 msgid "&Support KDE"
 msgstr "&Styðja KDE"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:84
-#: libs/widgetutils/xmlgui/kbugreport.cpp:101
-#, kde-format
-msgid "Submit Bug Report"
-msgstr "Senda villuskýrslu"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:117
-#, fuzzy, kde-format
-msgid ""
-"The application for which you wish to submit a bug report - if incorrect, "
-"please use the Report Bug menu item of the correct application"
-msgstr ""
-"Forritið sem þú vilt senda inn villutilkynningu um - Ef það er rangt getur "
-"þú notað \"Senda villuskýrslu\" hnappinn í réttu forriti"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:118
-#, kde-format
-msgid "Application: "
-msgstr "Forrit: "
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:132
-#, kde-format
-msgid ""
-"The version of this application - please make sure that no newer version is "
-"available before sending a bug report"
-msgstr ""
-"Útgáfa forritsins - Vinsamlega gaktu úr skugga um að ekki sé til nýrri "
-"útgáfa áður en þú sendir villutilkynningu"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:133
-#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
-#, fuzzy, kde-format
-msgid "Version:"
-msgstr "Útgáfa:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:138
-#, kde-format
-msgid "no version set (programmer error)"
-msgstr "ekkert útgáfunúmer gefið (villa forritara)"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:146
-#, kde-format
-msgid "OS:"
-msgstr "Kerfi:"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:157
-#, fuzzy, kde-format
-msgid ""
-"<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-"untranslatable_pages/reporting_bugs.html\">this guide</a></b> for reporting "
-"bugs first!</p><p>To submit a bug report, click on the button below. This "
-"will open a web browser window on <a href=\"https://bugs.kde.org\">https://"
-"bugs.kde.org</a> where you will find a form to fill in. </p><p><b>Please "
-"paste the following information into the bug report!</b></p></qt>"
-msgstr ""
-"<qt>Ef þú vilt senda inn villuskýrslu, smelltu þá á hlekkinn hér fyrir "
-"neðan.\n"
-"Þá opnast nýr gluggi í vafranum á síðunni <a href=\"http://bugs.kde.org"
-"\">http://bugs.kde.org</a> þar sem er eyðublað fyrir villuskýrslur.\n"
-"Upplýsingarnar hér að ofan verða sendar þangað.</qt>"
-
-#: libs/widgetutils/xmlgui/kbugreport.cpp:204
-#, fuzzy, kde-format
-#| msgid "Submit Bug Report"
-msgid "&Submit Bug Report"
-msgstr "Senda villuskýrslu"
 
 #: libs/widgetutils/xmlgui/kcheckaccelerators.cpp:216
 #, kde-format
@@ -45123,25 +45059,25 @@ msgstr "Kvarða lag"
 msgid "Save current palette"
 msgstr "Kvarða lag"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:229
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:230
 #, fuzzy, kde-format
 msgid "Export Palette"
 msgstr "Vantar innflutningssíu"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:242
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:243
 #, fuzzy, kde-format
 msgctxt "Floating message about exporting successful"
 msgid "Palette exported successfully"
 msgstr "Lýsingarhamur:"
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:403
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:411
 #, kde-format
 msgctxt "@tooltip"
 msgid ""
 "Save palette explicitly, will also happen automatically on exiting Krita."
 msgstr ""
 
-#: plugins/dockers/palettedocker/palettedocker_dock.cpp:406
+#: plugins/dockers/palettedocker/palettedocker_dock.cpp:414
 #, kde-format
 msgctxt "@tooltip"
 msgid "Saving for document palettes is done by saving the document."
@@ -45704,7 +45640,7 @@ msgstr "Mynstur"
 msgid "0 B"
 msgstr " sek"
 
-#: plugins/dockers/recorder/recorder_writer.cpp:631
+#: plugins/dockers/recorder/recorder_writer.cpp:632
 #, fuzzy, kde-format
 msgid "Stopping recording"
 msgstr "Upptaka"
@@ -58123,7 +58059,7 @@ msgstr "Mettun"
 #, fuzzy, kde-format
 #| msgctxt "@label:listbox"
 #| msgid "Camera Profile:"
-msgid "Save CICP if possible"
+msgid "Save only CICP if possible"
 msgstr "Litasnið myndavélar:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -63539,6 +63475,11 @@ msgstr ""
 msgid "ACBF UID:"
 msgstr ""
 
+#: plugins/python/comics_project_management_tools/comics_export_dialog.py:305
+#, fuzzy
+msgid "Version:"
+msgstr "Útgáfa:"
+
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:306
 #, fuzzy
 msgid "Version history:"
@@ -66081,8 +66022,8 @@ msgid "Calligraphy"
 msgstr "Skrautskrift"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:31
-#: plugins/tools/basictools/kis_tool_brush.h:146
-#: plugins/tools/basictools/kis_tool_brush.h:147
+#: plugins/tools/basictools/kis_tool_brush.h:153
+#: plugins/tools/basictools/kis_tool_brush.h:154
 #, fuzzy, kde-format
 msgid "Freehand Brush Tool"
 msgstr "Valtól"
@@ -66518,97 +66459,92 @@ msgctxt "(qtundo-format)"
 msgid "Freehand Brush Stroke"
 msgstr "Valtól"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:216
-#, fuzzy, kde-format
-msgid "Sample Count at Max Speed:"
-msgstr "Sýnishorn"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:226
-#, fuzzy, kde-format
-msgid "Sample Count at Min Speed:"
-msgstr "Sýnishorn"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:236
-#, fuzzy, kde-format
-msgid "Distance at Max Speed:"
-msgstr "Leysa upp"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:246
-#, fuzzy, kde-format
-msgid "Distance at Min Speed:"
-msgstr "Leysa upp"
-
-#: plugins/tools/basictools/kis_tool_brush.cc:415
+#: plugins/tools/basictools/kis_tool_brush.cc:388
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "None"
 msgstr "Ekkert"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:416
+#: plugins/tools/basictools/kis_tool_brush.cc:389
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Basic"
 msgstr "Einfalt"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:417
+#: plugins/tools/basictools/kis_tool_brush.cc:390
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Weighted"
 msgstr "Hæð:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:418
+#: plugins/tools/basictools/kis_tool_brush.cc:391
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Stabilizer"
 msgstr "Stöðugt"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:419
+#: plugins/tools/basictools/kis_tool_brush.cc:392
 #, kde-format
 msgctxt "@item:inlistbox Brush Smoothing"
 msgid "Pixel"
 msgstr "Mynddíll"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:421
+#: plugins/tools/basictools/kis_tool_brush.cc:394
 #, fuzzy, kde-format
 msgid "Brush Smoothing:"
 msgstr "Stillingar"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:486
+#: plugins/tools/basictools/kis_tool_brush.cc:399
+#, fuzzy, kde-format
+msgid "Distance at Max Speed:"
+msgstr "Leysa upp"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:406
+#, fuzzy, kde-format
+msgid "Distance at Min Speed:"
+msgstr "Leysa upp"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:413
+#, fuzzy, kde-format
+msgid "Sample Count:"
+msgstr "Sýnishorn"
+
+#: plugins/tools/basictools/kis_tool_brush.cc:475
 #, fuzzy, kde-format
 msgid "Delay:"
 msgstr "Birting:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:491
+#: plugins/tools/basictools/kis_tool_brush.cc:480
 #, kde-format
 msgid "Delay the brush stroke to make the line smoother"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:495
+#: plugins/tools/basictools/kis_tool_brush.cc:484
 #, kde-format
 msgid "Radius where the brush is blocked"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:502
+#: plugins/tools/basictools/kis_tool_brush.cc:491
 #, fuzzy, kde-format
 msgid "Finish line:"
 msgstr "&Ljúka"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:514
+#: plugins/tools/basictools/kis_tool_brush.cc:503
 #, fuzzy, kde-format
 msgid "Stabilize Sensors:"
 msgstr "Stöðugt"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:522
+#: plugins/tools/basictools/kis_tool_brush.cc:511
 #, fuzzy, kde-format
 msgid "Stroke Ending:"
 msgstr "Mettun"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:528
+#: plugins/tools/basictools/kis_tool_brush.cc:517
 #, fuzzy, kde-format
 msgid "Smooth Pressure"
 msgstr "Þrýstingur"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:534
+#: plugins/tools/basictools/kis_tool_brush.cc:523
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -66616,39 +66552,39 @@ msgid ""
 "visually constant whatever zoom level is chosen"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:539
+#: plugins/tools/basictools/kis_tool_brush.cc:528
 #, fuzzy, kde-format
 msgid "Scalable Distance"
 msgstr "Vegalengd"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:554
+#: plugins/tools/basictools/kis_tool_brush.cc:543
 #: plugins/tools/basictools/kis_tool_line.cc:111
 #, fuzzy, kde-format
 msgid "Snap to Assistants"
 msgstr "Leysa upp"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:556
+#: plugins/tools/basictools/kis_tool_brush.cc:545
 #, kde-format
 msgid "You need to add Assistants before this tool will work."
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:561
+#: plugins/tools/basictools/kis_tool_brush.cc:550
 #, kde-format
 msgid "Assistant Magnetism"
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:567
+#: plugins/tools/basictools/kis_tool_brush.cc:556
 #, fuzzy, kde-format
 msgid "Magnetism:"
 msgstr "Fjólublár"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:570
+#: plugins/tools/basictools/kis_tool_brush.cc:559
 #, fuzzy, kde-format
 #| msgid "Start angle:"
 msgid "Snap to Single Line"
 msgstr "Upphafshorn:"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:573
+#: plugins/tools/basictools/kis_tool_brush.cc:562
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -66656,13 +66592,13 @@ msgid ""
 "using the infinite assistants."
 msgstr ""
 
-#: plugins/tools/basictools/kis_tool_brush.cc:578
+#: plugins/tools/basictools/kis_tool_brush.cc:567
 #: plugins/tools/basictools/kis_tool_line.cc:114
 #, fuzzy, kde-format
 msgid "Snap Eraser"
 msgstr "Strokleður"
 
-#: plugins/tools/basictools/kis_tool_brush.cc:581
+#: plugins/tools/basictools/kis_tool_brush.cc:570
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable snapping when using erasers"
@@ -71322,6 +71258,66 @@ msgid ""
 "Full range: [%1, %2]\n"
 "Subrange: [%3, %4]"
 msgstr ""
+
+#~ msgctxt "action"
+#~ msgid "Report Bug"
+#~ msgstr "Senda villuskýrslu"
+
+#~ msgid "Submit Bug Report"
+#~ msgstr "Senda villuskýrslu"
+
+#, fuzzy
+#~ msgid ""
+#~ "The application for which you wish to submit a bug report - if incorrect, "
+#~ "please use the Report Bug menu item of the correct application"
+#~ msgstr ""
+#~ "Forritið sem þú vilt senda inn villutilkynningu um - Ef það er rangt "
+#~ "getur þú notað \"Senda villuskýrslu\" hnappinn í réttu forriti"
+
+#~ msgid "Application: "
+#~ msgstr "Forrit: "
+
+#~ msgid ""
+#~ "The version of this application - please make sure that no newer version "
+#~ "is available before sending a bug report"
+#~ msgstr ""
+#~ "Útgáfa forritsins - Vinsamlega gaktu úr skugga um að ekki sé til nýrri "
+#~ "útgáfa áður en þú sendir villutilkynningu"
+
+#~ msgid "no version set (programmer error)"
+#~ msgstr "ekkert útgáfunúmer gefið (villa forritara)"
+
+#~ msgid "OS:"
+#~ msgstr "Kerfi:"
+
+#, fuzzy
+#~ msgid ""
+#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
+#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
+#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
+#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
+#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
+#~ "p><p><b>Please paste the following information into the bug report!</b></"
+#~ "p></qt>"
+#~ msgstr ""
+#~ "<qt>Ef þú vilt senda inn villuskýrslu, smelltu þá á hlekkinn hér fyrir "
+#~ "neðan.\n"
+#~ "Þá opnast nýr gluggi í vafranum á síðunni <a href=\"http://bugs.kde.org"
+#~ "\">http://bugs.kde.org</a> þar sem er eyðublað fyrir villuskýrslur.\n"
+#~ "Upplýsingarnar hér að ofan verða sendar þangað.</qt>"
+
+#, fuzzy
+#~| msgid "Submit Bug Report"
+#~ msgid "&Submit Bug Report"
+#~ msgstr "Senda villuskýrslu"
+
+#, fuzzy
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "Sýnishorn"
+
+#, fuzzy
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "Sýnishorn"
 
 #, fuzzy
 #~ msgid "Onion skins menu"

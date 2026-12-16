@@ -26,6 +26,7 @@
 #include <KoCanvasResourceProvider.h>
 #include <KoCompositeOpRegistry.h>
 #include "KisBrushStrokePreviewCache.h"
+#include <KoStopGradient.h>
 
 KisPresetLivePreviewView::KisPresetLivePreviewView(QWidget *parent)
     : QGraphicsView(parent),
@@ -391,6 +392,15 @@ void KisPresetLivePreviewView::setupAndPaintStroke()
     }
 
     resources->setFGColorOverride(m_paintColor);
+
+    //Set a standard gradient
+    QLinearGradient grad;
+    grad.setColorAt(0, QColor::fromRgb(52, 52, 52));
+    grad.setColorAt(1.0, QColor::fromRgb(204, 204, 204));
+    KoAbstractGradientSP gradient = KoStopGradient::fromQGradient(&grad);
+
+    resources->setGradientOverride(gradient);
+
     KisFreehandStrokeInfo *strokeInfo = new KisFreehandStrokeInfo();
 
     KisStrokeStrategy *stroke =

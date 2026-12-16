@@ -421,6 +421,11 @@ KoAbstractGradientSP KisResourcesSnapshot::currentGradient() const
     return m_d->currentGradient;
 }
 
+void KisResourcesSnapshot::setGradientOverride(KoAbstractGradientSP gradient)
+{
+    m_d->currentGradient = gradient;
+}
+
 KisFilterConfigurationSP KisResourcesSnapshot::currentGenerator() const
 {
     return m_d->currentGenerator;

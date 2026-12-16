@@ -7,6 +7,7 @@
 #ifndef __KIS_RESOURCES_SNAPSHOT_H
 #define __KIS_RESOURCES_SNAPSHOT_H
 
+#include "KoAbstractGradient.h"
 #include "kis_shared.h"
 #include "kis_shared_ptr.h"
 #include "kis_types.h"
@@ -91,6 +92,7 @@ public:
     void setFGColorOverride(const KoColor &color);
     void setBGColorOverride(const KoColor &color);
     void setSelectionOverride(KisSelectionSP selection);
+    void setGradientOverride(KoAbstractGradientSP gradient);
     void setBrush(const KisPaintOpPresetSP &brush);
 
 private:

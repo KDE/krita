@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-15 14:35+0100\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"PO-Revision-Date: 2026-12-16 21:14+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -16143,23 +16143,20 @@ msgstr "Наръчник за Krita"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "&Подаване на сигнал за грешка..."
+msgstr "&&Докладване на проблем..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "&Докладвайте за грешки или желания"
+msgstr "Докладвайте за грешки или желания"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -40354,7 +40351,7 @@ msgctxt "%1 is the name of a brush engine"
 msgid "%1 Engine"
 msgstr "%1 енджин"
 
-#: libs/ui/widgets/kis_preset_live_preview_view.cpp:266
+#: libs/ui/widgets/kis_preset_live_preview_view.cpp:267
 #, kde-format
 msgid "No Preview for this engine"
 msgstr "Няма предварителен преглед за този енджин"
@@ -58550,10 +58547,9 @@ msgstr "Запазване на информация за цветовото п�
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "Запазване на CICP, ако е възможно"
+msgstr "Запазване само на CICP, ако е възможно"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -66829,9 +66825,7 @@ msgid "Distance at Min Speed:"
 msgstr "Разстояние при мин. скорост:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
 msgstr "Примерен текст:"
 

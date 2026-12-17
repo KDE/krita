@@ -21,7 +21,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2024-08-20 23:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -41955,7 +41955,7 @@ msgctxt "%1 is the name of a brush engine"
 msgid "%1 Engine"
 msgstr "%1 엔진"
 
-#: libs/ui/widgets/kis_preset_live_preview_view.cpp:266
+#: libs/ui/widgets/kis_preset_live_preview_view.cpp:267
 #, kde-format
 msgid "No Preview for this engine"
 msgstr "이 엔진의 미리 보기 없음"

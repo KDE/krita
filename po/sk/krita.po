@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -40211,7 +40211,7 @@ msgctxt "%1 is the name of a brush engine"
 msgid "%1 Engine"
 msgstr "Jadro aplikácie %1"
 
-#: libs/ui/widgets/kis_preset_live_preview_view.cpp:266
+#: libs/ui/widgets/kis_preset_live_preview_view.cpp:267
 #, kde-format
 msgid "No Preview for this engine"
 msgstr "Žiadny náhľad pre toto jadro aplikácie"

@@ -62,15 +62,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-12 18:12+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"PO-Revision-Date: 2026-12-16 15:23+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
@@ -16229,23 +16229,20 @@ msgstr "Handboek van Krita"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "Bug &rapporteren..."
+msgstr "Probleem &rapporteren..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "&Feedback doorgeven"
+msgstr "Bugs of andere problemen rapporteren"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -40458,7 +40455,7 @@ msgctxt "%1 is the name of a brush engine"
 msgid "%1 Engine"
 msgstr "%1 Engine"
 
-#: libs/ui/widgets/kis_preset_live_preview_view.cpp:266
+#: libs/ui/widgets/kis_preset_live_preview_view.cpp:267
 #, kde-format
 msgid "No Preview for this engine"
 msgstr "Geen voorbeeld voor deze engine"
@@ -58649,10 +58646,9 @@ msgstr "Kleurruimte-informatie opslaan"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "CICP opslaan, indien mogelijk"
+msgstr "Alleen CICP opslaan, indien mogelijk"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -66946,11 +66942,9 @@ msgid "Distance at Min Speed:"
 msgstr "Afstand bij min. snelheid:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "Voorbeeldtekst:"
+msgstr "Aantal samples:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format

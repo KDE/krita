@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:58+0000\n"
-"PO-Revision-Date: 2026-12-12 17:19+0300\n"
+"PO-Revision-Date: 2026-12-17 22:13+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16127,23 +16127,20 @@ msgstr "Krita El Kitabı"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "Hata &Bildir…"
+msgstr "Sorun &Bildir…"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "&Hata veya İstek Bildir"
+msgstr "&Hataları veya diğer sorunları bildir"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -58341,10 +58338,9 @@ msgstr "Renk Uzayı Bilgisini Kaydet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "Olanaklıysa CICP’yi kaydet"
+msgstr "Olanaklıysa yalnızca CICP’yi kaydet"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -66586,11 +66582,9 @@ msgid "Distance at Min Speed:"
 msgstr "En düşük hızdaki uzaklık:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "Örnek metin:"
+msgstr "Örnek sayım:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format

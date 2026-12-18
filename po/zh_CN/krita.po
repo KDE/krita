@@ -16086,23 +16086,20 @@ msgstr "Krita 使用手册"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "报告程序缺陷(&R)..."
+msgstr "报告问题(&R)..."
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "报告程序缺陷或需求(&R)"
+msgstr "报告程序缺陷或其他问题"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -27740,7 +27737,7 @@ msgstr "默认"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr ""
+msgstr "X11 (稳定)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -27749,12 +27746,14 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"稳定，数位板支持良好，但在通过 XWayland 兼容层在 Wayland 桌面上运行时，色彩管"
+"理可能失效。"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (实验性)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -27763,6 +27762,8 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"实验性，数位板支持可能存在问题；在 Wayland 桌面环境下能正确进行色彩管理，HDR "
+"支持必须选择此项。"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
 #, kde-format
@@ -27774,7 +27775,7 @@ msgstr "未知"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
-msgstr ""
+msgstr "<p>选择首选显示协议。需要重启才能生效。</p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29289,7 +29290,7 @@ msgstr "新建图像默认色彩模型："
 #: libs/ui/forms/wdgcolorsettings.ui:77
 #, kde-format
 msgid "When pasting into Krita from other applications"
-msgstr ""
+msgstr "粘贴来自其他程序的图像数据到 Krita 时"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
 #: libs/ui/forms/wdgcolorsettings.ui:83
@@ -29347,19 +29348,19 @@ msgstr "EXR 文件导入时的默认色彩特性文件："
 #: libs/ui/forms/wdgcolorsettings.ui:171
 #, kde-format
 msgid "When picking color from other applications"
-msgstr ""
+msgstr "拾取其他程序中的颜色时"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
 #, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr ""
+msgstr "假设色彩空间为 sRGB (建议值)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
-msgstr ""
+msgstr "假设色彩空间为 Rec 709 (gamma 2.2) (某些桌面环境可能需要)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -29665,13 +29666,13 @@ msgstr "显卡加速"
 #: libs/ui/forms/wdgdisplaysettings.ui:54
 #, kde-format
 msgid "Preferred display protocol:"
-msgstr ""
+msgstr "首选显示协议："
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
 #, kde-format
 msgid "Current display protocol:"
-msgstr ""
+msgstr "当前显示协议："
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -30391,7 +30392,7 @@ msgstr "粘贴"
 #: libs/ui/forms/wdggeneralsettings.ui:250
 #, kde-format
 msgid "When Pasting Into Krita From Other Applications"
-msgstr "从其他程序粘贴图像至 Krita 时"
+msgstr "粘贴来自其他程序的图像数据到 Krita 时"
 
 #. i18n: ectx: property (text), widget (QRadioButton, btnDownload)
 #: libs/ui/forms/wdggeneralsettings.ui:256
@@ -57647,10 +57648,9 @@ msgstr "保存色彩空间信息"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "保存 CICP (如果可能)"
+msgstr "尽量只保存 CICP"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -65710,11 +65710,9 @@ msgid "Distance at Min Speed:"
 msgstr "最小速度下的距离："
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "示例文本："
+msgstr "采样数："
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
@@ -70329,56 +70327,3 @@ msgstr ""
 "切换全范围/子范围模式。\n"
 "全范围：[%1, %2]\n"
 "子范围：[%3, %4]"
-
-#~ msgctxt "action"
-#~ msgid "Report Bug"
-#~ msgstr "报告程序缺陷"
-
-#~ msgid "Submit Bug Report"
-#~ msgstr "报告程序缺陷"
-
-#~ msgid ""
-#~ "The application for which you wish to submit a bug report - if incorrect, "
-#~ "please use the Report Bug menu item of the correct application"
-#~ msgstr ""
-#~ "您提交的缺陷报告所涉及的应用程序。如果它并非您想要报告的软件，请从正确的软"
-#~ "件内通过“报告程序缺陷”菜单项重新提交报告。"
-
-#~ msgid "Application: "
-#~ msgstr "程序名称："
-
-#~ msgid ""
-#~ "The version of this application - please make sure that no newer version "
-#~ "is available before sending a bug report"
-#~ msgstr "此应用程序的版本。请在发送缺陷报告前确定你使用的是最新版本。"
-
-#~ msgid "no version set (programmer error)"
-#~ msgstr "没有设置版本 (程序员失误)"
-
-#~ msgid "OS:"
-#~ msgstr "操作系统："
-
-#~ msgid ""
-#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
-#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
-#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
-#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
-#~ "p><p><b>Please paste the following information into the bug report!</b></"
-#~ "p></qt>"
-#~ msgstr ""
-#~ "<qt><p>请在报告程序缺陷之前阅读<b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">程序缺陷报告指引</a></b>。</"
-#~ "p><p>要报告程序缺陷，请点击本对话框底部的“报告程序缺陷”按钮，这会打开一个"
-#~ "网页浏览器并访问 KDE 程序缺陷管理网站：<a href=\"https://bugs.kde.org"
-#~ "\">https://bugs.kde.org</a>。请在该网站填写报告程序缺陷的表格。</p><p><b>"
-#~ "注意：请将下面显示的信息复制粘贴到报告中。</b></p></qt>"
-
-#~ msgid "&Submit Bug Report"
-#~ msgstr "报告程序缺陷(&S)"
-
-#~ msgid "Sample Count at Max Speed:"
-#~ msgstr "最大速度下的采样次数："
-
-#~ msgid "Sample Count at Min Speed:"
-#~ msgstr "最小速度下的采样次数："

@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 03:22+0000\n"
-"PO-Revision-Date: 2026-11-28 07:26-0300\n"
+"PO-Revision-Date: 2026-12-17 07:53-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -44921,7 +44921,7 @@ msgstr ""
 #: plugins/dockers/recorder/recorder_export.cpp:234
 #, kde-format
 msgid "Abort encoding the timelapse video?"
-msgstr "Abortar a codificação do vídeo do lapso de tempo (timelapse)?"
+msgstr "Cancelar a codificação do vídeo do lapso de tempo (timelapse)?"
 
 #: plugins/dockers/recorder/recorder_export.cpp:328
 #, kde-format

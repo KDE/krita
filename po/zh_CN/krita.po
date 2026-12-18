@@ -28992,7 +28992,7 @@ msgstr "新建图像默认色彩模型："
 #: libs/ui/forms/wdgcolorsettings.ui:77 libs/ui/forms/wdggeneralsettings.ui:250
 #, kde-format
 msgid "When Pasting Into Krita From Other Applications"
-msgstr "从其他程序粘贴图像至 Krita 时"
+msgstr "粘贴来自其他程序的图像数据到 Krita 时"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
 #: libs/ui/forms/wdgcolorsettings.ui:83

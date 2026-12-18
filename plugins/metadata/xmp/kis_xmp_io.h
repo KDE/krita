@@ -12,6 +12,10 @@
 
 #include <kis_meta_data_io_backend.h>
 
+namespace KisMetaData {
+    class Entry;
+}
+
 class KisXMPIO : public KisMetaData::IOBackend
 {
 public:
@@ -34,10 +38,9 @@ public:
         return true;
     }
     bool saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, HeaderType headerType = NoHeader) const override;
-    bool canSaveAllEntries(KisMetaData::Store *) const override
-    {
-        return true;
-    }
+
+    QList<QString> canSaveStore(const KisMetaData::Store *store) const override;
+
     bool supportLoading() const override
     {
         return true;

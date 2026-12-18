@@ -6,6 +6,8 @@
 
 #include "kis_meta_data_test.h"
 
+#include <QBuffer>
+
 #include <simpletest.h>
 #include "kis_meta_data_entry.h"
 #include "kis_meta_data_filter_registry.h"
@@ -13,6 +15,8 @@
 #include "kis_meta_data_schema.h"
 #include "kis_meta_data_schema_registry.h"
 #include "kis_meta_data_store.h"
+#include "kis_meta_data_io_backend.h"
+#include "kis_meta_data_backend_registry.h"
 #include "kis_meta_data_type_info.h"
 #include "kis_meta_data_type_info_p.h"
 #include "kis_meta_data_parser.h"
@@ -21,6 +25,47 @@
 #include <kistest.h>
 
 using namespace KisMetaData;
+
+struct CustomStruct {
+    int customValue1 {0};
+};
+
+Q_DECLARE_METATYPE(CustomStruct)
+
+KisMetaData::Value createValue(const QString &valueType, int seed = 0, int baseValue = 42)
+{
+    KisMetaData::Value value;
+
+    if (valueType == "int") {
+        value = KisMetaData::Value(baseValue);
+    } else if (valueType == "double") {
+        value = KisMetaData::Value(qreal(baseValue) / 100.0);
+    } else if (valueType == "string") {
+        value = KisMetaData::Value(QString("test-string-%1").arg(baseValue));
+    } else if (valueType == "olist") {
+        QList<KisMetaData::Value> list;
+        list << KisMetaData::Value(baseValue);
+        list << KisMetaData::Value(baseValue + 1);
+        list << KisMetaData::Value(baseValue + 2);
+        value = KisMetaData::Value(list, KisMetaData::Value::OrderedArray);
+    } else if (valueType == "ulist") {
+        QList<KisMetaData::Value> list;
+        list << KisMetaData::Value(baseValue + ((seed + 0) % 3));
+        list << KisMetaData::Value(baseValue + ((seed + 1) % 3));
+        list << KisMetaData::Value(baseValue + ((seed + 2) % 3));
+        value = KisMetaData::Value(list, KisMetaData::Value::UnorderedArray);
+    } else if (valueType == "struct") {
+        QMap<QString, KisMetaData::Value> map;
+        map.insert("value1", KisMetaData::Value(baseValue));
+        map.insert("value2", KisMetaData::Value(baseValue + 1));
+        map.insert("value3", KisMetaData::Value(baseValue + 2));
+        value = KisMetaData::Value(map);
+    } else if (valueType == "rational") {
+        value = KisMetaData::Rational(baseValue, baseValue + 1);
+    }
+
+    return value;
+}
 
 KisMetaData::Value KisMetaDataTest::createRationalValue()
 {
@@ -156,31 +201,62 @@ void KisMetaDataTest::testValueCreation()
     }
 }
 
-void KisMetaDataTest::testValueEquality()
+void KisMetaDataTest::testValueEquality_data()
 {
-    QVERIFY(createRationalValue() == createRationalValue());
-    QVERIFY(createIntegerValue() == createIntegerValue());
-    QVERIFY(createStringValue() == createStringValue());
-    QVERIFY(createListValue() == createListValue());
+    QTest::addColumn<QString>("valueType");
+    QTest::addRow("int") << "int";
+    QTest::addRow("double") << "double";
+    QTest::addRow("string") << "string";
+    QTest::addRow("olist") << "olist";
+    QTest::addRow("ulist") << "ulist";
+    QTest::addRow("struct") << "struct";
+    QTest::addRow("rational") << "rational";
 }
 
+void KisMetaDataTest::testValueEquality()
+{
+    QFETCH(QString, valueType);
 
-#define TEST_VALUE_COPY(func) \
-    { \
-        Value v1 = func(); \
-        Value v2(v1); \
-        Value v3 = v1; \
-        QCOMPARE(v1, v2); \
-        QCOMPARE(v1, v3); \
-    }
+    Value lhsValue = createValue(valueType, 0);
+    Value rhsValue = createValue(valueType, 1);
+
+    QCOMPARE(lhsValue, rhsValue);
+}
+
+void KisMetaDataTest::testValueAssign_data()
+{
+    testValueEquality_data();
+}
+
+void KisMetaDataTest::testValueAssign()
+{
+    QFETCH(QString, valueType);
+
+    Value lhsValue = createValue(valueType, 0, 42);
+    Value rhsValue = createValue(valueType, 0, 43);
+
+    QVERIFY(lhsValue != rhsValue);
+
+    lhsValue = rhsValue;
+
+    QVERIFY(lhsValue == rhsValue);
+}
+
+void KisMetaDataTest::testValueCopy_data()
+{
+    testValueEquality_data();
+}
 
 void KisMetaDataTest::testValueCopy()
 {
-    TEST_VALUE_COPY(createRationalValue);
-    TEST_VALUE_COPY(createIntegerValue);
-    TEST_VALUE_COPY(createStringValue);
-    TEST_VALUE_COPY(createListValue);
+    QFETCH(QString, valueType);
+
+    Value rhsValue = createValue(valueType, 0, 42);
+    Value lhsValue(rhsValue);
+
+    QVERIFY(lhsValue == rhsValue);
 }
+
 void KisMetaDataTest::testEntry()
 {
     const Schema* schema = SchemaRegistry::instance()->schemaFromUri(KisMetaData::Schema::TIFFSchemaUri);
@@ -565,6 +641,145 @@ void KisMetaDataTest::testValidator()
     QCOMPARE(validator.invalidEntries()[ exif->generateQualifiedName("SensingMethod")].type(), Validator::Reason::INVALID_VALUE);
     store.removeEntry(exif, "SensingMethod");
 
+}
+
+void KisMetaDataTest::testXmpSerialization_data()
+{
+    testValueEquality_data();
+}
+
+void KisMetaDataTest::testXmpSerialization()
+{
+    QFETCH(QString, valueType);
+
+    const KisMetaData::Schema *schema =
+        KisMetaData::SchemaRegistry::instance()
+            ->schemaFromUri(
+                KisMetaData::Schema::XMPSchemaUri
+                );
+
+    QVERIFY(schema);
+
+    KisMetaData::Value value = createValue(valueType, 0);
+    KisMetaData::Entry entry(
+        schema,
+        "myvalue",
+        value);
+
+    KisMetaData::Store store;
+    store.addEntry(entry);
+
+    KisMetaData::IOBackend *backend =
+        KisMetadataBackendRegistry::instance()->value("xmp");
+    KIS_ASSERT(backend);
+    KIS_ASSERT(backend->supportSaving());
+
+    QBuffer buffer;
+
+    {
+        QVERIFY(buffer.open(QIODevice::WriteOnly));
+        QVERIFY(backend->saveTo(&store, &buffer));
+        buffer.close();
+    }
+
+    {
+        KisMetaData::Store loadedStore;
+        QVERIFY(buffer.open(QIODevice::ReadOnly));
+        QVERIFY(backend->loadFrom(&loadedStore, &buffer));
+
+        QVERIFY(loadedStore.containsEntry(KisMetaData::Schema::XMPSchemaUri, "myvalue"));
+        KisMetaData::Entry loadedEntry = loadedStore.getEntry(KisMetaData::Schema::XMPSchemaUri, "myvalue");
+        QVERIFY(loadedEntry.isValid());
+
+        KisMetaData::Value loadedValue = loadedEntry.value();
+
+        QEXPECT_FAIL("rational", "Rational values lose their type when saved into XMP", Abort);
+        QCOMPARE(loadedValue.type(), value.type());
+
+        // ref value uses a different seed to randomize the unordered lists
+        KisMetaData::Value refValue = createValue(valueType, 1);
+        QCOMPARE(value, refValue);
+        buffer.close();
+    }
+}
+
+void KisMetaDataTest::testXmpRejectedSerialization_data()
+{
+    QTest::addColumn<QString>("valueType");
+    QTest::addColumn<bool>("canSave");
+
+    QTest::addRow("qcolor") << "qcolor" << true;
+    QTest::addRow("map-of-ints") << "map-of-ints" << false;
+    QTest::addRow("list-of-ints") << "list-of-ints" << false;
+    QTest::addRow("custom-struct") << "custom-struct" << false;
+}
+
+void KisMetaDataTest::testXmpRejectedSerialization()
+{
+    QFETCH(QString, valueType);
+    QFETCH(bool, canSave);
+
+    const KisMetaData::Schema *schema =
+        KisMetaData::SchemaRegistry::instance()
+            ->schemaFromUri(
+                KisMetaData::Schema::XMPSchemaUri
+                );
+
+    KIS_ASSERT(schema);
+
+    KisMetaData::Value value;
+
+    if (valueType == "qcolor") {
+        value = KisMetaData::Value(QVariant::fromValue(QColor(Qt::yellow)));
+    } else if (valueType == "map-of-ints") {
+        QMap<QString, int> map;
+        map.insert("value1", 1);
+        map.insert("value2", 2);
+        map.insert("value3", 3);
+        value = KisMetaData::Value(QVariant::fromValue(map));
+    } else if (valueType == "list-of-ints") {
+        QList<int> list = {1, 2, 3};
+        value = KisMetaData::Value(QVariant::fromValue(list));
+    } else if (valueType == "custom-struct") {
+        value = KisMetaData::Value(QVariant::fromValue(CustomStruct()));
+    }
+
+    KisMetaData::Entry entry(
+        schema,
+        "myvalue",
+        value);
+
+    KisMetaData::Store store;
+    store.addEntry(entry);
+
+    KisMetaData::IOBackend *backend =
+        KisMetadataBackendRegistry::instance()->value("xmp");
+    KIS_ASSERT(backend);
+    KIS_ASSERT(backend->supportSaving());
+
+
+    const auto failedEntries = backend->canSaveStore(&store);
+
+    if (canSave) {
+        QVERIFY(failedEntries.isEmpty());
+    } else {
+        QCOMPARE(failedEntries, {entry.qualifiedName()});
+    }
+
+    {
+        QBuffer buffer;
+
+        buffer.open(QIODevice::WriteOnly);
+        KIS_ASSERT(buffer.isOpen());
+
+        const bool saveResult = backend->saveTo(&store, &buffer);
+
+        // for historical reasons we still return true as a result of the
+        // save operation... the error can be caught only with canSaveStore()
+        QCOMPARE(saveResult, true);
+
+        buffer.close();
+    }
 }
 
 KISTEST_MAIN(KisMetaDataTest)

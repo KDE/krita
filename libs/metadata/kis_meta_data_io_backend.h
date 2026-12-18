@@ -10,12 +10,15 @@
 
 #include <kritametadata_export.h>
 
+#include <QList>
+
 class QIODevice;
 class QString;
 
 namespace KisMetaData
 {
 class Store;
+
 /**
  * This is a the interface for input or output backend to KisMetaData.
  * For instance, to add support to exif or xmp or iptc or dublin core
@@ -62,11 +65,13 @@ public:
     virtual bool saveTo(const Store *store, QIODevice *ioDevice, HeaderType headerType = NoHeader) const = 0;
 
     /**
-     * @param store the list of metadata
-     * @return true if this backend is capable of saving all the metadata
-     * of the store
+     * @return the list of qualified names for entries that will not
+     * be saved with this backend
      */
-    virtual bool canSaveAllEntries(Store *store) const = 0;
+    virtual QList<QString> canSaveStore(const KisMetaData::Store *store) const {
+        Q_UNUSED(store);
+        return {};
+    }
 
     /**
      * @return true if this backend support loading

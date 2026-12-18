@@ -554,11 +554,6 @@ bool KisExifIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Hea
     return true;
 }
 
-bool KisExifIO::canSaveAllEntries(KisMetaData::Store * /*store*/) const
-{
-    return false; // It's a known fact that exif can't save all information, but TODO: write the check
-}
-
 bool KisExifIO::loadFrom(KisMetaData::Store *store, QIODevice *ioDevice) const
 {
     if (!ioDevice->open(QIODevice::ReadOnly)) {

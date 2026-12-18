@@ -276,8 +276,13 @@ inline Exiv2::Value *kmdValueToExivXmpValue(const KisMetaData::Value &value)
                 return new Exiv2::XmpTextValue("False");
             }
         } else {
-            // Q_ASSERT(var.canConvert(QMetaType::QString));
-            return new Exiv2::XmpTextValue(var.toString().toLatin1().constData());
+            if (var.canConvert<QString>()) {
+                return new Exiv2::XmpTextValue(var.toString().toLatin1().constData());
+            } else {
+                // we don't know how to serialize this value :(
+                return nullptr;
+            }
+
         }
     }
     case KisMetaData::Value::Rational: {

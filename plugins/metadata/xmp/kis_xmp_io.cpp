@@ -47,6 +47,21 @@ inline std::string exiv2Prefix(const KisMetaData::Schema *_schema)
 
 namespace
 {
+bool canSaveValue(const KisMetaData::Value &value)
+{
+    if (value.type() == KisMetaData::Value::Structure) {
+        const QMap<QString, KisMetaData::Value> structure = value.asStructure();
+        for (auto it = structure.constBegin(); it != structure.constEnd(); ++it) {
+            if (!canSaveValue(it.value())) {
+                return false;
+            }
+        }
+    }
+
+    std::unique_ptr<Exiv2::Value> exivValue(kmdValueToExivXmpValue(value));
+    return bool(exivValue);
+}
+
 void saveStructure(Exiv2::XmpData &xmpData_,
                    const QString &name,
                    const std::string &prefix,
@@ -162,6 +177,17 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
     }
     ioDevice->write(xmpPacket_.c_str(), xmpPacket_.length());
     return true;
+}
+
+QList<QString> KisXMPIO::canSaveStore(const KisMetaData::Store *store) const
+{
+    QList<QString> failedEntries;
+    for (const KisMetaData::Entry &entry : *store) {
+        if (!canSaveValue(entry.value())) {
+            failedEntries.append(entry.qualifiedName());
+        }
+    }
+    return failedEntries;
 }
 
 bool parseTagName(const QString &tagString,

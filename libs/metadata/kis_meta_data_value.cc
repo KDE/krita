@@ -13,6 +13,7 @@
 #include <klocalizedstring.h>
 
 #include <kis_debug.h>
+#include <krita_container_utils.h>
 
 using namespace KisMetaData;
 
@@ -251,6 +252,11 @@ QDebug operator<<(QDebug debug, const Value &v)
     return debug.space();
 }
 
+bool Value::operator!=(const Value& rhs) const
+{
+    return !(*this == rhs);
+}
+
 bool Value::operator==(const Value& rhs) const
 {
     if (d->type != rhs.d->type) return false;
@@ -260,10 +266,11 @@ bool Value::operator==(const Value& rhs) const
     case Value::Variant:
         return asVariant() == rhs.asVariant();
     case Value::OrderedArray:
-    case Value::UnorderedArray:
     case Value::AlternativeArray:
-    case Value::LangArray:
         return asArray() == rhs.asArray();
+    case Value::UnorderedArray:
+    case Value::LangArray:
+        return KritaUtils::compareListsUnordered(asArray(), rhs.asArray());
     case Value::Structure:
         return asStructure() == rhs.asStructure();
     case Value::Rational:

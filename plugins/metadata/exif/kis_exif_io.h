@@ -36,7 +36,6 @@ public:
         return true;
     }
     bool saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, HeaderType headerType = NoHeader) const override;
-    bool canSaveAllEntries(KisMetaData::Store *store) const override;
     bool supportLoading() const override
     {
         return true;

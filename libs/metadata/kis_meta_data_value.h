@@ -110,6 +110,7 @@ public:
     QString toString() const;
 public:
     bool operator==(const Value&) const;
+    bool operator!=(const Value&) const;
     Value& operator+=(const Value&);
 private:
     Private* const d;

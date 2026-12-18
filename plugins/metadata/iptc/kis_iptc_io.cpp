@@ -156,12 +156,6 @@ bool KisIptcIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Hea
     return true;
 }
 
-bool KisIptcIO::canSaveAllEntries(KisMetaData::Store *store) const
-{
-    Q_UNUSED(store);
-    return false;
-}
-
 bool KisIptcIO::loadFrom(KisMetaData::Store *store, QIODevice *ioDevice) const
 {
     initMappingsTable();

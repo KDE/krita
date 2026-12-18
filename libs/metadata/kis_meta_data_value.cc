@@ -15,16 +15,13 @@
 #include <kis_debug.h>
 #include <krita_container_utils.h>
 
+#include <variant>
+
 using namespace KisMetaData;
 
 struct Q_DECL_HIDDEN Value::Private {
     Private() : type(Invalid) {}
-    union {
-        QVariant* variant;
-        QList<Value>* array;
-        QMap<QString, Value>* structure;
-        KisMetaData::Rational* rational;
-    } value;
+    std::variant<std::monostate, QVariant, QList<Value>, QMap<QString, Value>, KisMetaData::Rational> value;
     ValueType type;
     QMap<QString, Value> propertyQualifiers;
 };
@@ -38,26 +35,26 @@ Value::Value() : d(new Private)
 Value::Value(const QVariant& variant) : d(new Private)
 {
     d->type = Value::Variant;
-    d->value.variant = new QVariant(variant);
+    d->value = variant;
 }
 
 Value::Value(const QList<Value>& array, ValueType type) : d(new Private)
 {
     Q_ASSERT(type == OrderedArray || type == UnorderedArray || type == AlternativeArray || type == LangArray);
-    d->value.array = new QList<Value>(array);
+    d->value = array;
     d->type = type; // TODO: I am hesitating about LangArray to keep them as array or convert them to maps
 }
 
 Value::Value(const QMap<QString, Value>& structure) : d(new Private)
 {
     d->type = Structure;
-    d->value.structure = new QMap<QString, Value>(structure);
+    d->value = structure;
 }
 
 Value::Value(const KisMetaData::Rational& signedRational) : d(new Private)
 {
     d->type = Value::Rational;
-    d->value.rational = new KisMetaData::Rational(signedRational);
+    d->value = signedRational;
 }
 
 
@@ -71,24 +68,7 @@ Value& Value::operator=(const Value & v)
 {
     d->type = v.d->type;
     d->propertyQualifiers = v.d->propertyQualifiers;
-    switch (d->type) {
-    case Invalid:
-        break;
-    case Variant:
-        d->value.variant = new QVariant(*v.d->value.variant);
-        break;
-    case OrderedArray:
-    case UnorderedArray:
-    case AlternativeArray:
-    case LangArray:
-        d->value.array = new QList<Value>(*v.d->value.array);
-        break;
-    case Structure:
-        d->value.structure = new QMap<QString, Value>(*v.d->value.structure);
-        break;
-    case Rational:
-        d->value.rational = new KisMetaData::Rational(*v.d->value.rational);
-    }
+    d->value = v.d->value;
     return *this;
 }
 
@@ -117,9 +97,11 @@ double Value::asDouble() const
 {
     switch (type()) {
     case Variant:
-        return d->value.variant->toDouble(0);
-    case Rational:
-        return d->value.rational->numerator / (double)d->value.rational->denominator;
+        return std::get<QVariant>(d->value).toDouble(0);
+    case Rational: {
+        const KisMetaData::Rational& rational = std::get<KisMetaData::Rational>(d->value);
+        return rational.numerator / (double)rational.denominator;
+    }
     default:
         return 0.0;
     }
@@ -130,9 +112,11 @@ int Value::asInteger() const
 {
     switch (type()) {
     case Variant:
-        return d->value.variant->toInt(0);
-    case Rational:
-        return d->value.rational->numerator / d->value.rational->denominator;
+        return std::get<QVariant>(d->value).toInt(0);
+    case Rational: {
+        const KisMetaData::Rational& rational = std::get<KisMetaData::Rational>(d->value);
+        return rational.numerator / rational.denominator;
+    }
     default:
         return 0;
     }
@@ -143,9 +127,11 @@ QVariant Value::asVariant() const
 {
     switch (type()) {
     case Variant:
-        return *d->value.variant;
-    case Rational:
-        return QVariant(QString("%1 / %2").arg(d->value.rational->numerator).arg(d->value.rational->denominator));
+        return std::get<QVariant>(d->value);
+    case Rational: {
+        const KisMetaData::Rational& rational = std::get<KisMetaData::Rational>(d->value);
+        return QVariant(QString("%1 / %2").arg(rational.numerator).arg(rational.denominator));
+    }
     default: break;
     }
     return QVariant();
@@ -166,8 +152,9 @@ bool Value::setVariant(const QVariant& variant)
         return false;
     }
     case KisMetaData::Value::Variant: {
-        if (d->value.variant->type() == variant.type()) {
-            *d->value.variant = variant;
+        QVariant& value = std::get<QVariant>(d->value);
+        if (value.type() == variant.type()) {
+            value = variant;
             return true;
         }
     }
@@ -181,7 +168,7 @@ bool Value::setVariant(const QVariant& variant)
 bool Value::setStructureVariant(const QString& fieldNAme, const QVariant& variant)
 {
     if (type() == Structure) {
-        return (*d->value.structure)[fieldNAme].setVariant(variant);
+        return std::get<QMap<QString, Value>>(d->value)[fieldNAme].setVariant(variant);
     }
     return false;
 }
@@ -189,10 +176,11 @@ bool Value::setStructureVariant(const QString& fieldNAme, const QVariant& varian
 bool Value::setArrayVariant(int index, const QVariant& variant)
 {
     if (isArray()) {
-        for (int i = d->value.array->size(); i <= index; ++i) {
-            d->value.array->append(Value());
+        QList<Value>& array = std::get<QList<Value>>(d->value);
+        for (int i = array.size(); i <= index; ++i) {
+            array.append(Value());
         }
-        (*d->value.array)[index].setVariant(variant);
+        array[index].setVariant(variant);
     }
     return false;
 }
@@ -200,7 +188,7 @@ bool Value::setArrayVariant(int index, const QVariant& variant)
 KisMetaData::Rational Value::asRational() const
 {
     if (d->type == Rational) {
-        return *d->value.rational;
+        return std::get<KisMetaData::Rational>(d->value);
     }
     return KisMetaData::Rational();
 }
@@ -208,7 +196,7 @@ KisMetaData::Rational Value::asRational() const
 QList<Value> Value::asArray() const
 {
     if (isArray()) {
-        return *d->value.array;
+        return std::get<QList<Value>>(d->value);
     }
     return QList<Value>();
 }
@@ -222,7 +210,7 @@ bool Value::isArray() const
 QMap<QString, KisMetaData::Value> Value::asStructure() const
 {
     if (type() == Structure) {
-        return *d->value.structure;
+        return std::get<QMap<QString, Value>>(d->value);
     }
     return QMap<QString, KisMetaData::Value>();
 }
@@ -288,42 +276,43 @@ Value& Value::operator+=(const Value & v)
     case Value::Variant:
         Q_ASSERT(v.type() == Value::Variant);
         {
-            QVariant v1 = *d->value.variant;
-            QVariant v2 = *v.d->value.variant;
+            QVariant& value = std::get<QVariant>(d->value);
+            QVariant v1 = value;
+            QVariant v2 = std::get<QVariant>(v.d->value);
             Q_ASSERT(v2.canConvert(v1.type()));
             switch (v1.type()) {
             default:
                 warnMetaData << "KisMetaData: Merging metadata of type" << v1.type() << "is unsupported!";
                 break;
             case QMetaType::QDate:
-                *d->value.variant = qMax(v1.toDate(), v2.toDate());
+                value = qMax(v1.toDate(), v2.toDate());
                 break;
             case QMetaType::QDateTime:
-                *d->value.variant = qMax(v1.toDate(), v2.toDate());
+                value = qMax(v1.toDate(), v2.toDate());
                 break;
             case QMetaType::Double:
-                *d->value.variant = v1.toDouble() + v2.toDouble();
+                value = v1.toDouble() + v2.toDouble();
                 break;
             case QMetaType::Int:
-                *d->value.variant = v1.toInt() + v2.toInt();
+                value = v1.toInt() + v2.toInt();
                 break;
             case QMetaType::QVariantList:
-                *d->value.variant = v1.toList() + v2.toList();
+                value = v1.toList() + v2.toList();
                 break;
             case QMetaType::LongLong:
-                *d->value.variant = v1.toLongLong() + v2.toLongLong();
+                value = v1.toLongLong() + v2.toLongLong();
                 break;
             case QMetaType::QPoint:
-                *d->value.variant = v1.toPoint() + v2.toPoint();
+                value = v1.toPoint() + v2.toPoint();
                 break;
             case QMetaType::QPointF:
-                *d->value.variant = v1.toPointF() + v2.toPointF();
+                value = v1.toPointF() + v2.toPointF();
                 break;
             case QMetaType::QString:
-                *d->value.variant = QVariant(v1.toString() + v2.toString());
+                value = QVariant(v1.toString() + v2.toString());
                 break;
             case QMetaType::QStringList:
-                *d->value.variant = v1.toStringList() + v2.toStringList();
+                value = v1.toStringList() + v2.toStringList();
                 break;
             case QMetaType::QTime: {
                 QTime t1 = v1.toTime();
@@ -344,14 +333,14 @@ Value& Value::operator+=(const Value & v)
                 if (h > 24) {
                     h -= 24;
                 }
-                *d->value.variant = QTime(h, m, s, ms);
+                value = QTime(h, m, s, ms);
             }
             break;
             case QMetaType::UInt:
-                *d->value.variant = v1.toUInt() + v2.toUInt();
+                value = v1.toUInt() + v2.toUInt();
                 break;
             case QMetaType::ULongLong:
-                *d->value.variant = v1.toULongLong() + v2.toULongLong();
+                value = v1.toULongLong() + v2.toULongLong();
                 break;
             }
 
@@ -360,10 +349,11 @@ Value& Value::operator+=(const Value & v)
     case Value::OrderedArray:
     case Value::UnorderedArray:
     case Value::AlternativeArray: {
+        QList<Value>& array = std::get<QList<Value>>(d->value);
         if (v.isArray()) {
-            *(d->value.array) += *(v.d->value.array);
+            array += std::get<QList<Value>>(v.d->value);
         } else {
-            d->value.array->append(v);
+            array.append(v);
         }
     }
     break;
@@ -377,12 +367,12 @@ Value& Value::operator+=(const Value & v)
     }
     case Value::Rational: {
         Q_ASSERT(v.type() == Value::Rational);
-        d->value.rational->numerator =
-            (d->value.rational->numerator
-             * v.d->value.rational->denominator)
-            + (v.d->value.rational->numerator
-               * d->value.rational->denominator);
-        d->value.rational->denominator *= v.d->value.rational->denominator;
+        KisMetaData::Rational& value = std::get<KisMetaData::Rational>(d->value);
+        const KisMetaData::Rational& other = std::get<KisMetaData::Rational>(v.d->value);
+        value.numerator =
+            (value.numerator * other.denominator)
+            + (other.numerator * value.denominator);
+        value.denominator *= other.denominator;
         break;
     }
     }
@@ -393,7 +383,7 @@ QMap<QString, KisMetaData::Value> Value::asLangArray() const
 {
     Q_ASSERT(d->type == LangArray);
     QMap<QString, KisMetaData::Value> langArray;
-    Q_FOREACH (const KisMetaData::Value& val, *d->value.array) {
+    Q_FOREACH (const KisMetaData::Value& val, std::get<QList<Value>>(d->value)) {
         Q_ASSERT(val.d->propertyQualifiers.contains("xml:lang"));  // TODO probably worth to have an assert for this in the constructor as well
         KisMetaData::Value valKeyVal = val.d->propertyQualifiers.value("xml:lang");
         Q_ASSERT(valKeyVal.type() == Variant);
@@ -410,17 +400,18 @@ QString Value::toString() const
     case Value::Invalid:
         return i18n("Invalid value.");
     case Value::Variant:
-        return d->value.variant->toString();
+        return std::get<QVariant>(d->value).toString();
         break;
     case Value::OrderedArray:
     case Value::UnorderedArray:
     case Value::AlternativeArray:
     case Value::LangArray: {
-        QString r = QString("[%1]{ ").arg(d->value.array->size());
-        for (int i = 0; i < d->value.array->size(); ++i) {
-            const Value& val = d->value.array->at(i);
+        const QList<Value>& array = std::get<QList<Value>>(d->value);
+        QString r = QString("[%1]{ ").arg(array.size());
+        for (int i = 0; i < array.size(); ++i) {
+            const Value& val = array.at(i);
             r += val.toString();
-            if (i != d->value.array->size() - 1) {
+            if (i != array.size() - 1) {
                 r += ',';
             }
             r += ' ';
@@ -430,12 +421,13 @@ QString Value::toString() const
     }
     case Value::Structure: {
         QString r = "{ ";
-        QList<QString> fields = d->value.structure->keys();
+        const QMap<QString, Value>& structure = std::get<QMap<QString, Value>>(d->value);
+        QList<QString> fields = structure.keys();
         for (int i = 0; i < fields.count(); ++i) {
             const QString& field = fields[i];
-            const Value& val = d->value.structure->value(field);
+            const Value& val = structure.value(field);
             r += field + " => " + val.toString();
-            if (i != d->value.array->size() - 1) {
+            if (i != fields.count() - 1) {
                 r += ',';
             }
             r += ' ';
@@ -445,7 +437,10 @@ QString Value::toString() const
     }
     break;
     case Value::Rational:
-        return QString("%1 / %2").arg(d->value.rational->numerator).arg(d->value.rational->denominator);
+    {
+        const KisMetaData::Rational& rational = std::get<KisMetaData::Rational>(d->value);
+        return QString("%1 / %2").arg(rational.numerator).arg(rational.denominator);
+    }
     }
     return i18n("Invalid value.");
 }

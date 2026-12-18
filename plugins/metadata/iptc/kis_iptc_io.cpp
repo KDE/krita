@@ -104,12 +104,11 @@ bool KisIptcIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Hea
             try {
                 QString iptcKeyStr = d->kmdToIPTC[entry.qualifiedName()].exivTag;
                 Exiv2::IptcKey iptcKey(qPrintable(iptcKeyStr));
-                Exiv2::Value *v =
+                std::unique_ptr<Exiv2::Value> v(
                     kmdValueToExivValue(entry.value(),
-                                        Exiv2::IptcDataSets::dataSetType(iptcKey.tag(), iptcKey.record()));
-
+                                        Exiv2::IptcDataSets::dataSetType(iptcKey.tag(), iptcKey.record())));
                 if (v && v->typeId() != Exiv2::invalidTypeId) {
-                    iptcData.add(iptcKey, v);
+                    iptcData.add(iptcKey, v.get());
                 }
 #if EXIV2_TEST_VERSION(0,28,0)
             } catch (Exiv2::Error &e) {

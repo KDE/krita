@@ -74,9 +74,9 @@ void saveStructure(Exiv2::XmpData &xmpData_,
         QString key = QString("%1/%2:%3").arg(name).arg(structPrefix.c_str()).arg(it.key());
         Exiv2::XmpKey ekey(prefix, key.toLatin1().constData());
         dbgMetaData << ppVar(key) << ppVar(ekey.key().c_str());
-        Exiv2::Value *v = kmdValueToExivXmpValue(it.value());
+        std::unique_ptr<Exiv2::Value> v(kmdValueToExivXmpValue(it.value()));
         if (v) {
-            xmpData_.add(ekey, v);
+            xmpData_.add(ekey, v.get());
         }
     }
 }
@@ -151,9 +151,9 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
                 }
             } else {
                 dbgMetaData << ppVar(key.key().c_str());
-                Exiv2::Value *v = kmdValueToExivXmpValue(value);
+                std::unique_ptr<Exiv2::Value> v(kmdValueToExivXmpValue(value));
                 if (v && v->typeId() != Exiv2::TypeId::invalidTypeId) {
-                    xmpData_.add(key, v);
+                    xmpData_.add(key, v.get());
                 } else {
                     warnMetaData << "Invalid metadata value " << value << "for: " << entry.name();
                     KisUsageLogger::log(QString("Invalid metadata value \"%1\" for key %2. The metadata key is therefore skipped during saving.").arg(value.toString(), entry.name()));

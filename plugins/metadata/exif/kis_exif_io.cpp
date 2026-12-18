@@ -471,64 +471,64 @@ bool KisExifIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Hea
                 dbgMetaData << entry.qualifiedName() << " is unsavable to EXIF";
             } else {
                 Exiv2::ExifKey exifKey(qPrintable(exivKey));
-                Exiv2::Value *v = 0;
+                std::unique_ptr<Exiv2::Value> v;
                 if (exivKey == "Exif.Photo.ExifVersion" || exivKey == "Exif.Photo.FlashpixVersion") {
-                    v = kmdValueToExifVersion(entry.value());
+                    v.reset(kmdValueToExifVersion(entry.value()));
                 } else if (exivKey == "Exif.Photo.FileSource") {
                     char s[] = {0x03};
-                    v = new Exiv2::DataValue((const Exiv2::byte *)s, 1);
+                    v.reset(new Exiv2::DataValue((const Exiv2::byte *)s, 1));
                 } else if (exivKey == "Exif.Photo.SceneType") {
                     char s[] = {0x01};
-                    v = new Exiv2::DataValue((const Exiv2::byte *)s, 1);
+                    v.reset(new Exiv2::DataValue((const Exiv2::byte *)s, 1));
                 } else if (exivKey == "Exif.Photo.ComponentsConfiguration") {
-                    v = kmdIntOrderedArrayToExifArray(entry.value());
+                    v.reset(kmdIntOrderedArrayToExifArray(entry.value()));
                 } else if (exivKey == "Exif.Image.Artist") { // load as dc:creator
                     KisMetaData::Value creator = entry.value();
                     if (entry.value().asArray().size() > 0) {
                         creator = entry.value().asArray()[0];
                     }
 #if !EXIV2_TEST_VERSION(0, 21, 0)
-                    v = kmdValueToExivValue(creator, Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId()));
+                    v.reset(kmdValueToExivValue(creator, Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId())));
 #else
-                    v = kmdValueToExivValue(creator, exifKey.defaultTypeId());
+                    v.reset(kmdValueToExivValue(creator, exifKey.defaultTypeId()));
 #endif
                 } else if (exivKey == "Exif.Photo.OECF") {
-                    v = kmdOECFStructureToExifOECF(entry.value());
+                    v.reset(kmdOECFStructureToExifOECF(entry.value()));
                 } else if (exivKey == "Exif.Photo.DeviceSettingDescription") {
-                    v = deviceSettingDescriptionKMDToExif(entry.value());
+                    v.reset(deviceSettingDescriptionKMDToExif(entry.value()));
                 } else if (exivKey == "Exif.Photo.CFAPattern") {
-                    v = cfaPatternKMDToExif(entry.value());
+                    v.reset(cfaPatternKMDToExif(entry.value()));
                 } else if (exivKey == "Exif.Photo.Flash") {
-                    v = flashKMDToExif(entry.value());
+                    v.reset(flashKMDToExif(entry.value()));
                 } else if (exivKey == "Exif.Photo.UserComment") {
                     Q_ASSERT(entry.value().type() == KisMetaData::Value::LangArray);
                     QMap<QString, KisMetaData::Value> langArr = entry.value().asLangArray();
                     if (langArr.contains("x-default")) {
 #if !EXIV2_TEST_VERSION(0, 21, 0)
-                        v = kmdValueToExivValue(langArr.value("x-default"),
-                                                Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId()));
+                        v.reset(kmdValueToExivValue(langArr.value("x-default"),
+                                                    Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId())));
 #else
-                        v = kmdValueToExivValue(langArr.value("x-default"), exifKey.defaultTypeId());
+                        v.reset(kmdValueToExivValue(langArr.value("x-default"), exifKey.defaultTypeId()));
 #endif
                     } else if (langArr.size() > 0) {
 #if !EXIV2_TEST_VERSION(0, 21, 0)
-                        v = kmdValueToExivValue(langArr.begin().value(),
-                                                Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId()));
+                        v.reset(kmdValueToExivValue(langArr.begin().value(),
+                                                    Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId())));
 #else
-                        v = kmdValueToExivValue(langArr.begin().value(), exifKey.defaultTypeId());
+                        v.reset(kmdValueToExivValue(langArr.begin().value(), exifKey.defaultTypeId()));
 #endif
                     }
                 } else {
                     dbgMetaData << exifKey.tag();
 #if !EXIV2_TEST_VERSION(0, 21, 0)
-                    v = kmdValueToExivValue(entry.value(), Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId()));
+                    v.reset(kmdValueToExivValue(entry.value(), Exiv2::ExifTags::tagType(exifKey.tag(), exifKey.ifdId())));
 #else
-                    v = kmdValueToExivValue(entry.value(), exifKey.defaultTypeId());
+                    v.reset(kmdValueToExivValue(entry.value(), exifKey.defaultTypeId()));
 #endif
                 }
                 if (v && v->typeId() != Exiv2::invalidTypeId) {
                     dbgMetaData << "Saving key" << exivKey << " of KMD value" << entry.value();
-                    exifData.add(exifKey, v);
+                    exifData.add(exifKey, v.get());
                 } else {
                     dbgMetaData << "No exif value was created for" << entry.qualifiedName() << " as"
                                 << exivKey; // << " of KMD value" << entry.value();

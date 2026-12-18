@@ -8,6 +8,7 @@
 #include "KisWidgetConnectionUtils.h"
 
 #include "MyPaintBasicOptionModel.h"
+#include "MyPaintStandardOptionData.h"
 #include "ui_wdgmypaintoptions.h"
 
 
@@ -41,13 +42,13 @@ MyPaintBasicOptionWidget::MyPaintBasicOptionWidget(lager::cursor<MyPaintBasicOpt
     Ui::WdgMyPaintOptions ui;
     ui.setupUi(widget);
 
-    ui.radiusSPBox->setRange(0.01, 8.0, 2);
+    ui.radiusSPBox->setRange(MyPaintRadiusLogarithmicData::minValue(), MyPaintRadiusLogarithmicData::maxValue(), 2);
     ui.radiusSPBox->setSingleStep(0.01);
 
-    ui.hardnessSPBox->setRange(0.02, 1.0, 2);
+    ui.hardnessSPBox->setRange(MyPaintHardnessData::minValue(), MyPaintHardnessData::maxValue(), 2);
     ui.hardnessSPBox->setSingleStep(0.01);
 
-    ui.opacitySPBox->setRange(0.0, 1.0, 2);
+    ui.opacitySPBox->setRange(MyPaintOpacityData::minValue(), MyPaintOpacityData::maxValue(), 2);
     ui.opacitySPBox->setSingleStep(0.01);
 
     connectControl(ui.eraserBox, &m_d->model, "eraserMode");

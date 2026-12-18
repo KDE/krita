@@ -68,23 +68,53 @@ MyPaintRadiusLogarithmicData::MyPaintRadiusLogarithmicData()
     : MyPaintCurveOptionData("",
                              KoID("radius_logarithmic",
                                   i18n("Radius Logarithmic")),
-                             false, true, 0.01, 8.0,
+                             false, true, minValue(), maxValue(),
                              new deprecated_remove_after_krita6::SensorPackRadiusLogarithmic())
 {
+}
+
+qreal MyPaintRadiusLogarithmicData::minValue()
+{
+    return -5.3; // To match the 0.01px of the global size slider.
+}
+
+qreal MyPaintRadiusLogarithmicData::maxValue()
+{
+    return 8.0;
 }
 
 MyPaintHardnessData::MyPaintHardnessData()
     : MyPaintCurveOptionData("",
                              KoID("hardness", i18n("Hardness")),
-                             false, true, 0.02, 1.0,
+                             false, true, minValue(), maxValue(),
                              new deprecated_remove_after_krita6::SensorPackHardness())
 {
+}
+
+qreal MyPaintHardnessData::minValue()
+{
+    return 0.0;
+}
+
+qreal MyPaintHardnessData::maxValue()
+{
+    return 1.0;
 }
 
 MyPaintOpacityData::MyPaintOpacityData()
     : MyPaintCurveOptionData("",
                              KoID("opaque", i18n("Opaque")),
-                             false, true, 0.0, 2.0,
+                             false, true, minValue(), maxValue(),
                              new deprecated_remove_after_krita6::SensorPackOpacity())
 {
+}
+
+qreal MyPaintOpacityData::minValue()
+{
+    return 0.0;
+}
+
+qreal MyPaintOpacityData::maxValue()
+{
+    return 2.0;
 }

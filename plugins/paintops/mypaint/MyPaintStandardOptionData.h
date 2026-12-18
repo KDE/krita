@@ -13,16 +13,22 @@
 struct MyPaintRadiusLogarithmicData : MyPaintCurveOptionData
 {
     MyPaintRadiusLogarithmicData();
+    static qreal minValue();
+    static qreal maxValue();
 };
 
 struct MyPaintHardnessData : MyPaintCurveOptionData
 {
     MyPaintHardnessData();
+    static qreal minValue();
+    static qreal maxValue();
 };
 
 struct MyPaintOpacityData : MyPaintCurveOptionData
 {
     MyPaintOpacityData();
+    static qreal minValue();
+    static qreal maxValue();
 };
 
 struct MyPaintRadiusByRandomData : MyPaintCurveOptionData

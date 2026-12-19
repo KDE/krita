@@ -15,14 +15,14 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:58+0000\n"
-"PO-Revision-Date: 2026-12-13 01:26+0100\n"
+"PO-Revision-Date: 2026-12-18 01:02+0100\n"
 "Last-Translator: Sofía Priego <spriego@darksylvania.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
@@ -16154,23 +16154,20 @@ msgstr "Manual de Krita"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "&Informar de fallo…"
+msgstr "&Informar de problemas…"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "&Informar de fallos o peticiones"
+msgstr "Informar de fallos o de otros problemas"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -58632,10 +58629,9 @@ msgstr "Guardar información del espacio de color"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "Guardar CICP, si es posible"
+msgstr "Guardar solo CICP, si es posible"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -66941,11 +66937,9 @@ msgid "Distance at Min Speed:"
 msgstr "Distancia a velocidad mínima:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "Texto de muestra:"
+msgstr "Cuenta de ejemplo:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
@@ -71681,60 +71675,3 @@ msgstr ""
 "Cambiar entre intervalo completo y subintervalo.\n"
 "Intervalo completo: [%1, %2]\n"
 "Subintervalo: [%3, %4]"
-
-#~ msgctxt "action"
-#~ msgid "Report Bug"
-#~ msgstr "Informar de fallo"
-
-#~ msgid "Submit Bug Report"
-#~ msgstr "Enviar informe de fallo"
-
-#~ msgid ""
-#~ "The application for which you wish to submit a bug report - if incorrect, "
-#~ "please use the Report Bug menu item of the correct application"
-#~ msgstr ""
-#~ "La aplicación para la que quiere enviar un informe de error (si es "
-#~ "incorrecta, use la opción «Informar de un fallo» del menú de la "
-#~ "aplicación correcta)."
-
-#~ msgid "Application: "
-#~ msgstr "Aplicación: "
-
-#~ msgid ""
-#~ "The version of this application - please make sure that no newer version "
-#~ "is available before sending a bug report"
-#~ msgstr ""
-#~ "Versión de esta aplicación (asegúrese de que no haya una versión más "
-#~ "reciente disponible antes de enviar un informe de error)."
-
-#~ msgid "no version set (programmer error)"
-#~ msgstr "no se ha definido ninguna versión (error del programador)"
-
-#~ msgid "OS:"
-#~ msgstr "SO:"
-
-#~ msgid ""
-#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
-#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
-#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
-#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
-#~ "p><p><b>Please paste the following information into the bug report!</b></"
-#~ "p></qt>"
-#~ msgstr ""
-#~ "<qt><p>Consulte primero <b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">esta guía</a></b> para "
-#~ "informar de fallos.</p><p>Para enviar un informe de fallo, pulse el botón "
-#~ "inferior. Esto abrirá una ventana del navegador web en <a href=\"https://"
-#~ "bugs.kde.org\">https://bugs.kde.org</a>, donde encontrará un formulario "
-#~ "para rellenar.</p><p><b>Pegue la siguiente información en el informe de "
-#~ "fallo.</b></p></qt>"
-
-#~ msgid "&Submit Bug Report"
-#~ msgstr "&Enviar un informe de fallo"
-
-#~ msgid "Sample Count at Max Speed:"
-#~ msgstr "Contador de muestra a velocidad máxima:"
-
-#~ msgid "Sample Count at Min Speed:"
-#~ msgstr "Contador de muestra a velocidad mínima:"

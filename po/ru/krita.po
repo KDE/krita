@@ -83,7 +83,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:58+0000\n"
-"PO-Revision-Date: 2026-12-16 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -5951,7 +5951,7 @@ msgstr "1. Прозрачный передний план"
 msgctxt ""
 "./krita/data/bundles/Krita_3_Default_Resources.bundle:brushes/3_eroded.gih"
 msgid "3_eroded"
-msgstr "3_разъедённый"
+msgstr "3_разъеденный"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #: krita/data/bundles/Krita_3_Default_Resources.bundle:brushes/A_bamboo-leaves.gih:1
@@ -12276,7 +12276,7 @@ msgstr "Разгруппировать слои"
 #, kde-format
 msgctxt "action"
 msgid "Remove grouping of the layers or remove one layer out of the group"
-msgstr "Разгрупировать слои или убрать слой из группы"
+msgstr "Разгруппировать слои или убрать слой из группы"
 
 #. i18n: context: text @ Action (create_quick_clipping_group), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (create_quick_clipping_group), Actions (Layers), ActionCollection (Krita)
@@ -17299,7 +17299,7 @@ msgstr "Расширенное арабское письмо — A"
 #, kde-format
 msgctxt "@title"
 msgid "Devanagari"
-msgstr "сДеванагари"
+msgstr "Деванагари"
 
 #: libs/flake/text/data/KoUnicodeBlockData.cpp:44
 #, kde-format
@@ -17401,7 +17401,7 @@ msgstr "Эфиопское письмо"
 #, kde-format
 msgctxt "@title"
 msgid "Ethiopic Supplement"
-msgstr "Дополнение к эфиопскому письмус"
+msgstr "Дополнение к эфиопскому письму"
 
 #: libs/flake/text/data/KoUnicodeBlockData.cpp:61
 #, kde-format
@@ -17485,7 +17485,7 @@ msgstr "Лы"
 #, kde-format
 msgctxt "@title"
 msgid "New Tai Lue"
-msgstr "сНовое письмо лы"
+msgstr "Новое письмо лы"
 
 #: libs/flake/text/data/KoUnicodeBlockData.cpp:75
 #, kde-format
@@ -20270,7 +20270,7 @@ msgid ""
 "Respaces full-width glyphs to be half-width, common examples include CJK "
 "full-width brackets and other punctuation marks."
 msgstr ""
-"Меняет интервалы полноширинных смволов на интервалы половинной ширины; "
+"Меняет интервалы полноширинных символов на интервалы половинной ширины; "
 "обычные примеры включают полноширинные скобки ККЯ и другие знаки препинания"
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:347
@@ -22533,7 +22533,7 @@ msgctxt "(qtundo-format)"
 msgid "Merge Down"
 msgstr ""
 "Объединение с нижележащим\n"
-"объединение c нижележащим"
+"объединение с нижележащим"
 
 #: libs/image/kis_layer_utils.cpp:1739
 #, kde-format
@@ -29163,7 +29163,7 @@ msgid ""
 "Use Rendering Intent, Blackpoint compensation and Adaptation set in the "
 "color management configuration."
 msgstr ""
-"Используйте параметры «Обработка цветопередачи», «Компенсация черной точки» "
+"Используйте параметры «Обработка цветопередачи», «Компенсация чёрной точки» "
 "и «Адаптация», заданные в конфигурации управления цветом."
 
 #: libs/ui/dialogs/KisProofingConfigModel.cpp:97
@@ -31631,7 +31631,7 @@ msgid ""
 msgstr ""
 "Если флажок установлен, вновь созданные слои будут автоматически "
 "закрепляться на временной шкале анимации. Это полезно при анимации с "
-"небольшим количеством слоев или когда множество элементов на разных "
+"небольшим количеством слоёв или когда множество элементов на разных "
 "анимированных слоях взаимодействуют друг с другом."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_chkAutoPin)
@@ -40456,7 +40456,7 @@ msgid ""
 msgstr ""
 "<p>Эти профили предназначены для изображений, преобразованных в оттенки "
 "серого из RGB. Основная причина конвертировать из RGB в оттенки серого — "
-"экономия файлового пространства. Google отдает приоритет тем сайтам, "
+"экономия файлового пространства. Google отдаёт приоритет тем сайтам, "
 "страницы которых загружаются быстрее. Поэтому преобразование однотонных RGB "
 "изображений в оттенки серого может не только сохранить драгоценные "
 "килобайты, но  и улучшить позицию страницы в выдаче Google. Этот профиль "
@@ -42645,7 +42645,7 @@ msgstr "%1"
 #, kde-format
 msgid ""
 "This element will be replaced with all the elements of an embedded component."
-msgstr "Этот элемент будет заменен всеми элементами встраиваемого компонента."
+msgstr "Этот элемент будет заменён всеми элементами встраиваемого компонента."
 
 #: libs/widgetutils/xmlgui/kedittoolbar.cpp:1241
 #, kde-format
@@ -42995,7 +42995,7 @@ msgid ""
 "Adds one more language which will be used if other translations do not "
 "contain a proper translation."
 msgstr ""
-"Добавить еще один язык, который будет использован в случае отсутствия "
+"Добавить ещё один язык, который будет использован в случае отсутствия "
 "перевода в других языковых пакетах."
 
 #: libs/widgetutils/xmlgui/kswitchlanguagedialog_p.cpp:285
@@ -46798,7 +46798,7 @@ msgid ""
 "Compression set to 0 is not recommended due to high disk space consumption.\n"
 "Values above 3 are not recommended due to high performance impact."
 msgstr ""
-"Большее значение приведет к созданию файла меньшего размера, но это вызовет "
+"Большее значение приведёт к созданию файла меньшего размера, но это вызовет "
 "нагрузку на процессор. На качество не повлияет.\n"
 "Сжатие, равное 0, не рекомендуется из-за большого потребления дискового "
 "пространства.\n"
@@ -56165,7 +56165,7 @@ msgstr "Нет"
 #, kde-format
 msgctxt "Screentone equalization mode"
 msgid "Function Based"
-msgstr "На основе фукнции"
+msgstr "На основе функции"
 
 #. i18n: ectx: property (text), widget (KoGroupButton, buttonEqualizationTemplateBased)
 #: plugins/generators/screentone/KisScreentoneConfigWidget.ui:173
@@ -57756,7 +57756,7 @@ msgstr ""
 "Установка уровня мощности/скорости кодирования без влияния на скорость "
 "декодирования.\n"
 "Корректные значения (от самой высокой до самой низкой скорости): 1:молния 2:"
-"гром 3:сокол 4:гепард 5:заяц 6:вомбат 7:белка 8:котенок 9:черепаха.\n"
+"гром 3:сокол 4:гепард 5:заяц 6:вомбат 7:белка 8:котёнок 9:черепаха.\n"
 "Стандартное значение: белка (7)."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
@@ -59632,8 +59632,8 @@ msgid ""
 "emphasis>, <emphasis strong='true'>DCB</emphasis>, and <emphasis "
 "strong='true'>VCD & AHD</emphasis>.</p>"
 msgstr ""
-"<title>Проход</title><p>Здесь задается количество проходов для медианного "
-"фильтра, используемого после интерполяции в Красно-Зеленый и Синий-Зеленый "
+"<title>Проход</title><p>Здесь задаётся количество проходов для медианного "
+"фильтра, используемого после интерполяции в Красно-Зелёный и Синий-Зелёный "
 "каналы.</p><p>Эта опция доступна только для следующих настроек Качества: "
 "<emphasis strong='true'>Билинейное</emphasis>, <emphasis strong='true'>VNG</"
 "emphasis>, <emphasis strong='true'>PPG</emphasis>, <emphasis "
@@ -60786,7 +60786,7 @@ msgstr ""
 #, kde-format
 msgctxt "Filter options specifically for WebP"
 msgid "Filter Type"
-msgstr "Тип фильттра"
+msgstr "Тип фильтра"
 
 #. i18n: ectx: property (text), widget (QLabel, lblAutofilter)
 #: plugins/impex/webp/kis_wdg_options_webp.ui:405
@@ -62542,7 +62542,7 @@ msgstr "Текст:"
 msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
 msgstr ""
 "Широкая электрификация южных губерний даст мощный толчок подъёму сельского "
-"xoзяйcтвa"
+"хозяйства"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, pipeModeChbox)
 #: plugins/paintops/libpaintop/forms/wdgtextbrush.ui:171
@@ -68108,7 +68108,7 @@ msgid ""
 "Move the layer that you have currently selected in the layerbox with its "
 "masks. Shortcut: ctrl-click."
 msgstr ""
-"Перемещение выбранного слоя в панеле слоёв. Комбинация клавиш: Ctrl+щелчок "
+"Перемещение выбранного слоя в панели слоёв. Комбинация клавиш: Ctrl+щелчок "
 "мышью."
 
 #: plugins/tools/basictools/kis_tool_movetooloptionswidget.cpp:35

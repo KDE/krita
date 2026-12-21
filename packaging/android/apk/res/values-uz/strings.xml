@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="remote_action_click">Bosiş</string>
+  <string name="remote_action_doubleclick">Ikki marta bosiş</string>
+  <string name="remote_action_swipeup">Yuqoriga suriş</string>
+  <string name="remote_action_swipedown">Pastga suriş</string>
+  <string name="remote_action_swipeleft">Çapga suriş</string>
+  <string name="remote_action_swiperight">Öngga suriş</string>
+  <string name="remote_action_circlecw">Soat strelkasi böyiça aylana</string>
+  <string name="remote_action_circleccw">Soat strelkasiga qarşi aylana</string>
+  <string name="something_wrong">Nimadir notöğri ketdi...</string>
+  <string name="cancelled">Bekor qilindi</string>
+  <string name="save_notification_text">Hujjat saqlanmoqda</string>
+  <string name="cancel_save_notification">Bekor qiliş</string>
+  <string name="donation_dialog_loading">Krita yuklanmoqda…</string>
+  <string name="donation_dialog_loaded">Krita tayyor!</string>
+  <string name="donation_dialog_button_back">Orqaga</string>
+  <string name="donation_dialog_button_close">Yopiş</string>
+  <string name="donation_dialog_header_support">Krita\'ni qöllab-quvvatlaş</string>
+  <string name="donation_dialog_header_button">♥︎ Qöllab-quvvatlovçi parametrlarini körsatiş</string>
+  <string name="donation_dialog_supporter_text">Krita\'ni qöllab-quvvatlaganingiz uçun rahmat! Sizning hissangiz uning rivojlanişini davom ettirişga yordam beradi.</string>
+  <string name="product_donations_description">&lt;h2&gt;Xayriyalar&lt;/h2&gt;&lt;p&gt;PayPal, kredit yoki debet karta va boşqa tölov usullari orqali töğridan-töğri xayriya qilib Krita rivojiga yordam bering.&lt;/p&gt;</string>
+  <string name="product_donations_button">Xayriya qiliş</string>
+  <string name="product_development_fund_description">&lt;h2&gt;Rivojlantiriş jamğarmasi&lt;/h2&gt;&lt;p&gt;Krita rivojlantiriş jamğarmasiga qöşiling va oylik hissa bilan uning rivojiga yordam bering.&lt;/p&gt;</string>
+  <string name="product_development_fund_button">Jamğarmaga qöşiliş</string>
+  <string name="product_button_subscribe">Obuna böliş</string>
+  <string name="product_button_subscribe_for_month">%s/oyga obuna böliş</string>
+  <string name="product_button_buy">Sotib oliş</string>
+  <string name="product_button_buy_for">%s ga sotib oliş</string>
+  <string name="product_supporter_badge_title">Qöllab-quvvatlovçi nişoni</string>
+  <string name="product_supporter_badge_description">&lt;p&gt;Android\'da Krita\'ning ilk qöllab-quvvatlovçilari uçun nişon.&lt;/p&gt;</string>
+  <string name="product_subscription_title">Qöllab-quvvatlovçi obunasi</string>
+  <string name="product_subscription_description">&lt;p&gt;Oylik hissa bilan Krita rivojini qöllab-quvvatlang. Obuna davomida %1$d ta resurs töplamiga (%2$d dan ortiq möyqalamlar, jumladan Digital Atelier) ega bölasiz.&lt;/p&gt;</string>
+  <string name="product_onetime_title">Krita 5.3 qöllab-quvvatlovçi töplami</string>
+  <string name="product_onetime_description">&lt;p&gt;Uşbu töplamda siz %1$d ta resurs töplamini (%2$d dan ortiq möyqalamlar, jumladan Digital Atelier) olasiz. Bu &lt;strong&gt;bir martalik xarid&lt;/strong&gt;.&lt;/p&gt;</string>
+  <string name="show_this_dialog_when_krita_starts">Krita işga tuşganda uşbu oynani körsatiş</string>
+  <string name="ok">OK</string>
+  <string name="interface_scale_default">Interfeys masştabi: %d%% (standart)</string>
+  <string name="interface_scale">Interfeys masştabi: %d%%</string>
+</resources>

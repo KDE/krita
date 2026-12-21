@@ -15880,7 +15880,7 @@ msgstr "G'MIC-Qt ni işga tuşiriş"
 #, kde-format
 msgctxt "action"
 msgid "Start G'Mic-Qt"
-msgstr "G'Mic-Qt ni işga tuşiriş"
+msgstr "ĞMic-Qt ni işga tuşiriş"
 
 #. i18n: context: text @ Action (QMicAgain), Actions (Filter), ActionCollection (Menu)
 #: krita/kritamenu.action:1761
@@ -15897,7 +15897,7 @@ msgstr "Oxirgi G'MIC filtrini qayta qöllaş"
 #, kde-format
 msgctxt "action"
 msgid "Apply the last G'Mic-Qt action again"
-msgstr "Oxirgi G'Mic-Qt amalini qayta qöllaş"
+msgstr "Oxirgi ĞMic-Qt amalini qayta qöllaş"
 
 #. i18n: context: text @ Actions (Settings), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (svg_settings), Actions (Text Tool), ActionCollection (SVG Tools)
@@ -27089,7 +27089,7 @@ msgstr "Qatlamning nomi:"
 #: libs/ui/dialogs/kis_dlg_adj_layer_props.cc:89
 #, kde-format
 msgid "No configuration options are available for this filter"
-msgstr "Ushbu filtr uchun moslamalar mavjud emas"
+msgstr "Uşbu filtr uçun moslamalar mavjud emas"
 
 #: libs/ui/dialogs/kis_dlg_file_layer.cpp:49
 #: plugins/tools/tool_transform2/kis_tool_transform_config_widget.cpp:77
@@ -34445,12 +34445,12 @@ msgstr "&Rassom vositalari"
 #: libs/ui/kis_control_frame.cpp:117
 #, kde-format
 msgid "&Open Foreground color selector"
-msgstr "&Old fon rangi tanlagichini oçiş"
+msgstr "&Old fon rangi tanlagiçini oçiş"
 
 #: libs/ui/kis_control_frame.cpp:122
 #, kde-format
 msgid "&Open Background color selector"
-msgstr "&Orqa fon rangi tanlagichini oçiş"
+msgstr "&Orqa fon rangi tanlagiçini oçiş"
 
 #: libs/ui/kis_control_frame.cpp:191 libs/ui/KisApplication.cpp:456
 #: plugins/dockers/patterndocker/patterndocker_dock.cpp:19
@@ -44008,7 +44008,7 @@ msgid ""
 "one or more vector shapes on the 'maskShapesLayer'</li></ul></p>"
 msgstr ""
 "<p>Niqob şabloni yaroqsiz.</p><p>Iltimos, quyidagilarni tekşiring:"
-"<ul><li>şabloningizda 'maskShapesLayer' nomli vektor qatlami borligi</"
+"<ul><li>şabloningizda 'maskŞapesLayer' nomli vektor qatlami borligi</"
 "li><li>'maskŞapesLayer' da bir yoki bir neçta vektor şakllari borligi</li></"
 "ul></p>"
 

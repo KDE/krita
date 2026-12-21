@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:58+0000\n"
-"PO-Revision-Date: 2026-12-17 22:13+0300\n"
+"PO-Revision-Date: 2026-12-20 13:23+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -11330,7 +11330,7 @@ msgstr "Ön Belleği Temizle"
 #, kde-format
 msgctxt "action"
 msgid "Clear entire animation cache. Useful for debugging."
-msgstr "Tüm canlandırma arabelleğini temizle. Hata ayıklama için yararlıdır."
+msgstr "Tüm canlandırma ara belleğini temizle. Hata ayıklama için yararlıdır."
 
 #. i18n: context: text @ Action (copy_frames), Actions (Animation), ActionCollection (Krita)
 #: krita/krita.action:2395
@@ -30048,7 +30048,7 @@ msgid ""
 "Driver combinations (like Intel) or broken on some others (like AMD/Radeon)."
 "</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Doku arabelleğini kullan. Bu bazı GPU/Sürücü "
+"<html><head/><body><p>Doku ara belleğini kullan. Bu bazı GPU/Sürücü "
 "birleşimlerinde (Intel gibi) daha hızlı olabilirken, diğerlerinde (AMD/"
 "Radeon gibi) bozuk da olabilir.</p></body></html>"
 
@@ -30056,7 +30056,7 @@ msgstr ""
 #: libs/ui/forms/wdgdisplaysettings.ui:262
 #, kde-format
 msgid "Use texture buffer"
-msgstr "Doku arabelleğini kullan"
+msgstr "Doku ara belleğini kullan"
 
 #. i18n: ectx: attribute (title), widget (QWidget, HDR)
 #: libs/ui/forms/wdgdisplaysettings.ui:296
@@ -38535,7 +38535,7 @@ msgid ""
 "Texture buffers are explicitly disabled on ANGLE renderer due to performance "
 "issues."
 msgstr ""
-"Doku arabellekleri, başarım gerekçelerinden dolayı ANGLE sunucusunda "
+"Doku ara bellekleri, başarım gerekçelerinden dolayı ANGLE sunucusunda "
 "kesinlikle devre dışı bırakılmıştır."
 
 #: libs/ui/opengl/kis_opengl.cpp:689

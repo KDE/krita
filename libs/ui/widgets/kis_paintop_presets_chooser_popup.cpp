@@ -23,6 +23,7 @@
 #include <kis_icon.h>
 #include <brushengine/kis_paintop_settings.h>
 #include "KisPopupButton.h"
+#include "kis_config_notifier.h"
 
 struct KisPaintOpPresetsChooserPopup::Private
 {
@@ -111,19 +112,19 @@ KisPaintOpPresetsChooserPopup::~KisPaintOpPresetsChooserPopup()
 void KisPaintOpPresetsChooserPopup::slotThumbnailMode()
 {
     KisConfig(false).setPresetChooserViewMode(KisPresetChooser::THUMBNAIL);
-    m_d->uiWdgPaintOpPresets.wdgPresetChooser->setViewMode(KisPresetChooser::THUMBNAIL);
+    KisConfigNotifier::instance()->configChanged();
 }
 
 void KisPaintOpPresetsChooserPopup::slotStrokeMode()
 {
     KisConfig(false).setPresetChooserViewMode(KisPresetChooser::STROKE);
-    m_d->uiWdgPaintOpPresets.wdgPresetChooser->setViewMode(KisPresetChooser::STROKE);
+    KisConfigNotifier::instance()->configChanged();
 }
 
 void KisPaintOpPresetsChooserPopup::slotStrokeThumbnailMode()
 {
     KisConfig(false).setPresetChooserViewMode(KisPresetChooser::STROKE_THUMBNAIL);
-    m_d->uiWdgPaintOpPresets.wdgPresetChooser->setViewMode(KisPresetChooser::STROKE_THUMBNAIL);
+    KisConfigNotifier::instance()->configChanged();
 }
 
 void KisPaintOpPresetsChooserPopup::slotUpdateMenu()

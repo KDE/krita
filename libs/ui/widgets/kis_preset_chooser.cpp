@@ -362,6 +362,7 @@ void KisPresetChooser::notifyConfigChanged()
     int newIconSize = cfg.presetIconSize();
     m_delegate->setIconSize(newIconSize);
     setIconSize(newIconSize);
+    setViewMode((KisPresetChooser::ViewMode)cfg.presetChooserViewMode());
 }
 
 void KisPresetChooser::updateViewSettings()

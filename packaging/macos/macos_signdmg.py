@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+#
+#  SPDX-License-Identifier: GPL-2.0
+#
 
 import argparse
 import pathlib
@@ -207,15 +210,23 @@ def fix_bundle(bundle_root: pathlib.Path, bundle_version: str="", for_store: boo
                                                 , bundle_root.joinpath('Contents','Info.plist')
                                                 , '-c', f'Print :CFBundleLongVersionString']
                                                 , capture_output=True, text=True).stdout
-        krita_version = krita_version_full.replace("-", " ").split()[0]
+        # krita_version = krita_version_full.replace("-", " ").split()[0]
+        #version strings must match appstoreconnect version, they are limited to 3 components x.y.z
+        krita_version = ".".join(krita_version_full.split(".")[0:3]).strip()
 
-        # modify InfoPlist (krita_version, macosx_deployment_target)
+        # modify InfoPlist (krita_version, macosx_deployment_target).strip()
         fix_krita_plists(bundle_root, 'org.kde.krita', krita_version, bundle_version)
 
         # clean dmg: removes krita_version, kritarunner fom MacOS
         bundle_macos = bundle_root.joinpath('Contents', 'MacOS')
         bundle_macos.joinpath('krita_version').unlink()
         bundle_macos.joinpath('kritarunner').unlink()
+
+    # fix extension permissions
+    krita_thumbnailer = pathlib.Path(bundle_root, 'Contents', 'Plugins', 'krita-thumbnailer.appex', 'Contents', 'MacOS', 'krita-thumbnailer')
+    krita_preview = pathlib.Path(bundle_root, 'Contents', 'Plugins', 'krita-preview.appex', 'Contents', 'MacOS', 'krita-preview')
+    os.chmod(krita_thumbnailer, stat.S_IMODE(os.stat(krita_thumbnailer).st_mode) | stat.S_IEXEC)
+    os.chmod(krita_preview, stat.S_IMODE(os.stat(krita_preview).st_mode) | stat.S_IEXEC)
 
     return
 
@@ -254,10 +265,11 @@ def sign_bundle(bundle_root: pathlib.Path, signer: Codesigner, entitlements_path
     entitlements = Entitlements()
     if for_store:
         entitlements.general = entitlements_path.joinpath('macStore-entitlements.plist')
+        entitlements.subprocess = entitlements_path.joinpath('sandboxdev_sub-entitlements.plist')
     else:
         entitlements.general = entitlements_path.joinpath('entitlements.plist')
+        entitlements.subprocess = entitlements.general
 
-    entitlements.subprocess = entitlements_path.joinpath('sandboxdev_sub-entitlements.plist')
     entitlements.plugins = entitlements_path.joinpath('kis-thumbnail.entitlements')
 
     content_root = bundle_root.joinpath('Contents')

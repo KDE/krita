@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+#
+#  SPDX-License-Identifier: GPL-2.0
+#
 
 import pathlib
 import os
@@ -97,10 +100,13 @@ def main():
     kis_name = "krita-" + kis_version_str
     if args.dmg_name:
         kis_name = args.dmg_name
+
+    kis_title = kis_name
+
     if args.suffix:
         kis_name += args.suffix
 
-    krita_dmg = kritaCreateDMG(krita_app, dmg_files, kis_name, kritadmg_style_formatted)
+    krita_dmg = kritaCreateDMG(krita_app, dmg_files, kis_title, kis_name, kritadmg_style_formatted)
 
 
     if args.buildroot:
@@ -116,8 +122,10 @@ def main():
 
 
 
-def kritaCreateDMG(krita_app: pathlib.Path, krita_dmg_media: list[DmgFile], dmg_name: str,
-                   kritadmg_style: str
+def kritaCreateDMG(krita_app: pathlib.Path, krita_dmg_media: list[DmgFile]
+                   , dmg_title: str
+                   , dmg_name: str
+                   , kritadmg_style: str
                    ) -> pathlib.Path:
 
     # Create dmg_root location must only contain krita.app
@@ -134,15 +142,21 @@ def kritaCreateDMG(krita_app: pathlib.Path, krita_dmg_media: list[DmgFile], dmg_
         print(f"## ERROR: Cloning krita.app failed!\n{err.stderr}")
         exit(1);
 
-    kritadmg_title = dmg_name + '.dmg'
-    kritadmg_output = pathlib.Path(kritadmg_title).resolve()
+    kritadmg_output = pathlib.Path(dmg_name + '.dmg')
+    counter = 1;
+    while kritadmg_output.exists():
+        # do rename
+        kritadmg_output = pathlibPath(dmg_name + str(counter) + 'dmg')
+        counter += 1
+
+    kritadmg_output = kritadmg_output.resolve()
 
     # hardcoded size to 2.0G
     dmg_size = 2000
 
     krita_dmgtmp = pathlib.Path("krita.temp.dmg")
 
-    cmd = f'hdiutil create -srcfolder {krita_dmg_root} -volname {dmg_name} \
+    cmd = f'hdiutil create -srcfolder {krita_dmg_root} -volname {dmg_title} \
             -fs APFS -format UDIF -verbose -size {dmg_size}m'.split()
     cmd.append(str(krita_dmgtmp))
     print(f'## RUNNING: {cmd}')
@@ -169,7 +183,7 @@ def kritaCreateDMG(krita_app: pathlib.Path, krita_dmg_media: list[DmgFile], dmg_
     cmd = f'SetFile -a C {kritadmg_mountpoint}'.split()
     subprocess.run(cmd)
     print("## RUNNING: osascript")
-    subprocess.run('osascript', input=kritadmg_style % kritadmg_mountpoint, text=True)
+    resp = subprocess.run('osascript', input=kritadmg_style % kritadmg_mountpoint, text=True)
 
     cmd = f'chmod -Rf go-w {kritadmg_mountpoint}'.split()
     subprocess.run(cmd)
@@ -181,11 +195,12 @@ def kritaCreateDMG(krita_app: pathlib.Path, krita_dmg_media: list[DmgFile], dmg_
     subprocess.run(cmd)
 
     cmd = f'hdiutil convert {krita_dmgtmp} -format UDZO -imagekey -zlib-level=9 \
-        -o {kritadmg_title}'.split()
+        -o {kritadmg_output.name}'.split()
     print(f'## RUNNING: {" ".join(cmd)}')
     subprocess.run(cmd)
 
     krita_dmgtmp.unlink()
+    shutil.rmtree(krita_dmg_root, ignore_errors=True)
 
     return kritadmg_output
 

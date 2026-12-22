@@ -12,8 +12,8 @@
 #include <QString>
 #include <QVariant>
 
-#include "kis_meta_data_type_info_p.h"
 #include "kis_meta_data_schema_p.h"
+#include "kis_meta_data_type_info.h"
 #include "kis_meta_data_value.h"
 
 using namespace KisMetaData;
@@ -32,8 +32,13 @@ bool Schema::Private::load(const QString& _fileName)
 {
     dbgMetaData << "Loading from " << _fileName;
 
+    localTypesContext = {};
+
     QDomDocument document;
     QFile file(_fileName);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
 #if QT_VERSION < QT_VERSION_CHECK(6, 5, 0)
     QString error;
     int line, column;
@@ -77,13 +82,13 @@ bool Schema::Private::load(const QString& _fileName)
         return false;
     }
 
-    parseStructures(structuresElt);
-    parseProperties(propertiesElt);
+    parseStructures(structuresElt, localTypesContext);
+    parseProperties(propertiesElt, localTypesContext);
 
     return true;
 }
 
-void Schema::Private::parseStructures(QDomElement& elt)
+void Schema::Private::parseStructures(QDomElement& elt, SchemaTypeInfoContext &context)
 {
     Q_ASSERT(elt.tagName() == "structures");
     dbgMetaData << "Parse structures";
@@ -91,14 +96,14 @@ void Schema::Private::parseStructures(QDomElement& elt)
     QDomElement e = elt.firstChildElement();
     for (; !e.isNull(); e = e.nextSiblingElement()) {
         if (e.tagName() == "structure") {
-            parseStructure(e);
+            parseStructure(e, context);
         } else {
             errMetaData << "Invalid tag: " << e.tagName() << " in structures section";
         }
     }
 }
 
-void Schema::Private::parseStructure(QDomElement& elt)
+void Schema::Private::parseStructure(QDomElement& elt, SchemaTypeInfoContext &context)
 {
     Q_ASSERT(elt.tagName() == "structure");
 
@@ -134,7 +139,7 @@ void Schema::Private::parseStructure(QDomElement& elt)
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, false, false)) {
+        if (!parseEltType(e, info, name, false, false, context)) {
             continue;
         }
 
@@ -146,10 +151,10 @@ void Schema::Private::parseStructure(QDomElement& elt)
         schema->d->types[ name ] = info;
     }
 
-    structures[ structureName ] = TypeInfo::Private::createStructure(schema, structureName);
+    structures[ structureName ] = context.createStructure(schema, structureName);
 }
 
-void Schema::Private::parseProperties(QDomElement& elt)
+void Schema::Private::parseProperties(QDomElement& elt, SchemaTypeInfoContext &context)
 {
     Q_ASSERT(elt.tagName() == "properties");
     dbgMetaData << "Parse properties";
@@ -159,7 +164,7 @@ void Schema::Private::parseProperties(QDomElement& elt)
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, false, false)) {
+        if (!parseEltType(e, info, name, false, false, context)) {
             continue;
         }
 
@@ -176,7 +181,8 @@ bool Schema::Private::parseEltType(QDomElement &elt,
                                    EntryInfo &entryInfo,
                                    QString &name,
                                    bool ignoreStructure,
-                                   bool ignoreName)
+                                   bool ignoreName,
+                                   SchemaTypeInfoContext &context)
 {
     dbgMetaData << elt.tagName() << elt.attributes().count() << name << ignoreStructure << ignoreName;
 
@@ -189,17 +195,17 @@ bool Schema::Private::parseEltType(QDomElement &elt,
 
     // TODO parse qualifier
     if (tagName == "integer") {
-        entryInfo.propertyType = TypeInfo::Private::Integer;
+        entryInfo.propertyType = context.integer();
     } else if (tagName == "boolean") {
-        entryInfo.propertyType = TypeInfo::Private::Boolean;
+        entryInfo.propertyType = context.boolean();
     } else if (tagName == "date") {
-        entryInfo.propertyType = TypeInfo::Private::Date;
+        entryInfo.propertyType = context.date();
     } else if (tagName == "text") {
-        entryInfo.propertyType = TypeInfo::Private::Text;
+        entryInfo.propertyType = context.text();
     } else if (tagName == "seq") {
-        const TypeInfo* ei = parseAttType(elt, ignoreStructure);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure);
+            ei = parseEmbType(elt, ignoreStructure, context);
         }
 
         if (!ei) {
@@ -207,11 +213,11 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = TypeInfo::Private::orderedArray(ei);
+        entryInfo.propertyType = context.orderedArray(ei);
     } else if (tagName == "bag") {
-        const TypeInfo* ei = parseAttType(elt, ignoreStructure);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure);
+            ei = parseEmbType(elt, ignoreStructure, context);
         }
 
         if (!ei) {
@@ -219,11 +225,11 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = TypeInfo::Private::unorderedArray(ei);
+        entryInfo.propertyType = context.unorderedArray(ei);
     } else if (tagName == "alt") {
-        const TypeInfo* ei = parseAttType(elt, ignoreStructure);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure);
+            ei = parseEmbType(elt, ignoreStructure, context);
         }
 
         if (!ei) {
@@ -231,15 +237,15 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = TypeInfo::Private::alternativeArray(ei);
+        entryInfo.propertyType = context.alternativeArray(ei);
     } else if (tagName == "lang") {
-        entryInfo.propertyType = TypeInfo::Private::LangArray;
+        entryInfo.propertyType = context.langArray();
     } else if (tagName == "rational") {
-        entryInfo.propertyType = TypeInfo::Private::Rational;
+        entryInfo.propertyType = context.rational();
     } else if (tagName == "gpscoordinate") {
-        entryInfo.propertyType = TypeInfo::Private::GPSCoordinate;
+        entryInfo.propertyType = context.gpsCoordinate();
     } else if (tagName == "openedchoice" || tagName == "closedchoice") {
-        entryInfo.propertyType = parseChoice(elt);
+        entryInfo.propertyType = parseChoice(elt, context);
     } else if (!ignoreStructure && structures.contains(tagName)) {
         entryInfo.propertyType = structures.value(tagName);
     } else {
@@ -250,7 +256,7 @@ bool Schema::Private::parseEltType(QDomElement &elt,
     return true;
 }
 
-const TypeInfo* Schema::Private::parseAttType(QDomElement& elt, bool ignoreStructure)
+TypeInfoCSP Schema::Private::parseAttType(QDomElement& elt, bool ignoreStructure, SchemaTypeInfoContext &context)
 {
     if (!elt.hasAttribute("type")) {
         return 0;
@@ -258,15 +264,15 @@ const TypeInfo* Schema::Private::parseAttType(QDomElement& elt, bool ignoreStruc
 
     QString type = elt.attribute("type");
     if (type == "integer") {
-        return TypeInfo::Private::Integer;
+        return context.integer();
     } else if (type == "boolean") {
-        return TypeInfo::Private::Boolean;
+        return context.boolean();
     } else if (type == "date") {
-        return TypeInfo::Private::Date;
+        return context.date();
     } else if (type == "text") {
-        return TypeInfo::Private::Text;
+        return context.text();
     } else if (type == "rational") {
-        return TypeInfo::Private::Rational;
+        return context.rational();
     } else if (!ignoreStructure && structures.contains(type)) {
         return structures[type];
     }
@@ -275,7 +281,7 @@ const TypeInfo* Schema::Private::parseAttType(QDomElement& elt, bool ignoreStruc
     return nullptr;
 }
 
-const TypeInfo* Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStructure)
+TypeInfoCSP Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStructure, SchemaTypeInfoContext &context)
 {
     dbgMetaData << "Parse embedded type for " << elt.tagName();
 
@@ -283,15 +289,15 @@ const TypeInfo* Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStruc
     for (e = elt.firstChildElement(); !e.isNull(); e = e.nextSiblingElement()) {
         QString type = e.tagName();
         if (type == "integer") {
-            return TypeInfo::Private::Integer;
+            return context.integer();
         } else if (type == "boolean") {
-            return TypeInfo::Private::Boolean;
+            return context.boolean();
         } else if (type == "date") {
-            return TypeInfo::Private::Date;
+            return context.date();
         } else if (type == "text") {
-            return TypeInfo::Private::Text;
+            return context.text();
         } else if (type == "openedchoice" || type == "closedchoice") {
-            return parseChoice(e);
+            return parseChoice(e, context);
         } else if (!ignoreStructure && structures.contains(type)) {
             return structures[type];
         }
@@ -300,9 +306,9 @@ const TypeInfo* Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStruc
     return nullptr;
 }
 
-const TypeInfo* Schema::Private::parseChoice(QDomElement& elt)
+TypeInfoCSP Schema::Private::parseChoice(QDomElement& elt, SchemaTypeInfoContext &context)
 {
-    const TypeInfo* choiceType = parseAttType(elt, true);
+    TypeInfoCSP choiceType = parseAttType(elt, true, context);
     TypeInfo::PropertyType propertyType;
     if (elt.tagName() == "openedchoice") {
         propertyType = TypeInfo::OpenedChoice;
@@ -317,7 +323,7 @@ const TypeInfo* Schema::Private::parseChoice(QDomElement& elt)
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, true, true)) {
+        if (!parseEltType(e, info, name, true, true, context)) {
             continue;
         }
 
@@ -343,7 +349,7 @@ const TypeInfo* Schema::Private::parseChoice(QDomElement& elt)
         choices.push_back(TypeInfo::Choice(Value(var), name));
     }
 
-    return TypeInfo::Private::createChoice(propertyType, choiceType, choices);
+    return context.createChoice(propertyType, choiceType, choices);
 }
 
 Schema::Schema()
@@ -365,7 +371,7 @@ Schema::~Schema()
     delete d;
 }
 
-const TypeInfo* Schema::propertyType(const QString& _propertyName) const
+TypeInfoCSP Schema::propertyType(const QString& _propertyName) const
 {
     if (d->types.contains(_propertyName)) {
         return d->types.value(_propertyName).propertyType;
@@ -373,7 +379,7 @@ const TypeInfo* Schema::propertyType(const QString& _propertyName) const
     return 0;
 }
 
-const TypeInfo* Schema::structure(const QString& _structureName) const
+TypeInfoCSP Schema::structure(const QString& _structureName) const
 {
     return d->structures.value(_structureName);
 }

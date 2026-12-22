@@ -72,7 +72,7 @@ void Validator::revalidate()
     d->countValidEntries = 0;
     d->invalidEntries.clear();
     Q_FOREACH (const Entry& entry, entries) {
-        const TypeInfo* typeInfo = entry.schema()->propertyType(entry.name());
+        TypeInfoCSP typeInfo = entry.schema()->propertyType(entry.name());
         if (typeInfo) {
             if (typeInfo->hasCorrectType(entry.value())) {
                 if (typeInfo->hasCorrectValue(entry.value())) {

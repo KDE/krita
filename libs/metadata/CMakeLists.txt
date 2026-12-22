@@ -9,6 +9,7 @@ set(kritametadata_LIB_SRCS
     kis_meta_data_merge_strategy_registry.cc
     kis_meta_data_parser.cc
     kis_meta_data_schema.cc
+    kis_meta_data_schema_type_info_context.cpp
     kis_meta_data_schema_registry.cc
     kis_meta_data_store.cc
     kis_meta_data_type_info.cc

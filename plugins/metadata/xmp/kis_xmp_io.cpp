@@ -94,7 +94,7 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
 
         const KisMetaData::Value &value = entry.value();
 
-        const KisMetaData::TypeInfo *typeInfo = entry.schema()->propertyType(entry.name());
+        KisMetaData::TypeInfoCSP typeInfo = entry.schema()->propertyType(entry.name());
         if (value.type() == KisMetaData::Value::Structure) {
             QMap<QString, KisMetaData::Value> structure = value.asStructure();
             const KisMetaData::Schema *structureSchema = 0;
@@ -131,7 +131,7 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
                     ;
                 }
                 xmpData_.add(key, &tv); // set the array type
-                const KisMetaData::TypeInfo *structureTypeInfo = typeInfo->embeddedPropertyType();
+                KisMetaData::TypeInfoCSP structureTypeInfo = typeInfo->embeddedPropertyType();
                 const KisMetaData::Schema *structureSchema = 0;
                 if (structureTypeInfo) {
                     structureSchema = structureTypeInfo->structureSchema();
@@ -194,7 +194,7 @@ bool parseTagName(const QString &tagString,
                   QString &structName,
                   int &arrayIndex,
                   QString &tagName,
-                  const KisMetaData::TypeInfo **typeInfo,
+                  KisMetaData::TypeInfoCSP *typeInfo,
                   const KisMetaData::Schema *schema)
 {
     arrayIndex = -1;
@@ -301,7 +301,7 @@ bool KisXMPIO::loadFrom(KisMetaData::Store *store, QIODevice *ioDevice) const
             QString structName;
             int arrayIndex = -1;
             QString tagName;
-            const KisMetaData::TypeInfo *typeInfo = 0;
+            KisMetaData::TypeInfoCSP typeInfo;
 
             if (!parseTagName(key.tagName().c_str(), structName, arrayIndex, tagName, &typeInfo, schema))
                 continue;
@@ -315,7 +315,7 @@ bool KisXMPIO::loadFrom(KisMetaData::Store *store, QIODevice *ioDevice) const
             // Compute the value
             if (value->typeId() == Exiv2::xmpBag || value->typeId() == Exiv2::xmpSeq
                 || value->typeId() == Exiv2::xmpAlt) {
-                const KisMetaData::TypeInfo *embeddedTypeInfo = 0;
+                KisMetaData::TypeInfoCSP embeddedTypeInfo;
                 if (typeInfo) {
                     embeddedTypeInfo = typeInfo->embeddedPropertyType();
                 }

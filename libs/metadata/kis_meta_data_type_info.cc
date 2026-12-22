@@ -15,80 +15,33 @@
 
 using namespace KisMetaData;
 
-QHash< const TypeInfo*, const TypeInfo*> TypeInfo::Private::orderedArrays;
-QHash< const TypeInfo*, const TypeInfo*> TypeInfo::Private::unorderedArrays;
-QHash< const TypeInfo*, const TypeInfo*> TypeInfo::Private::alternativeArrays;
-
-const TypeInfo* TypeInfo::Private::Boolean = new TypeInfo(TypeInfo::BooleanType);
-const TypeInfo* TypeInfo::Private::Integer = new TypeInfo(TypeInfo::IntegerType);
-const TypeInfo* TypeInfo::Private::Date = new TypeInfo(TypeInfo::DateType);
-const TypeInfo* TypeInfo::Private::Text = new TypeInfo(TypeInfo::TextType);
-const TypeInfo* TypeInfo::Private::Rational = new TypeInfo(TypeInfo::RationalType);
-const TypeInfo* TypeInfo::Private::GPSCoordinate = new TypeInfo(TypeInfo::GPSCoordinateType);
-
-const TypeInfo* TypeInfo::Private::orderedArray(const TypeInfo* _typeInfo)
-{
-    if (Private::orderedArrays.contains(_typeInfo)) {
-        return Private::orderedArrays[ _typeInfo ];
-    }
-    const TypeInfo* info = new TypeInfo(TypeInfo::OrderedArrayType, _typeInfo);
-    Private::orderedArrays[ _typeInfo ] = info;
-    return info;
-}
-
-const TypeInfo* TypeInfo::Private::unorderedArray(const TypeInfo* _typeInfo)
-{
-    if (Private::unorderedArrays.contains(_typeInfo)) {
-        return Private::unorderedArrays[ _typeInfo ];
-    }
-    const TypeInfo* info = new TypeInfo(TypeInfo::UnorderedArrayType, _typeInfo);
-    Private::unorderedArrays[ _typeInfo ] = info;
-    return info;
-}
-
-const TypeInfo* TypeInfo::Private::alternativeArray(const TypeInfo* _typeInfo)
-{
-    if (Private::alternativeArrays.contains(_typeInfo)) {
-        return Private::alternativeArrays[ _typeInfo ];
-    }
-    const TypeInfo* info = new TypeInfo(TypeInfo::AlternativeArrayType, _typeInfo);
-    Private::alternativeArrays[ _typeInfo ] = info;
-    return info;
-}
-
-const TypeInfo* TypeInfo::Private::createChoice(PropertyType _propertiesType, const TypeInfo* _embedded, const QList< Choice >& _choices)
-{
-    return new TypeInfo(_propertiesType, _embedded, _choices);
-}
-
-const TypeInfo* TypeInfo::Private::createStructure(Schema* _structureSchema, const QString& name)
-{
-    return new TypeInfo(_structureSchema, name);
-}
-
-const TypeInfo* TypeInfo::Private::LangArray = new TypeInfo(TypeInfo::LangArrayType);
-
 TypeInfo::TypeInfo(TypeInfo::PropertyType _propertyType) : d(new Private)
 {
     d->propertyType = _propertyType;
-    if (d->propertyType == TypeInfo::LangArrayType) {
-        d->embeddedTypeInfo = TypeInfo::Private::Text;
-    }
     switch (d->propertyType) {
     case IntegerType:
-        d->parser = new IntegerParser;
+        d->parser.reset(new IntegerParser);
         break;
     case TextType:
-        d->parser = new TextParser;
+        d->parser.reset(new TextParser);
         break;
     case DateType:
-        d->parser = new DateParser;
+        d->parser.reset(new DateParser);
         break;
     case RationalType:
-        d->parser = new RationalParser;
+        d->parser.reset(new RationalParser);
+        break;
+    case BooleanType:
+        // TODO: no common parser is implemented for boolean type
+        break;
+    case GPSCoordinateType:
+        // TODO: no common parser is implemented for boolean type
         break;
     default:
-        ;
+        KIS_SAFE_ASSERT_RECOVER(0 && "wrong constructor is used for type info with embedded type") {
+            d->propertyType = IntegerType;
+            d->parser.reset(new IntegerParser);
+        }
     }
 }
 
@@ -127,32 +80,30 @@ const QString& TypeInfo::Choice::hint() const
     return d->hint;
 }
 
-TypeInfo::TypeInfo(PropertyType _propertyType, const TypeInfo* _embedded) : d(new Private)
+TypeInfo::TypeInfo(PropertyType _propertyType, TypeInfoCSP _embedded) : d(new Private)
 {
-    Q_ASSERT(_propertyType == OrderedArrayType || _propertyType == UnorderedArrayType || _propertyType == AlternativeArrayType);
+    Q_ASSERT(_propertyType == OrderedArrayType || _propertyType == UnorderedArrayType || _propertyType == AlternativeArrayType || _propertyType == LangArrayType);
     d->propertyType = _propertyType;
     d->embeddedTypeInfo = _embedded;
 }
 
-TypeInfo::TypeInfo(PropertyType _propertyType, const TypeInfo* _embedded, const QList< Choice >& _choices) : d(new Private)
+TypeInfo::TypeInfo(PropertyType _propertyType, TypeInfoCSP _embedded, const QList< Choice >& _choices) : d(new Private)
 {
     Q_ASSERT(_propertyType == ClosedChoice || _propertyType == OpenedChoice);
     d->propertyType = _propertyType;
     d->embeddedTypeInfo = _embedded;
-    d->parser = _embedded->parser();
     d->choices = _choices;
 }
 
 TypeInfo::TypeInfo(Schema* _structureSchema, const QString& name) : d(new Private)
 {
     d->propertyType = TypeInfo::StructureType;
-    d->structureSchema = _structureSchema;
+    d->structureSchema.reset(_structureSchema);
     d->structureName = name;
 }
 
 TypeInfo::~TypeInfo()
 {
-    delete d->parser;
     delete d;
 }
 
@@ -161,9 +112,9 @@ TypeInfo::PropertyType TypeInfo::propertyType() const
     return d->propertyType;
 }
 
-const TypeInfo* TypeInfo::embeddedPropertyType() const
+TypeInfoCSP TypeInfo::embeddedPropertyType() const
 {
-    return d->embeddedTypeInfo;
+    return d->embeddedTypeInfo.toStrongRef();
 }
 
 const QList< TypeInfo::Choice >& TypeInfo::choices() const
@@ -173,7 +124,7 @@ const QList< TypeInfo::Choice >& TypeInfo::choices() const
 
 Schema* TypeInfo::structureSchema() const
 {
-    return d->structureSchema;
+    return d->structureSchema.get();
 }
 
 const QString& TypeInfo::structureName() const
@@ -183,10 +134,10 @@ const QString& TypeInfo::structureName() const
 
 const Parser* TypeInfo::parser() const
 {
-    return d->parser;
+    return embeddedPropertyType() ? embeddedPropertyType()->parser() : d->parser.get();
 }
 
-bool checkArray(const Value& value, const TypeInfo* typeInfo)
+bool checkArray(const Value& value, TypeInfoCSP typeInfo)
 {
     QList< Value > values = value.asArray();
     Q_FOREACH (const Value& val, values) {
@@ -211,28 +162,30 @@ bool TypeInfo::hasCorrectType(const Value& value) const
         return value.type() == Value::Variant && value.asVariant().type() == QMetaType::QString;
     case OrderedArrayType:
         if (value.type() == Value::OrderedArray) {
-            return checkArray(value, d->embeddedTypeInfo);
+            return checkArray(value, embeddedPropertyType());
         } else {
             return false;
         }
     case UnorderedArrayType:
         if (value.type() == Value::UnorderedArray) {
-            return checkArray(value, d->embeddedTypeInfo);
+            return checkArray(value, embeddedPropertyType());
         } else {
             return false;
         }
     case AlternativeArrayType:
         if (value.type() == Value::AlternativeArray) {
-            return checkArray(value, d->embeddedTypeInfo);
+            return checkArray(value, embeddedPropertyType());
         } else {
             return false;
         }
     case LangArrayType:
         if (value.type() == Value::LangArray) {
+            auto embeddedTextType = embeddedPropertyType();
+            KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(embeddedTextType, false);
             QList< Value > values = value.asArray();
             Q_FOREACH (const Value& vallang, values) {
-                if (!Private::Text->hasCorrectType(vallang) ||
-                        !Private::Text->hasCorrectType(vallang.propertyQualifiers()["xml:lang"])) {
+                if (!embeddedTextType->hasCorrectType(vallang) ||
+                        !embeddedTextType->hasCorrectType(vallang.propertyQualifiers()["xml:lang"])) {
                     return false;
                 }
             }
@@ -245,7 +198,7 @@ bool TypeInfo::hasCorrectType(const Value& value) const
             QMap<QString, KisMetaData::Value> structure = value.asStructure();
             for (QMap<QString, KisMetaData::Value>::iterator it = structure.begin();
                     it != structure.end(); ++it) {
-                const TypeInfo* typeInfo = d->structureSchema->propertyType(it.key());
+                TypeInfoCSP typeInfo = d->structureSchema->propertyType(it.key());
                 if (!typeInfo || !typeInfo->hasCorrectType(it.value())) {
                     return false;
                 }
@@ -258,7 +211,7 @@ bool TypeInfo::hasCorrectType(const Value& value) const
         return value.type() == Value::Rational;
     case OpenedChoice:
     case ClosedChoice:
-        return d->embeddedTypeInfo->hasCorrectType(value);
+        return embeddedPropertyType()->hasCorrectType(value);
     }
     return false;
 }

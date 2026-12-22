@@ -9,6 +9,7 @@
 
 #include <QList>
 #include <QString>
+#include <QSharedPointer>
 #include <kritametadata_export.h>
 
 namespace KisMetaData
@@ -16,6 +17,13 @@ namespace KisMetaData
 class Parser;
 class Schema;
 class Value;
+class SchemaTypeInfoContext;
+
+class TypeInfo;
+
+using TypeInfoCSP = QSharedPointer<const TypeInfo>;
+using TypeInfoCWSP = QWeakPointer<const TypeInfo>;
+
 class KRITAMETADATA_EXPORT TypeInfo
 {
 public:
@@ -48,25 +56,39 @@ public:
         struct Private;
         Private* const d;
     };
+    ~TypeInfo();
+
 private:
     TypeInfo(PropertyType _propertiesType);
     /**
-     * Create a \ref TypeInfo for a
+     * Create a \ref TypeInfo for a complex type.
+     *
+     * @param _propertiesType is one of OrderedArrayType, UnorderedArrayType,
+     * AlternativeArrayType, LangArrayType.
+     * @param _embedded is **not** owned by the TypeInfo object, it becomes
+     * just a weak pointer. The upper-level schema should own the strong shared
+     * poitner for it.
      */
-    TypeInfo(PropertyType _propertiesType, const TypeInfo* _embedded);
+    TypeInfo(PropertyType _propertiesType, TypeInfoCSP _embedded);
+
     /**
      * Create a \ref TypeInfo for a choice (either open or closed).
+     *
      * @param _propertiesType either OpenedChoice or ClosedChoice
+     * @param _embedded is **not** owned by the TypeInfo object, it becomes
+     * just a weak pointer. The upper-level schema should own the strong shared
+     * poitner for it.
      */
-    TypeInfo(PropertyType _propertiesType, const TypeInfo* _embedded, const QList< Choice >&);
+    TypeInfo(PropertyType _propertiesType, TypeInfoCSP _embedded, const QList< Choice >&);
+
     /**
      * Create a \ref TypeInfo for a structure.
+     * WARNING: @param _structureSchema becomes owned by this type info object!
      */
     TypeInfo(Schema* _structureSchema, const QString& name);
-    ~TypeInfo();
 public:
     PropertyType propertyType() const;
-    const TypeInfo* embeddedPropertyType() const;
+    TypeInfoCSP embeddedPropertyType() const;
     const QList< Choice >& choices() const;
     Schema* structureSchema() const;
     const QString& structureName() const;
@@ -82,6 +104,7 @@ public:
 public:
     struct Private;
 private:
+    friend class KisMetaData::SchemaTypeInfoContext;
     Private* const d;
 };
 }

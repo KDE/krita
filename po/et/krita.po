@@ -68,7 +68,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2020-06-05 21:40+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -40925,7 +40925,7 @@ msgid "Compact"
 msgstr "Asutus:"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -42429,7 +42429,7 @@ msgstr "Küllastus:"
 msgid "Mid-gray level:"
 msgstr "Kuvatavaid tasemeid:"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -42438,7 +42438,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "Näidatakse"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -42446,14 +42446,14 @@ msgstr "Näidatakse"
 msgid "Thumbnails"
 msgstr "Pisipildid"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, fuzzy, kde-format
 #| msgid "Stroke"
 msgid "Strokes"
 msgstr "Joon"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, fuzzy, kde-format
 #| msgid "Clear Thumbnail"
 msgid "Strokes and Thumbnails"
@@ -57045,7 +57045,7 @@ msgid "Steps"
 msgstr "Sammud"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, kde-format
 msgid "Posterize"
 msgstr "Posteriseerimine"
@@ -63337,7 +63337,7 @@ msgid ""
 msgstr ""
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, kde-format
 msgid "Smudge Length"
 msgstr "Määrimise pikkus"
@@ -65476,7 +65476,7 @@ msgid "Update Between Dabs"
 msgstr "Uuendamine pintslilöökide vahel"
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "Läbipaistmatu"
@@ -65642,7 +65642,7 @@ msgstr "Tekstuur -> Muster (madala kvaliteediga eelvaatlus)"
 msgid "repeat"
 msgstr "Kordus"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, fuzzy, kde-format
 #| msgid "Basic"
 msgctxt "MyPaint option name"
@@ -65798,19 +65798,19 @@ msgstr "Kasvav"
 msgid "Radius Logarithmic"
 msgstr "Logaritmiline"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, fuzzy, kde-format
 #| msgid "hardness"
 msgid "Hardness"
 msgstr "jäikus"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, fuzzy, kde-format
 #| msgid "Radius y:"
 msgid "Radius by Random"
 msgstr "Raadius y:"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, fuzzy, kde-format
 #| msgctxt "PaintOp instant preview limitation"
 #| msgid "Spacing > 0.5, consider disabling Instant Preview"
@@ -65818,127 +65818,127 @@ msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr "Vahe Z 0,5, võiks kaaluda kohese eelvaatluse keelamist"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, fuzzy, kde-format
 #| msgid "Anti-aliasing"
 msgid "Anti Aliasing"
 msgstr "Antialias"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, fuzzy, kde-format
 #| msgid "elliptical dab: angle"
 msgid "Elliptical Dab Angle"
 msgstr "elliptiline pintslilöök: nurk"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, fuzzy, kde-format
 #| msgid "elliptical dab: ratio"
 msgid "Elliptical Dab Ratio"
 msgstr "elliptiline pintslilöök: proportsioon"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, fuzzy, kde-format
 #| msgid "Direction"
 msgid "Direction Filter"
 msgstr "Suund"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Snap Pixel"
 msgid "Snap To Pixel"
 msgstr "Tõmme pikslile"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, fuzzy, kde-format
 #| msgctxt "Context: dynamic sensors"
 #| msgid "PressureIn"
 msgid "Pressure Gain"
 msgstr "Pealtsurve"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, fuzzy, kde-format
 #| msgid "Change Folder"
 msgid "Change Color H"
 msgstr "Muuda kataloogi"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, fuzzy, kde-format
 #| msgid "Change Clone Layer"
 msgid "Change Color L"
 msgstr "Kloonikihi muutmine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, fuzzy, kde-format
 #| msgid "Change Folder"
 msgid "Change Color V"
 msgstr "Muuda kataloogi"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, fuzzy, kde-format
 #| msgid "Change Clone Layer"
 msgid "Change Color HSL S"
 msgstr "Kloonikihi muutmine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, fuzzy, kde-format
 #| msgid "change color value (HSV)"
 msgid "Change Color HSV S"
 msgstr "värviväärtuse muutmine (HSV)"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, fuzzy, kde-format
 #| msgctxt "(qtundo-format)"
 #| msgid "Colorize"
 msgid "Colorize"
 msgstr "Toonimine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, fuzzy, kde-format
 #| msgid "Posterize"
 msgid "Posterization Levels"
 msgstr "Posteriseerimine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, fuzzy, kde-format
 #| msgid "speed1 gamma"
 msgid "Fine Speed Gamma"
 msgstr "kiirus1 gamma"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, fuzzy, kde-format
 #| msgid "speed1 gamma"
 msgid "Gross Speed Gamma"
 msgstr "kiirus1 gamma"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, fuzzy, kde-format
 #| msgid "offset by speed"
 msgid "Offset By Speed"
 msgstr "nihe kiiruse alusel"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, fuzzy, kde-format
 #| msgid "offset by speed filter"
 msgid "Offset by Speed Filter"
 msgstr "nihe kiirusefiltri alusel"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, fuzzy, kde-format
 #| msgctxt "PaintOp instant preview limitation"
 #| msgid "Spacing > 0.5, consider disabling Instant Preview"
@@ -65946,108 +65946,108 @@ msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
 msgstr "Vahe Z 0,5, võiks kaaluda kohese eelvaatluse keelamist"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, fuzzy, kde-format
 #| msgid "dabs per basic radius"
 msgid "Dabs Per Basic Radius"
 msgstr "pintslilööke baasraadiuse kohta"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, fuzzy, kde-format
 #| msgid "dabs per actual radius"
 msgid "Dabs Per Actual Radius"
 msgstr "pintslilööke tegeliku raadiuse kohta"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, fuzzy, kde-format
 #| msgid "opaque linearize"
 msgid "Opaque Linearize"
 msgstr "läbipaistmatuse lineariseerimine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, fuzzy, kde-format
 #| msgid "opaque multiply"
 msgid "Opaque Multiply"
 msgstr "läbipaistmatuse kordaja"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, fuzzy, kde-format
 #| msgid "slow tracking per dab"
 msgid "Slow tracking per dab"
 msgstr "aeglane jälgimine pintslilöögi kaupa"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, fuzzy, kde-format
 #| msgid "slow tracking per dab"
 msgid "Slow Tracking"
 msgstr "aeglane jälgimine pintslilöögi kaupa"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, fuzzy, kde-format
 #| msgid "tracking noise"
 msgid "Tracking Noise"
 msgstr "jälgimise müra"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, fuzzy, kde-format
 #| msgid "smudge"
 msgid "Smudge"
 msgstr "määrimine"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, fuzzy, kde-format
 #| msgid "Smudge Radius"
 msgid "Smudge Radius Log"
 msgstr "Määrimisraadius"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, fuzzy, kde-format
 #| msgid "Smudge Length"
 msgid "Smudge Length Multiplier"
 msgstr "Määrimise pikkus"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, fuzzy, kde-format
 #| msgid "Smudge Rate"
 msgid "Smudge Bucket"
 msgstr "Määrimistase"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, fuzzy, kde-format
 #| msgid "Transparent"
 msgid "Smudge Transparency"
 msgstr "Läbipaistev"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, fuzzy, kde-format
 #| msgid "stroke duration"
 msgid "Stroke Duration log"
 msgstr "pintslitõmbe kestus"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, fuzzy, kde-format
 #| msgid "stroke hold time"
 msgid "Stroke Holdtime"
 msgstr "pintslitõmbe hoidmisaeg"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, fuzzy, kde-format
 #| msgid "stroke threshold"
 msgid "Stroke Threshold"
 msgstr "pintslitõmbe lävi"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, fuzzy, kde-format
 #| msgid "custom input"
 msgid "Custom Input"
 msgstr "kohandatud sisend"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, fuzzy, kde-format
 #| msgid "Custom Options:"
 msgid "Custom Input Slowness"

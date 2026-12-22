@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2026-12-16 21:14+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -38869,7 +38869,7 @@ msgid "Compact"
 msgstr "Компактен вид"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -40279,7 +40279,7 @@ msgstr "Насищане:"
 msgid "Mid-gray level:"
 msgstr "Средносиво ниво:"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -40288,7 +40288,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "Показване"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -40296,13 +40296,13 @@ msgstr "Показване"
 msgid "Thumbnails"
 msgstr "Миниатюри"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, kde-format
 msgid "Strokes"
 msgstr "Щрихи"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, kde-format
 msgid "Strokes and Thumbnails"
 msgstr "Щрихи и миниатюри"
@@ -54177,7 +54177,7 @@ msgid "Steps"
 msgstr "Стъпки"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, kde-format
 msgid "Posterize"
 msgstr "Плакат"
@@ -60457,7 +60457,7 @@ msgstr ""
 "съществуващата дебела боя, особено при ниски стойности."
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, kde-format
 msgid "Smudge Length"
 msgstr "Дължина на размазване"
@@ -62549,7 +62549,7 @@ msgid "Update Between Dabs"
 msgstr "Обновяване между мазките"
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "Непрозрачен"
@@ -62707,7 +62707,7 @@ msgstr "Текстура->Шаблон (предварителен прегле�
 msgid "repeat"
 msgstr "повторение"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, kde-format
 msgctxt "MyPaint option name"
 msgid "Basic"
@@ -62841,216 +62841,216 @@ msgstr "Издигане"
 msgid "Radius Logarithmic"
 msgstr "Логаритмичен радиус"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, kde-format
 msgid "Hardness"
 msgstr "Твърдост"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, kde-format
 msgid "Radius by Random"
 msgstr "Случаен радиус"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr ""
 "Случаен радиус, препоръчително е изключване на мигновеното предглеждане"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, kde-format
 msgid "Anti Aliasing"
 msgstr "Сглаждане на ръбовете"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, kde-format
 msgid "Elliptical Dab Angle"
 msgstr "Ъгъл на елиптичен отпечатък"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, kde-format
 msgid "Elliptical Dab Ratio"
 msgstr "Съотношение на елиптичния отпечатък"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, kde-format
 msgid "Direction Filter"
 msgstr "Филтър за посока"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, kde-format
 msgid "Snap To Pixel"
 msgstr "Прилепване към пиксел"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, kde-format
 msgid "Pressure Gain"
 msgstr "Коефициент на натиск"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, kde-format
 msgid "Change Color H"
 msgstr "Промяна на цвят H"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, kde-format
 msgid "Change Color L"
 msgstr "Промяна на цвета L"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, kde-format
 msgid "Change Color V"
 msgstr "Промяна на цвета V"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, kde-format
 msgid "Change Color HSL S"
 msgstr "Промяна на HSL на цвета S"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, kde-format
 msgid "Change Color HSV S"
 msgstr "Промяна на цвета HSV S"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, kde-format
 msgid "Colorize"
 msgstr "Оцветяване"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, kde-format
 msgid "Posterization Levels"
 msgstr "Нива на постеризация"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, kde-format
 msgid "Fine Speed Gamma"
 msgstr "Прецизна гама на скоростта"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, kde-format
 msgid "Gross Speed Gamma"
 msgstr "Обща гама на скоростта"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr "Фини настройка на скоростта на забавяне"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr "Обща скорост на забавяне"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, kde-format
 msgid "Offset By Speed"
 msgstr "Отместване според скоростта"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, kde-format
 msgid "Offset by Speed Filter"
 msgstr "Отместване чрез филтър за скорост"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr "Смещение чрез случаен избор"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
 msgstr ""
 "При отместване чрез „Случайно“, обмислете изключване на „Незабавен преглед“"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, kde-format
 msgid "Dabs Per Basic Radius"
 msgstr "Брой щрихи за базов радиус"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, kde-format
 msgid "Dabs Per Actual Radius"
 msgstr "Брой щрихи за реален радиус"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr "Отпечатъци в секунда"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, kde-format
 msgid "Opaque Linearize"
 msgstr "Непрозрачна линеаризация"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, kde-format
 msgid "Opaque Multiply"
 msgstr "Непрозрачно умножение"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, kde-format
 msgid "Slow tracking per dab"
 msgstr "Бавно проследяване на дозарит"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, kde-format
 msgid "Slow Tracking"
 msgstr "Бавно проследяване"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, kde-format
 msgid "Tracking Noise"
 msgstr "Проследяване на шума"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, kde-format
 msgid "Smudge"
 msgstr "Разразливане"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, kde-format
 msgid "Smudge Radius Log"
 msgstr "Логаритмичен радиус на размазване"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, kde-format
 msgid "Smudge Length Multiplier"
 msgstr "Множител на дължината на размазването"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, kde-format
 msgid "Smudge Bucket"
 msgstr "Кофичка за размазване"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, kde-format
 msgid "Smudge Transparency"
 msgstr "Прозрачност на размазването"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, kde-format
 msgid "Stroke Duration log"
 msgstr "Дневник на продължителността на щрихата"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, kde-format
 msgid "Stroke Holdtime"
 msgstr "Време за задържане на щриха"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, kde-format
 msgid "Stroke Threshold"
 msgstr "Праг на щриха"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, kde-format
 msgid "Custom Input"
 msgstr "Потребителски вход"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, kde-format
 msgid "Custom Input Slowness"
 msgstr "Персонализирана бавност на въвеждането"

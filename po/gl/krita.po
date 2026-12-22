@@ -79,7 +79,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2025-06-21 12:08+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -39151,7 +39151,7 @@ msgid "Compact"
 msgstr "Compañía:"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -40561,7 +40561,7 @@ msgstr "Saturación:"
 msgid "Mid-gray level:"
 msgstr "Nivel de medio gris:"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -40570,7 +40570,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "Amosar"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -40578,7 +40578,7 @@ msgstr "Amosar"
 msgid "Thumbnails"
 msgstr "Miniaturas"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, fuzzy, kde-format
 #| msgctxt "Draws a line around an area"
@@ -40586,7 +40586,7 @@ msgstr "Miniaturas"
 msgid "Strokes"
 msgstr "Trazo"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, fuzzy, kde-format
 #| msgid "Large Thumbnail"
 msgid "Strokes and Thumbnails"
@@ -54697,7 +54697,7 @@ msgid "Steps"
 msgstr "Pasos"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, kde-format
 msgid "Posterize"
 msgstr "Cartelizar"
@@ -60935,7 +60935,7 @@ msgstr ""
 "existente, especialmente con valores baixos."
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, kde-format
 msgid "Smudge Length"
 msgstr "Lonxitude do borrancho"
@@ -63044,7 +63044,7 @@ msgid "Update Between Dabs"
 msgstr "Actualización entre toques"
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "Opaco"
@@ -63202,7 +63202,7 @@ msgstr "Textura → Padrón (vista previa de mala calidade)"
 msgid "repeat"
 msgstr "repetir"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, kde-format
 msgctxt "MyPaint option name"
 msgid "Basic"
@@ -63336,215 +63336,215 @@ msgstr "Ascensión"
 msgid "Radius Logarithmic"
 msgstr "Raio logarítmico"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, kde-format
 msgid "Hardness"
 msgstr "Dureza"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, kde-format
 msgid "Radius by Random"
 msgstr "Raio por aleatorio"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr "Raio de aleatorio, considere desactivar a vista previa instantánea."
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, kde-format
 msgid "Anti Aliasing"
 msgstr "Suavizado"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, kde-format
 msgid "Elliptical Dab Angle"
 msgstr "Ángulo de toque elíptico"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, kde-format
 msgid "Elliptical Dab Ratio"
 msgstr "Taxa de toque elíptico"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, kde-format
 msgid "Direction Filter"
 msgstr "Filtro de dirección"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, kde-format
 msgid "Snap To Pixel"
 msgstr "Axustar ao píxel"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, kde-format
 msgid "Pressure Gain"
 msgstr "Ganancia de presión"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, kde-format
 msgid "Change Color H"
 msgstr "Cambiar a cor H"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, kde-format
 msgid "Change Color L"
 msgstr "Cambiar a cor L"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, kde-format
 msgid "Change Color V"
 msgstr "Cambiar a cor V"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, kde-format
 msgid "Change Color HSL S"
 msgstr "Cambiar a cor HSL S"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, kde-format
 msgid "Change Color HSV S"
 msgstr "Cambiar a cor HSV S"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, kde-format
 msgid "Colorize"
 msgstr "Colorar"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, kde-format
 msgid "Posterization Levels"
 msgstr "Niveis de cartelización"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, kde-format
 msgid "Fine Speed Gamma"
 msgstr "Gama de velocidade fina"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, kde-format
 msgid "Gross Speed Gamma"
 msgstr "Gama de velocidade grosa"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr "Lentitude de velocidade fina"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr "Lentitude de velocidade grosa"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, kde-format
 msgid "Offset By Speed"
 msgstr "Desprazamento por velocidade"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, kde-format
 msgid "Offset by Speed Filter"
 msgstr "Desprazamento por filtro de velocidade"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr "Desprazamento por aleatorio"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
 msgstr ""
 "Desprazamento por aleatorio, considere desactivar a vista previa instantánea."
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, kde-format
 msgid "Dabs Per Basic Radius"
 msgstr "Toques por raio básico"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, kde-format
 msgid "Dabs Per Actual Radius"
 msgstr "Toques por raio real"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr "Toques por segundo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, kde-format
 msgid "Opaque Linearize"
 msgstr "Conversión en liña opaca"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, kde-format
 msgid "Opaque Multiply"
 msgstr "Multiplicar opaca"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, kde-format
 msgid "Slow tracking per dab"
 msgstr "Seguimento lento por toque"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, kde-format
 msgid "Slow Tracking"
 msgstr "Seguimento lento"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, kde-format
 msgid "Tracking Noise"
 msgstr "Ruído de seguimento"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, kde-format
 msgid "Smudge"
 msgstr "Mancha"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, kde-format
 msgid "Smudge Radius Log"
 msgstr "Logaritmo do raio do borrancho"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, kde-format
 msgid "Smudge Length Multiplier"
 msgstr "Multiplicador de lonxitude do borrancho"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, kde-format
 msgid "Smudge Bucket"
 msgstr "Cubo de manchas"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, kde-format
 msgid "Smudge Transparency"
 msgstr "Transparencia de manchas"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, kde-format
 msgid "Stroke Duration log"
 msgstr "Logaritmo da duración do trazo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, kde-format
 msgid "Stroke Holdtime"
 msgstr "Tempo de mantemento do trazo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, kde-format
 msgid "Stroke Threshold"
 msgstr "Limiar do trazo"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, kde-format
 msgid "Custom Input"
 msgstr "Entrada personalizada"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, kde-format
 msgid "Custom Input Slowness"
 msgstr "Lentitude da entrada personalizada"

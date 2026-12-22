@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2022-03-29 20:36+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -39070,7 +39070,7 @@ msgid "Compact"
 msgstr "कम्पनी :"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -40304,7 +40304,7 @@ msgstr "संतृप्ति:"
 msgid "Mid-gray level:"
 msgstr "मध्य-धूसर स्थर :"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -40313,7 +40313,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "प्रदर्शन"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -40321,7 +40321,7 @@ msgstr "प्रदर्शन"
 msgid "Thumbnails"
 msgstr "लघुछवियाँ"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, fuzzy, kde-format
 #| msgctxt "Draws a line around an area"
@@ -40329,7 +40329,7 @@ msgstr "लघुछवियाँ"
 msgid "Strokes"
 msgstr "स्ट्रोक"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, fuzzy, kde-format
 #| msgid "Clear Thumbnail"
 msgid "Strokes and Thumbnails"
@@ -54513,7 +54513,7 @@ msgid "Steps"
 msgstr "चरण"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, kde-format
 msgid "Posterize"
 msgstr "पोस्टराइज़"
@@ -60493,7 +60493,7 @@ msgid ""
 msgstr ""
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, kde-format
 msgid "Smudge Length"
 msgstr "स्मज लंबाई"
@@ -62535,7 +62535,7 @@ msgid "Update Between Dabs"
 msgstr ""
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "अपारदर्शी"
@@ -62697,7 +62697,7 @@ msgstr ""
 msgid "repeat"
 msgstr "दोहराएँ"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, fuzzy, kde-format
 #| msgid "Basic"
 msgctxt "MyPaint option name"
@@ -62836,201 +62836,201 @@ msgstr "उठान"
 msgid "Radius Logarithmic"
 msgstr "लघुगणकीय"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, kde-format
 msgid "Hardness"
 msgstr "कठोरता "
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, fuzzy, kde-format
 msgid "Radius by Random"
 msgstr "त्रिज्याः"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr "त्रिज्या बेतरतीब है, त्वरित पूर्वावलोकन अक्षम करने पर विचार करें।"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, kde-format
 msgid "Anti Aliasing"
 msgstr "एन्टी-अलियासिंग"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, fuzzy, kde-format
 #| msgid "Elliptical Selection"
 msgid "Elliptical Dab Angle"
 msgstr "दीर्घवृत्तीय चयन"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, fuzzy, kde-format
 #| msgid "Elliptical Selection"
 msgid "Elliptical Dab Ratio"
 msgstr "दीर्घवृत्तीय चयन"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, fuzzy, kde-format
 #| msgid "Direction"
 msgid "Direction Filter"
 msgstr "दिशा"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Snap Pixel"
 msgid "Snap To Pixel"
 msgstr "पिक्सेल से स्नेप करें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, fuzzy, kde-format
 #| msgctxt "Context: dynamic sensors"
 #| msgid "PressureIn"
 msgid "Pressure Gain"
 msgstr "दबाव-अंदर"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, fuzzy, kde-format
 msgid "Change Color H"
 msgstr "फ़िल्टर बदलें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, fuzzy, kde-format
 msgid "Change Color L"
 msgstr "फ़िल्टर बदलें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, fuzzy, kde-format
 msgid "Change Color V"
 msgstr "फ़िल्टर बदलें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, fuzzy, kde-format
 msgid "Change Color HSL S"
 msgstr "फ़िल्टर बदलें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, fuzzy, kde-format
 #| msgid "&Target color space:"
 msgid "Change Color HSV S"
 msgstr "लक्ष्य रंग स्पेस: (&T)"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, kde-format
 msgid "Colorize"
 msgstr "रंगीकरण"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, fuzzy, kde-format
 #| msgid "Posterize"
 msgid "Posterization Levels"
 msgstr "पोस्टराइज़"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, kde-format
 msgid "Fine Speed Gamma"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, kde-format
 msgid "Gross Speed Gamma"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Offset Layer"
 msgid "Offset By Speed"
 msgstr "परत को खिसकाएं"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, fuzzy, kde-format
 #| msgctxt "action"
 #| msgid "Offset Layer"
 msgid "Offset by Speed Filter"
 msgstr "परत को खिसकाएं"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
 msgstr "ऑफसेट बेतरतीब है, त्वरित पूर्वावलोकन अक्षम करने पर विचार करें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, fuzzy, kde-format
 #| msgid "Vertical:"
 msgid "Dabs Per Basic Radius"
 msgstr "खड़ा:"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, fuzzy, kde-format
 #| msgid "Vertical:"
 msgid "Dabs Per Actual Radius"
 msgstr "खड़ा:"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, kde-format
 msgid "Opaque Linearize"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, fuzzy, kde-format
 #| msgid "Multiply"
 msgid "Opaque Multiply"
 msgstr "गुणाकार"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, kde-format
 msgid "Slow tracking per dab"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, kde-format
 msgid "Slow Tracking"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, kde-format
 msgid "Tracking Noise"
 msgstr "ट्रेकिंग नॉइज़"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, kde-format
 msgid "Smudge"
 msgstr "स्मज"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, fuzzy, kde-format
 msgid "Smudge Radius Log"
 msgstr "ब्रुश स्मज करें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, fuzzy, kde-format
 #| msgid "Smudge Length"
 msgid "Smudge Length Multiplier"
 msgstr "स्मज लंबाई"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "./krita/data/bundles/Krita_3_Default_Resources.bundle:paintoppresets/"
@@ -63039,36 +63039,36 @@ msgstr "स्मज लंबाई"
 msgid "Smudge Bucket"
 msgstr "स्मज जेली"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, fuzzy, kde-format
 #| msgid "Transparent"
 msgid "Smudge Transparency"
 msgstr "पारदर्शी"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, fuzzy, kde-format
 #| msgid "Saturation"
 msgid "Stroke Duration log"
 msgstr "संतृप्ति"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, fuzzy, kde-format
 #| msgid "Ask each time"
 msgid "Stroke Holdtime"
 msgstr "प्रत्येक बार पूछें"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, fuzzy, kde-format
 #| msgid "Threshold:"
 msgid "Stroke Threshold"
 msgstr "देहलीज:"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, kde-format
 msgid "Custom Input"
 msgstr "तदनुकूल इंपुट"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, fuzzy, kde-format
 msgid "Custom Input Slowness"
 msgstr "ज्यामिती विकल्प"

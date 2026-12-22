@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:58+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2010-06-29 09:54+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -38750,7 +38750,7 @@ msgid "Compact"
 msgstr "មាតិកា​"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:199
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:78
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:79
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:182
 #: libs/widgetutils/xmlgui/ktoolbar.cpp:344
 #: plugins/dockers/svgcollectiondocker/SvgSymbolCollectionDocker.cpp:238
@@ -39935,7 +39935,7 @@ msgstr "តិត្ថិភាព ៖"
 msgid "Mid-gray level:"
 msgstr "ផ្លាស់​កន្លែង"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:44
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:45
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:153
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:182
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:30
@@ -39945,7 +39945,7 @@ msgctxt "@title Which elements to display (e.g., thumbnails or details)"
 msgid "Display"
 msgstr "បង្ហាញ"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:50
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:51
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:157
 #: plugins/dockers/gamutmask/KisGamutMaskChooser.cpp:190
 #: plugins/extensions/resourcemanager/KisResourceItemViewer.cpp:42
@@ -39953,13 +39953,13 @@ msgstr "បង្ហាញ"
 msgid "Thumbnails"
 msgstr "Thumbnails"
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:55
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:56
 #: libs/ui/widgets/kis_paintop_presets_editor.cpp:165
 #, fuzzy, kde-format
 msgid "Strokes"
 msgstr "រាង​សំប៉ែត "
 
-#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:60
+#: libs/ui/widgets/kis_paintop_presets_chooser_popup.cpp:61
 #, fuzzy, kde-format
 #| msgid "Thumbnails"
 msgid "Strokes and Thumbnails"
@@ -53898,7 +53898,7 @@ msgid "Steps"
 msgstr "ជម្រើស​​អាល់ហ្វា"
 
 #: plugins/filters/posterize/posterize.h:31
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:160
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:166
 #, fuzzy, kde-format
 msgid "Posterize"
 msgstr "ធ្វើ​ភីកសែល..."
@@ -59814,7 +59814,7 @@ msgid ""
 msgstr ""
 
 #: plugins/paintops/colorsmudge/KisSmudgeLengthOptionData.h:39
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:332
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:338
 #, fuzzy, kde-format
 msgid "Smudge Length"
 msgstr "ប្រវែង​ពណ៌​ព្រលាំង"
@@ -61887,7 +61887,7 @@ msgid "Update Between Dabs"
 msgstr ""
 
 #: plugins/paintops/libpaintop/KisStandardOptionData.cpp:21
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:106
 #, kde-format
 msgid "Opaque"
 msgstr "ស្រអាប់"
@@ -62051,7 +62051,7 @@ msgstr ""
 msgid "repeat"
 msgstr "ធ្វើ​ម្ដង​ទៀត"
 
-#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:31
+#: plugins/paintops/mypaint/MyPaintBasicOptionWidget.cpp:32
 #, fuzzy, kde-format
 #| msgid "Basic"
 msgctxt "MyPaint option name"
@@ -62194,237 +62194,237 @@ msgstr "ការ​ឡើង"
 msgid "Radius Logarithmic"
 msgstr "ជំរឿន​"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:78
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.cpp:88
 #, fuzzy, kde-format
 #| msgid "hardness"
 msgid "Hardness"
 msgstr "ភាព​រឹង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:31
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:37
 #, fuzzy, kde-format
 msgid "Radius by Random"
 msgstr "កាំ ៖"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:39
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:45
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Radius by Random, consider disabling Instant Preview"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:48
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:54
 #, fuzzy, kde-format
 #| msgid "Anti-aliasing"
 msgid "Anti Aliasing"
 msgstr "ប្រឆាំងភាព​​​រឆេត​រឆូត"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:58
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:64
 #, fuzzy, kde-format
 #| msgid "elliptical dab: angle"
 msgid "Elliptical Dab Angle"
 msgstr "ស្នាម​​​រាង​ពង​ក្រពើ​ ៖ មុំ"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:67
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:73
 #, fuzzy, kde-format
 #| msgid "elliptical dab: ratio"
 msgid "Elliptical Dab Ratio"
 msgstr "ស្នាម​​​រាង​ពង​ក្រពើ​ ៖ សមាមាត្រ"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:77
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:83
 #, fuzzy, kde-format
 msgid "Direction Filter"
 msgstr "ថិរវេលា ៖"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:86
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:92
 #, fuzzy, kde-format
 msgid "Snap To Pixel"
 msgstr "វើ​ភីកសែល"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:96
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:102
 #, fuzzy, kde-format
 msgid "Pressure Gain"
 msgstr "សម្ពាធ"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:106
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:112
 #, fuzzy, kde-format
 msgid "Change Color H"
 msgstr "ផ្លាស់ប្ដូរ​តម្រង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:115
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:121
 #, fuzzy, kde-format
 msgid "Change Color L"
 msgstr "ផ្លាស់ប្ដូរ​តម្រង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:124
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:130
 #, fuzzy, kde-format
 msgid "Change Color V"
 msgstr "ផ្លាស់ប្ដូរ​តម្រង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:133
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:139
 #, fuzzy, kde-format
 msgid "Change Color HSL S"
 msgstr "ផ្លាស់ប្ដូរ​តម្រង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:142
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:148
 #, fuzzy, kde-format
 #| msgid "change color value (HSV)"
 msgid "Change Color HSV S"
 msgstr "ផ្លាស់​ប្តូរ​តម្លៃ​ពណ៌ (HSV)"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:151
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:157
 #, fuzzy, kde-format
 msgid "Colorize"
 msgstr "ពណ៌"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:169
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:175
 #, fuzzy, kde-format
 msgid "Posterization Levels"
 msgstr "ធ្វើ​ភីកសែល..."
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:178
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:184
 #, fuzzy, kde-format
 #| msgid "speed1 gamma"
 msgid "Fine Speed Gamma"
 msgstr "​ហ្គាម៉ា​ល្បឿន​ទី ១"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:187
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:193
 #, fuzzy, kde-format
 #| msgid "speed1 gamma"
 msgid "Gross Speed Gamma"
 msgstr "​ហ្គាម៉ា​ល្បឿន​ទី ១"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:196
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:202
 #, kde-format
 msgid "Fine Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:205
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:211
 #, kde-format
 msgid "Gross Speed Slowness"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:214
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:220
 #, fuzzy, kde-format
 #| msgid "offset by speed"
 msgid "Offset By Speed"
 msgstr "អុហ្វសិត​តាម​ល្បឿន"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:223
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:229
 #, fuzzy, kde-format
 #| msgid "offset by speed filter"
 msgid "Offset by Speed Filter"
 msgstr "អុហ្វសិត​តាម​តម្រង​ល្បឿន"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:232
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:238
 #, kde-format
 msgid "Offset By Random"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:240
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:246
 #, kde-format
 msgctxt "PaintOp instant preview limitation"
 msgid "Offset by Random, consider disabling Instant Preview"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:250
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:256
 #, fuzzy, kde-format
 #| msgid "dabs per basic radius"
 msgid "Dabs Per Basic Radius"
 msgstr "ស្នាម​​​ក្នុង​មួយ​កាំ​មូលដ្ឋាន"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:259
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:265
 #, fuzzy, kde-format
 #| msgid "dabs per actual radius"
 msgid "Dabs Per Actual Radius"
 msgstr "ស្នាម​​ក្នុង​មួយ​កាំ​ជាក់​ស្តែង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:268
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:274
 #, kde-format
 msgid "Dabs per Second"
 msgstr ""
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:278
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:284
 #, fuzzy, kde-format
 #| msgid "opaque linearize"
 msgid "Opaque Linearize"
 msgstr "ធ្វើ​លីនេអ៊ែរ​ភាព​ស្រអាប់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:287
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:293
 #, fuzzy, kde-format
 #| msgid "opaque multiply"
 msgid "Opaque Multiply"
 msgstr "គុណ​ភាព​ស្រអាប់​"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:296
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:302
 #, fuzzy, kde-format
 #| msgid "slow tracking per dab"
 msgid "Slow tracking per dab"
 msgstr "ពន្យឺត​ដាន​ក្នុង​មួយ​ស្នាម​"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:305
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:311
 #, fuzzy, kde-format
 #| msgid "slow tracking per dab"
 msgid "Slow Tracking"
 msgstr "ពន្យឺត​ដាន​ក្នុង​មួយ​ស្នាម​"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:314
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:320
 #, fuzzy, kde-format
 #| msgid "tracking noise"
 msgid "Tracking Noise"
 msgstr "ដាន​ដែល​មិន​ច្បាស់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:323
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:329
 #, fuzzy, kde-format
 #| msgid "smudge"
 msgid "Smudge"
 msgstr "ពណ៌​ព្រលាំង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:341
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:347
 #, fuzzy, kde-format
 msgid "Smudge Radius Log"
 msgstr "ស្នាម​​ប្រឡាក់​កាំ"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:350
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:356
 #, fuzzy, kde-format
 msgid "Smudge Length Multiplier"
 msgstr "ប្រវែង​ពណ៌​ព្រលាំង"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:359
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:365
 #, fuzzy, kde-format
 #| msgid "Smudge Brush"
 msgid "Smudge Bucket"
 msgstr "អត្រា​ស្នាម​​ប្រឡាក់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:368
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:374
 #, fuzzy, kde-format
 #| msgid "Transparent"
 msgid "Smudge Transparency"
 msgstr "ថ្លា"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:377
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:383
 #, fuzzy, kde-format
 #| msgid "stroke duration"
 msgid "Stroke Duration log"
 msgstr "ថិរ​វេលា​ខ្វាច់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:386
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:392
 #, fuzzy, kde-format
 #| msgid "stroke hold time"
 msgid "Stroke Holdtime"
 msgstr "ពេល​វេលា​ផ្ទុក​ខ្វាច់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:395
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:401
 #, fuzzy, kde-format
 #| msgid "stroke threshold"
 msgid "Stroke Threshold"
 msgstr "កម្រិត​ពន្លឺ​ខ្វាច់"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:404
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:410
 #, fuzzy, kde-format
 #| msgid "custom input"
 msgid "Custom Input"
 msgstr "ការបញ្ចូល​ផ្ទាល់​ខ្លួន"
 
-#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:413
+#: plugins/paintops/mypaint/MyPaintStandardOptionData.h:419
 #, fuzzy, kde-format
 msgid "Custom Input Slowness"
 msgstr "ជម្រើសបង្ខូច​ទ្រង់​ទ្រាយ​"

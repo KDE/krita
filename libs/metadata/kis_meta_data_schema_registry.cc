@@ -21,6 +21,10 @@ using namespace KisMetaData;
 struct Q_DECL_HIDDEN SchemaRegistry::Private {
     QHash<QString, Schema*> uri2Schema;
     QHash<QString, Schema*> prefix2Schema;
+
+    ~Private() {
+        qDeleteAll(uri2Schema.values());
+    }
 };
 
 Q_GLOBAL_STATIC(SchemaRegistry, s_instance)

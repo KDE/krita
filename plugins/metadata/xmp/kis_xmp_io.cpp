@@ -11,6 +11,8 @@
 #include <QIODevice>
 #include <QRegularExpression>
 
+#include "config-safe-asserts.h"
+
 #include <kis_exiv2_common.h>
 #include <kis_meta_data_entry.h>
 #include <kis_meta_data_parser.h>
@@ -24,6 +26,34 @@
 
 #include <kis_debug.h>
 
+namespace {
+struct Exiv2SavingContext
+{
+    ~Exiv2SavingContext() {
+        for (auto ns : m_registeredNamespaces) {
+            Exiv2::XmpProperties::unregisterNs(ns);
+        }
+    }
+
+    std::string exiv2Prefix(const KisMetaData::Schema *_schema)
+    {
+        const QByteArray latin1SchemaUri = _schema->uri().toLatin1();
+        std::string prefix = Exiv2::XmpProperties::prefix(latin1SchemaUri.constData());
+        if (prefix.empty()) {
+            dbgMetaData << "Unknown namespace " << ppVar(_schema->uri()) << ppVar(_schema->prefix());
+            prefix = _schema->prefix().toLatin1().constData();
+            Exiv2::XmpProperties::registerNs(latin1SchemaUri.constData(), prefix);
+            m_registeredNamespaces.emplace_back(latin1SchemaUri.constData());
+        }
+        return prefix;
+    }
+
+private:
+    std::vector<std::string> m_registeredNamespaces;
+};
+} // namespace
+
+
 KisXMPIO::KisXMPIO()
     : KisMetaData::IOBackend()
 {
@@ -31,18 +61,14 @@ KisXMPIO::KisXMPIO()
 
 KisXMPIO::~KisXMPIO()
 {
-}
-
-inline std::string exiv2Prefix(const KisMetaData::Schema *_schema)
-{
-    const QByteArray latin1SchemaUri = _schema->uri().toLatin1();
-    std::string prefix = Exiv2::XmpProperties::prefix(latin1SchemaUri.constData());
-    if (prefix.empty()) {
-        dbgMetaData << "Unknown namespace " << ppVar(_schema->uri()) << ppVar(_schema->prefix());
-        prefix = _schema->prefix().toLatin1().constData();
-        Exiv2::XmpProperties::registerNs(latin1SchemaUri.constData(), prefix);
-    }
-    return prefix;
+    /**
+     * Don't clear XmpParser in release builds. Krita
+     * is now ternimating, no need to do extra work. Though
+     * in developer's builds it can trigger leak checks.
+     */
+#ifndef HIDE_SAFE_ASSERTS
+    Exiv2::XmpParser::terminate();
+#endif
 }
 
 namespace
@@ -66,9 +92,10 @@ void saveStructure(Exiv2::XmpData &xmpData_,
                    const QString &name,
                    const std::string &prefix,
                    const QMap<QString, KisMetaData::Value> &structure,
-                   const KisMetaData::Schema *structureSchema)
+                   const KisMetaData::Schema *structureSchema,
+                   Exiv2SavingContext &savingContext)
 {
-    std::string structPrefix = exiv2Prefix(structureSchema);
+    std::string structPrefix = savingContext.exiv2Prefix(structureSchema);
     for (QMap<QString, KisMetaData::Value>::const_iterator it = structure.begin(); it != structure.end(); ++it) {
         Q_ASSERT(it.value().type() != KisMetaData::Value::Structure); // Can't nest structure
         QString key = QString("%1/%2:%3").arg(name).arg(structPrefix.c_str()).arg(it.key());
@@ -86,10 +113,11 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
 {
     dbgMetaData << "Save XMP Data";
     Exiv2::XmpData xmpData_;
+    Exiv2SavingContext savingContext;
 
     for (const KisMetaData::Entry &entry : *store) {
         // Check whether the prefix and namespace are know to exiv2
-        std::string prefix = exiv2Prefix(entry.schema());
+        std::string prefix = savingContext.exiv2Prefix(entry.schema());
         dbgMetaData << "Saving " << entry.name();
 
         const KisMetaData::Value &value = entry.value();
@@ -106,7 +134,7 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
                 structureSchema = entry.schema();
             }
             Q_ASSERT(structureSchema);
-            saveStructure(xmpData_, entry.name(), prefix, structure, structureSchema);
+            saveStructure(xmpData_, entry.name(), prefix, structure, structureSchema, savingContext);
         } else {
             Exiv2::XmpKey key(prefix, entry.name().toLatin1().constData());
             if (typeInfo
@@ -147,7 +175,8 @@ bool KisXMPIO::saveTo(const KisMetaData::Store *store, QIODevice *ioDevice, Head
                                   QString("%1[%2]").arg(entry.name()).arg(idx + 1),
                                   prefix,
                                   array[idx].asStructure(),
-                                  structureSchema);
+                                  structureSchema,
+                                savingContext);
                 }
             } else {
                 dbgMetaData << ppVar(key.key().c_str());

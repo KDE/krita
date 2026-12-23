@@ -14,11 +14,23 @@ class QDomElement;
 namespace KisMetaData
 {
 struct Q_DECL_HIDDEN Schema::Private {
+    Private(QSharedPointer<SchemaTypeInfoContext> parentTypesContext);
+
     QString uri;
     QString prefix;
 
-    // owns the pointers to the types used in this schema
-    SchemaTypeInfoContext localTypesContext;
+    // owns the pointers to the types used in this schema; if the
+    // context is shared with the parent schema, then this object
+    // is null, but only the "effective" weak pointer is initialized
+    // (this avoids circular dependency links)
+    //
+    // WARNING: do **not** use this pointer directly, use
+    //          effectiveTypesContext instead!
+    QSharedPointer<SchemaTypeInfoContext> ownTypesContext;
+
+    // the actual types context used in this schema; may be
+    // shared with the parent schema
+    QWeakPointer<SchemaTypeInfoContext> effectiveTypesContext;
 
     struct EntryInfo {
         TypeInfoCSP propertyType;
@@ -29,12 +41,12 @@ struct Q_DECL_HIDDEN Schema::Private {
     QHash<QString, TypeInfoCSP> structures;
     bool load(const QString&);
 private:
-    void parseStructures(QDomElement&, SchemaTypeInfoContext &context);
-    void parseStructure(QDomElement&, SchemaTypeInfoContext &context);
-    void parseProperties(QDomElement&, SchemaTypeInfoContext &context);
-    bool parseEltType(QDomElement&, EntryInfo& entryInfo, QString& name, bool ignoreStructure, bool ignoreName, SchemaTypeInfoContext &context);
-    TypeInfoCSP parseAttType(QDomElement&, bool ignoreStructure, SchemaTypeInfoContext &context);
-    TypeInfoCSP parseEmbType(QDomElement&, bool ignoreStructure, SchemaTypeInfoContext &context);
-    TypeInfoCSP parseChoice(QDomElement&, SchemaTypeInfoContext &context);
+    void parseStructures(QDomElement&);
+    void parseStructure(QDomElement&);
+    void parseProperties(QDomElement&);
+    bool parseEltType(QDomElement&, EntryInfo& entryInfo, QString& name, bool ignoreStructure, bool ignoreName);
+    TypeInfoCSP parseAttType(QDomElement&, bool ignoreStructure);
+    TypeInfoCSP parseEmbType(QDomElement&, bool ignoreStructure);
+    TypeInfoCSP parseChoice(QDomElement&);
 };
 }

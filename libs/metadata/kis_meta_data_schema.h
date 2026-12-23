@@ -10,12 +10,15 @@
 #include <kritametadata_export.h>
 #include <kis_debug.h>
 
+#include <QSharedPointer>
+
 class QString;
 
 namespace KisMetaData
 {
 
 class SchemaRegistry;
+class SchemaTypeInfoContext;
 class TypeInfo;
 using TypeInfoCSP = QSharedPointer<const TypeInfo>;
 
@@ -37,8 +40,10 @@ public:
     static const QString IPTCSchemaUri;
     static const QString PhotoshopSchemaUri;
 private:
-    Schema();
-    Schema(const QString & _uri, const QString & _ns);
+    Schema(QSharedPointer<SchemaTypeInfoContext> parentTypesContext = QSharedPointer<SchemaTypeInfoContext>());
+    Schema(const QString & _uri,
+           const QString & _ns,
+           QSharedPointer<SchemaTypeInfoContext> parentTypesContext = QSharedPointer<SchemaTypeInfoContext>());
 public:
     /**
      * @return the \ref TypeInfo associated with a given a property ( @p _propertyName ).

@@ -32,7 +32,8 @@ bool Schema::Private::load(const QString& _fileName)
 {
     dbgMetaData << "Loading from " << _fileName;
 
-    localTypesContext = {};
+    QSharedPointer<SchemaTypeInfoContext> typeInfoContext = effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(typeInfoContext, false);
 
     QDomDocument document;
     QFile file(_fileName);
@@ -82,13 +83,13 @@ bool Schema::Private::load(const QString& _fileName)
         return false;
     }
 
-    parseStructures(structuresElt, localTypesContext);
-    parseProperties(propertiesElt, localTypesContext);
+    parseStructures(structuresElt);
+    parseProperties(propertiesElt);
 
     return true;
 }
 
-void Schema::Private::parseStructures(QDomElement& elt, SchemaTypeInfoContext &context)
+void Schema::Private::parseStructures(QDomElement& elt)
 {
     Q_ASSERT(elt.tagName() == "structures");
     dbgMetaData << "Parse structures";
@@ -96,15 +97,18 @@ void Schema::Private::parseStructures(QDomElement& elt, SchemaTypeInfoContext &c
     QDomElement e = elt.firstChildElement();
     for (; !e.isNull(); e = e.nextSiblingElement()) {
         if (e.tagName() == "structure") {
-            parseStructure(e, context);
+            parseStructure(e);
         } else {
             errMetaData << "Invalid tag: " << e.tagName() << " in structures section";
         }
     }
 }
 
-void Schema::Private::parseStructure(QDomElement& elt, SchemaTypeInfoContext &context)
+void Schema::Private::parseStructure(QDomElement& elt)
 {
+    QSharedPointer<SchemaTypeInfoContext> context = this->effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN(context);
+
     Q_ASSERT(elt.tagName() == "structure");
 
     if (!elt.hasAttribute("name")) {
@@ -133,13 +137,13 @@ void Schema::Private::parseStructure(QDomElement& elt, SchemaTypeInfoContext &co
     QString structureUri = elt.attribute("uri");
     dbgMetaData << ppVar(structurePrefix) << ppVar(structureUri);
 
-    Schema* schema = new Schema(structureUri, structurePrefix);
+    Schema* schema = new Schema(structureUri, structurePrefix, effectiveTypesContext);
     QDomElement e;
     for (e = elt.firstChildElement(); !e.isNull(); e = e.nextSiblingElement()) {
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, false, false, context)) {
+        if (!parseEltType(e, info, name, false, false)) {
             continue;
         }
 
@@ -151,10 +155,10 @@ void Schema::Private::parseStructure(QDomElement& elt, SchemaTypeInfoContext &co
         schema->d->types[ name ] = info;
     }
 
-    structures[ structureName ] = context.createStructure(schema, structureName);
+    structures[ structureName ] = context->createStructure(schema, structureName);
 }
 
-void Schema::Private::parseProperties(QDomElement& elt, SchemaTypeInfoContext &context)
+void Schema::Private::parseProperties(QDomElement& elt)
 {
     Q_ASSERT(elt.tagName() == "properties");
     dbgMetaData << "Parse properties";
@@ -164,7 +168,7 @@ void Schema::Private::parseProperties(QDomElement& elt, SchemaTypeInfoContext &c
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, false, false, context)) {
+        if (!parseEltType(e, info, name, false, false)) {
             continue;
         }
 
@@ -181,10 +185,12 @@ bool Schema::Private::parseEltType(QDomElement &elt,
                                    EntryInfo &entryInfo,
                                    QString &name,
                                    bool ignoreStructure,
-                                   bool ignoreName,
-                                   SchemaTypeInfoContext &context)
+                                   bool ignoreName)
 {
     dbgMetaData << elt.tagName() << elt.attributes().count() << name << ignoreStructure << ignoreName;
+
+    QSharedPointer<SchemaTypeInfoContext> context = this->effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(context, false);
 
     QString tagName = elt.tagName();
     if (!ignoreName && !elt.hasAttribute("name")) {
@@ -195,17 +201,17 @@ bool Schema::Private::parseEltType(QDomElement &elt,
 
     // TODO parse qualifier
     if (tagName == "integer") {
-        entryInfo.propertyType = context.integer();
+        entryInfo.propertyType = context->integer();
     } else if (tagName == "boolean") {
-        entryInfo.propertyType = context.boolean();
+        entryInfo.propertyType = context->boolean();
     } else if (tagName == "date") {
-        entryInfo.propertyType = context.date();
+        entryInfo.propertyType = context->date();
     } else if (tagName == "text") {
-        entryInfo.propertyType = context.text();
+        entryInfo.propertyType = context->text();
     } else if (tagName == "seq") {
-        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure, context);
+            ei = parseEmbType(elt, ignoreStructure);
         }
 
         if (!ei) {
@@ -213,11 +219,11 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = context.orderedArray(ei);
+        entryInfo.propertyType = context->orderedArray(ei);
     } else if (tagName == "bag") {
-        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure, context);
+            ei = parseEmbType(elt, ignoreStructure);
         }
 
         if (!ei) {
@@ -225,11 +231,11 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = context.unorderedArray(ei);
+        entryInfo.propertyType = context->unorderedArray(ei);
     } else if (tagName == "alt") {
-        TypeInfoCSP ei = parseAttType(elt, ignoreStructure, context);
+        TypeInfoCSP ei = parseAttType(elt, ignoreStructure);
         if (!ei) {
-            ei = parseEmbType(elt, ignoreStructure, context);
+            ei = parseEmbType(elt, ignoreStructure);
         }
 
         if (!ei) {
@@ -237,15 +243,15 @@ bool Schema::Private::parseEltType(QDomElement &elt,
             return false;
         }
 
-        entryInfo.propertyType = context.alternativeArray(ei);
+        entryInfo.propertyType = context->alternativeArray(ei);
     } else if (tagName == "lang") {
-        entryInfo.propertyType = context.langArray();
+        entryInfo.propertyType = context->langArray();
     } else if (tagName == "rational") {
-        entryInfo.propertyType = context.rational();
+        entryInfo.propertyType = context->rational();
     } else if (tagName == "gpscoordinate") {
-        entryInfo.propertyType = context.gpsCoordinate();
+        entryInfo.propertyType = context->gpsCoordinate();
     } else if (tagName == "openedchoice" || tagName == "closedchoice") {
-        entryInfo.propertyType = parseChoice(elt, context);
+        entryInfo.propertyType = parseChoice(elt);
     } else if (!ignoreStructure && structures.contains(tagName)) {
         entryInfo.propertyType = structures.value(tagName);
     } else {
@@ -256,23 +262,26 @@ bool Schema::Private::parseEltType(QDomElement &elt,
     return true;
 }
 
-TypeInfoCSP Schema::Private::parseAttType(QDomElement& elt, bool ignoreStructure, SchemaTypeInfoContext &context)
+TypeInfoCSP Schema::Private::parseAttType(QDomElement& elt, bool ignoreStructure)
 {
+    QSharedPointer<SchemaTypeInfoContext> context = this->effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(context, nullptr);
+
     if (!elt.hasAttribute("type")) {
-        return 0;
+        return nullptr;
     }
 
     QString type = elt.attribute("type");
     if (type == "integer") {
-        return context.integer();
+        return context->integer();
     } else if (type == "boolean") {
-        return context.boolean();
+        return context->boolean();
     } else if (type == "date") {
-        return context.date();
+        return context->date();
     } else if (type == "text") {
-        return context.text();
+        return context->text();
     } else if (type == "rational") {
-        return context.rational();
+        return context->rational();
     } else if (!ignoreStructure && structures.contains(type)) {
         return structures[type];
     }
@@ -281,23 +290,26 @@ TypeInfoCSP Schema::Private::parseAttType(QDomElement& elt, bool ignoreStructure
     return nullptr;
 }
 
-TypeInfoCSP Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStructure, SchemaTypeInfoContext &context)
+TypeInfoCSP Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStructure)
 {
     dbgMetaData << "Parse embedded type for " << elt.tagName();
+
+    QSharedPointer<SchemaTypeInfoContext> context = this->effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(context, nullptr);
 
     QDomElement e;
     for (e = elt.firstChildElement(); !e.isNull(); e = e.nextSiblingElement()) {
         QString type = e.tagName();
         if (type == "integer") {
-            return context.integer();
+            return context->integer();
         } else if (type == "boolean") {
-            return context.boolean();
+            return context->boolean();
         } else if (type == "date") {
-            return context.date();
+            return context->date();
         } else if (type == "text") {
-            return context.text();
+            return context->text();
         } else if (type == "openedchoice" || type == "closedchoice") {
-            return parseChoice(e, context);
+            return parseChoice(e);
         } else if (!ignoreStructure && structures.contains(type)) {
             return structures[type];
         }
@@ -306,9 +318,12 @@ TypeInfoCSP Schema::Private::parseEmbType(QDomElement& elt, bool ignoreStructure
     return nullptr;
 }
 
-TypeInfoCSP Schema::Private::parseChoice(QDomElement& elt, SchemaTypeInfoContext &context)
+TypeInfoCSP Schema::Private::parseChoice(QDomElement& elt)
 {
-    TypeInfoCSP choiceType = parseAttType(elt, true, context);
+    QSharedPointer<SchemaTypeInfoContext> context = this->effectiveTypesContext.toStrongRef();
+    KIS_SAFE_ASSERT_RECOVER_RETURN_VALUE(context, nullptr);
+
+    TypeInfoCSP choiceType = parseAttType(elt, true);
     TypeInfo::PropertyType propertyType;
     if (elt.tagName() == "openedchoice") {
         propertyType = TypeInfo::OpenedChoice;
@@ -323,7 +338,7 @@ TypeInfoCSP Schema::Private::parseChoice(QDomElement& elt, SchemaTypeInfoContext
         EntryInfo info;
         QString name;
 
-        if (!parseEltType(e, info, name, true, true, context)) {
+        if (!parseEltType(e, info, name, true, true)) {
             continue;
         }
 
@@ -349,16 +364,28 @@ TypeInfoCSP Schema::Private::parseChoice(QDomElement& elt, SchemaTypeInfoContext
         choices.push_back(TypeInfo::Choice(Value(var), name));
     }
 
-    return context.createChoice(propertyType, choiceType, choices);
+    return context->createChoice(propertyType, choiceType, choices);
 }
 
-Schema::Schema()
-        : d(new Private)
+Schema::Private::Private(QSharedPointer<SchemaTypeInfoContext> parentTypesContext)
+{
+    if (parentTypesContext) {
+        effectiveTypesContext = parentTypesContext;
+    } else {
+        ownTypesContext.reset(new SchemaTypeInfoContext);
+        effectiveTypesContext = ownTypesContext;
+    }
+}
+
+Schema::Schema(QSharedPointer<SchemaTypeInfoContext> parentTypesContext)
+        : d(new Private(parentTypesContext))
 {
 }
 
-Schema::Schema(const QString & _uri, const QString & _ns)
-        : d(new Private)
+Schema::Schema(const QString & _uri,
+               const QString & _ns,
+               QSharedPointer<SchemaTypeInfoContext> parentTypesContext)
+        : d(new Private(parentTypesContext))
 {
     d->uri = _uri;
     d->prefix = _ns;

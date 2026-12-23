@@ -407,7 +407,7 @@ struct KRITAPSD_EXPORT GRID_GUIDE_1032 : public PSDInterpretedResource {
         size += (verticalGuides.size() * 5);
         bool pad = size % 2 == 1;
         if (pad) {
-            // Make sure size is even, otherwise we'll get padding. See https://bugs.kde.org/show_bug.cgi?id=528266
+            // Make sure size is even, as resource blocks need to be padded till even. See https://bugs.kde.org/show_bug.cgi?id=528266
             size += 1;
         }
         startBlock(buf, PSDImageResourceSection::GRID_GUIDE, size);
@@ -424,7 +424,7 @@ struct KRITAPSD_EXPORT GRID_GUIDE_1032 : public PSDInterpretedResource {
             psdwrite(buf, true);
         }
         if (pad) {
-            psdwrite(buf, false);
+            psdpad(buf, 1);
         }
         buf.close();
         return true;

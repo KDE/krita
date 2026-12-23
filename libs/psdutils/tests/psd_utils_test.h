@@ -15,6 +15,7 @@ class PSDUtilsTest : public QObject
 private Q_SLOTS:
 
     void test_psdwrite_quint8();
+    void test_psdwrite_bool();
     void test_psdwrite_quint16();
     void test_psdwrite_quint32();
     void test_psdwrite_qstring();
@@ -22,6 +23,7 @@ private Q_SLOTS:
     void test_psdpad();
 
     void test_psdread_quint8();
+    void test_psdread_bool();
     void test_psdread_quint16();
     void test_psdread_quint32();
     void test_psdread_pascalstring();

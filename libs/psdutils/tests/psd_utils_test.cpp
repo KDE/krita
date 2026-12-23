@@ -36,6 +36,27 @@ void PSDUtilsTest::test_psdwrite_quint8()
     }
 }
 
+void PSDUtilsTest::test_psdwrite_bool()
+{
+    {
+        QBuffer buf;
+        buf.open(QBuffer::ReadWrite);
+        const bool i = true;
+        QVERIFY(psdwrite<psd_byte_order::psdLittleEndian>(buf, i));
+        QCOMPARE(buf.buffer().size(), 1);
+        QCOMPARE(buf.buffer().at(0), '\1');
+    }
+
+    {
+        QBuffer buf;
+        buf.open(QBuffer::ReadWrite);
+        const bool i = true;
+        QVERIFY(psdwrite(buf, i));
+        QCOMPARE(buf.buffer().size(), 1);
+        QCOMPARE(buf.buffer().at(0), '\1');
+    }
+}
+
 void PSDUtilsTest::test_psdwrite_quint16()
 {
     {
@@ -214,6 +235,33 @@ void PSDUtilsTest::test_psdread_quint8()
         buf.close();
         buf.open(QBuffer::ReadOnly);
         quint8 r;
+        QVERIFY(psdread(buf, r));
+        QCOMPARE(r, s);
+    }
+}
+
+void PSDUtilsTest::test_psdread_bool()
+{
+    {
+        QBuffer buf;
+        buf.open(QBuffer::ReadWrite);
+        const bool s = true;
+        QVERIFY(psdwrite<psd_byte_order::psdLittleEndian>(buf, s));
+        buf.close();
+        buf.open(QBuffer::ReadOnly);
+        bool r = false;
+        QVERIFY(psdread<psd_byte_order::psdLittleEndian>(buf, r));
+        QCOMPARE(r, s);
+    }
+
+    {
+        QBuffer buf;
+        buf.open(QBuffer::ReadWrite);
+        const bool s = true;
+        QVERIFY(psdwrite(buf, s));
+        buf.close();
+        buf.open(QBuffer::ReadOnly);
+        bool r = false;
         QVERIFY(psdread(buf, r));
         QCOMPARE(r, s);
     }

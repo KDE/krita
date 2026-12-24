@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 00:59+0000\n"
+"POT-Creation-Date: 2026-12-24 00:57+0000\n"
 "PO-Revision-Date: 2004-07-06 17:18+0100\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -22950,8 +22950,8 @@ msgid ""
 "photographic information."
 msgstr ""
 
-#: libs/metadata/kis_meta_data_value.cc:404
-#: libs/metadata/kis_meta_data_value.cc:443
+#: libs/metadata/kis_meta_data_value.cc:401
+#: libs/metadata/kis_meta_data_value.cc:445
 #, fuzzy, kde-format
 msgid "Invalid value."
 msgstr "Maint y Ddelwedd"
@@ -55479,7 +55479,7 @@ msgstr ""
 #: plugins/impex/jpeg/kis_wdg_options_jpeg.ui:294
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:1001
 #: plugins/impex/webp/kis_wdg_options_webp.ui:846
-#: plugins/metadata/xmp/kis_xmp_io.h:26
+#: plugins/metadata/xmp/kis_xmp_io.h:30
 #, kde-format
 msgid "XMP"
 msgstr ""

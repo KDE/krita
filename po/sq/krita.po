@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koffice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 00:59+0000\n"
+"POT-Creation-Date: 2026-12-24 00:57+0000\n"
 "PO-Revision-Date: 2023-12-13 16:50-0500\n"
 "Last-Translator: Agron Selimaj <as9902613@gmail.com>\n"
 "Language-Team: sq\n"
@@ -22820,8 +22820,8 @@ msgid ""
 "photographic information."
 msgstr ""
 
-#: libs/metadata/kis_meta_data_value.cc:404
-#: libs/metadata/kis_meta_data_value.cc:443
+#: libs/metadata/kis_meta_data_value.cc:401
+#: libs/metadata/kis_meta_data_value.cc:445
 #, fuzzy, kde-format
 msgid "Invalid value."
 msgstr "Ndriçimi"
@@ -55157,7 +55157,7 @@ msgstr ""
 #: plugins/impex/jpeg/kis_wdg_options_jpeg.ui:294
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:1001
 #: plugins/impex/webp/kis_wdg_options_webp.ui:846
-#: plugins/metadata/xmp/kis_xmp_io.h:26
+#: plugins/metadata/xmp/kis_xmp_io.h:30
 #, kde-format
 msgid "XMP"
 msgstr ""

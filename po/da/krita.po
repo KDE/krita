@@ -60,7 +60,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 00:59+0000\n"
+"POT-Creation-Date: 2026-12-24 00:57+0000\n"
 "PO-Revision-Date: 2020-08-01 13:09+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -23725,8 +23725,8 @@ msgstr ""
 "ved at sammenflette listen over ophavsmænd eller beholde identisk "
 "fotografisk information."
 
-#: libs/metadata/kis_meta_data_value.cc:404
-#: libs/metadata/kis_meta_data_value.cc:443
+#: libs/metadata/kis_meta_data_value.cc:401
+#: libs/metadata/kis_meta_data_value.cc:445
 #, kde-format
 msgid "Invalid value."
 msgstr "Ugyldig værdi."
@@ -57981,7 +57981,7 @@ msgstr "IPTC"
 #: plugins/impex/jpeg/kis_wdg_options_jpeg.ui:294
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:1001
 #: plugins/impex/webp/kis_wdg_options_webp.ui:846
-#: plugins/metadata/xmp/kis_xmp_io.h:26
+#: plugins/metadata/xmp/kis_xmp_io.h:30
 #, kde-format
 msgid "XMP"
 msgstr "XMP"

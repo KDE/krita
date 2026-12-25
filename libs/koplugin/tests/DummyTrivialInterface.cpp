@@ -9,5 +9,3 @@
 DummyTrivialInterface::~DummyTrivialInterface()
 {
 }
-
-#include <DummyTrivialInterface.moc>

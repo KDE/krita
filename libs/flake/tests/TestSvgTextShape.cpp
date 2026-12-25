@@ -873,5 +873,3 @@ void TestSvgTextShape::testTextPathOnRange()
 }
 
 KISTEST_MAIN(TestSvgTextShape)
-
-#include "TestSvgTextShape.moc"

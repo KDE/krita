@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: Krita trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:57+0000\n"
-"PO-Revision-Date: 2026-12-14 13:24+0100\n"
+"PO-Revision-Date: 2026-12-25 12:37+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16131,23 +16131,20 @@ msgstr "Priročnik za Krito"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "Prijavi &hrošča …"
+msgstr "Prijavi &težavo …"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "Prijavi &hrošče ali sporoči želje"
+msgstr "Prijavite napake ali druge težave"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -43789,9 +43786,9 @@ msgid "Animation Timeline"
 msgstr "Časovnica animacije"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:154
-#, fuzzy, kde-format
+#, kde-format
 msgid "AutoKey"
-msgstr "Samodejne ključne sličice"
+msgstr "Samodejna ključna sličica"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:157
 #, kde-format
@@ -43801,10 +43798,10 @@ msgstr "Prazna samodejna ključna sličica"
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:159
 #, kde-format
 msgid "AutoKey Duplicate"
-msgstr "Podvoji prazno samodejno ključno sličico"
+msgstr "Podvoji samodejno ključno sličico"
 
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:189
-#, fuzzy, kde-format
+#, kde-format
 msgid "auto key menu"
 msgstr "Meni samodejnih ključnih sličic"
 
@@ -54320,7 +54317,7 @@ msgid "Threshold &level:"
 msgstr "Prag:"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:56
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tone/Gamut Map..."
 msgstr "Preslikaj tone/gamut …"
 
@@ -54350,9 +54347,9 @@ msgid "Piecewise Filmic"
 msgstr "Kosovno filmično (piecewise filmic)"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:162
-#, fuzzy, kde-format
+#, kde-format
 msgid "Use Chroma-Lightness Cusp Map"
-msgstr "Uporabi preslikavo krome-svetlosti cusp"
+msgstr "Uporabi preslikavo krome-svetlosti vrhov"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:163
 #, kde-format
@@ -54360,7 +54357,7 @@ msgid "Minimum Delta E"
 msgstr "Najnižja delta E"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:165
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Use a chroma-lightness cusp map for a faster, if more inaccurate gamut "
@@ -54368,8 +54365,8 @@ msgid ""
 "Delta E."
 msgstr ""
 "Uporabite zemljevid vrhov barvne sile in svetlosti za hitrejše, čeprav manj "
-"natančno preslikavanje barvnega prostora. Deluje le za profile RGB in CMYK, "
-"v nasprotnem primeru se bo uporabilo najmanjše Delta E."
+"natančno preslikovanje barvnega prostora. Deluje le za profile RGB in CMYK, "
+"v nasprotnem primeru bo uporabljena najmanjša delta E."
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:168
 #, kde-format
@@ -54389,7 +54386,7 @@ msgid "Current Maximum White: %1"
 msgstr "Trenutna najvišja raven beline: %1"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.h:28
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tone/Gamut Map"
 msgstr "Preslikava tonov/gamuta"
 
@@ -54401,7 +54398,7 @@ msgstr "Model:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, chkToneMap)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:41
-#, fuzzy, kde-format
+#, kde-format
 msgid "Tone Map"
 msgstr "Preslikava tonov"
 
@@ -54434,7 +54431,7 @@ msgstr "Dolžina palca:"
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, spnToeLength)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:110
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "How much of the dynamic range is in the toe. 0.0 means none, while 1.0 is "
 "half the curve."
@@ -54487,7 +54484,7 @@ msgstr "Kot rame, določa gladkost zamika v polno belino."
 
 #. i18n: ectx: property (title), widget (QGroupBox, chkGamutMap)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:210
-#, fuzzy, kde-format
+#, kde-format
 msgid "Gamut Map"
 msgstr "Preslikava gamuta"
 
@@ -58420,10 +58417,9 @@ msgstr "Shrani podatke o barvnem prostoru"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "Shrani CICP, če je mogoče"
+msgstr "Shrani samo CICP, če je možno"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -61566,7 +61562,7 @@ msgstr "Stopnjevanje"
 
 #. i18n: ectx: property (text), widget (QLabel, lblBuildup)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:52
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Applies strokes directly, building up opacity on the layer unless you use a "
 "blend mode that prevents it, such as Marker or Greater. Not available with "
@@ -61599,13 +61595,13 @@ msgstr "Spni"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:89
-#, fuzzy, kde-format
+#, kde-format
 msgid ""
 "Prevents opacity from building up at all during a stroke, keeping edges soft "
 "and not compounding textures. Also known as \"Soft\" in other software."
 msgstr ""
 "Preprečuje, da bi prekrivnost naraščala med samo potezo, tako da ostajajo "
-"robovi mehki in ne compoundajo tekstur. Znano tudi kot »Mehko« (ang. soft) v "
+"robovi mehki in ne spajajo tekstur. Znano tudi kot »Mehko« (ang. soft) v "
 "drugih programih."
 
 #. i18n: ectx: property (text), widget (QPushButton, customButton)
@@ -66657,11 +66653,9 @@ msgid "Distance at Min Speed:"
 msgstr "Razdalja pri najm. hitrosti:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "Vzorčno besedilo:"
+msgstr "Število vzorcev:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
@@ -71361,60 +71355,3 @@ msgstr ""
 "Preklopite med polnim obsegom in podobsegom.\n"
 "Celoten obseg: [%1, %2]\n"
 "Podobseg: [%3, %4]"
-
-#~ msgctxt "action"
-#~ msgid "Report Bug"
-#~ msgstr "Prijavi hrošča"
-
-#~ msgid "Submit Bug Report"
-#~ msgstr "Pošlji poročilo o napaki"
-
-#~ msgid ""
-#~ "The application for which you wish to submit a bug report - if incorrect, "
-#~ "please use the Report Bug menu item of the correct application"
-#~ msgstr ""
-#~ "Program, za katerega želite oddati poročilo o napakah - če ni pravilna, "
-#~ "uporabite menijski ukaz Report Bug / Poročaj o napaki/hrošču pravega "
-#~ "programa"
-
-#~ msgid "Application: "
-#~ msgstr "Program: "
-
-#~ msgid ""
-#~ "The version of this application - please make sure that no newer version "
-#~ "is available before sending a bug report"
-#~ msgstr ""
-#~ "Različica tega programa - prepričajte se, da pred pošiljanjem poročila o "
-#~ "napaki ni na voljo novejša različica"
-
-#~ msgid "no version set (programmer error)"
-#~ msgstr "različica ni določena (programerska napaka)"
-
-#~ msgid "OS:"
-#~ msgstr "Op. sistem:"
-
-#~ msgid ""
-#~ "<qt><p>Please read <b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">this guide</a></b> for "
-#~ "reporting bugs first!</p><p>To submit a bug report, click on the button "
-#~ "below. This will open a web browser window on <a href=\"https://bugs.kde."
-#~ "org\">https://bugs.kde.org</a> where you will find a form to fill in. </"
-#~ "p><p><b>Please paste the following information into the bug report!</b></"
-#~ "p></qt>"
-#~ msgstr ""
-#~ "<qt><p>Najprej preberite <b><a href=\"https://docs.krita.org/en/"
-#~ "untranslatable_pages/reporting_bugs.html\">ta vodnik</a></b> po poročanju "
-#~ "o hroščih!</p><p>Če želite oddati poročilo o napaki, kliknite spodnji "
-#~ "gumb. To bo odprlo okno spletnega brskalnika na <a href=\"https://bugs."
-#~ "kde.org\">https://bugs.kde.org</a>, kjer boste našli obrazec, ki ga "
-#~ "izpolnite.</p><p><b>Prosimo, prilepite naslednje informacije v poročilo o "
-#~ "napaki!</b></p></qt>"
-
-#~ msgid "&Submit Bug Report"
-#~ msgstr "Pošlji poročilo o &napaki"
-
-#~ msgid "Sample Count at Max Speed:"
-#~ msgstr "Število vzorcev pri najv. hitrosti:"
-
-#~ msgid "Sample Count at Min Speed:"
-#~ msgstr "Število vzorcev pri najm. hitrosti:"

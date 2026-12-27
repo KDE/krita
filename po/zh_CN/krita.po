@@ -23514,7 +23514,7 @@ msgstr "透明度变暗"
 #, kde-format
 msgctxt "Blending mode - Alpha Darken Clamp"
 msgid "Alpha Darken Clamp"
-msgstr "透明度变暗 (钳制)"
+msgstr "透明度变暗 (防叠加)"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:123
 #, kde-format
@@ -38337,7 +38337,7 @@ msgstr "工具箱"
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:190
 #, kde-format
 msgid "Customize Disabled Tools"
-msgstr "自定义禁用的工具"
+msgstr "自定义显示的工具"
 
 #: libs/ui/toolbox/KoToolBoxDocker.cpp:194
 #, kde-format
@@ -60727,7 +60727,7 @@ msgstr "即使笔画与自身重叠，也能保持每条笔画内的不透明度
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:82
 #, kde-format
 msgid "Clamp"
-msgstr "钳制"
+msgstr "防叠加"
 
 #. i18n: ectx: property (text), widget (QLabel, lblClamp)
 #: plugins/paintops/libpaintop/forms/wdgincremental.ui:89
@@ -60736,8 +60736,8 @@ msgid ""
 "Prevents opacity from building up at all during a stroke, keeping edges soft "
 "and not compounding textures. Also known as \"Soft\" in other software."
 msgstr ""
-"在整条笔画中防止不透明度累积，使边缘保持柔和，避免纹理叠加。在其他软件中称"
-"为“柔和”模式。"
+"防止单笔笔画在绘制过程中累积不透明度，使边缘保持柔和，避免纹理叠加。在其他软"
+"件中称为“柔和”模式。"
 
 #. i18n: ectx: property (text), widget (QPushButton, customButton)
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:81

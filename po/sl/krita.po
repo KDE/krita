@@ -22,7 +22,7 @@ msgstr ""
 "Project-Id-Version: Krita trunk\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:57+0000\n"
-"PO-Revision-Date: 2026-12-25 12:37+0100\n"
+"PO-Revision-Date: 2026-12-26 09:40+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -23671,10 +23671,10 @@ msgstr "Izbriši"
 #, kde-format
 msgctxt "Blending mode - Alpha Darken"
 msgid "Alpha Darken"
-msgstr "Potemni alfo"
+msgstr "Zatemni alfo"
 
 #: libs/pigment/KoCompositeOpRegistry.cpp:122
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Blending mode - Alpha Darken Clamp"
 msgid "Alpha Darken Clamp"
 msgstr "Spni zatemenjeno alfo"
@@ -35791,10 +35791,10 @@ msgid "Tyson Tan"
 msgstr "Tyson Tan"
 
 #: libs/ui/kis_splash_screen.cpp:203
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Splash screen option without Kiki"
 msgid "Plain"
-msgstr "Pusto/Osnovno"
+msgstr "Pusto"
 
 #: libs/ui/kis_statusbar.cc:231
 #, kde-format
@@ -45106,7 +45106,7 @@ msgstr ""
 "barvni prostor trenutne slike?"
 
 #: plugins/dockers/lut/lutdocker_dock.cpp:697
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Message for ocio baking progress bar."
 msgid "Baking configuration into image..."
 msgstr "Spajanje prilagoditev v sliko …"
@@ -45209,7 +45209,7 @@ msgstr "Prilagodi črno-bele točke pogleda"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_bakeConfigBtn)
 #: plugins/dockers/lut/wdglut.ui:412
-#, fuzzy, kde-format
+#, kde-format
 msgid "Bake..."
 msgstr "Zapeci ..."
 
@@ -54342,9 +54342,9 @@ msgid "Reinhard"
 msgstr "Reinhard"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:160
-#, fuzzy, kde-format
+#, kde-format
 msgid "Piecewise Filmic"
-msgstr "Kosovno filmično (piecewise filmic)"
+msgstr "Kosovno filmično"
 
 #: plugins/filters/tonegamutmap/KisToneGamutMapFilter.cpp:162
 #, kde-format
@@ -54459,15 +54459,15 @@ msgstr "Dolžina rame:"
 
 #. i18n: ectx: property (toolTip), widget (QDoubleSpinBox, spnShoulderLength)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:156
-#, fuzzy, kde-format
+#, kde-format
 msgid "Determines the maximum white in stops."
 msgstr "Določa največjo stopnjo beline v postojih."
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, spnShoulderLength)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:159
-#, fuzzy, kde-format
+#, kde-format
 msgid " stops"
-msgstr " postankov"
+msgstr " postojev"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: plugins/filters/tonegamutmap/kistonegamutmapwidget.ui:172

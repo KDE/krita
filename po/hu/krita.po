@@ -58,7 +58,7 @@ msgstr ""
 "Project-Id-Version: KOffice 1.6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:57+0000\n"
-"PO-Revision-Date: 2026-12-05 12:36+0100\n"
+"PO-Revision-Date: 2026-12-28 15:52+0100\n"
 "Last-Translator: Benedek Péter <benedekppeter@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -66,7 +66,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.9\n"
 
 #. i18n: Display name of resource, see context: [path-to-resources]/[resource-type]/[resource-filename]
 #, kde-format
@@ -7647,14 +7647,14 @@ msgstr "Objektum tükrözése függőlegesen"
 #, kde-format
 msgctxt "action"
 msgid "Reset Transformations"
-msgstr "Átalakító alaphelyzetbe állítása"
+msgstr "Átalakító alapállapotba"
 
 #. i18n: context: toolTip @ Action (object_transform_reset), Actions (Interaction Tool), ActionCollection (Tools)
 #: krita/data/actions/InteractionTool.action:252
 #, kde-format
 msgctxt "action"
 msgid "Reset object transformations"
-msgstr "Az objektum transzformációinak alaphelyzetbe állítása"
+msgstr "Az objektum transzformációinak alapállapotba állítása"
 
 #. i18n: context: text @ Action (object_unite), Actions (Interaction Tool), ActionCollection (Tools)
 #: krita/data/actions/InteractionTool.action:261
@@ -12025,8 +12025,7 @@ msgctxt "action"
 msgid ""
 "Toggle layer soloing, temporarily disabling visibility of all non-child "
 "layers."
-msgstr ""
-"Réteg szólózása ki/be, ideiglenesen elrejti az összes nem gyermekréteget."
+msgstr "Réteg szólózása ki/be, ideiglenesen elrejt minden nem gyermekréteget."
 
 #. i18n: context: iconText @ Action (toggle_layer_soloing), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:2869
@@ -12278,7 +12277,7 @@ msgstr "Minden réteg"
 #, kde-format
 msgctxt "action"
 msgid "Select all layers"
-msgstr "Összes réteg kijelölése"
+msgstr "Minden réteg kijelölése"
 
 #. i18n: context: text @ Action (select_visible_layers), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3046
@@ -12824,7 +12823,7 @@ msgstr "Rétegek nyírása"
 #, kde-format
 msgctxt "action"
 msgid "Mirror All Layers Hori&zontally"
-msgstr "Összes réteg tükrözése víz&szintesen"
+msgstr "Minden réteg tükrözése víz&szintesen"
 
 #. i18n: context: toolTip @ Action (mirrorAllNodesX), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (mirrorAllNodesX), Actions (Layers), ActionCollection (Krita)
@@ -12834,14 +12833,14 @@ msgstr "Összes réteg tükrözése víz&szintesen"
 #, kde-format
 msgctxt "action"
 msgid "Mirror All Layers Horizontally"
-msgstr "Összes réteg tükrözése vízszintesen"
+msgstr "Minden réteg tükrözése vízszintesen"
 
 #. i18n: context: text @ Action (mirrorAllNodesY), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3430
 #, kde-format
 msgctxt "action"
 msgid "Mirror All Layers &Vertically"
-msgstr "Összes réteg tükrözése &függőlegesen"
+msgstr "Minden réteg tükrözése &függőlegesen"
 
 #. i18n: context: toolTip @ Action (mirrorAllNodesY), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (mirrorAllNodesY), Actions (Layers), ActionCollection (Krita)
@@ -12851,14 +12850,14 @@ msgstr "Összes réteg tükrözése &függőlegesen"
 #, kde-format
 msgctxt "action"
 msgid "Mirror All Layers Vertically"
-msgstr "Összes réteg tükrözése függőlegesen"
+msgstr "Minden réteg tükrözése függőlegesen"
 
 #. i18n: context: text @ Action (rotateAllLayers), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3442
 #, kde-format
 msgctxt "action"
 msgid "&Rotate All Layers..."
-msgstr "Összes réteg &forgatása..."
+msgstr "Minden réteg &forgatása..."
 
 #. i18n: context: toolTip @ Action (rotateAllLayers), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (rotateAllLayers), Actions (Layers), ActionCollection (Krita)
@@ -12868,14 +12867,14 @@ msgstr "Összes réteg &forgatása..."
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers"
-msgstr "Összes réteg forgatása"
+msgstr "Minden réteg forgatása"
 
 #. i18n: context: text @ Action (rotateAllLayersCW90), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3454
 #, kde-format
 msgctxt "action"
 msgid "Rotate All &Layers 90° to the Right"
-msgstr "Összes réteg forgatása 90°-kal &jobbra"
+msgstr "Minden réteg forgatása 90°-kal &jobbra"
 
 #. i18n: context: toolTip @ Action (rotateAllLayersCW90), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (rotateAllLayersCW90), Actions (Layers), ActionCollection (Krita)
@@ -12885,14 +12884,14 @@ msgstr "Összes réteg forgatása 90°-kal &jobbra"
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers 90° to the Right"
-msgstr "Összes réteg forgatása 90°-kal jobbra"
+msgstr "Minden réteg forgatása 90°-kal jobbra"
 
 #. i18n: context: text @ Action (rotateAllLayersCCW90), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3466
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers &90° to the Left"
-msgstr "Összes réteg forgatása 90°-kal &balra"
+msgstr "Minden réteg forgatása 90°-kal &balra"
 
 #. i18n: context: toolTip @ Action (rotateAllLayersCCW90), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (rotateAllLayersCCW90), Actions (Layers), ActionCollection (Krita)
@@ -12902,14 +12901,14 @@ msgstr "Összes réteg forgatása 90°-kal &balra"
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers 90° to the Left"
-msgstr "Összes réteg forgatása 90°-kal balra"
+msgstr "Minden réteg forgatása 90°-kal balra"
 
 #. i18n: context: text @ Action (rotateAllLayers180), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3478
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers &180°"
-msgstr "Összes réteg forgatása &180°-kal"
+msgstr "Minden réteg forgatása &180°-kal"
 
 #. i18n: context: toolTip @ Action (rotateAllLayers180), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (rotateAllLayers180), Actions (Layers), ActionCollection (Krita)
@@ -12919,14 +12918,14 @@ msgstr "Összes réteg forgatása &180°-kal"
 #, kde-format
 msgctxt "action"
 msgid "Rotate All Layers 180°"
-msgstr "Összes réteg forgatása 180°-kal"
+msgstr "Minden réteg forgatása 180°-kal"
 
 #. i18n: context: text @ Action (scaleAllLayers), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3490
 #, kde-format
 msgctxt "action"
 msgid "Scale All &Layers to new Size..."
-msgstr "Összes réteg mére&tezése..."
+msgstr "Minden réteg mére&tezése..."
 
 #. i18n: context: toolTip @ Action (scaleAllLayers), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (scaleAllLayers), Actions (Layers), ActionCollection (Krita)
@@ -12936,14 +12935,14 @@ msgstr "Összes réteg mére&tezése..."
 #, kde-format
 msgctxt "action"
 msgid "Scale All Layers to new Size"
-msgstr "Összes réteg méretezése"
+msgstr "Minden réteg méretezése"
 
 #. i18n: context: text @ Action (shearAllLayers), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3502
 #, kde-format
 msgctxt "action"
 msgid "&Shear All Layers..."
-msgstr "Összes réteg &nyírása..."
+msgstr "Minden réteg &nyírása..."
 
 #. i18n: context: toolTip @ Action (shearAllLayers), Actions (Layers), ActionCollection (Krita)
 #. i18n: context: iconText @ Action (shearAllLayers), Actions (Layers), ActionCollection (Krita)
@@ -12953,7 +12952,7 @@ msgstr "Összes réteg &nyírása..."
 #, kde-format
 msgctxt "action"
 msgid "Shear All Layers"
-msgstr "Összes réteg nyírása"
+msgstr "Minden réteg nyírása"
 
 #. i18n: context: text @ Action (offsetlayer), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3514
@@ -13816,7 +13815,7 @@ msgstr "Dokumentuminformáció"
 #, kde-format
 msgctxt "action"
 msgid "&Close All"
-msgstr "Összes &bezárása"
+msgstr "Mind &bezárása"
 
 #. i18n: context: toolTip @ Action (file_close_all), Actions (File), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (file_close_all), Actions (File), ActionCollection (Menu)
@@ -13826,7 +13825,7 @@ msgstr "Összes &bezárása"
 #, kde-format
 msgctxt "action"
 msgid "Close All"
-msgstr "Összes bezárása"
+msgstr "Mind bezárása"
 
 #. i18n: context: text @ Action (file_close), Actions (File), ActionCollection (Menu)
 #: krita/kritamenu.action:237
@@ -14694,7 +14693,7 @@ msgstr "Rajzvászon forgatásának visszaállítása"
 #, kde-format
 msgctxt "action"
 msgid "Reset Display"
-msgstr "Megjelenítés alaphelyzetbe állítása"
+msgstr "Megjelenítés alapállapotba"
 
 #. i18n: context: toolTip @ Action (reset_display), Actions (View), ActionCollection (Menu)
 #: krita/kritamenu.action:876
@@ -15149,7 +15148,7 @@ msgstr "Nem használt képadatok törlése"
 #, kde-format
 msgctxt "action"
 msgid "Removes all fully transparent pixels from the image storage"
-msgstr "Eltávolítja az összes teljesen átlátszó pixelt a képtárolóból"
+msgstr "Eltávolít minden teljesen átlátszó pixelt a képtárolóból"
 
 #. i18n: context: text @ Action (resizeimagetolayer), Actions (Image), ActionCollection (Menu)
 #: krita/kritamenu.action:1209
@@ -15411,7 +15410,7 @@ msgstr "Mind kijelölése"
 #, kde-format
 msgctxt "action"
 msgid "Select All"
-msgstr "Összes kijelölése"
+msgstr "Mind kijelölése"
 
 #. i18n: context: text @ Action (deselect), Actions (Select), ActionCollection (Menu)
 #: krita/kritamenu.action:1393
@@ -16110,21 +16109,21 @@ msgstr "Aktív szerzői profil"
 #, kde-format
 msgctxt "action"
 msgid "Reset All Settings"
-msgstr "Összes beállítás visszaállítása"
+msgstr "Minden beállítás alapállapotba"
 
 #. i18n: context: toolTip @ Action (reset_configurations), Actions (Settings), ActionCollection (Menu)
 #: krita/kritamenu.action:1899
 #, kde-format
 msgctxt "action"
 msgid "Reset All Settings to Default"
-msgstr "Összes beállítás visszaállítása az alapértelmezettre"
+msgstr "Minden beállítás visszaállítása az alapértelmezettre"
 
 #. i18n: context: iconText @ Action (reset_configurations), Actions (Settings), ActionCollection (Menu)
 #: krita/kritamenu.action:1900
 #, kde-format
 msgctxt "action"
 msgid "Reset Settings"
-msgstr "Beállítások visszaállítása"
+msgstr "Beállítások alapállapotba"
 
 #. i18n: context: text @ Action (options_configure_keybinding), Actions (Settings), ActionCollection (Menu)
 #: krita/kritamenu.action:1907
@@ -16176,23 +16175,20 @@ msgstr "Krita kézikönyv"
 
 #. i18n: context: text @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1943
-#, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "&Report Bug..."
+#, kde-format
 msgctxt "action"
 msgid "&Report Issue..."
-msgstr "&Hiba jelentése..."
+msgstr "&Hiba bejelentése…"
 
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: toolTip @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (help_report_bug), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1945 krita/kritamenu.action:1946
-#, fuzzy, kde-format
-#| msgid "&Report Bugs or Wishes"
+#, kde-format
 msgctxt "action"
 msgid "Report bugs or other issues"
-msgstr "&Hibák vagy kívánságok jelentése"
+msgstr "Hibák vagy egyéb problémák bejelentése"
 
 #. i18n: context: text @ Action (help_about_app), Actions (Help), ActionCollection (Menu)
 #: krita/kritamenu.action:1953
@@ -19054,7 +19050,7 @@ msgstr "%1 karakterjel változat."
 #, kde-format
 msgctxt "@title"
 msgid "Access All Alternates"
-msgstr "Az összes alternatíva elérése"
+msgstr "Minden alternatíva elérése"
 
 #: libs/flake/text/KoOpenTypeFeatureInfoFactory.cpp:25
 #, kde-format
@@ -21811,8 +21807,8 @@ msgid ""
 "Replicate pixels in the image. Preserves all the original detail, but can "
 "produce jagged effects."
 msgstr ""
-"Megismétli a kép pixeleit. Megőrzi az összes eredeti részletet, de "
-"fűrészfogas éleket okozhat."
+"Megismétli a kép pixeleit. Megőriz minden eredeti részletet, de fűrészfogas "
+"éleket okozhat."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSmoothingType)
 #: libs/image/kis_filter_strategy.h:108
@@ -22928,7 +22924,7 @@ msgstr "Eldobás"
 #: libs/metadata/kis_meta_data_merge_strategy_p.cc:43
 #, kde-format
 msgid "Drop all meta data"
-msgstr "Összes metaadat eldobása"
+msgstr "Minden metaadat eldobása"
 
 #: libs/metadata/kis_meta_data_merge_strategy_p.cc:72
 #, kde-format
@@ -24743,7 +24739,7 @@ msgstr "Miniatűr"
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.ui:919
 #, kde-format
 msgid "All"
-msgstr "Összes"
+msgstr "Mind"
 
 #: libs/resources/KisTagModel.cpp:152 libs/resources/KisTagModel.cpp:311
 #, kde-format
@@ -25158,7 +25154,7 @@ msgstr "Visszaállítás"
 #: libs/ui/actions/kis_selection_action_factories.cpp:80
 msgctxt "(qtundo-format)"
 msgid "Select All"
-msgstr "Összes kijelölése"
+msgstr "Mind kijelölése"
 
 #: libs/ui/actions/kis_selection_action_factories.cpp:167
 #: libs/ui/KisView.cpp:784
@@ -26018,7 +26014,7 @@ msgstr ""
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:146
 #, kde-format
 msgid "Reset"
-msgstr "Visszaállítás"
+msgstr "Alapállapot"
 
 #: libs/ui/animation/VideoExportOptionsDialog.cpp:38
 #, kde-format
@@ -27297,7 +27293,8 @@ msgid ""
 "filter all other keyframe selected in the Animation Timeline docker."
 msgstr ""
 "A jelenleg látható képkocka szűrésén kívül\n"
-"szűrje az animációs idővonal dokkolóban kijelölt összes többi kulcskockát is."
+"szűrje az animációs idővonal dokkolóban kijelölt minden további kulcskockát "
+"is."
 
 #: libs/ui/dialogs/kis_dlg_filter.cpp:139
 #, kde-format
@@ -28038,18 +28035,16 @@ msgid " fps"
 msgstr " fps"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2335
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Default"
 msgstr "Alapértelmezett"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2336
-#, fuzzy, kde-format
-#| msgid "%1 (software)"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "X11 (stable)"
-msgstr "%1 (szoftver)"
+msgstr "X11 (stabil)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2339
 #, kde-format
@@ -28058,12 +28053,15 @@ msgid ""
 "Stable, has proper tablet support, but may lack color management when "
 "working on a Wayland desktop via XWayland compatibility layer."
 msgstr ""
+"Stabil, megfelelő táblagép támogatással rendelkezik, de Wayland asztali "
+"környezeten az XWayland kompatibilitási rétegen keresztül futtatva "
+"hiányozhat belőle a színkezelés."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2342
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Wayland (experimental)"
-msgstr ""
+msgstr "Wayland (kísérleti)"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2345
 #, kde-format
@@ -28072,10 +28070,12 @@ msgid ""
 "Experimental, may have issues with tablet support, has correct color "
 "management on Wayland desktop, required for HDR support."
 msgstr ""
+"Kísérleti, előfordulhatnak problémák a táblagép támogatással, Wayland "
+"asztali környezeten megfelelő színkezeléssel rendelkezik, és a HDR-"
+"támogatáshoz szükséges."
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2369
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "display protocol"
 msgid "Unknown"
 msgstr "Ismeretlen"
@@ -28085,6 +28085,8 @@ msgstr "Ismeretlen"
 msgctxt "@info:tooltip"
 msgid "<p>Selects a preferred display protocol. Needs restart.</p>"
 msgstr ""
+"<p>Kiválasztja a preferált megjelenítési protokollt. Újraindítást igényel.</"
+"p>"
 
 #: libs/ui/dialogs/kis_dlg_preferences.cc:2396
 #, kde-format
@@ -29115,7 +29117,7 @@ msgstr "Hírek"
 #: libs/ui/forms/KisWelcomePage.ui:1311
 #, kde-format
 msgid "Mark all as read"
-msgstr "Összes megjelölése olvasottként"
+msgstr "Mind megjelölése olvasottként"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnNewsOptions)
 #: libs/ui/forms/KisWelcomePage.ui:1337
@@ -29294,7 +29296,7 @@ msgstr "Létrehozva:"
 #: libs/ui/forms/koDocumentInfoAboutWidget.ui:138
 #, kde-format
 msgid "Total editing ti&me:"
-msgstr "Összes szerkesztési i&dő:"
+msgstr "Minden szerkesztési i&dő:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #. i18n: ectx: property (text), widget (QLabel, lbCommentsDesc)
@@ -29324,7 +29326,7 @@ msgstr "Útvonal:"
 #: libs/ui/forms/koDocumentInfoAboutWidget.ui:197
 #, kde-format
 msgid "&Reset"
-msgstr "&Alaphelyzet"
+msgstr "&Alapállapot"
 
 #. i18n: ectx: property (text), widget (QLabel, lblTitleDesc)
 #: libs/ui/forms/koDocumentInfoAboutWidget.ui:228
@@ -29631,10 +29633,9 @@ msgstr "Alapértelmezett színmodell használata új képekhez"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPasteBehaviour)
 #: libs/ui/forms/wdgcolorsettings.ui:77
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When pasting into Krita from other applications"
-msgstr "Más alkalmazásokból a Kritába való beillesztéskor"
+msgstr "Más alkalmazásokból a Kritába történő beillesztéskor."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioPasteWeb)
 #: libs/ui/forms/wdgcolorsettings.ui:83
@@ -29696,23 +29697,23 @@ msgstr "Színprofil az importált EXR fájlokhoz:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPickedColorColorSpace)
 #: libs/ui/forms/wdgcolorsettings.ui:171
-#, fuzzy, kde-format
-#| msgid "When Pasting Into Krita From Other Applications"
+#, kde-format
 msgid "When picking color from other applications"
-msgstr "Más alkalmazásokból a Kritába való beillesztéskor"
+msgstr "Más alkalmazásokból történő színmintavételezéskor"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeSRgb)
 #: libs/ui/forms/wdgcolorsettings.ui:177
-#, fuzzy, kde-format
-#| msgid "Direct (Recommended)"
+#, kde-format
 msgid "Assume sRGB (recommended)"
-msgstr "Közvetlen (ajánlott)"
+msgstr "sRGB feltételezése (ajánlott)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioAssumeRec709G22)
 #: libs/ui/forms/wdgcolorsettings.ui:184
 #, kde-format
 msgid "Assume Rec 709 with gamma 2.2 (may be necessary for some desktops)"
 msgstr ""
+"Rec 709 feltételezése 2.2-es gammával (egyes asztali környezeteknél "
+"szükséges lehet)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, lblRenderingIntent)
 #: libs/ui/forms/wdgcolorsettings.ui:201
@@ -30027,18 +30028,15 @@ msgstr "Rajzvászon gyorsítás"
 
 #. i18n: ectx: property (text), widget (QLabel, lblPreferredDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:54
-#, fuzzy, kde-format
-#| msgctxt "@info:radiobutton"
-#| msgid "Preferred Space"
+#, kde-format
 msgid "Preferred display protocol:"
-msgstr "Előnyben részesített munkaszíntér"
+msgstr "Preferált megjelenítési protokoll:"
 
 #. i18n: ectx: property (text), widget (QLabel, lblCurrentDisplayProtocol)
 #: libs/ui/forms/wdgdisplaysettings.ui:71
-#, fuzzy, kde-format
-#| msgid "Current Display Format"
+#, kde-format
 msgid "Current display protocol:"
-msgstr "Jelenlegi megjelenítési formátum"
+msgstr "Jelenlegi megjelenítési protokoll:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpOpenGL)
 #: libs/ui/forms/wdgdisplaysettings.ui:93
@@ -32498,7 +32496,7 @@ msgstr "Terület kitöltése a háttérszínnel"
 #: libs/ui/forms/wdgpaintopsettings.ui:947
 #, kde-format
 msgid "Reset area to white"
-msgstr "Terület alaphelyzetbe és fehérre állítása"
+msgstr "Terület alapállapotba és fehérre állítása"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, WdgPasteFormat)
 #: libs/ui/forms/wdgPasteFormat.ui:20
@@ -32542,7 +32540,7 @@ msgid ""
 "metadata or color profile."
 msgstr ""
 "A forrásalkalmazástól függően előfordulhat, hogy nem rendelkezik az eredeti "
-"összes metaadatával vagy színprofiljával."
+"minden metaadatával vagy színprofiljával."
 
 #. i18n: ectx: property (text), widget (QRadioButton, btnUseBitmap)
 #: libs/ui/forms/wdgPasteFormat.ui:118
@@ -32797,7 +32795,7 @@ msgstr "AVX vektoroptimalizációk kikapcsolása"
 #: libs/ui/forms/wdgperformancesettings.ui:388
 #, kde-format
 msgid "Disable all vector optimizations"
-msgstr "Összes vektoroptimalizáció kikapcsolása"
+msgstr "Minden vektoroptimalizáció kikapcsolása"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkProgressReporting)
 #: libs/ui/forms/wdgperformancesettings.ui:395
@@ -33965,7 +33963,7 @@ msgstr "%1 másolata"
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset All Profiles"
-msgstr "Összes profil alaphelyzetbe állítása"
+msgstr "Minden profil alapállapotba"
 
 #: libs/ui/input/config/kis_edit_profiles_dialog.cpp:83
 #, kde-format
@@ -33983,7 +33981,7 @@ msgstr "Duplikálás"
 #: libs/ui/input/config/kis_edit_profiles_dialog.ui:34
 #, kde-format
 msgid "Reset All"
-msgstr "Mind alaphelyzetbe"
+msgstr "Minden alapállapotba"
 
 #. i18n: ectx: property (text), widget (QPushButton, renameButton)
 #: libs/ui/input/config/kis_edit_profiles_dialog.ui:51
@@ -34274,7 +34272,7 @@ msgstr "Gamma -0.2"
 #: libs/ui/input/kis_gamma_exposure_action.cpp:79
 #, kde-format
 msgid "Reset Exposure and Gamma"
-msgstr "Expozíció és gamma alaphelyzetbe állítása"
+msgstr "Expozíció és gamma alapállapotba állítása"
 
 #: libs/ui/input/kis_pan_action.cpp:42
 #, kde-format
@@ -34344,7 +34342,7 @@ msgstr "Forgatás jobbra"
 #: libs/ui/input/kis_rotate_canvas_action.cpp:53
 #, kde-format
 msgid "Reset Rotation"
-msgstr "Forgatás alaphelyzetbe"
+msgstr "Forgatás alapállapotba"
 
 #: libs/ui/input/kis_select_layer_action.cpp:116
 #, kde-format
@@ -34364,7 +34362,7 @@ msgstr "Legfelső réteg kijelölése (kijelölés cseréje)"
 #: libs/ui/input/kis_select_layer_action.cpp:122
 #, kde-format
 msgid "Select All Layers (Replace Selection)"
-msgstr "Összes réteg kijelölése (kijelölés cseréje)"
+msgstr "Minden réteg kijelölése (kijelölés cseréje)"
 
 #: libs/ui/input/kis_select_layer_action.cpp:124
 #, kde-format
@@ -34379,7 +34377,7 @@ msgstr "Legfelső réteg kijelölése (hozzáadás a kijelöléshez)"
 #: libs/ui/input/kis_select_layer_action.cpp:128
 #, kde-format
 msgid "Select All Layers (Add to Selection)"
-msgstr "Összes réteg kijelölése (hozzáadás a kijelöléshez)"
+msgstr "Minden réteg kijelölése (hozzáadás a kijelöléshez)"
 
 #: libs/ui/input/kis_select_layer_action.cpp:130
 #, kde-format
@@ -34390,7 +34388,7 @@ msgstr "Kijelölés menüből (hozzáadás a kijelöléshez)"
 #, kde-format
 msgctxt "Menu entry for the select layer under cursor canvas input action"
 msgid "Select all layers"
-msgstr "Összes réteg kijelölése"
+msgstr "Minden réteg kijelölése"
 
 #: libs/ui/input/kis_shortcut_configuration.cpp:300
 #, kde-format
@@ -34921,7 +34919,7 @@ msgstr "Radír-előbeállítás ki/be"
 #: libs/ui/input/KisTouchGestureAction.cpp:26
 #, kde-format
 msgid "Reset Display"
-msgstr "Megjelenítés alaphelyzetbe állítása"
+msgstr "Megjelenítés alapállapotba"
 
 #: libs/ui/input/KisTouchGestureAction.cpp:27
 #, kde-format
@@ -35085,7 +35083,7 @@ msgstr "Előtér- és &háttérszín felcserélése"
 #: libs/ui/kis_control_frame.cpp:180
 #, kde-format
 msgid "&reset Foreground and Background Colors"
-msgstr "Előtér- és háttérszín a&laphelyzetbe állítása"
+msgstr "Előtér- és háttérszín a&lapállapotba állítása"
 
 #: libs/ui/kis_control_frame.cpp:196
 #, kde-format
@@ -35477,12 +35475,12 @@ msgstr[1] "%1 réteg tükrözése függőlegesen"
 #: libs/ui/kis_node_manager.cpp:1156
 msgctxt "(qtundo-format)"
 msgid "Mirror All Layers Horizontally"
-msgstr "Összes réteg tükrözése vízszintesen"
+msgstr "Minden réteg tükrözése vízszintesen"
 
 #: libs/ui/kis_node_manager.cpp:1163
 msgctxt "(qtundo-format)"
 msgid "Mirror All Layers Vertically"
-msgstr "Összes réteg tükrözése függőlegesen"
+msgstr "Minden réteg tükrözése függőlegesen"
 
 #: libs/ui/kis_node_manager.cpp:1295
 #, kde-format
@@ -35790,7 +35788,7 @@ msgstr ""
 #: plugins/dockers/recorder/recorder_snapshots_manager.ui:205
 #, kde-format
 msgid "Select All"
-msgstr "Összes kijelölése"
+msgstr "Mind kijelölése"
 
 #: libs/ui/kis_selection_actions_panel.cpp:93
 #, kde-format
@@ -36248,7 +36246,7 @@ msgid ""
 "\n"
 "Restart Krita for changes to take effect."
 msgstr ""
-"A Krita beállításai alaphelyzetbe álltak!\n"
+"A Krita beállításai alapállapotba álltak!\n"
 "\n"
 "Biztonsági másolat készült ide: %1\n"
 "\n"
@@ -36400,7 +36398,7 @@ msgid ""
 "If you press OK, selected files will be recovered, the unselected files "
 "discarded."
 msgstr ""
-"Ha a Mégse gombot választja, az összes helyreállítható fájl megmarad.\n"
+"Ha a Mégse gombot választja, minden helyreállítható fájl megmarad.\n"
 "Ha az OK gombot választja, a kijelölt fájlok helyre lesznek állítva, a nem "
 "kijelöltek pedig el lesznek vetve."
 
@@ -39556,7 +39554,7 @@ msgid ""
 "intended for the web, or otherwise simple images."
 msgstr ""
 "<b>8 bites egész</b>: Az alapértelmezett csatornánkénti színmélység. Minden "
-"csatorna 256 lehetséges értékkel rendelkezik, így az összes szín száma 256 "
+"csatorna 256 lehetséges értékkel rendelkezik, így minden szín száma 256 "
 "emelve a csatornák számával. Használata webes célú vagy egyébként egyszerű "
 "képekhez javasolt."
 
@@ -39801,7 +39799,7 @@ msgid ""
 "to actually edit images in the IdentityRGB working space.</p>"
 msgstr ""
 "<p>Az IdentityRGB munkatér azért került be a profilcsomagba, mert "
-"matematikailag ez a legkézenfekvőbb módja az összes látható szín "
+"matematikailag ez a legkézenfekvőbb módja minden látható szín "
 "befoglalásának, bár nagyobb arányban tartalmaz képzeletbeli színeket, mint "
 "az ACES és az AllColorsRGB színterek. Nem tudok olyan okot mondani, ami "
 "miatt bárki is ténylegesen az IdentityRGB munkatérben szeretne képeket "
@@ -40101,7 +40099,7 @@ msgstr "Auto"
 #, kde-format
 msgctxt "combo box: show all layers"
 msgid "All"
-msgstr "Összes"
+msgstr "Mind"
 
 #: libs/ui/widgets/kis_color_filter_combo.cpp:225
 #, kde-format
@@ -40186,7 +40184,7 @@ msgstr "Szűrés színjelölő szerint..."
 #: libs/ui/widgets/kis_layer_filter_widget.cpp:81
 #, kde-format
 msgid "Reset Filters"
-msgstr "Szűrők alaphelyzetbe"
+msgstr "Szűrők alapállapotba"
 
 #: libs/ui/widgets/kis_lod_availability_widget.cpp:31
 #, kde-format
@@ -40465,7 +40463,7 @@ msgstr "Aktív csoportban talált területek kijelölése"
 #: libs/ui/widgets/kis_selection_options.cc:271
 #, kde-format
 msgid "Select regions found from the merging of all layers"
-msgstr "Területek kijelölése az összes réteg összevonásából"
+msgstr "Területek kijelölése minden réteg összevonásából"
 
 #: libs/ui/widgets/kis_selection_options.cc:273
 #, kde-format
@@ -41286,7 +41284,7 @@ msgstr "Szög tükrözése vízszintesen és függőlegesen"
 #, kde-format
 msgctxt "Reset the angle to a predefined value"
 msgid "Reset angle"
-msgstr "Szög alaphelyzetbe"
+msgstr "Szög alapállapotba"
 
 #: libs/widgets/KisDlgInternalColorSelector.cpp:94
 #: plugins/dockers/palettedocker/palettedocker_dock.cpp:124
@@ -41814,7 +41812,7 @@ msgstr ""
 #, kde-format
 msgctxt "Menu action to select all text in the slider spin box"
 msgid "&Select All"
-msgstr "Ö&sszes kijelölése"
+msgstr "M&ind kijelölése"
 
 #: libs/widgetutils/kis_slider_spin_box_p.h:553
 #, kde-format
@@ -42060,13 +42058,13 @@ msgid ""
 "Do you really want to reset all toolbars of this application to their "
 "default? The changes will be applied immediately."
 msgstr ""
-"Valóban vissza kívánja állítani az alkalmazás összes eszköztárát az "
+"Valóban vissza kívánja állítani az alkalmazás minden eszköztárát az "
 "alapértelmezettre? A módosítások azonnal életbe lépnek."
 
 #: libs/widgetutils/xmlgui/kedittoolbar.cpp:677
 #, kde-format
 msgid "Reset Toolbars"
-msgstr "Eszköztárak alaphelyzetbe"
+msgstr "Eszköztárak alapállapotba"
 
 #: libs/widgetutils/xmlgui/kedittoolbar.cpp:1002
 #, kde-format
@@ -42118,7 +42116,7 @@ msgstr "%1"
 msgid ""
 "This element will be replaced with all the elements of an embedded component."
 msgstr ""
-"Ezt az elemet egy beágyazott komponens összes eleme fogja helyettesíteni."
+"Ezt az elemet egy beágyazott komponens minden eleme fogja helyettesíteni."
 
 #: libs/widgetutils/xmlgui/kedittoolbar.cpp:1241
 #, kde-format
@@ -43242,7 +43240,7 @@ msgstr "YCbCr/F32 hisztogram"
 #: plugins/dockers/advancedcolorselector/kis_color_history.cpp:32
 #, kde-format
 msgid "Clear all color history"
-msgstr "Összes színelőzmény törlése"
+msgstr "Minden színelőzmény törlése"
 
 #: plugins/dockers/advancedcolorselector/kis_color_selector_ng_dock.cpp:24
 #: plugins/dockers/advancedcolorselector/kis_color_selector_settings.cpp:43
@@ -43733,7 +43731,7 @@ msgstr "Kékebb/Sárgább: "
 #, kde-format
 msgctxt "Reset to default"
 msgid "Reset"
-msgstr "Visszaállítás"
+msgstr "Alapállapot"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:61
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:264
@@ -43794,8 +43792,7 @@ msgstr "Audió menü"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:187
 #: plugins/dockers/animation/KisAnimTimelineDocker.cpp:247
-#, fuzzy, kde-format
-#| msgid "duration and timing menu"
+#, kde-format
 msgid "Duration and timing menu"
 msgstr "Időtartam és időzítés menü"
 
@@ -43830,12 +43827,12 @@ msgstr "Rétegműveletek"
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:288
 #, kde-format
 msgid "Reset Channel"
-msgstr "Csatorna alaphelyzetbe"
+msgstr "Csatorna alapállapotba"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:294
 #, kde-format
 msgid "Reset All Channels"
-msgstr "Összes csatorna alaphelyzetbe"
+msgstr "Minden csatorna alapállapotba"
 
 #: plugins/dockers/animation/KisAnimCurvesDocker.cpp:647
 msgctxt "(qtundo-format)"
@@ -44364,7 +44361,7 @@ msgstr "Telítettség megfordítása"
 #: plugins/dockers/artisticcolorselector/forms/wdgWheelPreferencesPopup.ui:157
 #, kde-format
 msgid "Reset to default"
-msgstr "Alapértelmezés visszaállítása"
+msgstr "Visszaállítás alapállapotba"
 
 #: plugins/dockers/brushhud/brushhud_dock.cpp:20
 #, kde-format
@@ -45165,7 +45162,7 @@ msgstr "Luminancia"
 #: plugins/dockers/lut/lutdocker_dock.cpp:556
 #, kde-format
 msgid "All Channels"
-msgstr "Összes csatorna"
+msgstr "Minden csatorna"
 
 #: plugins/dockers/lut/lutdocker_dock.cpp:624
 #, kde-format
@@ -46567,7 +46564,7 @@ msgstr "Nézet"
 #, kde-format
 msgctxt "list view fields visibility"
 msgid "All"
-msgstr "Összes"
+msgstr "Mind"
 
 #. i18n: ectx: property (text), widget (QRadioButton, btnThumbnailsView)
 #: plugins/dockers/storyboarddocker/wdgarrangemenu.ui:77
@@ -49564,7 +49561,7 @@ msgstr "Kijelölés &megszüntetése"
 #: plugins/extensions/colorspaceconversion/colorspaceconversion.cc:67
 #, kde-format
 msgid "Convert All Layers From %1"
-msgstr "Összes réteg konvertálása innen: %1"
+msgstr "Minden réteg konvertálása innen: %1"
 
 #: plugins/extensions/colorspaceconversion/colorspaceconversion.cc:93
 #, kde-format
@@ -52089,8 +52086,8 @@ msgid ""
 "Make a backup of all your tags in the resource folder so they won't get lost "
 "on upgrading Krita"
 msgstr ""
-"Készítsen biztonsági mentést az összes címkéről az erőforrásmappában, hogy "
-"azok ne vesszenek el a Krita frissítésekor"
+"Készítsen biztonsági mentést minden címkéről az erőforrásmappában, hogy azok "
+"ne vesszenek el a Krita frissítésekor"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnExtractTagsToResourceFolder)
 #: plugins/extensions/resourcemanager/WdgDlgResourceManager.ui:119
@@ -52277,7 +52274,7 @@ msgid ""
 "Activate only the current channel for the new node, deactivate all other "
 "channels."
 msgstr ""
-"Csak a jelenlegi csatorna aktiválása az új csomóponthoz, az összes többi "
+"Csak a jelenlegi csatorna aktiválása az új csomóponthoz, minden további "
 "csatorna deaktiválása."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkActivateCurrentChannel)
@@ -52933,7 +52930,7 @@ msgid ""
 "be used. All curves will be reset."
 msgstr ""
 "A jelenlegi konfiguráció egy másik színtérhez készült, és nem használható. "
-"Minden görbe alaphelyzetbe kerül."
+"Minden görbe alapállapotba kerül."
 
 #: plugins/filters/colorsfilters/kis_perchannel_filter.cpp:161
 #, kde-format
@@ -52955,7 +52952,7 @@ msgstr "Világosság"
 #: plugins/filters/colorsfilters/wdg_color_balance.ui:75
 #, kde-format
 msgid "Reset Shadows  "
-msgstr "Árnyékok alaphelyzetbe "
+msgstr "Árnyékok alapállapotba "
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_18)
@@ -52979,13 +52976,13 @@ msgstr "Kék  "
 #: plugins/filters/colorsfilters/wdg_color_balance.ui:205
 #, kde-format
 msgid "Reset Midtones  "
-msgstr "Közepes tónusok visszaállítása  "
+msgstr "Közepes tónusok alapállapotba  "
 
 #. i18n: ectx: property (text), widget (QPushButton, pushResetHighlights)
 #: plugins/filters/colorsfilters/wdg_color_balance.ui:335
 #, kde-format
 msgid "Reset Highlights"
-msgstr "Csúcsfények alaphelyzetbe"
+msgstr "Csúcsfények alapállapotba"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkPreserveLuminosity)
 #: plugins/filters/colorsfilters/wdg_color_balance.ui:362
@@ -53694,7 +53691,7 @@ msgid ""
 msgstr ""
 "A jelenlegi beállítások egy másik színtérhez készültek, így nem "
 "használhatók.\n"
-"A csatornák alaphelyzetbe kerülnek."
+"A csatornák alapállapotba kerülnek."
 
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:621
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.cpp:672
@@ -53728,7 +53725,7 @@ msgstr "Minden csatorna módosítása külön-külön"
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:108
 #, kde-format
 msgid "Reset channel"
-msgstr "Csatorna alaphelyzetbe"
+msgstr "Csatorna alapállapotba"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:130
@@ -53770,7 +53767,7 @@ msgstr "Automatikus szintek alkalmazása erre a csatornára"
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:250
 #, kde-format
 msgid "Reset input levels"
-msgstr "Bemeneti szintek visszaállítása"
+msgstr "Bemeneti szintek alapállapotba"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:404
@@ -53782,7 +53779,7 @@ msgstr "<b>Kimeneti szintek</b>"
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:427
 #, kde-format
 msgid "Reset output levels"
-msgstr "Kimeneti szintek visszaállítása"
+msgstr "Kimeneti szintek alapállapotba"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3_2)
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:524
@@ -53800,7 +53797,7 @@ msgstr "Automatikus szintek alkalmazása minden csatornára"
 #: plugins/filters/levelfilter/KisLevelsConfigWidget.ui:585
 #, kde-format
 msgid "Reset all channels"
-msgstr "Minden csatorna visszaállítása"
+msgstr "Minden csatorna alapállapotba"
 
 #: plugins/filters/levelfilter/KisLevelsFilter.cpp:18
 #, kde-format
@@ -54210,7 +54207,7 @@ msgstr "A színek kiterjesztése nyolcszögszerűen"
 #: plugins/filters/propagatecolors/KisPropagateColorsConfigWidget.cpp:92
 #, kde-format
 msgid "Expand the colors all the way until all transparent regions are filled"
-msgstr "A színek kiterjesztése az összes átlátszó terület kitöltéséig"
+msgstr "A színek kiterjesztése minden átlátszó terület kitöltéséig"
 
 #: plugins/filters/propagatecolors/KisPropagateColorsConfigWidget.cpp:93
 #, kde-format
@@ -54322,7 +54319,7 @@ msgstr "Az ablak mérete:"
 #: plugins/filters/resettransparent/KisResetTransparentFilter.h:29
 #, kde-format
 msgid "Reset Transparent"
-msgstr "Átlátszóság visszaállítása"
+msgstr "Átlátszóság alapállapotba"
 
 #: plugins/filters/roundcorners/kis_round_corners_filter.cpp:42
 #, kde-format
@@ -55864,7 +55861,7 @@ msgid ""
 "This option will merge all layers. It is advisable to check this option, "
 "otherwise other applications might not be able to read your file correctly."
 msgstr ""
-"Ez az opció egyesíti az összes réteget. Célszerű bejelölni, különben, más "
+"Ez az opció egyesít minden réteget. Célszerű bejelölni, különben, más "
 "alkalmazások esetleg nem tudják megfelelően beolvasni a fájlt."
 
 #. i18n: ectx: property (text), widget (QCheckBox, flatten)
@@ -56772,7 +56769,7 @@ msgstr "Színátmenet + Súlyozott"
 #, kde-format
 msgctxt "JPEG-XL encoder options"
 msgid "Use all predictors"
-msgstr "Összes vonal-előrejelző használata"
+msgstr "Minden vonal-előrejelző használata"
 
 #: plugins/impex/jxl/kis_wdg_options_jpegxl.cpp:181
 #, kde-format
@@ -57515,7 +57512,7 @@ msgid ""
 "compression for images with limited color ranges.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Szabályozza, hogyan képeződnek le a színértékek a "
-"teljes képen. Az 'Összes' a teljes tartományt használja; a kisebb százalékok "
+"teljes képen. A 'Mind' a teljes tartományt használja; a kisebb százalékok "
 "hatékonyabb tömörítést tesznek lehetővé korlátozott színtartományú képeknél."
 "</p></body></html>"
 
@@ -58249,7 +58246,7 @@ msgstr "Oldalak"
 #: plugins/impex/pdf/pdfimportwidgetbase.ui:30
 #, kde-format
 msgid "All pa&ges"
-msgstr "Összes ol&dal"
+msgstr "Minden ol&dal"
 
 #. i18n: ectx: property (text), widget (QRadioButton, boolFirstPage)
 #: plugins/impex/pdf/pdfimportwidgetbase.ui:37
@@ -58491,10 +58488,9 @@ msgstr "Színtérinformációk mentése"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkCICP)
 #: plugins/impex/png/kis_wdg_options_png.ui:213
-#, fuzzy, kde-format
-#| msgid "Save CICP if possible"
+#, kde-format
 msgid "Save only CICP if possible"
-msgstr "CICP mentése, ha lehetséges"
+msgstr "Ha lehetséges, csak a CICP-t mentse"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: plugins/impex/png/kis_wdg_options_png.ui:220
@@ -60441,7 +60437,7 @@ msgid ""
 "NOTE: This mode is only able to work correctly with a fully opaque background"
 msgstr ""
 "Az aktuális rétegre fest,\n"
-"de az összes látható réteget használja maszatolási bemenetként.\n"
+"de minden látható réteget használjon maszatolási bemenetként.\n"
 "MEGJEGYZÉS: Ez a mód csak teljesen átlátszatlan háttérrel működik "
 "megfelelően."
 
@@ -60605,13 +60601,13 @@ msgstr "Forráspont mozgatása"
 #: plugins/paintops/defaultpaintops/duplicate/wdgduplicateop.ui:58
 #, kde-format
 msgid "Reset the origin every time you make a new stroke."
-msgstr "Kezdőpont alaphelyzetbe állítása minden új ecsetvonás előtt."
+msgstr "Kezdőpont alapállapotba állítása minden új ecsetvonás előtt."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbResetSourcePoint)
 #: plugins/paintops/defaultpaintops/duplicate/wdgduplicateop.ui:61
 #, kde-format
 msgid "Source point reset before a new stroke"
-msgstr "Forráspont alaphelyzetbe állítása új vonás előtt"
+msgstr "Forráspont alapállapotba állítása új vonás előtt"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, chkCloneProjection)
 #: plugins/paintops/defaultpaintops/duplicate/wdgduplicateop.ui:71
@@ -61594,7 +61590,7 @@ msgstr "különbség"
 #: plugins/paintops/mypaint/wdgmypaintcurveoption.ui:579
 #, kde-format
 msgid "Share curve across all settings"
-msgstr "Görbe megosztása az összes beállítás között"
+msgstr "Görbe megosztása minden beállítás között"
 
 #. i18n: ectx: property (text), widget (QLabel, xRangeLabel)
 #. i18n: ectx: property (text), widget (QLabel, label_4)
@@ -61706,7 +61702,7 @@ msgstr "Ecsetkészlet beállításainak megőrzése"
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:199
 #, kde-format
 msgid "Reset Predefined Tip"
-msgstr "Előre definiált ecsethegy alaphelyzetbe"
+msgstr "Előre definiált ecsethegy alapállapotba"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpBrushMode)
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:213
@@ -61719,7 +61715,7 @@ msgstr "Ecsetmód"
 #: plugins/paintops/libpaintop/forms/wdgpredefinedbrushchooser.ui:262
 #, kde-format
 msgid "Reset Adjustments"
-msgstr "Módosítások alaphelyzetbe"
+msgstr "Módosítások alapállapotba"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFont)
 #: plugins/paintops/libpaintop/forms/wdgtextbrush.ui:72
@@ -64709,7 +64705,7 @@ msgstr "A fájlok mentve lettek az exportálási mappába."
 
 #: plugins/python/comics_project_management_tools/comics_project_manager_docker.py:899
 msgid "Resize all Pages"
-msgstr "Összes oldal átméretezése"
+msgstr "Minden oldal átméretezése"
 
 #: plugins/python/comics_project_management_tools/comics_project_manager_docker.py:910
 msgid "Resizing pages..."
@@ -66737,11 +66733,9 @@ msgid "Distance at Min Speed:"
 msgstr "Távolság minimális sebességnél:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:413
-#, fuzzy, kde-format
-#| msgctxt "@label:textfield"
-#| msgid "Sample Text:"
+#, kde-format
 msgid "Sample Count:"
-msgstr "Mintaszöveg:"
+msgstr "Mintaszám:"
 
 #: plugins/tools/basictools/kis_tool_brush.cc:475
 #, kde-format
@@ -66975,7 +66969,7 @@ msgstr "Aktív réteg használata"
 #, kde-format
 msgctxt "The 'reset' button in fill tool options"
 msgid "Reset"
-msgstr "Visszaállítás"
+msgstr "Alapállapot"
 
 #: plugins/tools/basictools/kis_tool_fill.cc:640
 #, kde-format
@@ -66990,7 +66984,7 @@ msgstr "Összefüggő terület kitöltése"
 #: plugins/tools/basictools/kis_tool_fill.cc:642
 #, kde-format
 msgid "Fill all regions of a similar color"
-msgstr "Az összes hasonló színű terület kitöltése"
+msgstr "Minden hasonló színű terület kitöltése"
 
 #: plugins/tools/basictools/kis_tool_fill.cc:647
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:559
@@ -67103,7 +67097,7 @@ msgstr "Kitöltési területek meghatározása az aktív réteg alapján"
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:576
 #, kde-format
 msgid "Fill regions found from the merging of all layers"
-msgstr "Az összes réteg egyesítésével létrejött területek kitöltése"
+msgstr "Minden réteg egyesítésével létrejött területek kitöltése"
 
 #: plugins/tools/basictools/kis_tool_fill.cc:668
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:577
@@ -67437,8 +67431,8 @@ msgid ""
 "<nobr>Determines whether the color sampler will sample</nobr> colors from "
 "all visible layers or only the currently selected layer."
 msgstr ""
-"<nobr>Meghatározza, hogy a színmintavevő</nobr> az összes látható rétegről "
-"vagy csak az aktuálisan kijelölt rétegről vegyen mintát."
+"<nobr>Meghatározza, hogy a színmintavevő</nobr> minden látható rétegről vagy "
+"csak az aktuálisan kijelölt rétegről vegyen mintát."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbSources)
 #: plugins/tools/basictools/wdgcolorsampler.ui:140
@@ -67665,7 +67659,7 @@ msgstr "Hozzáadás"
 #: plugins/tools/basictools/wdgmultihandtool.ui:241
 #, kde-format
 msgid "Remove All"
-msgstr "Összes eltávolítása"
+msgstr "Mind eltávolítása"
 
 #. i18n: ectx: property (text), widget (QLabel, intervalXLabel)
 #: plugins/tools/basictools/wdgmultihandtool.ui:250
@@ -67790,7 +67784,7 @@ msgstr "Objektum tükrözése függőlegesen"
 #: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1670
 msgctxt "(qtundo-format)"
 msgid "Reset Object Transformations"
-msgstr "Objektumtranszformációk visszaállítása"
+msgstr "Objektumtranszformációk alapállapotba állítása"
 
 #: plugins/tools/defaulttool/defaulttool/DefaultTool.cpp:1744
 msgctxt "(qtundo-format)"
@@ -68052,7 +68046,7 @@ msgstr "Referenciakép létrehozása a látható rajzvászonból"
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImagesWidget.cpp:83
 #, kde-format
 msgid "Delete all Reference Images"
-msgstr "Összes referenciakép törlése"
+msgstr "Minden referenciakép törlése"
 
 #: plugins/tools/defaulttool/referenceimagestool/ToolReferenceImagesWidget.cpp:87
 #, kde-format
@@ -68114,7 +68108,7 @@ msgstr "Egyéb beállítások:"
 #: plugins/tools/defaulttool/referenceimagestool/WdgToolOptions.ui:354
 #, kde-format
 msgid "Delete All"
-msgstr "Összes törlése"
+msgstr "Mind törlése"
 
 #: plugins/tools/karbonplugins/tools/CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:15
 #, kde-format
@@ -68712,7 +68706,7 @@ msgstr "Karakterjel-paletta"
 #, kde-format
 msgctxt "@title"
 msgid "All glyphs"
-msgstr "Összes karakterjel"
+msgstr "Minden karakterjel"
 
 #: plugins/tools/svgtexttool/SvgChangeTextPathInfoStrategy.cpp:88
 msgctxt "(qtundo-format)"
@@ -68832,7 +68826,7 @@ msgstr "Keresés:"
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:265
 #, kde-format
 msgid "Find and Replace all"
-msgstr "Keresés és összes cseréje"
+msgstr "Keresés és mind cseréje"
 
 #: plugins/tools/svgtexttool/SvgTextEditor.cpp:271
 #, kde-format
@@ -69845,7 +69839,7 @@ msgstr "Lágyítás: "
 #, kde-format
 msgctxt "The 'reset' button in enclose and fill tool options"
 msgid "Reset"
-msgstr "Visszaállítás"
+msgstr "Alapállapot"
 
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:550
 #, kde-format
@@ -69910,7 +69904,7 @@ msgstr "Módosítások"
 #, kde-format
 msgctxt "Region selection method in enclose and fill tool"
 msgid "All"
-msgstr "Összes"
+msgstr "Mind"
 
 #: plugins/tools/tool_enclose_and_fill/KisToolEncloseAndFill.cpp:909
 #, kde-format
@@ -70414,10 +70408,9 @@ msgstr "Méretarány megtartása"
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:141
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1107
 #: plugins/tools/tool_transform2/wdg_tool_transform.ui:1110
-#, fuzzy, kde-format
-#| msgid "Jitter Movement"
+#, kde-format
 msgid "Constrain Movement"
-msgstr "Remegés (Jitter)"
+msgstr "Mozgás korlátozása"
 
 #: plugins/tools/tool_transform2/kis_tool_transform.cc:145
 #, kde-format
@@ -71455,6 +71448,10 @@ msgstr ""
 "Részleges tartomány: [%3, %4]"
 
 #~ msgctxt "action"
+#~ msgid "&Report Bug..."
+#~ msgstr "&Hiba jelentése..."
+
+#~ msgctxt "action"
 #~ msgid "Report Bug"
 #~ msgstr "Hiba jelentése"
 
@@ -71504,14 +71501,20 @@ msgstr ""
 #~ msgid "&Submit Bug Report"
 #~ msgstr "Hibajelentés &beküldése"
 
-#~ msgid "Sample Count at Max Speed:"
-#~ msgstr "Mintaszám maximális sebességnél:"
-
-#~ msgid "Sample Count at Min Speed:"
-#~ msgstr "Mintaszám minimális sebességnél:"
-
 #~ msgid "Onion skins menu"
 #~ msgstr "Onion skin-ek menü"
 
 #~ msgid "Animation settings menu"
 #~ msgstr "Animációs beállítások menü"
+
+#~ msgid "duration and timing menu"
+#~ msgstr "Időtartam és időzítés menü"
+
+#~ msgid "Save CICP if possible"
+#~ msgstr "CICP mentése, ha lehetséges"
+
+#~ msgid "Sample Count at Max Speed:"
+#~ msgstr "Mintaszám maximális sebességnél:"
+
+#~ msgid "Sample Count at Min Speed:"
+#~ msgstr "Mintaszám minimális sebességnél:"

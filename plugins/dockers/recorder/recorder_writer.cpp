@@ -733,6 +733,11 @@ void RecorderWriterManager::onTimer()
 
     //Expands source to the aspect ratio of target in the most effiient way
     auto expandToAspectRatio = [](QRectF source, QRectF target) {
+
+        if (source == target) {
+            return target;
+        }
+
         float targetAspect = (float)target.width() / (float)target.height();
 
         float sourceAspect = (float)source.width() / source.height();

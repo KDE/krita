@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 03:22+0000\n"
-"PO-Revision-Date: 2026-12-20 13:20+0300\n"
+"PO-Revision-Date: 2026-12-29 23:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -7314,8 +7314,6 @@ msgstr "Dikey Ortala"
 #. i18n: context: iconText @ Action (object_group), Actions (Interaction Tool), ActionCollection (Tools)
 #: krita/data/actions/InteractionTool.action:66
 #, fuzzy, kde-format
-#| msgctxt "Layer name for translation of template"
-#| msgid "Group"
 msgctxt "action"
 msgid "Group"
 msgstr "Grup"
@@ -13193,11 +13191,9 @@ msgstr "Bu&radan Kopyala…"
 #. i18n: context: toolTip @ Action (set-copy-from), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3728
 #, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Set the source for the selected clone layers"
 msgctxt "action"
 msgid "Set the source for the selected clone layer(s)."
-msgstr "Seçili klon katman için kaynağı ayarla"
+msgstr "Seçili klon katman(lar) için kaynağı ayarla"
 
 #. i18n: context: iconText @ Action (set-copy-from), Actions (Layers), ActionCollection (Krita)
 #: krita/krita.action:3729
@@ -25596,9 +25592,8 @@ msgstr "HDR Kipi"
 #. i18n: ectx: property (text), widget (QPushButton, btnHdrMetadata)
 #: libs/ui/animation/video_export_options_dialog.ui:197
 #, fuzzy, kde-format
-#| msgid "HDR Metadata"
 msgid "HDR Metadata..."
-msgstr "HDR Üst Verisi"
+msgstr "HDR Üst Verisi…"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libs/ui/animation/video_export_options_dialog.ui:249
@@ -26251,9 +26246,8 @@ msgstr "Beyaz nokta:"
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:250
 #, fuzzy, kde-format
-#| msgid "Min Luminance: %1"
 msgid "Min Luminance:"
-msgstr "En düşük renk aydınlığı: %1"
+msgstr "En düşük renk aydınlığı:"
 
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, dblMinLuminance)
 #. i18n: ectx: property (suffix), widget (QDoubleSpinBox, dblMaxLuminance)
@@ -26273,9 +26267,8 @@ msgstr " cd/m²"
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:270
 #, fuzzy, kde-format
-#| msgid "Max Luminance: %1"
 msgid "Max Luminance:"
-msgstr "En yüksek renk aydınlığı: %1"
+msgstr "En yüksek renk aydınlığı:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libs/ui/animation/VideoHDRMetadataOptionsDialog.ui:293
@@ -27353,7 +27346,7 @@ msgstr "Henüz Gerçeklenmedi"
 #: libs/ui/layerstyles/wdglayerstyles.ui:52
 #, kde-format
 msgid "Inner Shadow"
-msgstr "Dahili Gölge"
+msgstr "Dâhilî Gölge"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1088
 #, kde-format
@@ -28190,7 +28183,7 @@ msgid ""
 "they will be considered as belonging to the same group and merged"
 msgstr ""
 "Eğer iki vuruş arasında kısa bir aralık (gecikme) varsa onların aynı gruba "
-"dahil olduğu düşünülür ve birleştirilir"
+"dâhil olduğu düşünülür ve birleştirilir"
 
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:82
 #, kde-format
@@ -29390,12 +29383,6 @@ msgstr "Renk Uzayı Tarayıcısı"
 #. i18n: ectx: property (text), widget (QLabel, lbl_descriptionwidget)
 #: libs/ui/forms/wdgcolorspaceselectoradvanced.ui:27
 #, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
-#| "\"><span style=\" font-weight:600; text-decoration: underline; \">Color "
-#| "Spaces</span></a>  determine how colors are encoded in your files. "
-#| "Different color spaces have different properties and are used for "
-#| "different purposes.</p></body></html>"
 msgid ""
 "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
 "\"><span style=\" font-weight:600; text-decoration: underline; color:#006e28;"
@@ -29404,8 +29391,8 @@ msgid ""
 "purposes.</p></body></html>"
 msgstr ""
 "<html><head/><body><p><a href=\"https://en.wikipedia.org/wiki/Color_space"
-"\"><span style=\" font-weight:600; text-decoration: underline; \">Renk "
-"Uzayları</span></a>, renklerin dosyalarınızda nasıl şifreleneceğini "
+"\"><span style=\" font-weight:600; text-decoration: underline; color:#006e28;"
+"\">Renk Uzayları</span></a>, renklerin dosyalarınızda nasıl kodlanacağını "
 "tanımlar. Farklı renk uzayları farklı özelliklere sahiptir ve farklı amaçlar "
 "için kullanılır.</p></body></html>"
 
@@ -31652,7 +31639,7 @@ msgid ""
 "Number of layers that the image will start with, including optional "
 "background layer."
 msgstr ""
-"İsteğe bağlı arka plan katmanı da dahil olmak üzere görselin başlayacağı "
+"İsteğe bağlı arka plan katmanı da dâhil olmak üzere görselin başlayacağı "
 "katman sayısı."
 
 #. i18n: ectx: property (text), widget (QLabel, lblColor)
@@ -35184,126 +35171,90 @@ msgstr ""
 
 #: libs/ui/kis_splash_screen.cpp:210
 #, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><b><span style=\" color:%1;\">Recent Files</span></"
-#| "b></p>"
 msgid "<p><span style=\" color:%1;\"><b>Using Krita</b></span></p>"
-msgstr ""
-"<html><head/><body><p><b><span style=\" color:%1;\">Son Kullanılan Dosyalar</"
-"span></b></p>"
+msgstr "<p><span style=\" color:%1;\"><b>Krita Kullanımı</b></span></p>"
 
 #: libs/ui/kis_splash_screen.cpp:217
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-"
-#| "decoration: underline;\">Support Krita's Development!</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-decoration: "
 "underline; color:%1;\">Support Krita's Development!</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita.org/support-us/\"><span style=\" text-decoration: "
-"underline; \">Krita’nın Geliştirilmesini Destekle</span></a></p>"
+"underline; color:%1;\">Krita’nın Geliştirilmesini Destekle</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:218
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: "
-#| "underline;\">Krita Website</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: underline; "
 "color:%1;\">Krita Website</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita.org/\"><span style=\" text-decoration: underline; "
-"\">Krita Web Sitesi</span></a></p>"
+"color:%1;\">Krita Web Sitesi</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:222
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
-#| "\"><span style=\" text-decoration: underline;\">Getting Started</span></"
-#| "a></p>"
 msgid ""
 "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
 "\"><span style=\" text-decoration: underline; color:%1;\">Getting Started</"
 "span></a></p>"
 msgstr ""
 "<p><a href=\"https://docs.krita.org/en/user_manual/getting_started.html"
-"\"><span style=\" text-decoration: underline; \">Başlarken</span></a></p>"
+"\"><span style=\" text-decoration: underline; color:%1;\">Başlarken</span></"
+"a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:223
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
-#| "underline;\">Manual</span></a></p>"
 msgid ""
 "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
 "underline; color:%1;\">Manual</span></a></p>"
 msgstr ""
 "<p><a href=\"https://docs.krita.org/\"><span style=\" text-decoration: "
-"underline; \">Kılavuz</span></a></p>"
+"underline; color:%1;\">Kılavuz</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:225
 #, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><b><span style=\" color:%1;\">Recent Files</span></"
-#| "b></p>"
 msgid "<p><span style=\" color:%1;\"><b>Coding Krita</b></span></p>"
-msgstr ""
-"<html><head/><body><p><b><span style=\" color:%1;\">Son Kullanılan Dosyalar</"
-"span></b></p>"
+msgstr "<p><span style=\" color:%1;\"><b>Krita İçin Kod Yazma</b></span></p>"
 
 #: libs/ui/kis_splash_screen.cpp:226
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
-#| "underline;\">User Community</span></a></p>"
 msgid ""
 "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
 "underline; color:%1;\">User Community</span></a></p>"
 msgstr ""
 "<p><a href=\"https://krita-artists.org\"><span style=\" text-decoration: "
-"underline; \">Kullanıcı Topluluğu</span></a></p>"
+"underline; color:%1;\">Kullanıcı Topluluğu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:227
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
-#| "decoration: underline;;\">Source Code</span></a></p>"
 msgid ""
 "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
 "decoration: underline; color:%1;\">Source Code</span></a></p>"
 msgstr ""
 "<p><a href=\"https://invent.kde.org/graphics/krita\"><span style=\" text-"
-"decoration: underline; \">Kaynak Kodu</span></a></p>"
+"decoration: underline; color:%1;\">Kaynak Kodu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:228
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style="
-#| "\" text-decoration: underline;\">Scripting API</span></a></p>"
 msgid ""
 "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style=\" "
 "text-decoration: underline; color:%1;\">Scripting API</span></a></p>"
 msgstr ""
 "<p><a href=\"https://api.kde.org/krita/html/classKrita.html\"><span style=\" "
-"text-decoration: underline; \">Betik Yazımı API’si</span></a></p>"
+"text-decoration: underline; color:%1;\">Betik Yazımı API’si</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:229
 #, fuzzy, kde-format
-#| msgid ""
-#| "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span "
-#| "style=\" text-decoration: underline;;\">Scripting School</span></a></p>"
 msgid ""
 "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span style="
 "\" text-decoration: underline; color:%1;\">Scripting School</span></a></p>"
 msgstr ""
 "<p><a href=\"https://scripting.krita.org/lessons/introduction\"><span style="
-"\" text-decoration: underline;  \">Betik Yazımı Okulu</span></a></p>"
+"\" text-decoration: underline; color:%1;\">Betik Yazımı Okulu</span></a></p>"
 
 #: libs/ui/kis_splash_screen.cpp:273
 #, fuzzy, kde-format
-#| msgctxt "Splash artist name"
-#| msgid "Tyson Tan"
 msgctxt "Normal splash artist name"
 msgid "Tyson Tan"
 msgstr "Tyson Tan"
@@ -37424,7 +37375,7 @@ msgstr "Matlığı &doldur:"
 #: libs/ui/layerstyles/wdgblendingoptions.ui:119
 #, kde-format
 msgid "Set the interior opacity for the layer"
-msgstr "Katman için dahili matlığı ayarla"
+msgstr "Katman için dâhilî matlığı ayarla"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: libs/ui/layerstyles/wdgblendingoptions.ui:129
@@ -37509,7 +37460,7 @@ msgstr ""
 #: libs/ui/layerstyles/wdgblendingoptions.ui:241
 #, kde-format
 msgid "Blend &Interior Effects as Group"
-msgstr "&Dahili Efektleri Grup olarak Harmanla"
+msgstr "&Dâhilî Efektleri Grup olarak Harmanla"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_8)
 #: libs/ui/layerstyles/wdgblendingoptions.ui:248
@@ -38220,9 +38171,8 @@ msgstr "Fırça boyutu: %1 pks"
 
 #: libs/ui/tool/kis_tool_utils.cpp:433
 #, fuzzy, kde-format
-#| msgid "Layer can't be painted in Build Up mode."
 msgid "Layer can be painted in Wash Mode only."
-msgstr "Katman, “Doluluk Artır” kipinde boyanamaz."
+msgstr "Katman yalnızca “Yıka” kipinde boyanabilir."
 
 #: libs/ui/tool/kis_tool_utils.cpp:435
 #, kde-format
@@ -39150,7 +39100,7 @@ msgstr ""
 "sarı yeşillikleri kapsar, ancak günümüzün en üst sınıf geniş menzil, "
 "mürekkep püskürtmeli yazıcılar kullanarak yazdırırken, özellikle "
 "yazdırılabilir camgöbeği renklerini, yeşil, sarı–yeşili içermez. BetaRGB "
-"(profil paketine dahil değildir) ve Rec.2020, bugünün geniş gam "
+"(profil paketine dâhil değildir) ve Rec.2020, bugünün geniş gam "
 "yazıcılarının renk gamları için daha iyi eşleşmelerdir.</p><p>Adobe RGB 1998 "
 "renk yelpazesi, günümüzün ileri düzey geniş gam monitörlerinin makul bir "
 "yaklaşımıdır.</p>"
@@ -39217,8 +39167,8 @@ msgid ""
 "AllColorsRGB color spaces. I cannot think of any reason why you'd ever want "
 "to actually edit images in the IdentityRGB working space.</p>"
 msgstr ""
-"<p>ACES ve AllColorsRGB renk alanlarından daha yüksek bir sanal renk "
-"yüzdesine sahip olsa da, olası tüm görünür renkleri dahil etmek için "
+"<p>ACES ve AllColorsRGB renk uzaylarından daha yüksek bir sanal renk "
+"yüzdesine sahip olsa da, olası tüm görünür renkleri dâhil etmek için "
 "matematiksel açıdan açık bir yoldur çünkü IdentityRGB çalışma alanı profil "
 "paketinde bulunur. IdentityRGB çalışma alanındaki görselleri neden gerçekten "
 "düzenlemeyi isteyeceğinizi bilemiyorum.</p>"
@@ -39303,17 +39253,17 @@ msgid ""
 msgstr ""
 "<p>Hewlett–Packard ve Microsoft, 1990’lı yıllardan gelen tüketici dereceli "
 "CRT’lerin renk gamıyla eşleştirmek için sRGB’yi tasarladılar. SRGB, dünya "
-"çapında web için standart renk alanıdır ve halen görüntüleri internete "
+"çapında web için standart renk alanıdır ve halen görüntüleri İnternet’e "
 "aktarmak için en iyi seçimdir.</p><p>SRGB renk gamı, kalibre edilmiş iyi "
 "kalite CRT’lerle iyi bir eşleşme oluşturuyordu. Ancak sRGB, daha doymuş sRGB "
-"blues ve magentalarını sık sık görüntüleyemeyen tüketici sınıfı LCD "
+"blues ve eflatunlarını sık sık görüntüleyemeyen tüketici sınıfı LCD "
 "monitörlerle iyi bir uyum oluşturmaz (İyi haber: Teknoloji ilerledikçe, daha "
 "geniş gamlar tüketici dereceli monitörlere doğru kayar).</p><p>Yazıcı renk "
 "gamları, camgöbekleri, yeşillikler ve sarı–yeşil renklerde sRGB renk gamını "
 "kolayca aşabilir. Aradeğerlemeli kamera ham dosyalarındaki renkler "
 "genellikle sRGB renk gamını da aşar.</p><p>Algılama amacı sRGB‘ye "
 "dönüştürülürken sihirli bir şekilde gam renklerinin dışına çıkarmamasını "
-"sRGB renk gamına dahil etmemektedir! Standart sRGB renk alanı (profil "
+"sRGB renk gamına dâhil etmemektedir! Standart sRGB renk alanı (profil "
 "paketinde sağlanan diğer tüm RGB profilleri ile birlikte) bir matris "
 "profilidir ve matris profilleri algılama amaçlı tablolara sahip değildir.</p>"
 
@@ -39428,7 +39378,7 @@ msgid ""
 msgstr ""
 "<p>Renk Yönetimi Modülü olarak LCMS’yi kullanan yüksek bit derinlikli görsel "
 "düzenleyicilerini kullanarak görselleri düzenlemek için V4 profillerini "
-"kullanın. Buna Krita, digiKam/FotoGöster ve GIMP 2.9 dahildir.</p>"
+"kullanın. Buna Krita, digiKam/FotoGöster ve GIMP 2.9 dâhildir.</p>"
 
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:676
 #, kde-format
@@ -41287,7 +41237,7 @@ msgstr ""
 "katılımcı bir girişimdir ve KDE ürünlerini veya çalışmalarını denetleyen "
 "tekil bir kişilik yoktur. Bunun yerine, birlikte çalışarak dünyanın en iyi "
 "Özgür Yazılımları‘nı geliştirmek olan ortak amacı paylaşarak çalışıyoruz. "
-"KDE Projesine siz de dahil herkes katılıp katkıda bulunabilir. KDE topluluğu "
+"KDE Projesine siz de dâhil herkes katılıp katkıda bulunabilir. KDE topluluğu "
 "ve ürettiği yazılımlar hakkında daha fazla bilgi almak için <a href=\"%2\">"
 "%2</a> adresini ziyaret edin.</html>"
 
@@ -44434,9 +44384,8 @@ msgstr "Betikleme"
 
 #: plugins/dockers/logdocker/LogDockerDock.cpp:180
 #, fuzzy, kde-format
-#| msgid "Input Matching"
 msgid "Input handling"
-msgstr "Girdi Eşleştirme"
+msgstr "Girdi işleme"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab2)
 #: plugins/dockers/logdocker/LogDockerDock.cpp:184
@@ -44538,7 +44487,7 @@ msgid ""
 "Exposure and Gamma corrections are disabled in Internal mode. Switch to OCIO "
 "mode to use them"
 msgstr ""
-"Pozlama ve Gama düzeltmesi Dahili kipten pasifleştirildi. Kullanmak için "
+"Pozlama ve Gama düzeltmesi Dâhilî kipten pasifleştirildi. Kullanmak için "
 "OCIO kipine geçiş yap"
 
 #: plugins/dockers/lut/lutdocker_dock.cpp:437
@@ -45915,9 +45864,8 @@ msgstr "Görsel Taslağı Dışa Aktar"
 #. i18n: ectx: property (text), widget (QLabel, pageSizeLabel)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:34
 #, fuzzy, kde-format
-#| msgid "Image Size"
 msgid "Page Size:"
-msgstr "Görsel Boyutu"
+msgstr "Sayfa Boyutu:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, pageSizeComboBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:51
@@ -45970,9 +45918,8 @@ msgstr "Sayfa yönelimi:"
 #. i18n: ectx: property (text), widget (QLabel, boardLayoutLabel)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:116
 #, fuzzy, kde-format
-#| msgid "Board Layout"
 msgid "Board Layout:"
-msgstr "Tahta Yerleşimi"
+msgstr "Tahta Yerleşimi:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, boardLayoutComboBox)
 #: plugins/dockers/storyboarddocker/wdgexportstoryboard.ui:130
@@ -50477,11 +50424,6 @@ msgstr "Hata: Python işletkesi ilklendirilemedi"
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/extensions/pykrita/plugin/manager.ui:75
 #, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>If you want to learn how to write Krita scripts, "
-#| "check out the <a href=\"https://scripting.krita.org/lessons/introduction"
-#| "\"><span style=\" text-decoration: underline;\">Krita Scripting School</"
-#| "span></a>!</p></body></html>"
 msgid ""
 "<html><head/><body><p>If you want to learn how to write Krita scripts, check "
 "out the <a href=\"https://scripting.krita.org/lessons/introduction\"><span "
@@ -50490,8 +50432,8 @@ msgid ""
 msgstr ""
 "<html><head/><body><p>Krita için betik yazımını öğrenmek istiyorsanız <a "
 "href=\"https://scripting.krita.org/lessons/introduction\"><span style=\" "
-"text-decoration: underline; \">Krita Betik Yazımı Okulu</span></a>’na bir "
-"göz atın!</p></body></html>"
+"text-decoration: underline; color:#2980b9;\">Krita Betik Yazımı Okulu</"
+"span></a>’na bir göz atın!</p></body></html>"
 
 #: plugins/extensions/pykrita/plugin/pyqtpluginsettings.cpp:59
 #, kde-format
@@ -50565,11 +50507,9 @@ msgstr "İç işletke hatası"
 
 #: plugins/extensions/pykrita/plugin/PythonPluginManager.cpp:360
 #, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Module not loaded:<br/><code>%1</code>"
 msgctxt "@info:tooltip"
 msgid "Module not loaded:<br/>%1"
-msgstr "Modül yüklü değil:<br/><code>%1</code>"
+msgstr "Modül yüklü değil:<br/>%1"
 
 #: plugins/extensions/pykrita/plugin/PythonPluginsModel.cpp:51
 #, kde-format
@@ -60993,9 +60933,8 @@ msgstr ""
 
 #: plugins/paintops/libpaintop/kis_predefined_brush_chooser.cpp:233
 #, fuzzy, kde-format
-#| msgid "Creates a brush tip from the current image, selection, or clipboard."
 msgid "Creates a brush tip from the image in the clipboard."
-msgstr "Geçerli görsel, seçim veya panodan yeni bir fırça ucu oluşturun."
+msgstr "Panodaki görselden bir fırça ucu oluşturur."
 
 #: plugins/paintops/libpaintop/kis_predefined_brush_chooser.cpp:238
 #, kde-format
@@ -61370,11 +61309,9 @@ msgstr "Dikey"
 
 #: plugins/paintops/libpaintop/KisPaintingModeOptionWidget.cpp:29
 #, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Build up mode is not available when using a masked brush."
 msgctxt "@info:tooltip"
 msgid "Only wash mode is possible when using a masked brush."
-msgstr "“Doluluk Artır” kipi, yalnızca maskeli bir fırça ile kullanılabilir."
+msgstr "Maskeli bir fırça kullanılırken yalnızca “Yıka” kipi kullanılabilir."
 
 #: plugins/paintops/libpaintop/KisPredefinedBrushModel.cpp:27
 #, kde-format
@@ -63002,7 +62939,7 @@ msgstr "Tarih Girdisi Ekle"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:300
 msgid "Include translator's comments"
-msgstr "Çevirmen yorumlarını dahil et"
+msgstr "Çevirmen yorumlarını dâhil et"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:301
 msgid ""
@@ -65104,11 +65041,9 @@ msgstr "Fırça Önayarı 9’u Etkinleştir"
 #. i18n: context: text @ Action (activate_preset_0), Actions (Scripts), ActionCollection (Scripts)
 #: plugins/python/tenbrushes/tenbrushes.action:138
 #, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Activate Brush Preset 1"
 msgctxt "action"
 msgid "Activate Brush Preset 10"
-msgstr "Fırça Önayarı 1’i Etkinleştir"
+msgstr "Fırça Önayarı 10’u Etkinleştir"
 
 #: plugins/python/tenbrushes/tenbrushes.py:34
 msgid "Ten Brushes"
@@ -65237,11 +65172,9 @@ msgstr "Betik 9’u Yürüt"
 #. i18n: context: text @ Action (execute_script_10), Actions (Scripts), ActionCollection (Scripts)
 #: plugins/python/tenscripts/tenscripts.action:115
 #, fuzzy, kde-format
-#| msgctxt "action"
-#| msgid "Execute Script 1"
 msgctxt "action"
 msgid "Execute Script 10"
-msgstr "Betik 1’i Yürüt"
+msgstr "Betik 10’u Yürüt"
 
 #: plugins/python/tenscripts/tenscripts.py:27
 msgid "Ten Scripts"
@@ -65292,205 +65225,147 @@ msgstr "İş Akışı Düğmeleri ayarları"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:104
 #, fuzzy
-#| msgctxt "@label"
-#| msgid "Selected button:"
 msgid "Selected button:"
 msgstr "Seçili düğme:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:117
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Add a workflow button"
 msgid "Add a workflow button"
 msgstr "İş akışı düğmesi ekle"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:125
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Move selected workflow button to the left"
 msgid "Move selected workflow button to the left"
 msgstr "Seçili iş akışı düğmesini sola taşı"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:131
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Move selected workflow button to the right"
 msgid "Move selected workflow button to the right"
 msgstr "Seçili iş akışı düğmesini sağa taşı"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:139
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Delete selected workflow button"
 msgid "Delete selected workflow button"
 msgstr "Seçili iş akışı düğmesini sil"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:146
 #, fuzzy
-#| msgctxt "@label:listbox"
-#| msgid "Select icon mode:"
 msgid "Select icon mode:"
 msgstr "Simge kipini seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:162
 #, fuzzy
-#| msgctxt "@label:chooser"
-#| msgid "Select a custom icon:"
 msgid "Select a custom icon:"
 msgstr "Özel bir simge seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:165
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Custom icon path"
 msgid "Custom icon path"
 msgstr "Özel simge yolu"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:170
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Select the custom icon"
 msgid "Select the custom icon"
 msgstr "Özel simgeyi seç"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:178
 #, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Enter a Tooltip:"
 msgid "Enter a Tooltip:"
 msgstr "Bir araç ipucu gir:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:181
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Tooltip text"
 msgid "Tooltip text"
 msgstr "Araç ipucu metni"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:189
 #, fuzzy
-#| msgctxt "@label:listbox"
-#| msgid "Select a tool:"
 msgid "Select a tool:"
 msgstr "Bir araç seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:204
 #, fuzzy
-#| msgctxt "@label:chooser"
-#| msgid "Select a brush preset:"
 msgid "Select a brush preset:"
 msgstr "Bir fırça önayarı seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:207
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Brush preset name"
 msgid "Brush preset name"
 msgstr "Fırça önayarı adı"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:212
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Select the brush preset"
 msgid "Select the brush preset"
 msgstr "Fırça önayarını seç"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:220
 #, fuzzy
-#| msgctxt "@label"
-#| msgid "Select foreground color:"
 msgid "Select foreground color:"
 msgstr "Ön plan rengini seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:222
 #, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Load current foreground color"
 msgid "Load current foreground color"
 msgstr "Geçerli ön plan rengini yükle"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:225
 #, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Clear foreground color"
 msgid "Clear foreground color"
 msgstr "Ön plan rengini temizle"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:235
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Color model ; depth ; profile ; components"
 msgid "Color model ; depth ; profile ; components"
 msgstr "Renk modeli ; derinlik ; profil ; bileşenler"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:252
 #, fuzzy
-#| msgctxt "@label"
-#| msgid "Select background color:"
 msgid "Select background color:"
 msgstr "Arka plan rengini seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:254
 #, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Load current background color"
 msgid "Load current background color"
-msgstr "Geçerli Arka Plan Rengini Yükle"
+msgstr "Geçerli arka plan rengini yükle"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:257
 #, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Clear background color"
 msgid "Clear background color"
-msgstr "Arka Plan Rengini Temizle"
+msgstr "Arka plan rengini temizle"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:283
 #, fuzzy
-#| msgctxt "@label"
-#| msgid "Select a script file:"
 msgid "Select a script file:"
 msgstr "Bir betik dosyası seç:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:286
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Script path"
 msgid "Script path"
 msgstr "Betik yolu"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:305
 #, fuzzy
-#| msgctxt "@label:listbox"
-#| msgid "Buttons size:"
 msgid "Buttons size:"
-msgstr "Düğmeler boyutu:"
+msgstr "Düğme boyutu:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:321
 #, fuzzy
-#| msgctxt "@label:listbox"
-#| msgid "Settings button position:"
 msgid "Settings button position:"
 msgstr "Ayarlar düğmesi konumu:"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:323
 #, fuzzy
-#| msgctxt "@item:inlistbox Workflow Buttons settings button position"
-#| msgid "Bottom bar"
 msgid "Bottom bar"
 msgstr "Alt çubuk"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:324
 #, fuzzy
-#| msgctxt "@item:inmenu Layers Docker settings, checkbox"
-#| msgid "Inline"
 msgid "Inline"
 msgstr "Satır içi"
 
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:512
 #: plugins/python/workflow_buttons/buttons_settings_dialog.py:545
 #, fuzzy
-#| msgctxt "@label"
-#| msgid "Color info: "
 msgid "Color info: "
 msgstr "Renk bilgisi: "
 
@@ -65505,8 +65380,6 @@ msgstr "İş Akışı Düğmeleri"
 
 #: plugins/python/workflow_buttons/workflow_buttons.py:65
 #, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Open workflow buttons settings dialog"
 msgid "Open workflow buttons settings dialog"
 msgstr "İş akışı düğmeleri ayarları iletişim kutusunu aç"
 
@@ -66021,8 +65894,6 @@ msgstr "Kılavuz çizgisi göster"
 
 #: plugins/tools/basictools/kis_tool_line.cc:465
 #, fuzzy, kde-format
-#| msgctxt "video importer: video file statistics"
-#| msgid "Height: %1 px"
 msgid "Length: %1 px"
 msgstr "Uzunluk: %1 pks"
 

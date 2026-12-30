@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: krita\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 03:22+0000\n"
-"PO-Revision-Date: 2026-12-28 16:09+0100\n"
+"PO-Revision-Date: 2026-12-29 13:31+0100\n"
 "Last-Translator: Benedek Péter <benedekppeter@gmail.com>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
 "Language: hu\n"
@@ -13773,7 +13773,7 @@ msgstr "Dokumentuminformáció"
 #, kde-format
 msgctxt "action"
 msgid "&Close All"
-msgstr "Mnd &bezárása"
+msgstr "Mind &bezárása"
 
 #. i18n: context: toolTip @ Action (file_close_all), Actions (File), ActionCollection (Menu)
 #. i18n: context: iconText @ Action (file_close_all), Actions (File), ActionCollection (Menu)
@@ -27068,7 +27068,8 @@ msgid ""
 "filter all other keyframe selected in the Animation Timeline docker."
 msgstr ""
 "A jelenleg látható képkocka szűrésén kívül\n"
-"szűrje az animációs idővonal dokkolóban kijelölt minden többi kulcskockát is."
+"szűrje az animációs idővonal dokkolóban kijelölt minden további kulcskockát "
+"is."
 
 #: libs/ui/dialogs/kis_dlg_filter.cpp:139
 #, kde-format
@@ -41193,7 +41194,7 @@ msgstr ""
 #, kde-format
 msgctxt "Menu action to select all text in the slider spin box"
 msgid "&Select All"
-msgstr "M&ind kijelölése"
+msgstr "Mind kijelölé&se"
 
 #: libs/widgetutils/kis_slider_spin_box_p.h:553
 #, kde-format
@@ -51505,7 +51506,7 @@ msgid ""
 "Activate only the current channel for the new node, deactivate all other "
 "channels."
 msgstr ""
-"Csak a jelenlegi csatorna aktiválása az új csomóponthoz, minden többi "
+"Csak a jelenlegi csatorna aktiválása az új csomóponthoz, minden további "
 "csatorna deaktiválása."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkActivateCurrentChannel)

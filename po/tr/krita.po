@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:57+0000\n"
-"PO-Revision-Date: 2026-12-20 13:23+0300\n"
+"PO-Revision-Date: 2026-12-29 23:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -27421,7 +27421,7 @@ msgstr "Henüz Gerçeklenmedi"
 #: libs/ui/layerstyles/wdglayerstyles.ui:52
 #, kde-format
 msgid "Inner Shadow"
-msgstr "Dahili Gölge"
+msgstr "Dâhilî Gölge"
 
 #: libs/ui/dialogs/kis_dlg_layer_style.cpp:1088
 #, kde-format
@@ -28386,7 +28386,7 @@ msgid ""
 "they will be considered as belonging to the same group and merged"
 msgstr ""
 "Eğer iki vuruş arasında kısa bir aralık (gecikme) varsa onların aynı gruba "
-"dahil olduğu düşünülür ve birleştirilir"
+"dâhil olduğu düşünülür ve birleştirilir"
 
 #: libs/ui/dialogs/KisDlgConfigureCumulativeUndo.cpp:82
 #, kde-format
@@ -32171,7 +32171,7 @@ msgid ""
 "Number of layers that the image will start with, including optional "
 "background layer."
 msgstr ""
-"İsteğe bağlı arka plan katmanı da dahil olmak üzere görselin başlayacağı "
+"İsteğe bağlı arka plan katmanı da dâhil olmak üzere görselin başlayacağı "
 "katman sayısı."
 
 #. i18n: ectx: property (text), widget (QLabel, lblColor)
@@ -37894,7 +37894,7 @@ msgstr "Matlığı &doldur:"
 #: libs/ui/layerstyles/wdgblendingoptions.ui:119
 #, kde-format
 msgid "Set the interior opacity for the layer"
-msgstr "Katman için dahili matlığı ayarla"
+msgstr "Katman için dâhilî matlığı ayarla"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #: libs/ui/layerstyles/wdgblendingoptions.ui:129
@@ -37979,7 +37979,7 @@ msgstr ""
 #: libs/ui/layerstyles/wdgblendingoptions.ui:241
 #, kde-format
 msgid "Blend &Interior Effects as Group"
-msgstr "&Dahili Efektleri Grup olarak Harmanla"
+msgstr "&Dâhilî Efektleri Grup olarak Harmanla"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_8)
 #: libs/ui/layerstyles/wdgblendingoptions.ui:248
@@ -39618,7 +39618,7 @@ msgstr ""
 "sarı yeşillikleri kapsar, ancak günümüzün en üst sınıf geniş menzil, "
 "mürekkep püskürtmeli yazıcılar kullanarak yazdırırken, özellikle "
 "yazdırılabilir camgöbeği renklerini, yeşil, sarı–yeşili içermez. BetaRGB "
-"(profil paketine dahil değildir) ve Rec.2020, bugünün geniş gam "
+"(profil paketine dâhil değildir) ve Rec.2020, bugünün geniş gam "
 "yazıcılarının renk gamları için daha iyi eşleşmelerdir.</p><p>Adobe RGB 1998 "
 "renk yelpazesi, günümüzün ileri düzey geniş gam monitörlerinin makul bir "
 "yaklaşımıdır.</p>"
@@ -39685,8 +39685,8 @@ msgid ""
 "AllColorsRGB color spaces. I cannot think of any reason why you'd ever want "
 "to actually edit images in the IdentityRGB working space.</p>"
 msgstr ""
-"<p>ACES ve AllColorsRGB renk alanlarından daha yüksek bir sanal renk "
-"yüzdesine sahip olsa da, olası tüm görünür renkleri dahil etmek için "
+"<p>ACES ve AllColorsRGB renk uzaylarından daha yüksek bir sanal renk "
+"yüzdesine sahip olsa da, olası tüm görünür renkleri dâhil etmek için "
 "matematiksel açıdan açık bir yoldur çünkü IdentityRGB çalışma alanı profil "
 "paketinde bulunur. IdentityRGB çalışma alanındaki görselleri neden gerçekten "
 "düzenlemeyi isteyeceğinizi bilemiyorum.</p>"
@@ -39771,17 +39771,17 @@ msgid ""
 msgstr ""
 "<p>Hewlett–Packard ve Microsoft, 1990’lı yıllardan gelen tüketici dereceli "
 "CRT’lerin renk gamıyla eşleştirmek için sRGB’yi tasarladılar. SRGB, dünya "
-"çapında web için standart renk alanıdır ve halen görüntüleri internete "
+"çapında web için standart renk alanıdır ve halen görüntüleri İnternet’e "
 "aktarmak için en iyi seçimdir.</p><p>SRGB renk gamı, kalibre edilmiş iyi "
 "kalite CRT’lerle iyi bir eşleşme oluşturuyordu. Ancak sRGB, daha doymuş sRGB "
-"blues ve magentalarını sık sık görüntüleyemeyen tüketici sınıfı LCD "
+"blues ve eflatunlarını sık sık görüntüleyemeyen tüketici sınıfı LCD "
 "monitörlerle iyi bir uyum oluşturmaz (İyi haber: Teknoloji ilerledikçe, daha "
 "geniş gamlar tüketici dereceli monitörlere doğru kayar).</p><p>Yazıcı renk "
 "gamları, camgöbekleri, yeşillikler ve sarı–yeşil renklerde sRGB renk gamını "
 "kolayca aşabilir. Aradeğerlemeli kamera ham dosyalarındaki renkler "
 "genellikle sRGB renk gamını da aşar.</p><p>Algılama amacı sRGB‘ye "
 "dönüştürülürken sihirli bir şekilde gam renklerinin dışına çıkarmamasını "
-"sRGB renk gamına dahil etmemektedir! Standart sRGB renk alanı (profil "
+"sRGB renk gamına dâhil etmemektedir! Standart sRGB renk alanı (profil "
 "paketinde sağlanan diğer tüm RGB profilleri ile birlikte) bir matris "
 "profilidir ve matris profilleri algılama amaçlı tablolara sahip değildir.</p>"
 
@@ -39896,7 +39896,7 @@ msgid ""
 msgstr ""
 "<p>Renk Yönetimi Modülü olarak LCMS’yi kullanan yüksek bit derinlikli görsel "
 "düzenleyicilerini kullanarak görselleri düzenlemek için V4 profillerini "
-"kullanın. Buna Krita, digiKam/FotoGöster ve GIMP 2.9 dahildir.</p>"
+"kullanın. Buna Krita, digiKam/FotoGöster ve GIMP 2.9 dâhildir.</p>"
 
 #: libs/ui/widgets/kis_advanced_color_space_selector.cc:671
 #, kde-format
@@ -41771,7 +41771,7 @@ msgstr ""
 "katılımcı bir girişimdir ve KDE ürünlerini veya çalışmalarını denetleyen "
 "tekil bir kişilik yoktur. Bunun yerine, birlikte çalışarak dünyanın en iyi "
 "Özgür Yazılımları‘nı geliştirmek olan ortak amacı paylaşarak çalışıyoruz. "
-"KDE Projesine siz de dahil herkes katılıp katkıda bulunabilir. KDE topluluğu "
+"KDE Projesine siz de dâhil herkes katılıp katkıda bulunabilir. KDE topluluğu "
 "ve ürettiği yazılımlar hakkında daha fazla bilgi almak için <a href=\"%2\">"
 "%2</a> adresini ziyaret edin.</html>"
 
@@ -45021,7 +45021,7 @@ msgid ""
 "Exposure and Gamma corrections are disabled in Internal mode. Switch to OCIO "
 "mode to use them"
 msgstr ""
-"Pozlama ve Gama düzeltmesi Dahili kipten pasifleştirildi. Kullanmak için "
+"Pozlama ve Gama düzeltmesi Dâhilî kipten pasifleştirildi. Kullanmak için "
 "OCIO kipine geçiş yap"
 
 #: plugins/dockers/lut/lutdocker_dock.cpp:478
@@ -63835,7 +63835,7 @@ msgstr "Tarih Girdisi Ekle"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:300
 msgid "Include translator's comments"
-msgstr "Çevirmen yorumlarını dahil et"
+msgstr "Çevirmen yorumlarını dâhil et"
 
 #: plugins/python/comics_project_management_tools/comics_export_dialog.py:301
 msgid ""

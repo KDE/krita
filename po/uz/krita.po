@@ -17930,7 +17930,7 @@ msgstr "Arab taqdimot şakllari-A"
 #, kde-format
 msgctxt "@title"
 msgid "Variation Selectors"
-msgstr "Variant tanlağiçlar"
+msgstr "Variant tanlagiçlar"
 
 #: libs/flake/text/data/KoUnicodeBlockData.cpp:178
 #, kde-format
@@ -19004,7 +19004,7 @@ msgstr "Teglar"
 #, kde-format
 msgctxt "@title"
 msgid "Variation Selectors Supplement"
-msgstr "Variant tanlağiçlar qöşimçasi"
+msgstr "Variant tanlagiçlar qöşimçasi"
 
 #: libs/flake/text/data/KoUnicodeBlockData.cpp:357
 #, kde-format

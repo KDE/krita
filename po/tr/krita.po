@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:57+0000\n"
-"PO-Revision-Date: 2026-12-29 23:27+0300\n"
+"PO-Revision-Date: 2026-12-30 16:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -30600,7 +30600,7 @@ msgstr "Geçici dosya konumu"
 #: libs/ui/forms/wdggeneralsettings.ui:144
 #, kde-format
 msgid "Backup File Suffix:"
-msgstr "Yedek dosya öneki:"
+msgstr "Yedek dosya ön eki:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, txtBackupFileSuffix)
 #: libs/ui/forms/wdggeneralsettings.ui:151
@@ -49618,7 +49618,7 @@ msgstr "Sıralama yönü:"
 #: plugins/extensions/imagesplit/wdg_imagesplit.ui:107
 #, kde-format
 msgid "Prefix"
-msgstr "Önek"
+msgstr "Ön ek"
 
 #. i18n: ectx: property (text), widget (QLabel, lblFileType)
 #: plugins/extensions/imagesplit/wdg_imagesplit.ui:127
@@ -65174,7 +65174,7 @@ msgstr "Dışa aktarma boyutunu katman içeriğine ayarla"
 
 #: plugins/python/exportlayers/uiexportlayers.py:48
 msgid "Add incrementing prefix"
-msgstr "Artan önek ekle"
+msgstr "Artan ön ek ekle"
 
 #: plugins/python/exportlayers/uiexportlayers.py:83
 msgid "JPEG"

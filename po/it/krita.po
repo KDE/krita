@@ -25299,7 +25299,7 @@ msgid ""
 "common sample format, sampling rate and channel count"
 msgstr ""
 "Parametri audio non supportati, prova a ricodificare il tuo file audio con "
-"con formato, velocità di campionamento e numero di canali più comuni"
+"formato, velocità di campionamento e numero di canali più comuni"
 
 #: libs/ui/animation/KisAndroidMediaEncoderRunnable.cpp:364
 #, kde-format
@@ -30009,7 +30009,7 @@ msgid ""
 "it can get from the profile you are converting from and the profile you are "
 "converting to."
 msgstr ""
-"Krita tenta di di attivare o disattivare questa opzione sulla base "
+"Krita tenta di attivare o disattivare questa opzione sulla base "
 "dell'informazione che ottiene dal profilo da cui stai convertendo e dal "
 "profilo a cui stai convertendo."
 
@@ -51105,7 +51105,7 @@ msgid ""
 "The text associated with the action (used as the menu item label, etc), or "
 "None."
 msgstr ""
-"Il testo associato all'azione (usato come etichetta della voce del del menu, "
+"Il testo associato all'azione (usato come etichetta della voce del menu, "
 "ecc.) o niente."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, menu)
